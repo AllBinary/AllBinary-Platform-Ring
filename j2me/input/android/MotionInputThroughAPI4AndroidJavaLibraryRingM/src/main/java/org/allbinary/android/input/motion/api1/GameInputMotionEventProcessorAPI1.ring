@@ -1,0 +1,130 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2009 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.android.input.motion.api1
+// jclass GameInputMotionEventProcessorAPI1 extends BaseGameInputMotionEventProcessor
+// jfield GameInputMotionEventProcessorAPI1 logUtil motionRecognizer
+GameInputMotionEventProcessorAPI1__sinit = 0
+GameInputMotionEventProcessorAPI1__sv_instance = 0
+func GameInputMotionEventProcessorAPI1__sget_instance
+    GameInputMotionEventProcessorAPI1__clinit()
+    return GameInputMotionEventProcessorAPI1__sv_instance
+    return 0
+func GameInputMotionEventProcessorAPI1__sset_instance v
+    GameInputMotionEventProcessorAPI1__clinit()
+    GameInputMotionEventProcessorAPI1__sv_instance = v
+    return v
+    return 0
+func GameInputMotionEventProcessorAPI1__clinit
+    if (GameInputMotionEventProcessorAPI1__sinit != 0)
+        return 0
+    ok
+    GameInputMotionEventProcessorAPI1__sinit = 1
+    BaseGameInputMotionEventProcessor__clinit()
+    GameInputMotionEventProcessorAPI1__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+    return 0
+    return 0
+func GameInputMotionEventProcessorAPI1__initFields this_v
+    GameInputMotionEventProcessorAPI1__uset_logUtil(this_v, LogUtil__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    GameInputMotionEventProcessorAPI1__uset_motionRecognizer(this_v, AllMotionRecognizer__new_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func GameInputMotionEventProcessorAPI1__s_getInstance_0
+    GameInputMotionEventProcessorAPI1__clinit()
+    if ((GameInputMotionEventProcessorAPI1__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+        GameInputMotionEventProcessorAPI1__sset_instance(GameInputMotionEventProcessorAPI1__new_0())
+        if (jexc != 0)
+            return 0
+        ok
+    ok
+    return GameInputMotionEventProcessorAPI1__sget_instance()
+    return 0
+    return 0
+func GameInputMotionEventProcessorAPI1__init_0 this_v
+    BaseGameInputMotionEventProcessor__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    GameInputMotionEventProcessorAPI1__initFields(this_v)
+    return 0
+    return 0
+func GameInputMotionEventProcessorAPI1__new_0
+    this_v = 0
+    GameInputMotionEventProcessorAPI1__clinit()
+    this_v = jnew(jcid_GameInputMotionEventProcessorAPI1, jsize_GameInputMotionEventProcessorAPI1)
+    GameInputMotionEventProcessorAPI1__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func GameInputMotionEventProcessorAPI1__m_process_1__pO this_v, p_motionEvent
+    l_motionEvent = 0
+    l_x = 0
+    l_y = 0
+    l_action = 0
+    l_e = 0
+    l_motionEvent = p_motionEvent
+    while 1
+        l_x = ji(jm_getX_0(l_motionEvent))
+        if (jexc != 0)
+            exit
+        ok
+        l_y = ji(jm_getY_0(l_motionEvent))
+        if (jexc != 0)
+            exit
+        ok
+        l_action = jm_getAction_0(l_motionEvent)
+        if (jexc != 0)
+            exit
+        ok
+        if ((l_action = MotionEvent__sget_ACTION_DOWN()) != 0)
+            jm_processStartMotionEvent_4__hIIUI(GameInputMotionEventProcessorAPI1__uget_motionRecognizer(this_v), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0)
+            if (jexc != 0)
+                exit
+            ok
+        but ((((l_action = MotionEvent__sget_ACTION_UP()) != 0) or ((l_action = MotionEvent__sget_ACTION_CANCEL()) != 0)) != 0)
+            jm_processEndMotionEvent_4__hIIUI(GameInputMotionEventProcessorAPI1__uget_motionRecognizer(this_v), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0)
+            if (jexc != 0)
+                exit
+            ok
+        but ((l_action = MotionEvent__sget_ACTION_MOVE()) != 0)
+            jm_processDraggedMotionEvent_4__hIIUI(GameInputMotionEventProcessorAPI1__uget_motionRecognizer(this_v), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0)
+            if (jexc != 0)
+                exit
+            ok
+        ok
+        exit
+    end
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+        l_e = jexc
+        jexc = 0
+        jm_put_4__hSOSU(GameInputMotionEventProcessorAPI1__uget_logUtil(this_v), jgetf_EXCEPTION(GameInputMotionEventProcessorAPI1__uget_commonStrings(this_v)), this_v, jgetf_PROCESS(GameInputMotionEventProcessorAPI1__uget_commonStrings(this_v)), l_e)
+        if (jexc != 0)
+            return 0
+        ok
+    ok
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+

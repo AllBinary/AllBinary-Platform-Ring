@@ -1,0 +1,201 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.configuration.persistance
+// jclass BasicPersitance extends Object
+// jfield BasicPersitance logUtil commonStrings persistanceStrings platformRecordIdUtil recordId valueList idList
+BasicPersitance__sinit = 0
+func BasicPersitance__clinit
+    if (BasicPersitance__sinit != 0)
+        return 0
+    ok
+    BasicPersitance__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func BasicPersitance__initFields this_v
+    BasicPersitance__uset_logUtil(this_v, LogUtil__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    BasicPersitance__uset_commonStrings(this_v, CommonStrings__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    BasicPersitance__uset_persistanceStrings(this_v, PersistanceStrings__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    BasicPersitance__uset_platformRecordIdUtil(this_v, PlatformRecordIdUtil__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    BasicPersitance__uset_valueList(this_v, BasicArrayListD__new_0())
+    if (jexc != 0)
+        return 0
+    ok
+    BasicPersitance__uset_idList(this_v, BasicArrayListD__new_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func BasicPersitance__init_1 this_v, p_recordId
+    l_recordId = 0
+    l_recordId = p_recordId
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    BasicPersitance__initFields(this_v)
+    BasicPersitance__uset_recordId(this_v, l_recordId)
+    return 0
+    return 0
+func BasicPersitance__new_1 p_recordId
+    this_v = 0
+    BasicPersitance__clinit()
+    this_v = jnew(jcid_BasicPersitance, jsize_BasicPersitance)
+    BasicPersitance__init_1(this_v, p_recordId)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func BasicPersitance__m_deleteRecoreStore_1__pO this_v, p_abeClientInformation
+    l_abeClientInformation = 0
+    l_abeClientInformation = p_abeClientInformation
+    RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO(this_v, l_abeClientInformation))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func BasicPersitance__m_deleteAll_1__pO this_v, p_abeClientInformation
+    l_abeClientInformation = 0
+    l_size = 0
+    l_index = 0
+    jfirst_N69509 = 0
+    l_integer = 0
+    l_abeClientInformation = p_abeClientInformation
+    l_size = jm_size_0(BasicPersitance__uget_idList(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    l_index = 0
+    jfirst_N69509 = 1
+    while 1
+        if (not (jfirst_N69509 != 0))
+            l_index = ji((l_index + 1))
+        ok
+        jfirst_N69509 = 0
+        if (not ((l_index < l_size) != 0))
+            exit
+        ok
+        l_integer = jr_aget(jgetf_objectArray(BasicPersitance__uget_idList(this_v)), l_index)
+        if (jexc != 0)
+            exit
+        ok
+        jm_delete_2__hOI(this_v, l_abeClientInformation, jm_intValue_0(l_integer))
+        if (jexc != 0)
+            exit
+        ok
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    jm_clear_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func BasicPersitance__m_delete_2__pOI this_v, p_abeClientInformation, p_deleteId
+    l_abeClientInformation = 0
+    l_deleteId = 0
+    l_recordStore = 0
+    l_e = 0
+    jsave_N69820 = 0
+    l_abeClientInformation = p_abeClientInformation
+    l_deleteId = p_deleteId
+    l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
+    while 1
+        jm_putF_3__hSOS(BasicPersitance__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_DELETING_WITH_ID(BasicPersitance__uget_persistanceStrings(this_v))), l_deleteId)), this_v, jgetf_delete(BasicPersitance__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            exit
+        ok
+        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this_v, l_abeClientInformation), 1)
+        if (jexc != 0)
+            exit
+        ok
+        jm_deleteRecord_1__hI(l_recordStore, l_deleteId)
+        if (jexc != 0)
+            exit
+        ok
+        exit
+    end
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+        l_e = jexc
+        jexc = 0
+        jthrow(l_e)
+        if (jexc != 0)
+            return 0
+        ok
+    ok
+    jsave_N69820 = jexc
+    jexc = 0
+    if ((l_recordStore != 0) != 0)
+        PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(BasicPersitance__uget_persistanceStrings(this_v)), this_v, jgetf_delete(BasicPersitance__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_closeRecordStore_0(l_recordStore)
+        if (jexc != 0)
+            return 0
+        ok
+    ok
+    if (jexc = 0)
+        jexc = jsave_N69820
+    ok
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func BasicPersitance__m_getRecordId_1__pO this_v, p_abeClientInformation
+    l_abeClientInformation = 0
+    l_abeClientInformation = p_abeClientInformation
+    return jm_getRecordId_2__hOS(BasicPersitance__uget_platformRecordIdUtil(this_v), l_abeClientInformation, BasicPersitance__uget_recordId(this_v))
+    return 0
+    return 0
+func BasicPersitance__m_getList_0 this_v
+    return BasicPersitance__uget_valueList(this_v)
+    return 0
+    return 0
+func BasicPersitance__m_getIds_0 this_v
+    return BasicPersitance__uget_idList(this_v)
+    return 0
+    return 0
+func BasicPersitance__m_clear_0 this_v
+    jm_clear_0(BasicPersitance__uget_valueList(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_clear_0(BasicPersitance__uget_idList(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+

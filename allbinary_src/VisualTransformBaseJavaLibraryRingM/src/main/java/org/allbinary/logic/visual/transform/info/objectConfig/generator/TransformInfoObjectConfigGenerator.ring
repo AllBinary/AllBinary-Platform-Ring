@@ -1,0 +1,61 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2025 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.transform.info.objectConfig.generator
+// jclass TransformInfoObjectConfigGenerator extends Object implements TransformInfoObjectConfigGeneratorInterface
+// jfield TransformInfoObjectConfigGenerator commonStrings
+TransformInfoObjectConfigGenerator__sinit = 0
+func TransformInfoObjectConfigGenerator__clinit
+    if (TransformInfoObjectConfigGenerator__sinit != 0)
+        return 0
+    ok
+    TransformInfoObjectConfigGenerator__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func TransformInfoObjectConfigGenerator__initFields this_v
+    TransformInfoObjectConfigGenerator__uset_commonStrings(this_v, CommonStrings__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func TransformInfoObjectConfigGenerator__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return TransformInfoObjectConfigGenerator__initFields(this_v)
+    return 0
+func TransformInfoObjectConfigGenerator__new_0
+    this_v = 0
+    TransformInfoObjectConfigGenerator__clinit()
+    this_v = jnew(jcid_TransformInfoObjectConfigGenerator, jsize_TransformInfoObjectConfigGenerator)
+    TransformInfoObjectConfigGenerator__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func TransformInfoObjectConfigGenerator__m_process_1__pS this_v, p_input
+    l_input = 0
+    l_input = p_input
+    jthrow(RuntimeException__new_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+

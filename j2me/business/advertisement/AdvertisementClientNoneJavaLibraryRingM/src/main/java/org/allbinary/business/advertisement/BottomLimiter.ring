@@ -1,0 +1,104 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.advertisement
+// jclass BottomLimiter extends Object
+// jfield BottomLimiter bottom deltaY lower higher
+BottomLimiter__sinit = 0
+BottomLimiter__sv_instance = 0
+func BottomLimiter__sget_instance
+    BottomLimiter__clinit()
+    return BottomLimiter__sv_instance
+    return 0
+func BottomLimiter__sset_instance v
+    BottomLimiter__clinit()
+    BottomLimiter__sv_instance = v
+    return v
+    return 0
+func BottomLimiter__clinit
+    if (BottomLimiter__sinit != 0)
+        return 0
+    ok
+    BottomLimiter__sinit = 1
+    Object__clinit()
+    BottomLimiter__sv_instance = BottomLimiter__new_0()
+    return 0
+    return 0
+func BottomLimiter__initFields this_v
+    return 0
+    return 0
+func BottomLimiter__s_getInstance_0
+    BottomLimiter__clinit()
+    return BottomLimiter__sget_instance()
+    return 0
+    return 0
+func BottomLimiter__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    BottomLimiter__initFields(this_v)
+    return 0
+    return 0
+func BottomLimiter__new_0
+    this_v = 0
+    BottomLimiter__clinit()
+    this_v = jnew(jcid_BottomLimiter, jsize_BottomLimiter)
+    BottomLimiter__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func BottomLimiter__m_init_2__pII this_v, p_lower, p_higher
+    l_lower = 0
+    l_higher = 0
+    l_lower = p_lower
+    l_higher = p_higher
+    BottomLimiter__uset_lower(this_v, l_lower)
+    BottomLimiter__uset_higher(this_v, l_higher)
+    return 0
+    return 0
+func BottomLimiter__m_update_0 this_v
+    l_displayInfo = 0
+    l_gameAdState = 0
+    l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    l_gameAdState = jm_getCurrentInstance_0(GameAdStateFactory__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    if (jm_isShowingAt_0(l_gameAdState) != 0)
+        BottomLimiter__uset_deltaY(this_v, BottomLimiter__uget_higher(this_v))
+    else
+        BottomLimiter__uset_deltaY(this_v, BottomLimiter__uget_lower(this_v))
+    ok
+    BottomLimiter__uset_bottom(this_v, ji((jm_getLastHeight_0(l_displayInfo) - BottomLimiter__uget_deltaY(this_v))))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func BottomLimiter__m_getDeltaY_0 this_v
+    return BottomLimiter__uget_deltaY(this_v)
+    return 0
+    return 0
+func BottomLimiter__m_getBottom_0 this_v
+    return BottomLimiter__uget_bottom(this_v)
+    return 0
+    return 0
+

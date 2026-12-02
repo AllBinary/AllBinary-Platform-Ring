@@ -1,0 +1,12 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.form.item
+// jinterface ABCustomItemCommandListener
+ABCustomItemCommandListener__sinit = 0
+func ABCustomItemCommandListener__clinit
+    if (ABCustomItemCommandListener__sinit != 0)
+        return 0
+    ok
+    ABCustomItemCommandListener__sinit = 1
+    return 0
+    return 0
+

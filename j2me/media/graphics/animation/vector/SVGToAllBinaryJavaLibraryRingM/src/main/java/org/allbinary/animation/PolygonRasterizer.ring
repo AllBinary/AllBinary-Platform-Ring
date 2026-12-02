@@ -1,0 +1,376 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.animation
+// jclass PolygonRasterizer extends Object
+PolygonRasterizer__sinit = 0
+PolygonRasterizer__sv_instance = 0
+func PolygonRasterizer__sget_instance
+    PolygonRasterizer__clinit()
+    return PolygonRasterizer__sv_instance
+    return 0
+func PolygonRasterizer__sset_instance v
+    PolygonRasterizer__clinit()
+    PolygonRasterizer__sv_instance = v
+    return v
+    return 0
+func PolygonRasterizer__clinit
+    if (PolygonRasterizer__sinit != 0)
+        return 0
+    ok
+    PolygonRasterizer__sinit = 1
+    Object__clinit()
+    PolygonRasterizer__sv_instance = PolygonRasterizer__new_0()
+    return 0
+    return 0
+func PolygonRasterizer__initFields this_v
+    return 0
+    return 0
+func PolygonRasterizer__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return PolygonRasterizer__initFields(this_v)
+    return 0
+func PolygonRasterizer__new_0
+    this_v = 0
+    PolygonRasterizer__clinit()
+    this_v = jnew(jcid_PolygonRasterizer, jsize_PolygonRasterizer)
+    PolygonRasterizer__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func PolygonRasterizer__s_getInstance_0
+    PolygonRasterizer__clinit()
+    return PolygonRasterizer__sget_instance()
+    return 0
+    return 0
+func PolygonRasterizer__m_getPixelBuffer_6__pSAAAII this_v, p_svgPath, p_pathX, p_pathY, p_pixelBuffer, p_width, p_height
+    l_svgPath = 0
+    l_pathX = 0
+    l_pathY = 0
+    l_pixelBuffer = 0
+    l_width = 0
+    l_height = 0
+    l_pointCount = 0
+    l_i = 0
+    jfirst_N66157 = 0
+    l_svgPath = p_svgPath
+    l_pathX = p_pathX
+    l_pathY = p_pathY
+    l_pixelBuffer = p_pixelBuffer
+    l_width = p_width
+    l_height = p_height
+    l_pointCount = PathParser__s_parsePath_4__hSAAI(l_svgPath, l_pathX, l_pathY, jr_alen(l_pathX))
+    if (jexc != 0)
+        return 0
+    ok
+    l_i = 0
+    jfirst_N66157 = 1
+    while 1
+        if (not (jfirst_N66157 != 0))
+            l_i = ji((l_i + 1))
+        ok
+        jfirst_N66157 = 0
+        if (not ((l_i < jr_alen(l_pixelBuffer)) != 0))
+            exit
+        ok
+        jr_aset(l_pixelBuffer, l_i, ji(4294967295))
+        if (jexc != 0)
+            exit
+        ok
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    jm_fillPolygon_7__hAAIAIII(PolygonRasterizer__s_getInstance_0(), l_pathX, l_pathY, l_pointCount, l_pixelBuffer, l_width, l_height, ji(4294902015))
+    if (jexc != 0)
+        return 0
+    ok
+    return l_pixelBuffer
+    return 0
+    return 0
+func PolygonRasterizer__m_fillPolygon_7__pAAIAIII this_v, p_polyX, p_polyY, p_numPoints, p_buffer, p_width, p_height, p_colorRGB
+    l_polyX = 0
+    l_polyY = 0
+    l_numPoints = 0
+    l_buffer = 0
+    l_width = 0
+    l_height = 0
+    l_colorRGB = 0
+    l_fixedPoint = 0
+    l_x = 0
+    l_y = 0
+    l_minY = 0
+    l_maxY = 0
+    l_i = 0
+    jfirst_N66767 = 0
+    l_scanlineX = 0
+    l_scanY = 0
+    jfirst_N67285 = 0
+    l_intersectCount = 0
+    jfirst_N67320 = 0
+    l_next = 0
+    l_x1 = 0
+    l_y1 = 0
+    l_x2 = 0
+    l_y2 = 0
+    l_interX = 0
+    jtmp_1 = 0
+    jfirst_N67922 = 0
+    l_j = 0
+    jfirst_N67930 = 0
+    l_temp = 0
+    jfirst_N68281 = 0
+    l_startX = 0
+    l_endX = 0
+    l_rowOffset = 0
+    l_pixelX = 0
+    jfirst_N68566 = 0
+    l_polyX = p_polyX
+    l_polyY = p_polyY
+    l_numPoints = p_numPoints
+    l_buffer = p_buffer
+    l_width = p_width
+    l_height = p_height
+    l_colorRGB = p_colorRGB
+    if ((l_numPoints < 3) != 0)
+        return 0
+    ok
+    l_fixedPoint = FixedPoint__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    l_x = jr_newArray(l_numPoints)
+    if (jexc != 0)
+        return 0
+    ok
+    l_y = jr_newArray(l_numPoints)
+    if (jexc != 0)
+        return 0
+    ok
+    l_minY = l_height
+    l_maxY = 0
+    l_i = 0
+    jfirst_N66767 = 1
+    while 1
+        if (not (jfirst_N66767 != 0))
+            l_i = ji((l_i + 1))
+        ok
+        jfirst_N66767 = 0
+        if (not ((l_i < l_numPoints) != 0))
+            exit
+        ok
+        jr_aset(l_x, l_i, jm_toInt_1__hI(l_fixedPoint, jr_aget(l_polyX, l_i)))
+        if (jexc != 0)
+            exit
+        ok
+        jr_aset(l_y, l_i, jm_toInt_1__hI(l_fixedPoint, jr_aget(l_polyY, l_i)))
+        if (jexc != 0)
+            exit
+        ok
+        if ((jr_aget(l_y, l_i) < l_minY) != 0)
+            l_minY = jr_aget(l_y, l_i)
+            if (jexc != 0)
+                exit
+            ok
+        ok
+        if ((jr_aget(l_y, l_i) > l_maxY) != 0)
+            l_maxY = jr_aget(l_y, l_i)
+            if (jexc != 0)
+                exit
+            ok
+        ok
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    if ((l_minY < 0) != 0)
+        l_minY = 0
+    ok
+    if ((l_maxY >= l_height) != 0)
+        l_maxY = ji((l_height - 1))
+    ok
+    l_scanlineX = jr_newArray(l_numPoints)
+    if (jexc != 0)
+        return 0
+    ok
+    l_scanY = l_minY
+    jfirst_N67285 = 1
+    while 1
+        if (not (jfirst_N67285 != 0))
+            l_scanY = ji((l_scanY + 1))
+        ok
+        jfirst_N67285 = 0
+        if (not ((l_scanY <= l_maxY) != 0))
+            exit
+        ok
+        l_intersectCount = 0
+        l_i = 0
+        jfirst_N67320 = 1
+        while 1
+            if (not (jfirst_N67320 != 0))
+                l_i = ji((l_i + 1))
+            ok
+            jfirst_N67320 = 0
+            if (not ((l_i < l_numPoints) != 0))
+                exit
+            ok
+            l_next = jirem((ji((l_i + 1))), l_numPoints)
+            l_x1 = jr_aget(l_x, l_i)
+            l_y1 = jr_aget(l_y, l_i)
+            if (jexc != 0)
+                exit
+            ok
+            l_x2 = jr_aget(l_x, l_next)
+            l_y2 = jr_aget(l_y, l_next)
+            if (jexc != 0)
+                exit
+            ok
+            if (((((((l_y1 < l_scanY) != 0) and ((l_y2 >= l_scanY) != 0))) != 0) or (((((l_y2 < l_scanY) != 0) and ((l_y1 >= l_scanY) != 0))) != 0)) != 0)
+                if ((l_y2 != l_y1) != 0)
+                    l_interX = ji((l_x1 + jidiv(ji(jr_imul((ji((l_scanY - l_y1))), (ji((l_x2 - l_x1))))), (ji((l_y2 - l_y1))))))
+                    jtmp_1 = l_intersectCount
+                    l_intersectCount = ji(l_intersectCount + 1)
+                    jr_aset(l_scanlineX, jtmp_1, l_interX)
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+            ok
+        end
+        if (jexc != 0)
+            exit
+        ok
+        l_i = 0
+        jfirst_N67922 = 1
+        while 1
+            if (not (jfirst_N67922 != 0))
+                l_i = ji((l_i + 1))
+            ok
+            jfirst_N67922 = 0
+            if (not ((l_i < ji((l_intersectCount - 1))) != 0))
+                exit
+            ok
+            l_j = ji((l_i + 1))
+            jfirst_N67930 = 1
+            while 1
+                if (not (jfirst_N67930 != 0))
+                    l_j = ji((l_j + 1))
+                ok
+                jfirst_N67930 = 0
+                if (not ((l_j < l_intersectCount) != 0))
+                    exit
+                ok
+                if ((jr_aget(l_scanlineX, l_i) > jr_aget(l_scanlineX, l_j)) != 0)
+                    l_temp = jr_aget(l_scanlineX, l_i)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jr_aset(l_scanlineX, l_i, jr_aget(l_scanlineX, l_j))
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jr_aset(l_scanlineX, l_j, l_temp)
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+            end
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            exit
+        ok
+        l_i = 0
+        jfirst_N68281 = 1
+        while 1
+            if (not (jfirst_N68281 != 0))
+                l_i = ji((l_i + 2))
+            ok
+            jfirst_N68281 = 0
+            if (not ((l_i < l_intersectCount) != 0))
+                exit
+            ok
+            if ((ji((l_i + 1)) >= l_intersectCount) != 0)
+                exit
+            ok
+            l_startX = jr_aget(l_scanlineX, l_i)
+            if (jexc != 0)
+                exit
+            ok
+            l_endX = jr_aget(l_scanlineX, ji((l_i + 1)))
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_startX < 0) != 0)
+                l_startX = 0
+            ok
+            if ((l_endX >= l_width) != 0)
+                l_endX = ji((l_width - 1))
+            ok
+            l_rowOffset = ji(jr_imul(l_scanY, l_width))
+            l_pixelX = l_startX
+            jfirst_N68566 = 1
+            while 1
+                if (not (jfirst_N68566 != 0))
+                    l_pixelX = ji((l_pixelX + 1))
+                ok
+                jfirst_N68566 = 0
+                if (not ((l_pixelX <= l_endX) != 0))
+                    exit
+                ok
+                jr_aset(l_buffer, ji((l_rowOffset + l_pixelX)), l_colorRGB)
+                if (jexc != 0)
+                    exit
+                ok
+            end
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            exit
+        ok
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func PolygonRasterizer__m_main_1__pA this_v, p_args
+    l_args = 0
+    l_width = 0
+    l_height = 0
+    l_pathX = 0
+    l_pathY = 0
+    l_pixelBuffer = 0
+    l_svgPath = 0
+    l_args = p_args
+    l_width = 100
+    l_height = 100
+    l_pathX = jr_newArray(200)
+    if (jexc != 0)
+        return 0
+    ok
+    l_pathY = jr_newArray(200)
+    if (jexc != 0)
+        return 0
+    ok
+    l_pixelBuffer = jr_newArray(ji(jr_imul(l_width, l_height)))
+    if (jexc != 0)
+        return 0
+    ok
+    l_svgPath = jr_str(jr_lit("jls_a672600a2b3c2d68"))
+    jm_getPixelBuffer_6__hSAAAII(PolygonRasterizer__s_getInstance_0(), l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_a672600a2b3c2d68"] = [77, 32, 51, 50, 46, 49, 51, 57, 56, 49, 50, 44, 56, 49, 46, 53, 53, 52, 53, 55, 53, 32, 49, 52, 46, 52, 53, 48, 49, 50, 56, 44, 55, 52, 46, 50, 57, 52, 51, 55, 50, 32, 86, 32, 53, 48, 46, 48, 48, 48, 48, 51, 52, 32, 50, 53, 46, 55, 48, 53, 54, 57, 55, 32, 108, 32, 49, 55, 46, 55, 51, 50, 51, 49, 44, 45, 55, 46, 50, 54, 56, 51, 50, 57, 32, 67, 32, 52, 49, 46, 57, 51, 53, 50, 48, 57, 44, 49, 52, 46, 52, 51, 57, 55, 56, 56, 32, 52, 57, 46, 57, 53, 51, 49, 49, 50, 44, 49, 49, 46, 49, 54, 56, 56, 57, 56, 32, 53, 48, 44, 49, 49, 46, 49, 54, 56, 55, 50, 51, 32, 99, 32, 48, 46, 48, 52, 54, 56, 57, 44, 45, 49, 46, 55, 52, 101, 45, 52, 32, 56, 46, 48, 54, 52, 55, 57, 49, 44, 51, 46, 50, 55, 48, 50, 51, 56, 32, 49, 55, 46, 56, 49, 55, 53, 54, 50, 44, 55, 46, 50, 54, 55, 53, 56, 51, 32, 108, 32, 49, 55, 46, 55, 51, 50, 51, 49, 44, 55, 46, 50, 54, 55, 56, 57, 57, 32, 86, 32, 53, 48, 32, 55, 52, 46, 50, 57, 53, 55, 57, 53, 32, 108, 32, 45, 49, 55, 46, 55, 51, 50, 51, 49, 44, 55, 46, 50, 54, 55, 57, 32, 99, 32, 45, 57, 46, 55, 53, 50, 55, 55, 49, 44, 51, 46, 57, 57, 55, 51, 52, 52, 32, 45, 49, 55, 46, 55, 56, 57, 56, 53, 53, 44, 55, 46, 50, 54, 52, 49, 49, 54, 32, 45, 49, 55, 46, 56, 54, 48, 49, 56, 56, 44, 55, 46, 50, 53, 57, 52, 57, 50, 32, 45, 48, 46, 48, 55, 48, 51, 51, 44, 45, 48, 46, 48, 48, 52, 54, 32, 45, 56, 46, 48, 56, 56, 50, 51, 53, 44, 45, 51, 46, 50, 55, 53, 52, 57, 57, 32, 45, 49, 55, 46, 56, 49, 55, 53, 54, 50, 44, 45, 55, 46, 50, 54, 56, 54, 49, 50, 32, 122]
+

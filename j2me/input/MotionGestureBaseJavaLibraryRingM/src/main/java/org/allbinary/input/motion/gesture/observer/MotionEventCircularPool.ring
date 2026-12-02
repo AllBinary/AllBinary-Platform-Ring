@@ -1,0 +1,76 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.motion.gesture.observer
+// jclass MotionEventCircularPool extends Object
+// jfield MotionEventCircularPool MIN eventPool
+MotionEventCircularPool__sinit = 0
+func MotionEventCircularPool__clinit
+    if (MotionEventCircularPool__sinit != 0)
+        return 0
+    ok
+    MotionEventCircularPool__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func MotionEventCircularPool__initFields this_v
+    MotionEventCircularPool__uset_MIN(this_v, jm_getId_0(jgetf_LAST_MOTION(TouchMotionGestureFactory__s_getInstance_0())))
+    if (jexc != 0)
+        return 0
+    ok
+    MotionEventCircularPool__uset_eventPool(this_v, AllBinaryEventCircularPool__new_1(ji(((ji((jgetf_MAX(InputFactory__s_getInstance_0()) - 1))) - MotionEventCircularPool__uget_MIN(this_v)))))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func MotionEventCircularPool__s_createPool_1__pI p_id
+    l_id = 0
+    MotionEventCircularPool__clinit()
+    l_id = p_id
+    return MotionEventCircularPool__new_1(l_id)
+    return 0
+    return 0
+func MotionEventCircularPool__init_1 this_v, p_id
+    l_id = 0
+    l_id = p_id
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    MotionEventCircularPool__initFields(this_v)
+    jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(this_v), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this_v), l_id))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func MotionEventCircularPool__new_1 p_id
+    this_v = 0
+    MotionEventCircularPool__clinit()
+    this_v = jnew(jcid_MotionEventCircularPool, jsize_MotionEventCircularPool)
+    MotionEventCircularPool__init_1(this_v, p_id)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func MotionEventCircularPool__m_getInstance_1__pO this_v, p_motionGestureInput
+    l_motionGestureInput = 0
+    l_motionGestureInput = p_motionGestureInput
+    return jm_getInstance_1__hI(MotionEventCircularPool__uget_eventPool(this_v), ji((jm_getId_0(l_motionGestureInput) - MotionEventCircularPool__uget_MIN(this_v))))
+    return 0
+    return 0
+

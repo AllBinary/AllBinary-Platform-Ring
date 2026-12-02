@@ -1,0 +1,190 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2003 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.layer.item
+// jclass RTSLayerCostAnimation extends Animation implements TechEventListenerInterface UpdateMyFontInterface
+// jfield RTSLayerCostAnimation logUtil primitiveLongUtil DOLLAR image layerInterfaceFactoryInterface myFontProcessor costString len adjustedCostX fontHeight
+RTSLayerCostAnimation__sinit = 0
+func RTSLayerCostAnimation__clinit
+    if (RTSLayerCostAnimation__sinit != 0)
+        return 0
+    ok
+    RTSLayerCostAnimation__sinit = 1
+    Animation__clinit()
+    return 0
+    return 0
+func RTSLayerCostAnimation__initFields this_v
+    RTSLayerCostAnimation__uset_logUtil(this_v, LogUtil__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    RTSLayerCostAnimation__uset_primitiveLongUtil(this_v, PrimitiveLongUtil__s_createPowerOfTen_1__hI(10000))
+    if (jexc != 0)
+        return 0
+    ok
+    RTSLayerCostAnimation__uset_DOLLAR(this_v, jr_str(jr_lit("jls_d39da613f96695e4")))
+    if (jexc != 0)
+        return 0
+    ok
+    RTSLayerCostAnimation__uset_myFontProcessor(this_v, UpdateMyFontProcessor__new_1(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    RTSLayerCostAnimation__uset_costString(this_v, jgetf_NULL_CHAR_ARRAY(NullUtil__s_getInstance_0()))
+    if (jexc != 0)
+        return 0
+    ok
+    RTSLayerCostAnimation__uset_fontHeight(this_v, 0)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func RTSLayerCostAnimation__init_2 this_v, p_image, p_layerInterfaceFactoryInterface
+    l_image = 0
+    l_layerInterfaceFactoryInterface = 0
+    l_image = p_image
+    l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface
+    Animation__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    RTSLayerCostAnimation__initFields(this_v)
+    RTSLayerCostAnimation__uset_image(this_v, l_image)
+    RTSLayerCostAnimation__uset_layerInterfaceFactoryInterface(this_v, l_layerInterfaceFactoryInterface)
+    jm_update_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func RTSLayerCostAnimation__new_2 p_image, p_layerInterfaceFactoryInterface
+    this_v = 0
+    RTSLayerCostAnimation__clinit()
+    this_v = jnew(jcid_RTSLayerCostAnimation, jsize_RTSLayerCostAnimation)
+    RTSLayerCostAnimation__init_2(this_v, p_image, p_layerInterfaceFactoryInterface)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func RTSLayerCostAnimation__m_updateMeasurement_1__pO this_v, p_graphics
+    l_graphics = 0
+    l_font = 0
+    l_graphics = p_graphics
+    l_font = jm_getFont_0(l_graphics)
+    if (jexc != 0)
+        return 0
+    ok
+    RTSLayerCostAnimation__uset_fontHeight(this_v, jm_getHeight_0(l_font))
+    if (jexc != 0)
+        return 0
+    ok
+    RTSLayerCostAnimation__uset_adjustedCostX(this_v, jm_stringWidth_1__hS(l_font, RTSLayerCostAnimation__uget_DOLLAR(this_v)))
+    if (jexc != 0)
+        return 0
+    ok
+    RTSLayerCostAnimation__uset_myFontProcessor(this_v, MyFontProcessor__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func RTSLayerCostAnimation__m_onEvent_1__pO this_v, p_event
+    l_event = 0
+    l_event = p_event
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func RTSLayerCostAnimation__m_onTechEvent_1__pO this_v, p_event
+    l_event = 0
+    l_e = 0
+    l_commonStrings = 0
+    l_event = p_event
+    while 1
+        jm_update_0(this_v)
+        if (jexc != 0)
+            exit
+        ok
+        exit
+    end
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+        l_e = jexc
+        jexc = 0
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_put_4__hSOSU(RTSLayerCostAnimation__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_591db2311f70106c")), l_e)
+        if (jexc != 0)
+            return 0
+        ok
+    ok
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func RTSLayerCostAnimation__m_update_0 this_v
+    RTSLayerCostAnimation__uset_len(this_v, 0)
+    RTSLayerCostAnimation__uset_costString(this_v, jm_getCharArray_1__hI(RTSLayerCostAnimation__uget_primitiveLongUtil(this_v), jm_getCost_0(RTSLayerCostAnimation__uget_layerInterfaceFactoryInterface(this_v))))
+    if (jexc != 0)
+        return 0
+    ok
+    RTSLayerCostAnimation__uset_len(this_v, jm_getCurrentTotalDigits_0(RTSLayerCostAnimation__uget_primitiveLongUtil(this_v)))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func RTSLayerCostAnimation__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
+    l_graphics = 0
+    l_x = 0
+    l_y = 0
+    l_adjustedCostY = 0
+    l_xa = 0
+    l_graphics = p_graphics
+    l_x = p_x
+    l_y = p_y
+    jm_process_1__hO(RTSLayerCostAnimation__uget_myFontProcessor(this_v), l_graphics)
+    if (jexc != 0)
+        return 0
+    ok
+    Animation__m_paintXY_3__hOII(this_v, l_graphics, l_x, l_y)
+    if (jexc != 0)
+        return 0
+    ok
+    l_adjustedCostY = ji((jm_getHeight_0(RTSLayerCostAnimation__uget_image(this_v)) - RTSLayerCostAnimation__uget_fontHeight(this_v)))
+    if (jexc != 0)
+        return 0
+    ok
+    l_xa = ji((l_x + 2))
+    jm_drawString_4__hSIII(l_graphics, RTSLayerCostAnimation__uget_DOLLAR(this_v), l_xa, ji((l_y + l_adjustedCostY)), 0)
+    if (jexc != 0)
+        return 0
+    ok
+    jm_drawChars_6__hAIIIII(l_graphics, RTSLayerCostAnimation__uget_costString(this_v), 0, RTSLayerCostAnimation__uget_len(this_v), ji((l_x + RTSLayerCostAnimation__uget_adjustedCostX(this_v))), ji((l_y + l_adjustedCostY)), 0)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_d39da613f96695e4"] = [36]
+jlsc["jls_591db2311f70106c"] = [111, 110, 84, 101, 99, 104, 69, 118, 101, 110, 116]
+

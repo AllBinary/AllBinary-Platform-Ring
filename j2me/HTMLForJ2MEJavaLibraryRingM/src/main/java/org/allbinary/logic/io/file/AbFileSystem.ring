@@ -1,0 +1,139 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2026 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.io.file
+// jclass AbFileSystem extends Object
+// jfield AbFileSystem logUtil commonStrings
+AbFileSystem__sinit = 0
+AbFileSystem__sv_instance = 0
+func AbFileSystem__sget_instance
+    AbFileSystem__clinit()
+    return AbFileSystem__sv_instance
+    return 0
+func AbFileSystem__sset_instance v
+    AbFileSystem__clinit()
+    AbFileSystem__sv_instance = v
+    return v
+    return 0
+func AbFileSystem__clinit
+    if (AbFileSystem__sinit != 0)
+        return 0
+    ok
+    AbFileSystem__sinit = 1
+    Object__clinit()
+    AbFileSystem__sv_instance = AbFileSystem__new_0()
+    return 0
+    return 0
+func AbFileSystem__initFields this_v
+    AbFileSystem__uset_logUtil(this_v, LogUtil__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    AbFileSystem__uset_commonStrings(this_v, CommonStrings__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func AbFileSystem__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return AbFileSystem__initFields(this_v)
+    return 0
+func AbFileSystem__new_0
+    this_v = 0
+    AbFileSystem__clinit()
+    this_v = jnew(jcid_AbFileSystem, jsize_AbFileSystem)
+    AbFileSystem__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func AbFileSystem__s_getInstance_0
+    AbFileSystem__clinit()
+    return AbFileSystem__sget_instance()
+    return 0
+    return 0
+func AbFileSystem__m_isDirectoryOrFile_1__pS this_v, p_path
+    l_path = 0
+    l_path = p_path
+    return 0
+    return 0
+    return 0
+func AbFileSystem__m_isDirectory_1__pS this_v, p_path
+    l_path = 0
+    l_path = p_path
+    return 0
+    return 0
+    return 0
+func AbFileSystem__m_getFilesAsStringArrayForPath_1__pS this_v, p_currentDirPath
+    l_currentDirPath = 0
+    l_currentDirPath = p_currentDirPath
+    return jm_getArrayInstance_0(StringUtil__s_getInstance_0())
+    return 0
+    return 0
+func AbFileSystem__m_readAsString_1__pS this_v, p_fileName
+    l_fileName = 0
+    l_bytes = 0
+    l_fileName = p_fileName
+    l_bytes = jr_newArray(1000000)
+    if (jexc != 0)
+        return 0
+    ok
+    return jm_readAsString_2__hSA(this_v, l_fileName, l_bytes)
+    return 0
+    return 0
+func AbFileSystem__m_readAsString_2__pSA this_v, p_fileName, p_bytes
+    l_fileName = 0
+    l_bytes = 0
+    l_fileName = p_fileName
+    l_bytes = p_bytes
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+    return 0
+    return 0
+func AbFileSystem__m_close_1__pO this_v, p_closeable
+    l_closeable = 0
+    l_inputStream = 0
+    l_e = 0
+    l_closeable = p_closeable
+    while 1
+        if ((l_closeable != 0) != 0)
+            l_inputStream = (l_closeable)
+            jm_close_0(l_inputStream)
+            if (jexc != 0)
+                exit
+            ok
+        ok
+        return 1
+        exit
+    end
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+        l_e = jexc
+        jexc = 0
+        jm_put_4__hSOSU(AbFileSystem__uget_logUtil(this_v), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this_v)), this_v, jgetf_CLOSE(AbFileSystem__uget_commonStrings(this_v)), l_e)
+        if (jexc != 0)
+            return 0
+        ok
+        return 0
+    ok
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+

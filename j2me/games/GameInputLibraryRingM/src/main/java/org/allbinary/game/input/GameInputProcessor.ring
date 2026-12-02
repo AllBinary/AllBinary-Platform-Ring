@@ -1,0 +1,101 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.input
+// jclass GameInputProcessor extends Object
+GameInputProcessor__sinit = 0
+GameInputProcessor__sv_instance = 0
+func GameInputProcessor__sget_instance
+    GameInputProcessor__clinit()
+    return GameInputProcessor__sv_instance
+    return 0
+func GameInputProcessor__sset_instance v
+    GameInputProcessor__clinit()
+    GameInputProcessor__sv_instance = v
+    return v
+    return 0
+func GameInputProcessor__clinit
+    if (GameInputProcessor__sinit != 0)
+        return 0
+    ok
+    GameInputProcessor__sinit = 1
+    Object__clinit()
+    GameInputProcessor__sv_instance = GameInputProcessor__new_0()
+    return 0
+    return 0
+func GameInputProcessor__initFields this_v
+    return 0
+    return 0
+func GameInputProcessor__s_getInstance_0
+    GameInputProcessor__clinit()
+    return GameInputProcessor__sget_instance()
+    return 0
+    return 0
+func GameInputProcessor__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    GameInputProcessor__initFields(this_v)
+    return 0
+    return 0
+func GameInputProcessor__new_0
+    this_v = 0
+    GameInputProcessor__clinit()
+    this_v = jnew(jcid_GameInputProcessor, jsize_GameInputProcessor)
+    GameInputProcessor__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func GameInputProcessor__m_processEvent_2__pOO this_v, p_allbinaryLayerManager, p_gameKeyEvent
+    l_allbinaryLayerManager = 0
+    l_gameKeyEvent = 0
+    l_allbinaryLayerManager = p_allbinaryLayerManager
+    l_gameKeyEvent = p_gameKeyEvent
+    return 0
+    return 0
+func GameInputProcessor__m_processReleasedEvent_2__pOO this_v, p_allbinaryLayerManager, p_gameKeyEvent
+    l_allbinaryLayerManager = 0
+    l_gameKeyEvent = 0
+    l_allbinaryLayerManager = p_allbinaryLayerManager
+    l_gameKeyEvent = p_gameKeyEvent
+    return 0
+    return 0
+func GameInputProcessor__m_processAnalog_3__pOOI this_v, p_allbinaryLayerManager, p_gameKeyEvent, p_analogValue
+    l_allbinaryLayerManager = 0
+    l_gameKeyEvent = 0
+    l_analogValue = 0
+    l_allbinaryLayerManager = p_allbinaryLayerManager
+    l_gameKeyEvent = p_gameKeyEvent
+    l_analogValue = p_analogValue
+    return 0
+    return 0
+func GameInputProcessor__m_process_2__pOO this_v, p_allbinaryLayerManager, p_keyAsInteger
+    l_allbinaryLayerManager = 0
+    l_keyAsInteger = 0
+    l_allbinaryLayerManager = p_allbinaryLayerManager
+    l_keyAsInteger = p_keyAsInteger
+    return 0
+    return 0
+func GameInputProcessor__m_processReleased_2__pOO this_v, p_allbinaryLayerManager, p_keyAsInteger
+    l_allbinaryLayerManager = 0
+    l_keyAsInteger = 0
+    l_allbinaryLayerManager = p_allbinaryLayerManager
+    l_keyAsInteger = p_keyAsInteger
+    return 0
+    return 0
+

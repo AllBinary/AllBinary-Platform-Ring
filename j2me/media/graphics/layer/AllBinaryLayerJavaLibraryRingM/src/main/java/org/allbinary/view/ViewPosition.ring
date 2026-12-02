@@ -1,0 +1,94 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2025 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.view
+// jclass ViewPosition extends ViewPositionBase
+// jfield ViewPosition allbinaryLayer
+ViewPosition__sinit = 0
+func ViewPosition__clinit
+    if (ViewPosition__sinit != 0)
+        return 0
+    ok
+    ViewPosition__sinit = 1
+    ViewPositionBase__clinit()
+    return 0
+    return 0
+func ViewPosition__initFields this_v
+    ViewPosition__uset_allbinaryLayer(this_v, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func ViewPosition__s_getInstanceD_0
+    ViewPosition__clinit()
+    return ViewPosition__new_3(0, 0, 0)
+    return 0
+    return 0
+func ViewPosition__init_3 this_v, p_x, p_y, p_z
+    l_x = 0
+    l_y = 0
+    l_z = 0
+    l_x = p_x
+    l_y = p_y
+    l_z = p_z
+    ViewPositionBase__init_3(this_v, l_x, l_y, l_z)
+    if (jexc != 0)
+        return 0
+    ok
+    ViewPosition__initFields(this_v)
+    return 0
+    return 0
+func ViewPosition__new_3 p_x, p_y, p_z
+    this_v = 0
+    ViewPosition__clinit()
+    this_v = jnew(jcid_ViewPosition, jsize_ViewPosition)
+    ViewPosition__init_3(this_v, p_x, p_y, p_z)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func ViewPosition__m_getX_0 this_v
+    return jm_getXP_0(ViewPosition__uget_allbinaryLayer(this_v))
+    return 0
+    return 0
+func ViewPosition__m_getY_0 this_v
+    return jm_getYP_0(ViewPosition__uget_allbinaryLayer(this_v))
+    return 0
+    return 0
+func ViewPosition__m_getZ_0 this_v
+    return jm_getZP_0(ViewPosition__uget_allbinaryLayer(this_v))
+    return 0
+    return 0
+func ViewPosition__m_getX2_0 this_v
+    return ji((jm_getX_0(this_v) + jm_getWidth_0(ViewPosition__uget_allbinaryLayer(this_v))))
+    return 0
+    return 0
+func ViewPosition__m_getY2_0 this_v
+    return ji((jm_getY_0(this_v) + jm_getHeight_0(ViewPosition__uget_allbinaryLayer(this_v))))
+    return 0
+    return 0
+func ViewPosition__m_getZ2_0 this_v
+    return ji((jladd(jm_getZ_0(this_v), jm_getDepth_0(ViewPosition__uget_allbinaryLayer(this_v)))))
+    return 0
+    return 0
+func ViewPosition__m_setAllbinaryLayer_1__pO this_v, p_allbinaryLayer
+    l_allbinaryLayer = 0
+    l_allbinaryLayer = p_allbinaryLayer
+    ViewPosition__uset_allbinaryLayer(this_v, l_allbinaryLayer)
+    return 0
+    return 0
+

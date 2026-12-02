@@ -1,0 +1,150 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.java.vm.stats
+// jclass JvmStatisticsMapping extends JvmStatistics implements TableMappingInterface
+JvmStatisticsMapping__sinit = 0
+func JvmStatisticsMapping__clinit
+    if (JvmStatisticsMapping__sinit != 0)
+        return 0
+    ok
+    JvmStatisticsMapping__sinit = 1
+    JvmStatistics__clinit()
+    return 0
+    return 0
+func JvmStatisticsMapping__initFields this_v
+    return 0
+    return 0
+func JvmStatisticsMapping__init_0 this_v
+    JvmStatistics__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    JvmStatisticsMapping__initFields(this_v)
+    return 0
+    return 0
+func JvmStatisticsMapping__new_0
+    this_v = 0
+    JvmStatisticsMapping__clinit()
+    this_v = jnew(jcid_JvmStatisticsMapping, jsize_JvmStatisticsMapping)
+    JvmStatisticsMapping__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func JvmStatisticsMapping__m_toHashMap_0 this_v
+    l_hashMap = 0
+    l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_FREE_MEMORY_BYTES(), jm_getFreeMemoryBytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_FREE_MEMORY_KILOBYTES(), jm_getFreeMemoryKilobytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_FREE_MEMORY_MEGABYTES(), jm_getFreeMemoryMegabytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_MAX_MEMORY_BYTES(), jm_getMaxMemoryBytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_MAX_MEMORY_KILOBYTES(), jm_getMaxMemoryKilobytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_MAX_MEMORY_MEGABYTES(), jm_getMaxMemoryMegabytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_NUMBER_OF_THREADS(), jm_getNumberOfThreadsString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_TOTAL_MEMORY_BYTES(), jm_getTotalMemoryBytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_TOTAL_MEMORY_KILOBYTES(), jm_getTotalMemoryKilobytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_TOTAL_MEMORY_MEGABYTES(), jm_getTotalMemoryMegabytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    return l_hashMap
+    return 0
+    return 0
+func JvmStatisticsMapping__m_getKey_0 this_v
+    return JvmStatisticsData__sget_NAME()
+    return 0
+    return 0
+func JvmStatisticsMapping__m_toVector_0 this_v
+    l_vector = 0
+    l_vector = BasicArrayListD__new_0()
+    if (jexc != 0)
+        return 0
+    ok
+    jm_add_1__hU(l_vector, jm_getFreeMemoryBytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_add_1__hU(l_vector, jm_getFreeMemoryKilobytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_add_1__hU(l_vector, jm_getFreeMemoryMegabytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_add_1__hU(l_vector, jm_getMaxMemoryBytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_add_1__hU(l_vector, jm_getMaxMemoryKilobytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_add_1__hU(l_vector, jm_getMaxMemoryMegabytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_add_1__hU(l_vector, jm_getNumberOfThreadsString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_add_1__hU(l_vector, jm_getTotalMemoryBytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_add_1__hU(l_vector, jm_getTotalMemoryKilobytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_add_1__hU(l_vector, jm_getTotalMemoryMegabytesString_0(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    return l_vector
+    return 0
+    return 0
+

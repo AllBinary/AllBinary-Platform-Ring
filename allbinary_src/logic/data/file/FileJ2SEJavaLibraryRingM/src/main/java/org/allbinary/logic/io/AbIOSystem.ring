@@ -1,0 +1,84 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.io
+// jclass AbIOSystem extends Object
+// jfield AbIOSystem type
+AbIOSystem__sinit = 0
+AbIOSystem__sv_instance = 0
+func AbIOSystem__sget_instance
+    AbIOSystem__clinit()
+    return AbIOSystem__sv_instance
+    return 0
+func AbIOSystem__sset_instance v
+    AbIOSystem__clinit()
+    AbIOSystem__sv_instance = v
+    return v
+    return 0
+func AbIOSystem__clinit
+    if (AbIOSystem__sinit != 0)
+        return 0
+    ok
+    AbIOSystem__sinit = 1
+    Object__clinit()
+    AbIOSystem__sv_instance = AbIOSystem__new_0()
+    return 0
+    return 0
+func AbIOSystem__initFields this_v
+    AbIOSystem__uset_type(this_v, jr_str(jr_lit("jls_975b0f48c7ec74f5")))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func AbIOSystem__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return AbIOSystem__initFields(this_v)
+    return 0
+func AbIOSystem__new_0
+    this_v = 0
+    AbIOSystem__clinit()
+    this_v = jnew(jcid_AbIOSystem, jsize_AbIOSystem)
+    AbIOSystem__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func AbIOSystem__s_getInstance_0
+    AbIOSystem__clinit()
+    return AbIOSystem__sget_instance()
+    return 0
+    return 0
+func AbIOSystem__m_getType_0 this_v
+    return AbIOSystem__uget_type(this_v)
+    return 0
+    return 0
+func AbIOSystem__m_isType_1__pS this_v, p_type
+    l_type = 0
+    l_type = p_type
+    if ((jm_compareTo_1__hS(AbIOSystem__uget_type(this_v), l_type) = 0) != 0)
+        return 1
+    else
+        return 0
+    ok
+    return 0
+    return 0
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_975b0f48c7ec74f5"] = [106, 97, 118, 97, 46, 105, 111]
+

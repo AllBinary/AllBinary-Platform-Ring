@@ -1,0 +1,95 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.image.analysis
+// jclass ImageColorRangeResults extends Object
+// jfield ImageColorRangeResults colorRangeInterface matchingPixelsChecked totalPixelsChecked
+ImageColorRangeResults__sinit = 0
+func ImageColorRangeResults__clinit
+    if (ImageColorRangeResults__sinit != 0)
+        return 0
+    ok
+    ImageColorRangeResults__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func ImageColorRangeResults__initFields this_v
+    return 0
+    return 0
+func ImageColorRangeResults__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    ImageColorRangeResults__initFields(this_v)
+    jm_setColorRangeInterface_1__hO(this_v, ColorRange__new_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func ImageColorRangeResults__new_0
+    this_v = 0
+    ImageColorRangeResults__clinit()
+    this_v = jnew(jcid_ImageColorRangeResults, jsize_ImageColorRangeResults)
+    ImageColorRangeResults__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func ImageColorRangeResults__m_getColorRangeInterface_0 this_v
+    return ImageColorRangeResults__uget_colorRangeInterface(this_v)
+    return 0
+    return 0
+func ImageColorRangeResults__m_setColorRangeInterface_1__pO this_v, p_colorRangeInterface
+    l_colorRangeInterface = 0
+    l_colorRangeInterface = p_colorRangeInterface
+    ImageColorRangeResults__uset_colorRangeInterface(this_v, l_colorRangeInterface)
+    return 0
+    return 0
+func ImageColorRangeResults__m_getMatchingPixelsChecked_0 this_v
+    return ImageColorRangeResults__uget_matchingPixelsChecked(this_v)
+    return 0
+    return 0
+func ImageColorRangeResults__m_setMatchingPixelsChecked_1__pL this_v, p_matchingPixelsChecked
+    l_matchingPixelsChecked = 0
+    l_matchingPixelsChecked = p_matchingPixelsChecked
+    ImageColorRangeResults__uset_matchingPixelsChecked(this_v, l_matchingPixelsChecked)
+    return 0
+    return 0
+func ImageColorRangeResults__m_addMatchingPixelsChecked_0 this_v
+    ImageColorRangeResults__uset_matchingPixelsChecked(this_v, jladd(ImageColorRangeResults__uget_matchingPixelsChecked(this_v), 1))
+    return 0
+    return 0
+func ImageColorRangeResults__m_getTotalPixelsChecked_0 this_v
+    return ImageColorRangeResults__uget_totalPixelsChecked(this_v)
+    return 0
+    return 0
+func ImageColorRangeResults__m_addTotalPixelsChecked_0 this_v
+    ImageColorRangeResults__uset_totalPixelsChecked(this_v, jladd(ImageColorRangeResults__uget_totalPixelsChecked(this_v), 1))
+    return 0
+    return 0
+func ImageColorRangeResults__m_setTotalPixelsChecked_1__pL this_v, p_totalPixelsChecked
+    l_totalPixelsChecked = 0
+    l_totalPixelsChecked = p_totalPixelsChecked
+    ImageColorRangeResults__uset_totalPixelsChecked(this_v, l_totalPixelsChecked)
+    return 0
+    return 0
+func ImageColorRangeResults__m_getPercent_0 this_v
+    return (jr_f32(jr_ddiv(jr_f32(jm_getMatchingPixelsChecked_0(this_v)), jr_f32(jm_getTotalPixelsChecked_0(this_v)))))
+    return 0
+    return 0
+

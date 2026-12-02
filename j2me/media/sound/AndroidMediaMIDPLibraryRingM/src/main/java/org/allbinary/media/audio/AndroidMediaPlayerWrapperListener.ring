@@ -1,0 +1,523 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.audio
+// jclass AndroidMediaPlayerWrapperListener extends Object
+// jfield AndroidMediaPlayerWrapperListener logUtil commonStrings androidMediaPlayerWrapper mOnBufferingUpdateListener mOnPreparedListener mOnErrorListener mOnCompletionListener
+AndroidMediaPlayerWrapperListener__sinit = 0
+func AndroidMediaPlayerWrapperListener__clinit
+    if (AndroidMediaPlayerWrapperListener__sinit != 0)
+        return 0
+    ok
+    AndroidMediaPlayerWrapperListener__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func AndroidMediaPlayerWrapperListener__initFields this_v
+    AndroidMediaPlayerWrapperListener__uset_logUtil(this_v, LogUtil__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    AndroidMediaPlayerWrapperListener__uset_commonStrings(this_v, CommonStrings__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapper(this_v, AndroidMediaPlayerWrapper__sget_NULL_ANDROID_MEDIA_PLAYER_WRAPPER())
+    if (jexc != 0)
+        return 0
+    ok
+    AndroidMediaPlayerWrapperListener__uset_mOnBufferingUpdateListener(this_v, AndroidMediaPlayerOnBufferingUpdateListener__new_2(this_v, this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    AndroidMediaPlayerWrapperListener__uset_mOnPreparedListener(this_v, AndroidMediaPlayerOnPreparedListener__new_2(this_v, this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    AndroidMediaPlayerWrapperListener__uset_mOnErrorListener(this_v, AndroidMediaPlayerOnErrorListener__new_2(this_v, this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    AndroidMediaPlayerWrapperListener__uset_mOnCompletionListener(this_v, AndroidMediaPlayerOnCompletionListener__new_2(this_v, this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func AndroidMediaPlayerWrapperListener__init_1 this_v, p_androidMediaPlayerWrapper
+    l_androidMediaPlayerWrapper = 0
+    l_mediaPlayer = 0
+    l_e = 0
+    l_androidMediaPlayerWrapper = p_androidMediaPlayerWrapper
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    AndroidMediaPlayerWrapperListener__initFields(this_v)
+    while 1
+        jm_putF_3__hSOS(AndroidMediaPlayerWrapperListener__uget_logUtil(this_v), jgetf_START(AndroidMediaPlayerWrapperListener__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(AndroidMediaPlayerWrapperListener__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            exit
+        ok
+        AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapper(this_v, l_androidMediaPlayerWrapper)
+        l_mediaPlayer = jm_getMediaPlayer_0(l_androidMediaPlayerWrapper)
+        if (jexc != 0)
+            exit
+        ok
+        jm_setOnCompletionListener_1__hO(l_mediaPlayer, AndroidMediaPlayerWrapperListener__uget_mOnCompletionListener(this_v))
+        if (jexc != 0)
+            exit
+        ok
+        jm_setOnBufferingUpdateListener_1__hO(l_mediaPlayer, AndroidMediaPlayerWrapperListener__uget_mOnBufferingUpdateListener(this_v))
+        if (jexc != 0)
+            exit
+        ok
+        jm_setOnPreparedListener_1__hO(l_mediaPlayer, AndroidMediaPlayerWrapperListener__uget_mOnPreparedListener(this_v))
+        if (jexc != 0)
+            exit
+        ok
+        jm_setOnErrorListener_1__hO(l_mediaPlayer, AndroidMediaPlayerWrapperListener__uget_mOnErrorListener(this_v))
+        if (jexc != 0)
+            exit
+        ok
+        exit
+    end
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+        l_e = jexc
+        jexc = 0
+        jm_put_4__hSOSU(AndroidMediaPlayerWrapperListener__uget_logUtil(this_v), jgetf_EXCEPTION(AndroidMediaPlayerWrapperListener__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(AndroidMediaPlayerWrapperListener__uget_commonStrings(this_v)), l_e)
+        if (jexc != 0)
+            return 0
+        ok
+    ok
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func AndroidMediaPlayerWrapperListener__new_1 p_androidMediaPlayerWrapper
+    this_v = 0
+    AndroidMediaPlayerWrapperListener__clinit()
+    this_v = jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener)
+    AndroidMediaPlayerWrapperListener__init_1(this_v, p_androidMediaPlayerWrapper)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+// jclass MediaPlayerOnBufferingUpdateListener extends Object implements OnBufferingUpdateListener
+// jfield MediaPlayerOnBufferingUpdateListener jouter
+// jouter MediaPlayerOnBufferingUpdateListener AndroidMediaPlayerWrapperListener
+MediaPlayerOnBufferingUpdateListener__sinit = 0
+func MediaPlayerOnBufferingUpdateListener__clinit
+    if (MediaPlayerOnBufferingUpdateListener__sinit != 0)
+        return 0
+    ok
+    MediaPlayerOnBufferingUpdateListener__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func MediaPlayerOnBufferingUpdateListener__initFields this_v
+    return 0
+    return 0
+func MediaPlayerOnBufferingUpdateListener__init_1 this_v, p_jouter
+    MediaPlayerOnBufferingUpdateListener__uset_jouter(this_v, p_jouter)
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return MediaPlayerOnBufferingUpdateListener__initFields(this_v)
+    return 0
+func MediaPlayerOnBufferingUpdateListener__new_1 p_jouter
+    this_v = 0
+    MediaPlayerOnBufferingUpdateListener__clinit()
+    this_v = jnew(jcid_MediaPlayerOnBufferingUpdateListener, jsize_MediaPlayerOnBufferingUpdateListener)
+    MediaPlayerOnBufferingUpdateListener__init_1(this_v, p_jouter)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI this_v, p_mediaPlayer, p_i
+    l_mediaPlayer = 0
+    l_i = 0
+    l_mediaPlayer = p_mediaPlayer
+    l_i = p_i
+    return 0
+    return 0
+// jclass MediaPlayerOnPreparedListener extends Object implements OnPreparedListener
+// jfield MediaPlayerOnPreparedListener jouter
+// jouter MediaPlayerOnPreparedListener AndroidMediaPlayerWrapperListener
+MediaPlayerOnPreparedListener__sinit = 0
+func MediaPlayerOnPreparedListener__clinit
+    if (MediaPlayerOnPreparedListener__sinit != 0)
+        return 0
+    ok
+    MediaPlayerOnPreparedListener__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func MediaPlayerOnPreparedListener__initFields this_v
+    return 0
+    return 0
+func MediaPlayerOnPreparedListener__init_1 this_v, p_jouter
+    MediaPlayerOnPreparedListener__uset_jouter(this_v, p_jouter)
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return MediaPlayerOnPreparedListener__initFields(this_v)
+    return 0
+func MediaPlayerOnPreparedListener__new_1 p_jouter
+    this_v = 0
+    MediaPlayerOnPreparedListener__clinit()
+    this_v = jnew(jcid_MediaPlayerOnPreparedListener, jsize_MediaPlayerOnPreparedListener)
+    MediaPlayerOnPreparedListener__init_1(this_v, p_jouter)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO this_v, p_mp
+    l_mp = 0
+    l_mp = p_mp
+    return 0
+    return 0
+// jclass MediaPlayerOnErrorListener extends Object implements OnErrorListener
+// jfield MediaPlayerOnErrorListener jouter
+// jouter MediaPlayerOnErrorListener AndroidMediaPlayerWrapperListener
+MediaPlayerOnErrorListener__sinit = 0
+func MediaPlayerOnErrorListener__clinit
+    if (MediaPlayerOnErrorListener__sinit != 0)
+        return 0
+    ok
+    MediaPlayerOnErrorListener__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func MediaPlayerOnErrorListener__initFields this_v
+    return 0
+    return 0
+func MediaPlayerOnErrorListener__init_1 this_v, p_jouter
+    MediaPlayerOnErrorListener__uset_jouter(this_v, p_jouter)
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return MediaPlayerOnErrorListener__initFields(this_v)
+    return 0
+func MediaPlayerOnErrorListener__new_1 p_jouter
+    this_v = 0
+    MediaPlayerOnErrorListener__clinit()
+    this_v = jnew(jcid_MediaPlayerOnErrorListener, jsize_MediaPlayerOnErrorListener)
+    MediaPlayerOnErrorListener__init_1(this_v, p_jouter)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func AndroidMediaPlayerWrapperListener__m_onError_3__pOII this_v, p_mp, p_what, p_extra
+    l_mp = 0
+    l_what = 0
+    l_extra = 0
+    l_mp = p_mp
+    l_what = p_what
+    l_extra = p_extra
+    return 0
+    return 0
+    return 0
+// jclass MediaPlayerOnCompletionListener extends Object implements OnCompletionListener
+// jfield MediaPlayerOnCompletionListener jouter
+// jouter MediaPlayerOnCompletionListener AndroidMediaPlayerWrapperListener
+MediaPlayerOnCompletionListener__sinit = 0
+func MediaPlayerOnCompletionListener__clinit
+    if (MediaPlayerOnCompletionListener__sinit != 0)
+        return 0
+    ok
+    MediaPlayerOnCompletionListener__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func MediaPlayerOnCompletionListener__initFields this_v
+    return 0
+    return 0
+func MediaPlayerOnCompletionListener__init_1 this_v, p_jouter
+    MediaPlayerOnCompletionListener__uset_jouter(this_v, p_jouter)
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return MediaPlayerOnCompletionListener__initFields(this_v)
+    return 0
+func MediaPlayerOnCompletionListener__new_1 p_jouter
+    this_v = 0
+    MediaPlayerOnCompletionListener__clinit()
+    this_v = jnew(jcid_MediaPlayerOnCompletionListener, jsize_MediaPlayerOnCompletionListener)
+    MediaPlayerOnCompletionListener__init_1(this_v, p_jouter)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO this_v, p_mp
+    l_mp = 0
+    l_mp = p_mp
+    return 0
+    return 0
+// jclass AndroidMediaPlayerOnBufferingUpdateListener extends Object
+// jfield AndroidMediaPlayerOnBufferingUpdateListener jouter ON_BUFFERING_UPDATE androidMediaPlayerWrapperListener
+// jouter AndroidMediaPlayerOnBufferingUpdateListener AndroidMediaPlayerWrapperListener
+AndroidMediaPlayerOnBufferingUpdateListener__sinit = 0
+func AndroidMediaPlayerOnBufferingUpdateListener__clinit
+    if (AndroidMediaPlayerOnBufferingUpdateListener__sinit != 0)
+        return 0
+    ok
+    AndroidMediaPlayerOnBufferingUpdateListener__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func AndroidMediaPlayerOnBufferingUpdateListener__initFields this_v
+    AndroidMediaPlayerOnBufferingUpdateListener__uset_ON_BUFFERING_UPDATE(this_v, jr_str(jr_lit("jls_cd3daabce82b6b35")))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func AndroidMediaPlayerWrapperListener__init_1 this_v, p_androidMediaPlayerWrapperListener
+    l_androidMediaPlayerWrapperListener = 0
+    l_androidMediaPlayerWrapperListener = p_androidMediaPlayerWrapperListener
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    AndroidMediaPlayerWrapperListener__initFields(this_v)
+    AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener(this_v, l_androidMediaPlayerWrapperListener)
+    return 0
+    return 0
+func AndroidMediaPlayerWrapperListener__new_1 p_androidMediaPlayerWrapperListener
+    this_v = 0
+    AndroidMediaPlayerWrapperListener__clinit()
+    this_v = jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener)
+    AndroidMediaPlayerWrapperListener__init_1(this_v, p_androidMediaPlayerWrapperListener)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI this_v, p_mediaPlayer, p_i
+    l_mediaPlayer = 0
+    l_i = 0
+    l_logUtil = 0
+    l_mediaPlayer = p_mediaPlayer
+    l_i = p_i
+    l_logUtil = LogUtil__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_b1ae58b947c46afe"))), l_i), jr_str(jr_lit("jls_79849975473505fd")))), this_v, AndroidMediaPlayerWrapperListener__uget_ON_BUFFERING_UPDATE(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener(this_v)), PlayerListener__sget_DEVICE_UNAVAILABLE())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+// jclass AndroidMediaPlayerOnPreparedListener extends Object
+// jfield AndroidMediaPlayerOnPreparedListener jouter ON_PREPARE androidMediaPlayerWrapperListener
+// jouter AndroidMediaPlayerOnPreparedListener AndroidMediaPlayerWrapperListener
+AndroidMediaPlayerOnPreparedListener__sinit = 0
+func AndroidMediaPlayerOnPreparedListener__clinit
+    if (AndroidMediaPlayerOnPreparedListener__sinit != 0)
+        return 0
+    ok
+    AndroidMediaPlayerOnPreparedListener__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func AndroidMediaPlayerOnPreparedListener__initFields this_v
+    AndroidMediaPlayerOnPreparedListener__uset_ON_PREPARE(this_v, jr_str(jr_lit("jls_5e31e88d7f99c0f0")))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func AndroidMediaPlayerWrapperListener__init_1 this_v, p_androidMediaPlayerWrapperListener
+    l_androidMediaPlayerWrapperListener = 0
+    l_androidMediaPlayerWrapperListener = p_androidMediaPlayerWrapperListener
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    AndroidMediaPlayerWrapperListener__initFields(this_v)
+    AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener(this_v, l_androidMediaPlayerWrapperListener)
+    return 0
+    return 0
+func AndroidMediaPlayerWrapperListener__new_1 p_androidMediaPlayerWrapperListener
+    this_v = 0
+    AndroidMediaPlayerWrapperListener__clinit()
+    this_v = jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener)
+    AndroidMediaPlayerWrapperListener__init_1(this_v, p_androidMediaPlayerWrapperListener)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO this_v, p_mp
+    l_mp = 0
+    l_logUtil = 0
+    l_commonStrings = 0
+    l_mp = p_mp
+    l_logUtil = LogUtil__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    l_commonStrings = CommonStrings__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), this_v, AndroidMediaPlayerWrapperListener__uget_ON_PREPARE(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener(this_v)), PlayerListener__sget_DEVICE_AVAILABLE())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+// jclass AndroidMediaPlayerOnErrorListener extends Object
+// jfield AndroidMediaPlayerOnErrorListener jouter ON_ERROR androidMediaPlayerWrapperListener
+// jouter AndroidMediaPlayerOnErrorListener AndroidMediaPlayerWrapperListener
+AndroidMediaPlayerOnErrorListener__sinit = 0
+func AndroidMediaPlayerOnErrorListener__clinit
+    if (AndroidMediaPlayerOnErrorListener__sinit != 0)
+        return 0
+    ok
+    AndroidMediaPlayerOnErrorListener__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func AndroidMediaPlayerOnErrorListener__initFields this_v
+    AndroidMediaPlayerOnErrorListener__uset_ON_ERROR(this_v, jr_str(jr_lit("jls_dec64f1b74e340a3")))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func AndroidMediaPlayerWrapperListener__init_1 this_v, p_androidMediaPlayerWrapperListener
+    l_androidMediaPlayerWrapperListener = 0
+    l_androidMediaPlayerWrapperListener = p_androidMediaPlayerWrapperListener
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    AndroidMediaPlayerWrapperListener__initFields(this_v)
+    AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener(this_v, l_androidMediaPlayerWrapperListener)
+    return 0
+    return 0
+func AndroidMediaPlayerWrapperListener__new_1 p_androidMediaPlayerWrapperListener
+    this_v = 0
+    AndroidMediaPlayerWrapperListener__clinit()
+    this_v = jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener)
+    AndroidMediaPlayerWrapperListener__init_1(this_v, p_androidMediaPlayerWrapperListener)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func AndroidMediaPlayerWrapperListener__m_onError_3__pOII this_v, p_mp, p_what, p_extra
+    l_mp = 0
+    l_what = 0
+    l_extra = 0
+    l_logUtil = 0
+    l_mp = p_mp
+    l_what = p_what
+    l_extra = p_extra
+    l_logUtil = LogUtil__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(jr_lit("jls_d251fe087912af96"))), l_what), jr_str(jr_lit("jls_525c17754cc2611a"))), l_extra)), this_v, AndroidMediaPlayerWrapperListener__uget_ON_ERROR(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener(this_v)), PlayerListener__sget_ERROR())
+    if (jexc != 0)
+        return 0
+    ok
+    return 1
+    return 0
+    return 0
+// jclass AndroidMediaPlayerOnCompletionListener extends Object
+// jfield AndroidMediaPlayerOnCompletionListener jouter ON_COMPLETE androidMediaPlayerWrapperListener
+// jouter AndroidMediaPlayerOnCompletionListener AndroidMediaPlayerWrapperListener
+AndroidMediaPlayerOnCompletionListener__sinit = 0
+func AndroidMediaPlayerOnCompletionListener__clinit
+    if (AndroidMediaPlayerOnCompletionListener__sinit != 0)
+        return 0
+    ok
+    AndroidMediaPlayerOnCompletionListener__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func AndroidMediaPlayerOnCompletionListener__initFields this_v
+    AndroidMediaPlayerOnCompletionListener__uset_ON_COMPLETE(this_v, jr_str(jr_lit("jls_2d892394e6ef4469")))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func AndroidMediaPlayerWrapperListener__init_1 this_v, p_androidMediaPlayerWrapperListener
+    l_androidMediaPlayerWrapperListener = 0
+    l_androidMediaPlayerWrapperListener = p_androidMediaPlayerWrapperListener
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    AndroidMediaPlayerWrapperListener__initFields(this_v)
+    AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener(this_v, l_androidMediaPlayerWrapperListener)
+    return 0
+    return 0
+func AndroidMediaPlayerWrapperListener__new_1 p_androidMediaPlayerWrapperListener
+    this_v = 0
+    AndroidMediaPlayerWrapperListener__clinit()
+    this_v = jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener)
+    AndroidMediaPlayerWrapperListener__init_1(this_v, p_androidMediaPlayerWrapperListener)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO this_v, p_mp
+    l_mp = 0
+    l_logUtil = 0
+    l_commonStrings = 0
+    l_mp = p_mp
+    l_logUtil = LogUtil__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    l_commonStrings = CommonStrings__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), this_v, AndroidMediaPlayerWrapperListener__uget_ON_COMPLETE(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener(this_v)), PlayerListener__sget_END_OF_MEDIA())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_cd3daabce82b6b35"] = [111, 110, 66, 117, 102, 102, 101, 114, 105, 110, 103, 85, 112, 100, 97, 116, 101, 40, 41]
+jlsc["jls_b1ae58b947c46afe"] = [85, 112, 100, 97, 116, 101, 32, 98, 117, 102, 102, 101, 114, 58, 32]
+jlsc["jls_79849975473505fd"] = [37]
+jlsc["jls_5e31e88d7f99c0f0"] = [111, 110, 80, 114, 101, 112, 97, 114, 101, 40, 41]
+jlsc["jls_dec64f1b74e340a3"] = [111, 110, 69, 114, 114, 111, 114, 40, 41]
+jlsc["jls_d251fe087912af96"] = [87, 104, 97, 116, 58, 32]
+jlsc["jls_525c17754cc2611a"] = [32, 69, 120, 116, 114, 97, 58, 32]
+jlsc["jls_2d892394e6ef4469"] = [111, 110, 67, 111, 109, 112, 108, 101, 116, 101, 40, 41]
+

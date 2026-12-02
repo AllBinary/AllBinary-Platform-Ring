@@ -1,0 +1,111 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.score
+// jclass HighScoreCommandsBaseFactory extends Object
+// jfield HighScoreCommandsBaseFactory logUtil HIGH_SCORE_COMMANDS
+HighScoreCommandsBaseFactory__sinit = 0
+func HighScoreCommandsBaseFactory__clinit
+    if (HighScoreCommandsBaseFactory__sinit != 0)
+        return 0
+    ok
+    HighScoreCommandsBaseFactory__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func HighScoreCommandsBaseFactory__initFields this_v
+    HighScoreCommandsBaseFactory__uset_logUtil(this_v, LogUtil__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func HighScoreCommandsBaseFactory__init_1 this_v, p_HIGH_SCORE_COMMANDS
+    l_HIGH_SCORE_COMMANDS = 0
+    l_HIGH_SCORE_COMMANDS = p_HIGH_SCORE_COMMANDS
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    HighScoreCommandsBaseFactory__initFields(this_v)
+    HighScoreCommandsBaseFactory__uset_HIGH_SCORE_COMMANDS(this_v, l_HIGH_SCORE_COMMANDS)
+    return 0
+    return 0
+func HighScoreCommandsBaseFactory__new_1 p_HIGH_SCORE_COMMANDS
+    this_v = 0
+    HighScoreCommandsBaseFactory__clinit()
+    this_v = jnew(jcid_HighScoreCommandsBaseFactory, jsize_HighScoreCommandsBaseFactory)
+    HighScoreCommandsBaseFactory__init_1(this_v, p_HIGH_SCORE_COMMANDS)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO this_v, p_command
+    l_command = 0
+    l_index = 0
+    jfirst_N69092 = 0
+    l_command = p_command
+    l_index = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this_v)) - 1))
+    jfirst_N69092 = 1
+    while 1
+        if (not (jfirst_N69092 != 0))
+            l_index = ji((l_index - 1))
+        ok
+        jfirst_N69092 = 0
+        if (not ((l_index >= 0) != 0))
+            exit
+        ok
+        if ((l_command = jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this_v), l_index)) != 0)
+            return 1
+        ok
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+    return 0
+func HighScoreCommandsBaseFactory__m_getIndex_1__pO this_v, p_command
+    l_command = 0
+    l_index = 0
+    jfirst_N69295 = 0
+    l_command = p_command
+    l_index = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this_v)) - 1))
+    jfirst_N69295 = 1
+    while 1
+        if (not (jfirst_N69295 != 0))
+            l_index = ji((l_index - 1))
+        ok
+        jfirst_N69295 = 0
+        if (not ((l_index >= 0) != 0))
+            exit
+        ok
+        if ((l_command = jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this_v), l_index)) != 0)
+            return l_index
+        ok
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    jthrow(Exception__new_1(jr_str(jr_lit("jls_1b097334114c46bf"))))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_1b097334114c46bf"] = [78, 111, 32, 83, 117, 99, 104, 32, 67, 111, 109, 109, 97, 110, 100]
+

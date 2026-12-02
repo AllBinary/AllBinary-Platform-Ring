@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMRing</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMRing</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryRingM</module>
+        <module>../TempBaseJavaLibraryRingM</module>
+        
+        <module>../../allbinary_src/LogRingM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcRingM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryRingM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryRingM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryRingM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryRingM</module>
+
+        <module>../ExceptionHTMLJavaLibraryRingM</module>
+        <module>../J2MEExceptionLibraryRingM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryRingM</module>
+        <module>../J2MEUtilJavaLibraryRingM</module>
+        <module>../J2MEColorJavaLibraryRingM</module>
+        <module>../EventJ2MELibraryRingM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryRingM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryRingM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryRingM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryRingM</module>-->
+        <module>../logging/LoggingNoneRingM</module>
+        <module>../logging/LoggingJ2MEAllRingM</module>
+        <module>../logging/LoggingJ2MEExceptionRingM</module>
+        <!--<module>../logging/LoggingAndroidAllRingM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionRingM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryRingM</module>
+        
+        <module>../lib/BaseMathLibraryRingM</module>
+        <module>../lib/BasicMathLibraryRingM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryRingM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryRingM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryRingM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryRingM</module>
+        <module>../time/TimeJavaLibraryRingM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryRingM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryRingM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryRingM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryRingM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryRingM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPORingM</module>
+
+        <module>../lib/TrigBaseLibraryRingM</module>
+
+    </modules>
+
+</project>
+

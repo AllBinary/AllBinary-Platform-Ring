@@ -1,0 +1,70 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2011 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.displayable
+// jclass BaseScalable extends Object implements ScalableListener
+BaseScalable__sinit = 0
+func BaseScalable__clinit
+    if (BaseScalable__sinit != 0)
+        return 0
+    ok
+    BaseScalable__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func BaseScalable__initFields this_v
+    return 0
+    return 0
+func BaseScalable__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return BaseScalable__initFields(this_v)
+    return 0
+func BaseScalable__new_0
+    this_v = 0
+    BaseScalable__clinit()
+    this_v = jnew(jcid_BaseScalable, jsize_BaseScalable)
+    BaseScalable__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func BaseScalable__m_getRatio_1__pD this_v, p_ratio
+    l_ratio = 0
+    l_ratio = p_ratio
+    return 1.0
+    return 0
+    return 0
+func BaseScalable__m_getLeft_1__pI this_v, p_xOffset
+    l_xOffset = 0
+    l_xOffset = p_xOffset
+    return ((-1))
+    return 0
+    return 0
+func BaseScalable__m_getTop_1__pI this_v, p_yOffset
+    l_yOffset = 0
+    l_yOffset = p_yOffset
+    return ((-1))
+    return 0
+    return 0
+func BaseScalable__m_scale_1__pD this_v, p_ratio
+    l_ratio = 0
+    l_ratio = p_ratio
+    return 0
+    return 0
+

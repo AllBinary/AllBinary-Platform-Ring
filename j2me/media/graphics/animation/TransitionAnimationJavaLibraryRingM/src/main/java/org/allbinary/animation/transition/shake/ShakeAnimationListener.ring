@@ -1,0 +1,65 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.animation.transition.shake
+// jclass ShakeAnimationListener extends Object
+ShakeAnimationListener__sinit = 0
+func ShakeAnimationListener__clinit
+    if (ShakeAnimationListener__sinit != 0)
+        return 0
+    ok
+    ShakeAnimationListener__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func ShakeAnimationListener__initFields this_v
+    return 0
+    return 0
+func ShakeAnimationListener__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return ShakeAnimationListener__initFields(this_v)
+    return 0
+func ShakeAnimationListener__new_0
+    this_v = 0
+    ShakeAnimationListener__clinit()
+    this_v = jnew(jcid_ShakeAnimationListener, jsize_ShakeAnimationListener)
+    ShakeAnimationListener__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func ShakeAnimationListener__m_onSmallShakeEvent_0 this_v
+    return 0
+    return 0
+func ShakeAnimationListener__m_onMediumShakeEvent_0 this_v
+    return 0
+    return 0
+func ShakeAnimationListener__m_onLargeShakeEvent_0 this_v
+    return 0
+    return 0
+func ShakeAnimationListener__m_onShakeEvent_1__pO this_v, p_shakeEvent
+    l_shakeEvent = 0
+    l_shakeEvent = p_shakeEvent
+    return 0
+    return 0
+func ShakeAnimationListener__m_getType_0 this_v
+    return 0
+    return 0
+    return 0
+

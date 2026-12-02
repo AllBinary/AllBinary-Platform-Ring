@@ -1,0 +1,75 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics
+// jclass OpenGLBitmap extends PlatformBitmapBase
+// jfield OpenGLBitmap bitmap
+OpenGLBitmap__sinit = 0
+func OpenGLBitmap__clinit
+    if (OpenGLBitmap__sinit != 0)
+        return 0
+    ok
+    OpenGLBitmap__sinit = 1
+    PlatformBitmapBase__clinit()
+    return 0
+    return 0
+func OpenGLBitmap__initFields this_v
+    return 0
+    return 0
+func OpenGLBitmap__init_1 this_v, p_bitmap
+    l_bitmap = 0
+    l_bitmap = p_bitmap
+    PlatformBitmapBase__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    OpenGLBitmap__initFields(this_v)
+    OpenGLBitmap__uset_bitmap(this_v, l_bitmap)
+    return 0
+    return 0
+func OpenGLBitmap__new_1 p_bitmap
+    this_v = 0
+    OpenGLBitmap__clinit()
+    this_v = jnew(jcid_OpenGLBitmap, jsize_OpenGLBitmap)
+    OpenGLBitmap__init_1(this_v, p_bitmap)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func OpenGLBitmap__m_getPixels_7__pAIIIIII this_v, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height
+    l_pixels = 0
+    l_offset = 0
+    l_stride = 0
+    l_x = 0
+    l_y = 0
+    l_width = 0
+    l_height = 0
+    l_pixels = p_pixels
+    l_offset = p_offset
+    l_stride = p_stride
+    l_x = p_x
+    l_y = p_y
+    l_width = p_width
+    l_height = p_height
+    return 0
+    return 0
+func OpenGLBitmap__m_setPixels_7__pAIIIIII this_v, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height
+    l_pixels = 0
+    l_offset = 0
+    l_stride = 0
+    l_x = 0
+    l_y = 0
+    l_width = 0
+    l_height = 0
+    l_pixels = p_pixels
+    l_offset = p_offset
+    l_stride = p_stride
+    l_x = p_x
+    l_y = p_y
+    l_width = p_width
+    l_height = p_height
+    return 0
+    return 0
+func OpenGLBitmap__m_recycle_0 this_v
+    return 0
+    return 0
+

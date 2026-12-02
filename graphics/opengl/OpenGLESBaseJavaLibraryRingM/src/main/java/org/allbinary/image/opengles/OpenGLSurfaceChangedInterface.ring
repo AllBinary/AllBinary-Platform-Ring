@@ -1,0 +1,13 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.image.opengles
+// jinterface OpenGLSurfaceChangedInterface
+// jabstract OpenGLSurfaceChangedInterface set_1
+OpenGLSurfaceChangedInterface__sinit = 0
+func OpenGLSurfaceChangedInterface__clinit
+    if (OpenGLSurfaceChangedInterface__sinit != 0)
+        return 0
+    ok
+    OpenGLSurfaceChangedInterface__sinit = 1
+    return 0
+    return 0
+

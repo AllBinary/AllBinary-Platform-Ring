@@ -1,0 +1,102 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage views.admin.payment.gateway
+// jclass GatewayView extends PaymentGatewayViewAbstract
+// jfield GatewayView logUtil
+GatewayView__sinit = 0
+func GatewayView__clinit
+    if (GatewayView__sinit != 0)
+        return 0
+    ok
+    GatewayView__sinit = 1
+    PaymentGatewayViewAbstract__clinit()
+    return 0
+    return 0
+func GatewayView__initFields this_v
+    GatewayView__uset_logUtil(this_v, LogUtil__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func GatewayView__init_1 this_v, p_transformInfoInterface
+    l_transformInfoInterface = 0
+    l_transformInfoInterface = p_transformInfoInterface
+    PaymentGatewayViewAbstract__init_1(this_v, l_transformInfoInterface)
+    if (jexc != 0)
+        return 0
+    ok
+    GatewayView__initFields(this_v)
+    return 0
+    return 0
+func GatewayView__new_1 p_transformInfoInterface
+    this_v = 0
+    GatewayView__clinit()
+    this_v = jnew(jcid_GatewayView, jsize_GatewayView)
+    GatewayView__init_1(this_v, p_transformInfoInterface)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func GatewayView__m_getFormData_1__pO this_v, p_request
+    l_request = 0
+    l_request = p_request
+    PaymentGatewayViewAbstract__m_getFormData_1__hO(this_v, l_request)
+    if (jexc != 0)
+        return 0
+    ok
+    if (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), jm_getName_0(jm_getPaymentGatewayPrimaryKey_0(this_v))) != 0)
+        jm_setName_1__hS(jm_getPaymentGatewayPrimaryKey_0(this_v), jm_getPaymentMethod_0(jm_getWeblisketSession_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+    ok
+    return 0
+    return 0
+func GatewayView__m_view_0 this_v
+    l_paymentGatewayInterface = 0
+    l_e = 0
+    while 1
+        l_paymentGatewayInterface = jm_getPaymentGatewayInterface_2__hSU(PaymentGatewayEntityFactory__s_getInstance_0(), jm_getStoreName_0(jm_getPaymentGatewayPrimaryKey_0(this_v)), jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), jm_getName_0(jm_getPaymentGatewayPrimaryKey_0(this_v))))
+        if (jexc != 0)
+            exit
+        ok
+        return jm_view_0(PaymentGatewayComponent__new_2(jm_getTransformInfoInterface_0(this_v), l_paymentGatewayInterface))
+        exit
+    end
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+        l_e = jexc
+        jexc = 0
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0)
+            jm_put_4__hSOSU(GatewayView__uget_logUtil(this_v), jgetf_EXCEPTION(GatewayView__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_e652157a9b24d3e7")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jthrow(l_e)
+        if (jexc != 0)
+            return 0
+        ok
+    ok
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_e652157a9b24d3e7"] = [101, 100, 105, 116, 40, 41]
+

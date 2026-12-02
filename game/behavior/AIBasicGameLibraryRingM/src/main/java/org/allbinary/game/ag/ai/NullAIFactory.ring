@@ -1,0 +1,73 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.ag.ai
+// jclass NullAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
+NullAIFactory__sinit = 0
+NullAIFactory__sv_NULL_AI = 0
+func NullAIFactory__sget_NULL_AI
+    NullAIFactory__clinit()
+    return NullAIFactory__sv_NULL_AI
+    return 0
+func NullAIFactory__sset_NULL_AI v
+    NullAIFactory__clinit()
+    NullAIFactory__sv_NULL_AI = v
+    return v
+    return 0
+func NullAIFactory__clinit
+    if (NullAIFactory__sinit != 0)
+        return 0
+    ok
+    NullAIFactory__sinit = 1
+    Object__clinit()
+    NullAIFactory__sv_NULL_AI = NullAI__new_0()
+    return 0
+    return 0
+func NullAIFactory__initFields this_v
+    return 0
+    return 0
+func NullAIFactory__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return NullAIFactory__initFields(this_v)
+    return 0
+func NullAIFactory__new_0
+    this_v = 0
+    NullAIFactory__clinit()
+    this_v = jnew(jcid_NullAIFactory, jsize_NullAIFactory)
+    NullAIFactory__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func NullAIFactory__m_getInstance_3__pOOO this_v, p_hashtable, p_ownerLayerInterface, p_gameInput
+    l_hashtable = 0
+    l_ownerLayerInterface = 0
+    l_gameInput = 0
+    l_hashtable = p_hashtable
+    l_ownerLayerInterface = p_ownerLayerInterface
+    l_gameInput = p_gameInput
+    return NullAIFactory__sget_NULL_AI()
+    return 0
+    return 0
+func NullAIFactory__s_getInstance_0
+    NullAIFactory__clinit()
+    return NullAIFactory__sget_NULL_AI()
+    return 0
+    return 0
+

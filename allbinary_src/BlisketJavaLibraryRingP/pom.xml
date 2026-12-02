@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPRing</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPRing</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryRingP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryRingM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryRingM</module>        
+
+        <module>../data/DataTableInterfacesRingM</module>
+        
+        <module>../QueueJavaLibraryRingM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryRingM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryRingM</module>
+
+        <module>../JavaUtilLibraryRingM</module>
+        <module>../NullInitInfoJavaLibraryRingM</module>        
+        <module>../InitInfoJavaLibraryRingM</module>
+        <module>../PreLoaderHttpJavaLibraryRingM</module>
+        
+        <module>../TagsBaseJavaLibraryRingM</module>
+        <module>../CustomLoaderJavaLibraryRingM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryRingM</module>
+        <module>../logic/data/file/FileJavaLibraryRingM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryRingM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryRingM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryRingM</module>
+
+        <module>../VisualStyleJavaLibraryRingM</module>
+
+        <module>../ConfigurationJavaLibraryRingM</module>
+
+        <module>../VisualTransformBaseJavaLibraryRingM</module>
+
+        <module>../CategoryBaseJavaLibraryRingM</module>
+        <module>../CategoryJavaLibraryRingM</module>
+
+        <module>../UserJavaLibraryRingM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryRingM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryRingM</module>
+        <module>../PaymentGatewayJavaLibraryRingM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryRingM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryRingM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryRingM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryRingM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryRingM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryRingM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryRingM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryRingM</module>
+        <module>../data/EntityVisualTransformJavaLibraryRingM</module>
+        <module>../data/EntityUserJavaLibraryRingM</module>
+        <module>../data/EntityWorkflowJavaLibraryRingM</module>
+
+        <module>../SMTPConfigurationJavaLibraryRingM</module>
+        <module>../SMTPBaseJavaLibraryRingM</module>
+
+        <module>../VisualTransformJavaLibraryRingM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryRingM</module>
+        <module>../GatewayJavaLibraryRingM</module>
+        
+        <module>../WorkflowBaseJavaLibraryRingM</module>
+        <module>../WorkflowJavaLibraryRingM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryRingM</module>
+        <module>../BlisketPreVOJavaLibraryRingM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryRingM</module>
+
+        <module>../UserCommerceJavaLibraryRingM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryRingM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryRingM</module>
+        <module>../BlisketBaseJavaLibraryRingM</module>
+
+        <module>../logging/LoggingGAEAllRingM</module>
+        <module>../BlisketJavaLibraryRingM</module>
+        
+    </modules>
+
+</project>
+

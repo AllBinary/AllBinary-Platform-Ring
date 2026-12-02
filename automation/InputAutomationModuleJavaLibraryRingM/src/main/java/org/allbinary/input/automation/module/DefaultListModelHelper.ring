@@ -1,0 +1,116 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.automation.module
+// jclass DefaultListModelHelper extends Object
+// jfield DefaultListModelHelper defaultListModel vector
+DefaultListModelHelper__sinit = 0
+func DefaultListModelHelper__clinit
+    if (DefaultListModelHelper__sinit != 0)
+        return 0
+    ok
+    DefaultListModelHelper__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func DefaultListModelHelper__initFields this_v
+    return 0
+    return 0
+func DefaultListModelHelper__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    DefaultListModelHelper__initFields(this_v)
+    DefaultListModelHelper__uset_vector(this_v, BasicArrayListD__new_0())
+    if (jexc != 0)
+        return 0
+    ok
+    DefaultListModelHelper__uset_defaultListModel(this_v, DefaultListModel__new_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func DefaultListModelHelper__new_0
+    this_v = 0
+    DefaultListModelHelper__clinit()
+    this_v = jnew(jcid_DefaultListModelHelper, jsize_DefaultListModelHelper)
+    DefaultListModelHelper__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func DefaultListModelHelper__m_initDefaultModelList_0 this_v
+    l_size = 0
+    l_index = 0
+    jfirst_N67593 = 0
+    l_moduleName = 0
+    DefaultListModelHelper__uset_defaultListModel(this_v, DefaultListModel__new_0())
+    if (jexc != 0)
+        return 0
+    ok
+    l_size = jm_size_0(DefaultListModelHelper__uget_vector(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    l_index = 0
+    jfirst_N67593 = 1
+    while 1
+        if (not (jfirst_N67593 != 0))
+            l_index = ji((l_index + 1))
+        ok
+        jfirst_N67593 = 0
+        if (not ((l_index < l_size) != 0))
+            exit
+        ok
+        l_moduleName = jm_get_1__hI(DefaultListModelHelper__uget_vector(this_v), l_index)
+        if (jexc != 0)
+            exit
+        ok
+        jm_addElement_1__hS(DefaultListModelHelper__uget_defaultListModel(this_v), l_moduleName)
+        if (jexc != 0)
+            exit
+        ok
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func DefaultListModelHelper__m_getListModel_0 this_v
+    return DefaultListModelHelper__uget_defaultListModel(this_v)
+    return 0
+    return 0
+func DefaultListModelHelper__m_add_1__pS this_v, p_string
+    l_string = 0
+    l_string = p_string
+    jm_add_1__hS(DefaultListModelHelper__uget_vector(this_v), l_string)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func DefaultListModelHelper__m_remove_1__pS this_v, p_string
+    l_string = 0
+    l_string = p_string
+    jm_remove_1__hS(DefaultListModelHelper__uget_vector(this_v), l_string)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+

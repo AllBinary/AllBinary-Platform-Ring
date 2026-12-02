@@ -1,0 +1,82 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2025 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.android.activity
+// jclass NullKeyInputViewComposite extends Object implements KeyInputViewCompositeInterface
+NullKeyInputViewComposite__sinit = 0
+NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE = 0
+func NullKeyInputViewComposite__sget_NULL_KEY_INPUT_VIEW_COMPOSITE
+    NullKeyInputViewComposite__clinit()
+    return NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE
+    return 0
+func NullKeyInputViewComposite__sset_NULL_KEY_INPUT_VIEW_COMPOSITE v
+    NullKeyInputViewComposite__clinit()
+    NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE = v
+    return v
+    return 0
+func NullKeyInputViewComposite__clinit
+    if (NullKeyInputViewComposite__sinit != 0)
+        return 0
+    ok
+    NullKeyInputViewComposite__sinit = 1
+    Object__clinit()
+    NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE = NullKeyInputViewComposite__new_0()
+    return 0
+    return 0
+func NullKeyInputViewComposite__initFields this_v
+    return 0
+    return 0
+func NullKeyInputViewComposite__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return NullKeyInputViewComposite__initFields(this_v)
+    return 0
+func NullKeyInputViewComposite__new_0
+    this_v = 0
+    NullKeyInputViewComposite__clinit()
+    this_v = jnew(jcid_NullKeyInputViewComposite, jsize_NullKeyInputViewComposite)
+    NullKeyInputViewComposite__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func NullKeyInputViewComposite__m_setKeyInputView_1__pO this_v, p_keyInputView
+    l_keyInputView = 0
+    l_keyInputView = p_keyInputView
+    return 0
+    return 0
+func NullKeyInputViewComposite__m_getRootView_0 this_v
+    jthrow(RuntimeException__new_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func NullKeyInputViewComposite__m_getView_0 this_v
+    jthrow(RuntimeException__new_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func NullKeyInputViewComposite__m_runOnUiThread_1__pO this_v, p_action
+    l_action = 0
+    l_action = p_action
+    return 0
+    return 0
+

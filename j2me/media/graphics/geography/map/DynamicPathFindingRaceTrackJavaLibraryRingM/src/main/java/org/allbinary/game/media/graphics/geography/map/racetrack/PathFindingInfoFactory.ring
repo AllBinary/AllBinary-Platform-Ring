@@ -1,0 +1,309 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.media.graphics.geography.map.racetrack
+// jclass PathFindingInfoFactory extends BasePathFindingInfoFactory
+// jfield PathFindingInfoFactory MAX_DIRECTIONS pathFindingInfo basicGeographicMapGraph basicGeographicMapPathFinder pathFinderGraphVisitorFactoryInterface
+PathFindingInfoFactory__sinit = 0
+PathFindingInfoFactory__sv_instance = 0
+func PathFindingInfoFactory__sget_instance
+    PathFindingInfoFactory__clinit()
+    return PathFindingInfoFactory__sv_instance
+    return 0
+func PathFindingInfoFactory__sset_instance v
+    PathFindingInfoFactory__clinit()
+    PathFindingInfoFactory__sv_instance = v
+    return v
+    return 0
+func PathFindingInfoFactory__clinit
+    if (PathFindingInfoFactory__sinit != 0)
+        return 0
+    ok
+    PathFindingInfoFactory__sinit = 1
+    BasePathFindingInfoFactory__clinit()
+    return 0
+    return 0
+func PathFindingInfoFactory__initFields this_v
+    PathFindingInfoFactory__uset_MAX_DIRECTIONS(this_v, 4)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func PathFindingInfoFactory__s_getInstance_0
+    PathFindingInfoFactory__clinit()
+    return PathFindingInfoFactory__sget_instance()
+    return 0
+    return 0
+func PathFindingInfoFactory__s_initMax_1__pI p_max
+    l_max = 0
+    PathFindingInfoFactory__clinit()
+    l_max = p_max
+    PathFindingInfoFactory__sset_instance(PathFindingInfoFactory__new_2(SimplePathFinderGraphVisitorFactory__new_3(1, 1, Integer__sget_MAX_VALUE()), l_max))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func PathFindingInfoFactory__init_2 this_v, p_pathFinderGraphVisitorFactoryInterface, p_max
+    l_pathFinderGraphVisitorFactoryInterface = 0
+    l_max = 0
+    l_commonStrings = 0
+    l_pathFinderGraphVisitorFactoryInterface = p_pathFinderGraphVisitorFactoryInterface
+    l_max = p_max
+    BasePathFindingInfoFactory__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    PathFindingInfoFactory__initFields(this_v)
+    l_commonStrings = CommonStrings__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_7c149d98363cc748")), this_v, jgetf_GET_INSTANCE(l_commonStrings))
+    if (jexc != 0)
+        return 0
+    ok
+    PathFindingInfoFactory__uset_basicGeographicMapPathFinder(this_v, BasicGeographicMapPathFinder__new_1(l_max))
+    if (jexc != 0)
+        return 0
+    ok
+    PathFindingInfoFactory__uset_pathFindingInfo(this_v, PathFindingInfo__new_3(PathFindingNodeCostInfoFactory__new_1(l_max), BasicArrayListS__new_1(1), BasicArrayListS__new_1(1)))
+    if (jexc != 0)
+        return 0
+    ok
+    PathFindingInfoFactory__uset_basicGeographicMapGraph(this_v, BasicGeographicMapGraph__new_1(jm_getPathFindingNodeCostInfoFactoryInterface_0(PathFindingInfoFactory__uget_pathFindingInfo(this_v))))
+    if (jexc != 0)
+        return 0
+    ok
+    PathFindingInfoFactory__uset_pathFinderGraphVisitorFactoryInterface(this_v, l_pathFinderGraphVisitorFactoryInterface)
+    return 0
+    return 0
+func PathFindingInfoFactory__new_2 p_pathFinderGraphVisitorFactoryInterface, p_max
+    this_v = 0
+    PathFindingInfoFactory__clinit()
+    this_v = jnew(jcid_PathFindingInfoFactory, jsize_PathFindingInfoFactory)
+    PathFindingInfoFactory__init_2(this_v, p_pathFinderGraphVisitorFactoryInterface, p_max)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA this_v, p_geographicMapInterface, p_mapArray
+    l_geographicMapInterface = 0
+    l_mapArray = 0
+    l_pathFindingInfo = 0
+    l_geographicMapInterface = p_geographicMapInterface
+    l_mapArray = p_mapArray
+    l_pathFindingInfo = PathFindingInfo__new_3(jm_getPathFindingNodeCostInfoFactoryInterface_0(PathFindingInfoFactory__uget_pathFindingInfo(this_v)), BasicArrayListS__new_1(1), BasicArrayListS__new_1(1))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_init_0(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    jm_init_3__hOOA(this_v, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
+    if (jexc != 0)
+        return 0
+    ok
+    jm_init_3__hOOU(PathFindingInfoFactory__uget_basicGeographicMapPathFinder(this_v), l_geographicMapInterface, PathFindingInfoFactory__uget_basicGeographicMapGraph(this_v), jm_getInstance_1__hO(PathFindingInfoFactory__uget_pathFinderGraphVisitorFactoryInterface(this_v), l_geographicMapInterface))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_setPathFinder_1__hO(l_pathFindingInfo, PathFindingInfoFactory__uget_basicGeographicMapPathFinder(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    return l_pathFindingInfo
+    return 0
+    return 0
+func PathFindingInfoFactory__m_init_3__pOOA this_v, p_geographicMapInterface, p_pathFindingInfo, p_mapArray
+    l_geographicMapInterface = 0
+    l_pathFindingInfo = 0
+    l_mapArray = 0
+    l_geographicMapInterface = p_geographicMapInterface
+    l_pathFindingInfo = p_pathFindingInfo
+    l_mapArray = p_mapArray
+    BasePathFindingInfoFactory__m_init_3__hOOA(this_v, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
+    if (jexc != 0)
+        return 0
+    ok
+    jm_buildPathFindingNodes_3__hOOA(this_v, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO this_v, p_geographicMapInterface, p_pathFindingInfo, p_mapArray, p_cellPosition
+    l_geographicMapInterface = 0
+    l_pathFindingInfo = 0
+    l_mapArray = 0
+    l_cellPosition = 0
+    l_geographicMapCellPositionFactory = 0
+    l_cellTypeId = 0
+    l_geographicMapCellType = 0
+    l_raceTrackGeographicMapCellType = 0
+    l_allBinaryTiledLayer = 0
+    l_pathFindingNodeCostInfoFactoryInterface = 0
+    l_basicGeographicMapUtil = 0
+    l_row = 0
+    l_column = 0
+    l_goingToGeographicMapCellPosition = 0
+    l_costFromStart = 0
+    l_costToEnd = 0
+    l_index = 0
+    jfirst_N72838 = 0
+    l_geographicMapInterface = p_geographicMapInterface
+    l_pathFindingInfo = p_pathFindingInfo
+    l_mapArray = p_mapArray
+    l_cellPosition = p_cellPosition
+    l_geographicMapCellPositionFactory = jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface)
+    if (jexc != 0)
+        return 0
+    ok
+    l_cellTypeId = jr_aget(jr_aget(l_mapArray, jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition))
+    if (jexc != 0)
+        return 0
+    ok
+    l_geographicMapCellType = jm_get_1__hI(GeographicMapCellTypeFactory__s_getInstance_0(), jm_getCellTypeFromMapCellTypeInt_1__hI(l_geographicMapInterface, l_cellTypeId))
+    if (jexc != 0)
+        return 0
+    ok
+    l_raceTrackGeographicMapCellType = l_geographicMapCellType
+    l_allBinaryTiledLayer = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)
+    if (jexc != 0)
+        return 0
+    ok
+    l_pathFindingNodeCostInfoFactoryInterface = jm_getPathFindingNodeCostInfoFactoryInterface_0(l_pathFindingInfo)
+    if (jexc != 0)
+        return 0
+    ok
+    l_basicGeographicMapUtil = BasicGeographicMapUtil__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    l_row = 0
+    l_column = 0
+    l_goingToGeographicMapCellPosition = 0
+    l_costFromStart = 0
+    l_costToEnd = 0
+    l_index = 0
+    jfirst_N72838 = 1
+    while 1
+        if (not (jfirst_N72838 != 0))
+            l_index = ji((l_index + 1))
+        ok
+        jfirst_N72838 = 0
+        if (not ((l_index < PathFindingInfoFactory__uget_MAX_DIRECTIONS(this_v)) != 0))
+            exit
+        ok
+        l_row = jm_getBorderingRow_2__hIO(l_basicGeographicMapUtil, l_index, l_cellPosition)
+        if (jexc != 0)
+            exit
+        ok
+        l_column = jm_getBorderingColumn_2__hIO(l_basicGeographicMapUtil, l_index, l_cellPosition)
+        if (jexc != 0)
+            exit
+        ok
+        if ((((((((l_row < jm_getRows_0(l_allBinaryTiledLayer)) != 0) and ((l_column < jm_getColumns_0(l_allBinaryTiledLayer)) != 0)) != 0) and ((l_row >= 0) != 0)) != 0) and ((l_column >= 0) != 0)) != 0)
+            l_goingToGeographicMapCellPosition = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row)
+            if (jexc != 0)
+                exit
+            ok
+            l_costFromStart = jm_getTravelCost_0(l_raceTrackGeographicMapCellType)
+            if (jexc != 0)
+                exit
+            ok
+            l_costToEnd = l_costFromStart
+            jm_create_5__hOOOII(l_pathFindingNodeCostInfoFactoryInterface, l_geographicMapInterface, l_goingToGeographicMapCellPosition, l_cellPosition, l_costFromStart, l_costToEnd)
+            if (jexc != 0)
+                exit
+            ok
+        ok
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA this_v, p_geographicMapInterface, p_pathFindingInfo, p_mapArray
+    l_geographicMapInterface = 0
+    l_pathFindingInfo = 0
+    l_mapArray = 0
+    l_geographicMapCellPositionFactory = 0
+    l_allBinaryTiledLayer = 0
+    l_totalColumns = 0
+    l_totalRows = 0
+    l_column = 0
+    jfirst_N73667 = 0
+    l_row = 0
+    jfirst_N73675 = 0
+    l_geographicMapInterface = p_geographicMapInterface
+    l_pathFindingInfo = p_pathFindingInfo
+    l_mapArray = p_mapArray
+    l_geographicMapCellPositionFactory = jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface)
+    if (jexc != 0)
+        return 0
+    ok
+    l_allBinaryTiledLayer = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)
+    if (jexc != 0)
+        return 0
+    ok
+    l_totalColumns = jm_getColumns_0(l_allBinaryTiledLayer)
+    if (jexc != 0)
+        return 0
+    ok
+    l_totalRows = jm_getRows_0(l_allBinaryTiledLayer)
+    if (jexc != 0)
+        return 0
+    ok
+    l_column = 0
+    jfirst_N73667 = 1
+    while 1
+        if (not (jfirst_N73667 != 0))
+            l_column = ji((l_column + 1))
+        ok
+        jfirst_N73667 = 0
+        if (not ((l_column < l_totalColumns) != 0))
+            exit
+        ok
+        l_row = 0
+        jfirst_N73675 = 1
+        while 1
+            if (not (jfirst_N73675 != 0))
+                l_row = ji((l_row + 1))
+            ok
+            jfirst_N73675 = 0
+            if (not ((l_row < l_totalRows) != 0))
+                exit
+            ok
+            jm_buildPathFindingNodesForCellPosition_4__hOOAU(this_v, l_geographicMapInterface, l_pathFindingInfo, l_mapArray, jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row))
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            exit
+        ok
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_7c149d98363cc748"] = [85, 115, 105, 110, 103, 32, 68, 121, 110, 97, 109, 105, 99, 32, 80, 97, 116, 104, 32, 70, 105, 110, 100, 105, 110, 103]
+

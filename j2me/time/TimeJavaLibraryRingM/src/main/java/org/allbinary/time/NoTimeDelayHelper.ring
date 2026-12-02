@@ -1,0 +1,83 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.time
+// jclass NoTimeDelayHelper extends TimeDelayHelper
+NoTimeDelayHelper__sinit = 0
+NoTimeDelayHelper__sv_SINGLETON = 0
+func NoTimeDelayHelper__sget_SINGLETON
+    NoTimeDelayHelper__clinit()
+    return NoTimeDelayHelper__sv_SINGLETON
+    return 0
+func NoTimeDelayHelper__sset_SINGLETON v
+    NoTimeDelayHelper__clinit()
+    NoTimeDelayHelper__sv_SINGLETON = v
+    return v
+    return 0
+func NoTimeDelayHelper__clinit
+    if (NoTimeDelayHelper__sinit != 0)
+        return 0
+    ok
+    NoTimeDelayHelper__sinit = 1
+    TimeDelayHelper__clinit()
+    NoTimeDelayHelper__sv_SINGLETON = NoTimeDelayHelper__new_0()
+    return 0
+    return 0
+func NoTimeDelayHelper__initFields this_v
+    return 0
+    return 0
+func NoTimeDelayHelper__init_0 this_v
+    TimeDelayHelper__init_1(this_v, 0)
+    if (jexc != 0)
+        return 0
+    ok
+    NoTimeDelayHelper__initFields(this_v)
+    return 0
+    return 0
+func NoTimeDelayHelper__new_0
+    this_v = 0
+    NoTimeDelayHelper__clinit()
+    this_v = jnew(jcid_NoTimeDelayHelper, jsize_NoTimeDelayHelper)
+    NoTimeDelayHelper__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func NoTimeDelayHelper__m_isTimeTNT_0 this_v
+    return 1
+    return 0
+    return 0
+func NoTimeDelayHelper__m_isTimeSinceTNT_1__pI this_v, p_delay
+    l_delay = 0
+    l_delay = p_delay
+    return 1
+    return 0
+    return 0
+func NoTimeDelayHelper__m_isTime_1__pL this_v, p_currentTime
+    l_currentTime = 0
+    l_currentTime = p_currentTime
+    return 1
+    return 0
+    return 0
+func NoTimeDelayHelper__m_isTimeSince_2__pIL this_v, p_delay, p_currentTime
+    l_delay = 0
+    l_currentTime = 0
+    l_delay = p_delay
+    l_currentTime = p_currentTime
+    return 1
+    return 0
+    return 0
+

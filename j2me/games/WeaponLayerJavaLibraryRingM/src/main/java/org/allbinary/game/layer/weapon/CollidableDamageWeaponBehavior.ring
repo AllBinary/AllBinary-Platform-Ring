@@ -1,0 +1,146 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.layer.weapon
+// jclass CollidableDamageWeaponBehavior extends CollidableDestroyableDamageableBehavior
+// jfield CollidableDamageWeaponBehavior collided collisionHelper
+CollidableDamageWeaponBehavior__sinit = 0
+func CollidableDamageWeaponBehavior__clinit
+    if (CollidableDamageWeaponBehavior__sinit != 0)
+        return 0
+    ok
+    CollidableDamageWeaponBehavior__sinit = 1
+    CollidableDestroyableDamageableBehavior__clinit()
+    return 0
+    return 0
+func CollidableDamageWeaponBehavior__initFields this_v
+    return 0
+    return 0
+func CollidableDamageWeaponBehavior__init_1 this_v, p_collidable
+    l_collidable = 0
+    l_collidable = p_collidable
+    CollidableDestroyableDamageableBehavior__init_1(this_v, l_collidable)
+    if (jexc != 0)
+        return 0
+    ok
+    CollidableDamageWeaponBehavior__initFields(this_v)
+    jm_setCollided_1__hZ(this_v, 0)
+    if (jexc != 0)
+        return 0
+    ok
+    jm_setCollidable_1__hZ(this_v, 1)
+    if (jexc != 0)
+        return 0
+    ok
+    CollidableDamageWeaponBehavior__uset_collisionHelper(this_v, CollidableHelperFactory__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func CollidableDamageWeaponBehavior__new_1 p_collidable
+    this_v = 0
+    CollidableDamageWeaponBehavior__clinit()
+    this_v = jnew(jcid_CollidableDamageWeaponBehavior, jsize_CollidableDamageWeaponBehavior)
+    CollidableDamageWeaponBehavior__init_1(this_v, p_collidable)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func CollidableDamageWeaponBehavior__m_init_1__pO this_v, p_sourceLayerInterface
+    l_sourceLayerInterface = 0
+    l_sourceLayerInterface = p_sourceLayerInterface
+    jm_setCollided_1__hZ(this_v, 0)
+    if (jexc != 0)
+        return 0
+    ok
+    jm_setOwnerLayerInterface_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this_v), l_sourceLayerInterface)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func CollidableDamageWeaponBehavior__m_isCollision_2__pOO this_v, p_ownerLayer, p_collisionLayer
+    l_ownerLayer = 0
+    l_collisionLayer = 0
+    l_ownerLayer = p_ownerLayer
+    l_collisionLayer = p_collisionLayer
+    if (jm_isCollidable_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this_v), l_collisionLayer) != 0)
+        if ((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)) != 0)
+            return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this_v, l_ownerLayer, l_collisionLayer)
+        ok
+    ok
+    return 0
+    return 0
+    return 0
+func CollidableDamageWeaponBehavior__m_collide_2__pOO this_v, p_ownerLayer, p_collisionLayer
+    l_ownerLayer = 0
+    l_collisionLayer = 0
+    l_ownerLayer = p_ownerLayer
+    l_collisionLayer = p_collisionLayer
+    CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this_v, l_ownerLayer, l_collisionLayer)
+    if (jexc != 0)
+        return 0
+    ok
+    CollidableDamageWeaponBehavior__uset_collided(this_v, 1)
+    return 0
+    return 0
+func CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO this_v, p_ownerLayer, p_collidableInterfaceCompositeInterface
+    l_ownerLayer = 0
+    l_collidableInterfaceCompositeInterface = 0
+    l_layerInterface = 0
+    l_ownerLayer = p_ownerLayer
+    l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
+    if (jm_isCollidable_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this_v), l_collidableInterfaceCompositeInterface) != 0)
+        l_layerInterface = l_collidableInterfaceCompositeInterface
+        if ((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_layerInterface), 0)) != 0)
+            if (jm_isCollision_2__hOO(CollidableDamageWeaponBehavior__uget_layerCollisionUtil(this_v), l_ownerLayer, l_layerInterface) != 0)
+                return 1
+            ok
+        ok
+    ok
+    return 0
+    return 0
+    return 0
+func CollidableDamageWeaponBehavior__m_collideInterface_2__pOO this_v, p_ownerLayer, p_collidableInterfaceCompositeInterface
+    l_ownerLayer = 0
+    l_collidableInterfaceCompositeInterface = 0
+    l_ownerLayer = p_ownerLayer
+    l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
+    jm_process_2__hOO(CollidableDamageWeaponBehavior__uget_damageUtil(this_v), l_ownerLayer, l_collidableInterfaceCompositeInterface)
+    if (jexc != 0)
+        return 0
+    ok
+    CollidableDamageWeaponBehavior__uset_collided(this_v, 1)
+    return 0
+    return 0
+func CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO this_v, p_layerInterface
+    l_layerInterface = 0
+    l_layerInterface = p_layerInterface
+    return jgetf_COLLISION(CollisionTypeFactory__s_getInstance_0())
+    return 0
+    return 0
+func CollidableDamageWeaponBehavior__m_isCollided_0 this_v
+    return CollidableDamageWeaponBehavior__uget_collided(this_v)
+    return 0
+    return 0
+func CollidableDamageWeaponBehavior__m_setCollided_1__pZ this_v, p_collided
+    l_collided = 0
+    l_collided = p_collided
+    CollidableDamageWeaponBehavior__uset_collided(this_v, l_collided)
+    return 0
+    return 0
+

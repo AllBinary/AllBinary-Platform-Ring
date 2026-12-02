@@ -1,0 +1,55 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.dhtml.style.css.property
+// jclass CssPropertyValidationFactory extends Object
+CssPropertyValidationFactory__sinit = 0
+func CssPropertyValidationFactory__clinit
+    if (CssPropertyValidationFactory__sinit != 0)
+        return 0
+    ok
+    CssPropertyValidationFactory__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func CssPropertyValidationFactory__initFields this_v
+    return 0
+    return 0
+func CssPropertyValidationFactory__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    CssPropertyValidationFactory__initFields(this_v)
+    return 0
+    return 0
+func CssPropertyValidationFactory__new_0
+    this_v = 0
+    CssPropertyValidationFactory__clinit()
+    this_v = jnew(jcid_CssPropertyValidationFactory, jsize_CssPropertyValidationFactory)
+    CssPropertyValidationFactory__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func CssPropertyValidationFactory__s_getInstance_1__pO p_node
+    l_node = 0
+    CssPropertyValidationFactory__clinit()
+    l_node = p_node
+    return FontFamilyValidation__new_1(l_node)
+    return 0
+    return 0
+

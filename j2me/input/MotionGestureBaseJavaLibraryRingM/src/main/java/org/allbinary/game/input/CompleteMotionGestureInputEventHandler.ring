@@ -1,0 +1,164 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.input
+// jclass CompleteMotionGestureInputEventHandler extends BasicEventHandler
+// jfield CompleteMotionGestureInputEventHandler list
+CompleteMotionGestureInputEventHandler__sinit = 0
+CompleteMotionGestureInputEventHandler__sv_SINGLETON = 0
+func CompleteMotionGestureInputEventHandler__sget_SINGLETON
+    CompleteMotionGestureInputEventHandler__clinit()
+    return CompleteMotionGestureInputEventHandler__sv_SINGLETON
+    return 0
+func CompleteMotionGestureInputEventHandler__sset_SINGLETON v
+    CompleteMotionGestureInputEventHandler__clinit()
+    CompleteMotionGestureInputEventHandler__sv_SINGLETON = v
+    return v
+    return 0
+func CompleteMotionGestureInputEventHandler__clinit
+    if (CompleteMotionGestureInputEventHandler__sinit != 0)
+        return 0
+    ok
+    CompleteMotionGestureInputEventHandler__sinit = 1
+    BasicEventHandler__clinit()
+    CompleteMotionGestureInputEventHandler__sv_SINGLETON = CompleteMotionGestureInputEventHandler__new_0()
+    return 0
+    return 0
+func CompleteMotionGestureInputEventHandler__initFields this_v
+    CompleteMotionGestureInputEventHandler__uset_list(this_v, BasicArrayListD__new_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func CompleteMotionGestureInputEventHandler__s_getInstance_0
+    CompleteMotionGestureInputEventHandler__clinit()
+    return CompleteMotionGestureInputEventHandler__sget_SINGLETON()
+    return 0
+    return 0
+func CompleteMotionGestureInputEventHandler__init_0 this_v
+    BasicEventHandler__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    CompleteMotionGestureInputEventHandler__initFields(this_v)
+    return 0
+    return 0
+func CompleteMotionGestureInputEventHandler__new_0
+    this_v = 0
+    CompleteMotionGestureInputEventHandler__clinit()
+    this_v = jnew(jcid_CompleteMotionGestureInputEventHandler, jsize_CompleteMotionGestureInputEventHandler)
+    CompleteMotionGestureInputEventHandler__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func CompleteMotionGestureInputEventHandler__m_addListener_1__pO this_v, p_completeMotionGestureInputEventListener
+    l_completeMotionGestureInputEventListener = 0
+    l_completeMotionGestureInputEventListener = p_completeMotionGestureInputEventListener
+    if ((not (jm_contains_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this_v), l_completeMotionGestureInputEventListener) != 0)) != 0)
+        jm_add_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this_v), l_completeMotionGestureInputEventListener)
+        if (jexc != 0)
+            return 0
+        ok
+    ok
+    return 0
+    return 0
+func CompleteMotionGestureInputEventHandler__m_removeAllListeners_0 this_v
+    jm_clear_0(CompleteMotionGestureInputEventHandler__uget_list(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    BasicEventHandler__m_removeAllListeners_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func CompleteMotionGestureInputEventHandler__m_removeListener_1__pO this_v, p_eventListenerInterface
+    l_eventListenerInterface = 0
+    l_eventListenerInterface = p_eventListenerInterface
+    jm_remove_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this_v), l_eventListenerInterface)
+    if (jexc != 0)
+        return 0
+    ok
+    BasicEventHandler__m_removeListener_1__hO(this_v, l_eventListenerInterface)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO this_v, p_eventObject
+    l_eventObject = 0
+    l_index = 0
+    jfirst_N67801 = 0
+    l_completeMotionGestureInputEventListener = 0
+    l_e = 0
+    l_eventObject = p_eventObject
+    l_index = jm_size_0(CompleteMotionGestureInputEventHandler__uget_list(this_v))
+    jfirst_N67801 = 1
+    while 1
+        jfirst_N67801 = 0
+        l_index = ji(l_index - 1)
+        if (not ((l_index >= 0) != 0))
+            exit
+        ok
+        while 1
+            l_completeMotionGestureInputEventListener = jr_aget(jgetf_objectArray(CompleteMotionGestureInputEventHandler__uget_list(this_v)), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListener, l_eventObject)
+            if (jexc != 0)
+                exit
+            ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(CompleteMotionGestureInputEventHandler__uget_logUtil(this_v), jgetf_EXCEPTION(CompleteMotionGestureInputEventHandler__uget_commonStrings(this_v)), this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+            if (jexc != 0)
+                exit
+            ok
+        ok
+        if (jexc != 0)
+            exit
+        ok
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    BasicEventHandler__m_fireEvent_1__hO(this_v, l_eventObject)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func CompleteMotionGestureInputEventHandler__m_process_2__pOO this_v, p_eventObject, p_eventListenerInterface
+    l_eventObject = 0
+    l_eventListenerInterface = 0
+    l_completeMotionGestureInputEventListenerInterface = 0
+    l_eventObject = p_eventObject
+    l_eventListenerInterface = p_eventListenerInterface
+    l_completeMotionGestureInputEventListenerInterface = l_eventListenerInterface
+    jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListenerInterface, l_eventObject)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+

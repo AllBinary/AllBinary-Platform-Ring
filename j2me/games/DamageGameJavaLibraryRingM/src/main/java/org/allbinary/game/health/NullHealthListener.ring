@@ -1,0 +1,61 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2025 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.health
+// jclass NullHealthListener extends Object implements HealthListenerInterface
+NullHealthListener__sinit = 0
+NullHealthListener__sv_NULL_HEALTH_LISTENER = 0
+func NullHealthListener__sget_NULL_HEALTH_LISTENER
+    NullHealthListener__clinit()
+    return NullHealthListener__sv_NULL_HEALTH_LISTENER
+    return 0
+func NullHealthListener__sset_NULL_HEALTH_LISTENER v
+    NullHealthListener__clinit()
+    NullHealthListener__sv_NULL_HEALTH_LISTENER = v
+    return v
+    return 0
+func NullHealthListener__clinit
+    if (NullHealthListener__sinit != 0)
+        return 0
+    ok
+    NullHealthListener__sinit = 1
+    Object__clinit()
+    NullHealthListener__sv_NULL_HEALTH_LISTENER = NullHealthListener__new_0()
+    return 0
+    return 0
+func NullHealthListener__initFields this_v
+    return 0
+    return 0
+func NullHealthListener__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return NullHealthListener__initFields(this_v)
+    return 0
+func NullHealthListener__new_0
+    this_v = 0
+    NullHealthListener__clinit()
+    this_v = jnew(jcid_NullHealthListener, jsize_NullHealthListener)
+    NullHealthListener__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func NullHealthListener__m_onHealthChange_0 this_v
+    return 0
+    return 0
+

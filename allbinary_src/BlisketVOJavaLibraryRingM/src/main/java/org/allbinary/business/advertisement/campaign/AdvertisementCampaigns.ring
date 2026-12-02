@@ -1,0 +1,81 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.advertisement.campaign
+// jclass AdvertisementCampaigns extends Object implements AdvertisementCampaignsInterface
+// jfield AdvertisementCampaigns advertisementsVector
+AdvertisementCampaigns__sinit = 0
+func AdvertisementCampaigns__clinit
+    if (AdvertisementCampaigns__sinit != 0)
+        return 0
+    ok
+    AdvertisementCampaigns__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func AdvertisementCampaigns__initFields this_v
+    return 0
+    return 0
+func AdvertisementCampaigns__init_1 this_v, p_vector
+    l_vector = 0
+    l_vector = p_vector
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    AdvertisementCampaigns__initFields(this_v)
+    AdvertisementCampaigns__uset_advertisementsVector(this_v, AdvertisementCampaigns__uget_advertisementsVector(this_v))
+    return 0
+    return 0
+func AdvertisementCampaigns__new_1 p_vector
+    this_v = 0
+    AdvertisementCampaigns__clinit()
+    this_v = jnew(jcid_AdvertisementCampaigns, jsize_AdvertisementCampaigns)
+    AdvertisementCampaigns__init_1(this_v, p_vector)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func AdvertisementCampaigns__m_add_1__pO this_v, p_advertisementInterface
+    l_advertisementInterface = 0
+    l_advertisementInterface = p_advertisementInterface
+    jm_add_1__hO(AdvertisementCampaigns__uget_advertisementsVector(this_v), l_advertisementInterface)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func AdvertisementCampaigns__m_get_1__pI this_v, p_index
+    l_index = 0
+    l_index = p_index
+    return jm_get_1__hI(AdvertisementCampaigns__uget_advertisementsVector(this_v), l_index)
+    return 0
+    return 0
+func AdvertisementCampaigns__m_size_0 this_v
+    return jm_size_0(AdvertisementCampaigns__uget_advertisementsVector(this_v))
+    return 0
+    return 0
+func AdvertisementCampaigns__m_isEnabled_0 this_v
+    return 1
+    return 0
+    return 0
+func AdvertisementCampaigns__m_search_1__pO this_v, p_advertisementSearchInterface
+    l_advertisementSearchInterface = 0
+    l_advertisementSearchInterface = p_advertisementSearchInterface
+    return 0
+    return 0
+    return 0
+

@@ -1,0 +1,308 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.opengles
+// jclass OpenGLUtil extends Object
+// jfield OpenGLUtil logUtil commonStrings renderStrings canvasStrings displayInfoSingleton preResourceImageUtil lockObject anyType list runnableList created surfaceCreatedAndInitialized
+OpenGLUtil__sinit = 0
+OpenGLUtil__sv_instance = 0
+func OpenGLUtil__sget_instance
+    OpenGLUtil__clinit()
+    return OpenGLUtil__sv_instance
+    return 0
+func OpenGLUtil__sset_instance v
+    OpenGLUtil__clinit()
+    OpenGLUtil__sv_instance = v
+    return v
+    return 0
+func OpenGLUtil__clinit
+    if (OpenGLUtil__sinit != 0)
+        return 0
+    ok
+    OpenGLUtil__sinit = 1
+    Object__clinit()
+    OpenGLUtil__sv_instance = OpenGLUtil__new_0()
+    return 0
+    return 0
+func OpenGLUtil__initFields this_v
+    OpenGLUtil__uset_logUtil(this_v, LogUtil__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    OpenGLUtil__uset_commonStrings(this_v, CommonStrings__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    OpenGLUtil__uset_renderStrings(this_v, RendererStrings__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    OpenGLUtil__uset_canvasStrings(this_v, CanvasStrings__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    OpenGLUtil__uset_displayInfoSingleton(this_v, DisplayInfoSingleton__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    OpenGLUtil__uset_preResourceImageUtil(this_v, PreResourceImageUtil__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    OpenGLUtil__uset_lockObject(this_v, SynchObject__new_0())
+    if (jexc != 0)
+        return 0
+    ok
+    OpenGLUtil__uset_anyType(this_v, SynchObject__new_0())
+    if (jexc != 0)
+        return 0
+    ok
+    OpenGLUtil__uset_list(this_v, BasicArrayListD__new_0())
+    if (jexc != 0)
+        return 0
+    ok
+    OpenGLUtil__uset_runnableList(this_v, BasicArrayListD__new_0())
+    if (jexc != 0)
+        return 0
+    ok
+    OpenGLUtil__uset_created(this_v, 0)
+    if (jexc != 0)
+        return 0
+    ok
+    OpenGLUtil__uset_surfaceCreatedAndInitialized(this_v, 0)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func OpenGLUtil__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return OpenGLUtil__initFields(this_v)
+    return 0
+func OpenGLUtil__new_0
+    this_v = 0
+    OpenGLUtil__clinit()
+    this_v = jnew(jcid_OpenGLUtil, jsize_OpenGLUtil)
+    OpenGLUtil__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func OpenGLUtil__s_getInstance_0
+    OpenGLUtil__clinit()
+    return OpenGLUtil__sget_instance()
+    return 0
+    return 0
+func OpenGLUtil__m_onSurfaceCreated_1__pO this_v, p_gl
+    l_gl = 0
+    l_e = 0
+    l_gl = p_gl
+    while 1
+        if ((not (OpenGLUtil__uget_created(this_v) != 0)) != 0)
+            OpenGLUtil__uset_created(this_v, 1)
+            PreLogUtil__s_put_3__hSOS(jr_concat(jgetf_START_LABEL(CommonLabels__s_getInstance_0()), jm_toString_0(OpenGLCapabilities__s_getInstance_0())), this_v, jgetf_ON_SURFACE_CREATED(OpenGLUtil__uget_renderStrings(this_v)))
+            if (jexc != 0)
+                exit
+            ok
+        ok
+        exit
+    end
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+        l_e = jexc
+        jexc = 0
+        jm_put_4__hSOSU(OpenGLUtil__uget_logUtil(this_v), jgetf_EXCEPTION(OpenGLUtil__uget_commonStrings(this_v)), this_v, jgetf_ON_SURFACE_CREATED(OpenGLUtil__uget_renderStrings(this_v)), l_e)
+        if (jexc != 0)
+            return 0
+        ok
+    ok
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func OpenGLUtil__m_onSurfaceCreated_2__pOO this_v, p_gl, p_loadTextures
+    l_gl = 0
+    l_loadTextures = 0
+    l_e = 0
+    l_gl = p_gl
+    l_loadTextures = p_loadTextures
+    while 1
+        jm_load_1__hO(l_loadTextures, l_gl)
+        if (jexc != 0)
+            exit
+        ok
+        jm_logError_1__hO(OpenGLLogUtil__s_getInstance_0(), l_gl)
+        if (jexc != 0)
+            exit
+        ok
+        exit
+    end
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+        l_e = jexc
+        jexc = 0
+        jm_put_4__hSOSU(OpenGLUtil__uget_logUtil(this_v), jgetf_EXCEPTION(OpenGLUtil__uget_commonStrings(this_v)), this_v, jgetf_ON_SURFACE_CREATED(OpenGLUtil__uget_renderStrings(this_v)), l_e)
+        if (jexc != 0)
+            return 0
+        ok
+    ok
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func OpenGLUtil__m_onSurfaceChanged_2__pOO this_v, p_gl, p_graphics
+    l_gl = 0
+    l_graphics = 0
+    l_progressCanvas = 0
+    l_gl = p_gl
+    l_graphics = p_graphics
+    if ((not (OpenGLUtil__uget_surfaceCreatedAndInitialized(this_v) != 0)) != 0)
+        jm_init_0(l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        OpenGLUtil__uset_surfaceCreatedAndInitialized(this_v, 1)
+    ok
+    jm_update_0(l_graphics)
+    if (jexc != 0)
+        return 0
+    ok
+    l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    jm_update_1__hO(l_progressCanvas, l_graphics)
+    if (jexc != 0)
+        return 0
+    ok
+    jm_update_1__hO((OpenGLImageCacheFactory__s_getInstance_0()), l_gl)
+    if (jexc != 0)
+        return 0
+    ok
+    jm_processRunnables_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    jm_set_1__hO(this_v, l_gl)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func OpenGLUtil__m_addImage_1__pO this_v, p_image
+    l_image = 0
+    l_encapsulateImage = 0
+    l_image = p_image
+    l_encapsulateImage = jm_encapsulate_1__hO(OpenGLUtil__uget_preResourceImageUtil(this_v), l_image)
+    if (jexc != 0)
+        return 0
+    ok
+    if ((l_encapsulateImage != l_image) != 0)
+        jm_add_1__hO(OpenGLUtil__uget_list(this_v), l_encapsulateImage)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_encapsulateImage
+    ok
+    return l_image
+    return 0
+    return 0
+func OpenGLUtil__m_clear_0 this_v
+    jm_clear_0(OpenGLUtil__uget_list(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func OpenGLUtil__m_addRunnable_1__pO this_v, p_runnable
+    l_runnable = 0
+    l_runnable = p_runnable
+    if ((not (jm_contains_1__hO(OpenGLUtil__uget_runnableList(this_v), l_runnable) != 0)) != 0)
+        jm_add_1__hO(OpenGLUtil__uget_runnableList(this_v), l_runnable)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_1__hS(OpenGLUtil__uget_displayInfoSingleton(this_v), jgetf_SCALED_IMAGES(OpenGLUtil__uget_canvasStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+    ok
+    return 0
+    return 0
+func OpenGLUtil__m_processRunnables_0 this_v
+    l_runnable = 0
+    l_size = 0
+    l_index = 0
+    jfirst_N88818 = 0
+    l_runnable = 0
+    l_size = jm_size_0(OpenGLUtil__uget_runnableList(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    l_index = 0
+    jfirst_N88818 = 1
+    while 1
+        if (not (jfirst_N88818 != 0))
+            l_index = ji((l_index + 1))
+        ok
+        jfirst_N88818 = 0
+        if (not ((l_index < l_size) != 0))
+            exit
+        ok
+        l_runnable = jm_get_1__hI(OpenGLUtil__uget_runnableList(this_v), l_index)
+        if (jexc != 0)
+            exit
+        ok
+        jm_run_0(l_runnable)
+        if (jexc != 0)
+            exit
+        ok
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    jm_clear_0(OpenGLUtil__uget_runnableList(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func OpenGLUtil__m_set_1__pO this_v, p_gl
+    l_gl = 0
+    l_size = 0
+    l_image = 0
+    l_index2 = 0
+    jfirst_N89117 = 0
+    l_gl = p_gl
+    l_size = jm_size_0(OpenGLUtil__uget_list(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    l_image = 0
+    l_index2 = 0
+    jfirst_N89117 = 1
+    while 1
+        if (not (jfirst_N89117 != 0))
+            l_index2 = ji((l_index2 + 1))
+        ok
+        jfirst_N89117 = 0
+        if (not ((l_index2 < l_size) != 0))
+            exit
+        ok
+        l_image = jm_get_1__hI(OpenGLUtil__uget_list(this_v), l_index2)
+        if (jexc != 0)
+            exit
+        ok
+        jm_set_1__hO(l_image, l_gl)
+        if (jexc != 0)
+            exit
+        ok
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+

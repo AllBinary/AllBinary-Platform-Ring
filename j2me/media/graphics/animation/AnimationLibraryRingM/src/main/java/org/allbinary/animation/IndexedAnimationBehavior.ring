@@ -1,0 +1,59 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.animation
+// jclass IndexedAnimationBehavior extends AnimationBehavior
+// jfield IndexedAnimationBehavior frameDelayTime loopTotal elapsedTime loopIndex
+IndexedAnimationBehavior__sinit = 0
+func IndexedAnimationBehavior__clinit
+    if (IndexedAnimationBehavior__sinit != 0)
+        return 0
+    ok
+    IndexedAnimationBehavior__sinit = 1
+    AnimationBehavior__clinit()
+    return 0
+    return 0
+func IndexedAnimationBehavior__initFields this_v
+    return 0
+    return 0
+func IndexedAnimationBehavior__init_2 this_v, p_loopTotal, p_frameDelayTime
+    l_loopTotal = 0
+    l_frameDelayTime = 0
+    l_loopTotal = p_loopTotal
+    l_frameDelayTime = p_frameDelayTime
+    AnimationBehavior__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    IndexedAnimationBehavior__initFields(this_v)
+    IndexedAnimationBehavior__uset_loopTotal(this_v, l_loopTotal)
+    IndexedAnimationBehavior__uset_frameDelayTime(this_v, l_frameDelayTime)
+    return 0
+    return 0
+func IndexedAnimationBehavior__new_2 p_loopTotal, p_frameDelayTime
+    this_v = 0
+    IndexedAnimationBehavior__clinit()
+    this_v = jnew(jcid_IndexedAnimationBehavior, jsize_IndexedAnimationBehavior)
+    IndexedAnimationBehavior__init_2(this_v, p_loopTotal, p_frameDelayTime)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func IndexedAnimationBehavior__m_reset_0 this_v
+    IndexedAnimationBehavior__uset_loopIndex(this_v, 0)
+    return 0
+    return 0
+

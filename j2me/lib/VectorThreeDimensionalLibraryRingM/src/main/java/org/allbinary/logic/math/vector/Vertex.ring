@@ -1,0 +1,107 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.math.vector
+// jclass Vertex extends Object
+// jfield Vertex x y z
+Vertex__sinit = 0
+func Vertex__clinit
+    if (Vertex__sinit != 0)
+        return 0
+    ok
+    Vertex__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func Vertex__initFields this_v
+    Vertex__uset_x(this_v, BasicDecimal__new_1(0))
+    if (jexc != 0)
+        return 0
+    ok
+    Vertex__uset_y(this_v, BasicDecimal__new_1(0))
+    if (jexc != 0)
+        return 0
+    ok
+    Vertex__uset_z(this_v, BasicDecimal__new_1(0))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func Vertex__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    Vertex__initFields(this_v)
+    return 0
+    return 0
+func Vertex__new_0
+    this_v = 0
+    Vertex__clinit()
+    this_v = jnew(jcid_Vertex, jsize_Vertex)
+    Vertex__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func Vertex__m_toString_0 this_v
+    l_stringBuffer = 0
+    l_positionStrings = 0
+    l_stringBuffer = StringMaker__new_0()
+    if (jexc != 0)
+        return 0
+    ok
+    l_positionStrings = PositionStrings__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(Vertex__uget_x(this_v)))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(Vertex__uget_y(this_v)))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(Vertex__uget_z(this_v)))
+    if (jexc != 0)
+        return 0
+    ok
+    return jm_toString_0(l_stringBuffer)
+    return 0
+    return 0
+

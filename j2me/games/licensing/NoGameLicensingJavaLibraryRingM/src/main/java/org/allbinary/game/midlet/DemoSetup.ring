@@ -1,0 +1,52 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.midlet
+// jclass DemoSetup extends Object
+DemoSetup__sinit = 0
+func DemoSetup__clinit
+    if (DemoSetup__sinit != 0)
+        return 0
+    ok
+    DemoSetup__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func DemoSetup__initFields this_v
+    return 0
+    return 0
+func DemoSetup__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return DemoSetup__initFields(this_v)
+    return 0
+func DemoSetup__new_0
+    this_v = 0
+    DemoSetup__clinit()
+    this_v = jnew(jcid_DemoSetup, jsize_DemoSetup)
+    DemoSetup__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func DemoSetup__m_init_1__pO this_v, p_gameMidlet
+    l_gameMidlet = 0
+    l_gameMidlet = p_gameMidlet
+    return 0
+    return 0
+

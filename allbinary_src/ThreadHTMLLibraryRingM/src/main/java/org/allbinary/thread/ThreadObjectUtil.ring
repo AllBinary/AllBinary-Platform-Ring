@@ -1,0 +1,80 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.thread
+// jclass ThreadObjectUtil extends Object
+// jfield ThreadObjectUtil NULL_PRIORITY_RUNNABLE
+ThreadObjectUtil__sinit = 0
+ThreadObjectUtil__sv_instance = 0
+func ThreadObjectUtil__sget_instance
+    ThreadObjectUtil__clinit()
+    return ThreadObjectUtil__sv_instance
+    return 0
+func ThreadObjectUtil__sset_instance v
+    ThreadObjectUtil__clinit()
+    ThreadObjectUtil__sv_instance = v
+    return v
+    return 0
+func ThreadObjectUtil__clinit
+    if (ThreadObjectUtil__sinit != 0)
+        return 0
+    ok
+    ThreadObjectUtil__sinit = 1
+    Object__clinit()
+    ThreadObjectUtil__sv_instance = ThreadObjectUtil__new_0()
+    return 0
+    return 0
+func ThreadObjectUtil__initFields this_v
+    ThreadObjectUtil__uset_NULL_PRIORITY_RUNNABLE(this_v, NullPriorityRunnable__new_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func ThreadObjectUtil__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return ThreadObjectUtil__initFields(this_v)
+    return 0
+func ThreadObjectUtil__new_0
+    this_v = 0
+    ThreadObjectUtil__clinit()
+    this_v = jnew(jcid_ThreadObjectUtil, jsize_ThreadObjectUtil)
+    ThreadObjectUtil__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func ThreadObjectUtil__s_getInstance_0
+    ThreadObjectUtil__clinit()
+    return ThreadObjectUtil__sget_instance()
+    return 0
+    return 0
+func ThreadObjectUtil__m_notifyObject_1__pO this_v, p_anyType
+    l_anyType = 0
+    l_anyType = p_anyType
+    return 0
+    return 0
+func ThreadObjectUtil__m_waitObject_1__pO this_v, p_anyType
+    l_anyType = 0
+    l_anyType = p_anyType
+    return 0
+    return 0
+func ThreadObjectUtil__m_waitObjectFor_2__pOL this_v, p_anyType, p_delay
+    l_anyType = 0
+    l_delay = 0
+    l_anyType = p_anyType
+    l_delay = p_delay
+    return 0
+    return 0
+func ThreadObjectUtil__m_processThread_1__pO this_v, p_runnable
+    l_runnable = 0
+    l_runnable = p_runnable
+    jm_run_0(l_runnable)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+

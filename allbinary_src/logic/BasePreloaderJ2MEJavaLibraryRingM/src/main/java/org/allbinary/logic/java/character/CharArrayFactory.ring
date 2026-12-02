@@ -1,0 +1,72 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.java.character
+// jclass CharArrayFactory extends Object
+// jfield CharArrayFactory zeroCharArray
+CharArrayFactory__sinit = 0
+CharArrayFactory__sv_instance = 0
+func CharArrayFactory__sget_instance
+    CharArrayFactory__clinit()
+    return CharArrayFactory__sv_instance
+    return 0
+func CharArrayFactory__sset_instance v
+    CharArrayFactory__clinit()
+    CharArrayFactory__sv_instance = v
+    return v
+    return 0
+func CharArrayFactory__clinit
+    if (CharArrayFactory__sinit != 0)
+        return 0
+    ok
+    CharArrayFactory__sinit = 1
+    Object__clinit()
+    CharArrayFactory__sv_instance = CharArrayFactory__new_0()
+    return 0
+    return 0
+func CharArrayFactory__initFields this_v
+    CharArrayFactory__uset_zeroCharArray(this_v, jr_newArray(0))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func CharArrayFactory__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return CharArrayFactory__initFields(this_v)
+    return 0
+func CharArrayFactory__new_0
+    this_v = 0
+    CharArrayFactory__clinit()
+    this_v = jnew(jcid_CharArrayFactory, jsize_CharArrayFactory)
+    CharArrayFactory__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func CharArrayFactory__s_getInstance_0
+    CharArrayFactory__clinit()
+    return CharArrayFactory__sget_instance()
+    return 0
+    return 0
+func CharArrayFactory__m_getZeroCharArray_0 this_v
+    return CharArrayFactory__uget_zeroCharArray(this_v)
+    return 0
+    return 0
+

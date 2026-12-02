@@ -1,0 +1,70 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.dhtml.html.input
+// jclass HtmlRadioInput extends HtmlValueInput
+// jfield HtmlRadioInput CHECKED
+HtmlRadioInput__sinit = 0
+func HtmlRadioInput__clinit
+    if (HtmlRadioInput__sinit != 0)
+        return 0
+    ok
+    HtmlRadioInput__sinit = 1
+    HtmlValueInput__clinit()
+    return 0
+    return 0
+func HtmlRadioInput__initFields this_v
+    HtmlRadioInput__uset_CHECKED(this_v, jr_str(jr_lit("jls_27dc9e789bb1d1fd")))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func HtmlRadioInput__init_4 this_v, p_before, p_name, p_value, p_after
+    l_before = 0
+    l_name = 0
+    l_value = 0
+    l_after = 0
+    l_before = p_before
+    l_name = p_name
+    l_value = p_value
+    l_after = p_after
+    HtmlValueInput__init_5(this_v, l_before, jgetf_RADIO(HtmlInputData__s_getInstance_0()), l_name, l_value, l_after)
+    if (jexc != 0)
+        return 0
+    ok
+    HtmlRadioInput__initFields(this_v)
+    return 0
+    return 0
+func HtmlRadioInput__new_4 p_before, p_name, p_value, p_after
+    this_v = 0
+    HtmlRadioInput__clinit()
+    this_v = jnew(jcid_HtmlRadioInput, jsize_HtmlRadioInput)
+    HtmlRadioInput__init_4(this_v, p_before, p_name, p_value, p_after)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func HtmlRadioInput__m_setSelected_0 this_v
+    HtmlValueInput__m_addAttribute_2__hSS(this_v, HtmlRadioInput__uget_CHECKED(this_v), jgetf_TRUE_STRING(BooleanFactory__s_getInstance_0()))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_27dc9e789bb1d1fd"] = [99, 104, 101, 99, 107, 101, 100]
+

@@ -1,0 +1,105 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.form
+// jclass FormTypeFactory extends Object
+// jfield FormTypeFactory UNK NULL_FORM_TYPE TEMP_HORIZONTAL_FORM HORIZONTAL_FORM VERTICAL_CENTER_FORM
+FormTypeFactory__sinit = 0
+FormTypeFactory__sv_instance = 0
+func FormTypeFactory__sget_instance
+    FormTypeFactory__clinit()
+    return FormTypeFactory__sv_instance
+    return 0
+func FormTypeFactory__sset_instance v
+    FormTypeFactory__clinit()
+    FormTypeFactory__sv_instance = v
+    return v
+    return 0
+func FormTypeFactory__clinit
+    if (FormTypeFactory__sinit != 0)
+        return 0
+    ok
+    FormTypeFactory__sinit = 1
+    Object__clinit()
+    FormTypeFactory__sv_instance = FormTypeFactory__new_0()
+    return 0
+    return 0
+func FormTypeFactory__initFields this_v
+    FormTypeFactory__uset_UNK(this_v, jr_str(jr_lit("jls_133000fd51d0a916")))
+    if (jexc != 0)
+        return 0
+    ok
+    FormTypeFactory__uset_NULL_FORM_TYPE(this_v, FormType__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())))
+    if (jexc != 0)
+        return 0
+    ok
+    FormTypeFactory__uset_TEMP_HORIZONTAL_FORM(this_v, FormType__new_1(jr_str(jr_lit("jls_7b1ad1d756a1fd60"))))
+    if (jexc != 0)
+        return 0
+    ok
+    FormTypeFactory__uset_HORIZONTAL_FORM(this_v, FormType__new_1(jr_str(jr_lit("jls_eb0f285ae9e00d20"))))
+    if (jexc != 0)
+        return 0
+    ok
+    FormTypeFactory__uset_VERTICAL_CENTER_FORM(this_v, FormType__new_1(jr_str(jr_lit("jls_66115f7b2b3ef46e"))))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func FormTypeFactory__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return FormTypeFactory__initFields(this_v)
+    return 0
+func FormTypeFactory__new_0
+    this_v = 0
+    FormTypeFactory__clinit()
+    this_v = jnew(jcid_FormTypeFactory, jsize_FormTypeFactory)
+    FormTypeFactory__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func FormTypeFactory__s_getInstance_0
+    FormTypeFactory__clinit()
+    return FormTypeFactory__sget_instance()
+    return 0
+    return 0
+func FormTypeFactory__m_getFormType_0 this_v
+    l_displayInfo = 0
+    l_formType = 0
+    l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    l_formType = 0
+    if (jm_isPortrait_0(l_displayInfo) != 0)
+        l_formType = FormTypeFactory__uget_VERTICAL_CENTER_FORM(this_v)
+    else
+        l_formType = FormTypeFactory__uget_HORIZONTAL_FORM(this_v)
+    ok
+    return l_formType
+    return 0
+    return 0
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_133000fd51d0a916"] = [85, 110, 107, 110, 111, 119, 110, 32, 70, 111, 114, 109, 84, 121, 112, 101]
+jlsc["jls_7b1ad1d756a1fd60"] = [84, 101, 109, 112, 72, 111, 114, 105, 122, 111, 110, 116, 97, 108]
+jlsc["jls_eb0f285ae9e00d20"] = [72, 111, 114, 105, 122, 111, 110, 116, 97, 108]
+jlsc["jls_66115f7b2b3ef46e"] = [86, 101, 114, 116, 105, 99, 97, 108]
+

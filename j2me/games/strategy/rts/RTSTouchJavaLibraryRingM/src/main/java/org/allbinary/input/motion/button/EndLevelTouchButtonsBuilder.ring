@@ -1,0 +1,97 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2007 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.motion.button
+// jclass EndLevelTouchButtonsBuilder extends TouchButtonsListBuilder
+// jfield EndLevelTouchButtonsBuilder logUtil
+EndLevelTouchButtonsBuilder__sinit = 0
+func EndLevelTouchButtonsBuilder__clinit
+    if (EndLevelTouchButtonsBuilder__sinit != 0)
+        return 0
+    ok
+    EndLevelTouchButtonsBuilder__sinit = 1
+    TouchButtonsListBuilder__clinit()
+    return 0
+    return 0
+func EndLevelTouchButtonsBuilder__initFields this_v
+    EndLevelTouchButtonsBuilder__uset_logUtil(this_v, LogUtil__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func EndLevelTouchButtonsBuilder__init_0 this_v
+    TouchButtonsListBuilder__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return EndLevelTouchButtonsBuilder__initFields(this_v)
+    return 0
+func EndLevelTouchButtonsBuilder__new_0
+    this_v = 0
+    EndLevelTouchButtonsBuilder__clinit()
+    this_v = jnew(jcid_EndLevelTouchButtonsBuilder, jsize_EndLevelTouchButtonsBuilder)
+    EndLevelTouchButtonsBuilder__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func EndLevelTouchButtonsBuilder__m_getList_0 this_v
+    l_list = 0
+    l_e = 0
+    while 1
+        jm_putF_3__hSOS(EndLevelTouchButtonsBuilder__uget_logUtil(this_v), jgetf_START(EndLevelTouchButtonsBuilder__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(EndLevelTouchButtonsBuilder__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            exit
+        ok
+        l_list = BasicArrayListD__new_0()
+        if (jexc != 0)
+            exit
+        ok
+        jm_addAllList_1__hU(l_list, jm_getList_0(BasicTouchButtonsBuilder__new_0()))
+        if (jexc != 0)
+            exit
+        ok
+        jm_addAllList_1__hU(l_list, jm_getList_0(BuildingScrollTouchButtonsBuilder__new_0()))
+        if (jexc != 0)
+            exit
+        ok
+        jm_addAllList_1__hU(l_list, jm_getList_0(UpgradeDowngradeTouchButtonsBuilder__new_0()))
+        if (jexc != 0)
+            exit
+        ok
+        jm_addList_1__hO(this_v, l_list)
+        if (jexc != 0)
+            exit
+        ok
+        return l_list
+        exit
+    end
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+        l_e = jexc
+        jexc = 0
+        jm_put_4__hSOSU(EndLevelTouchButtonsBuilder__uget_logUtil(this_v), jgetf_EXCEPTION(EndLevelTouchButtonsBuilder__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(EndLevelTouchButtonsBuilder__uget_commonStrings(this_v)), l_e)
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())
+    ok
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+

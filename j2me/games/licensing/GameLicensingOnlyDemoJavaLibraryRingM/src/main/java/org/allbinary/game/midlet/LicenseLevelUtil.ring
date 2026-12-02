@@ -1,0 +1,71 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.midlet
+// jclass LicenseLevelUtil extends Object
+LicenseLevelUtil__sinit = 0
+LicenseLevelUtil__sv_instance = 0
+func LicenseLevelUtil__sget_instance
+    LicenseLevelUtil__clinit()
+    return LicenseLevelUtil__sv_instance
+    return 0
+func LicenseLevelUtil__sset_instance v
+    LicenseLevelUtil__clinit()
+    LicenseLevelUtil__sv_instance = v
+    return v
+    return 0
+func LicenseLevelUtil__clinit
+    if (LicenseLevelUtil__sinit != 0)
+        return 0
+    ok
+    LicenseLevelUtil__sinit = 1
+    Object__clinit()
+    LicenseLevelUtil__sv_instance = LicenseLevelUtil__new_0()
+    return 0
+    return 0
+func LicenseLevelUtil__initFields this_v
+    return 0
+    return 0
+func LicenseLevelUtil__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return LicenseLevelUtil__initFields(this_v)
+    return 0
+func LicenseLevelUtil__new_0
+    this_v = 0
+    LicenseLevelUtil__clinit()
+    this_v = jnew(jcid_LicenseLevelUtil, jsize_LicenseLevelUtil)
+    LicenseLevelUtil__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func LicenseLevelUtil__s_getInstance_0
+    LicenseLevelUtil__clinit()
+    return LicenseLevelUtil__sget_instance()
+    return 0
+    return 0
+func LicenseLevelUtil__m_getMaxLevel_2__pII this_v, p_maxLevel, p_demoLevel
+    l_maxLevel = 0
+    l_demoLevel = 0
+    l_maxLevel = p_maxLevel
+    l_demoLevel = p_demoLevel
+    return l_demoLevel
+    return 0
+    return 0
+

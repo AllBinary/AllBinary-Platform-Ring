@@ -1,0 +1,89 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.category
+// jclass CategoryComponent extends CategoryView implements TransformInterface
+// jfield CategoryComponent NO_TYPE
+CategoryComponent__sinit = 0
+func CategoryComponent__clinit
+    if (CategoryComponent__sinit != 0)
+        return 0
+    ok
+    CategoryComponent__sinit = 1
+    CategoryView__clinit()
+    return 0
+    return 0
+func CategoryComponent__initFields this_v
+    CategoryComponent__uset_NO_TYPE(this_v, 0)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func CategoryComponent__init_1 this_v, p_categoryInterface
+    l_categoryInterface = 0
+    l_categoryInterface = p_categoryInterface
+    CategoryView__init_1(this_v, l_categoryInterface)
+    if (jexc != 0)
+        return 0
+    ok
+    CategoryComponent__initFields(this_v)
+    return 0
+    return 0
+func CategoryComponent__new_1 p_categoryInterface
+    this_v = 0
+    CategoryComponent__clinit()
+    this_v = jnew(jcid_CategoryComponent, jsize_CategoryComponent)
+    CategoryComponent__init_1(this_v, p_categoryInterface)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func CategoryComponent__m_getTypeId_0 this_v
+    return CategoryComponent__uget_NO_TYPE(this_v)
+    return 0
+    return 0
+func CategoryComponent__m_getTransformDocumentInterface_0 this_v
+    return 0
+    return 0
+    return 0
+func CategoryComponent__m_getTransformInfoInterface_0 this_v
+    return 0
+    return 0
+    return 0
+func CategoryComponent__m_setTransformDocumentInterface_1__pO this_v, p_viewDocumentInterface
+    l_viewDocumentInterface = 0
+    l_viewDocumentInterface = p_viewDocumentInterface
+    return 0
+    return 0
+func CategoryComponent__m_toXmlDoc_0 this_v
+    l_document = 0
+    l_document = DomDocumentHelper__s_create_0()
+    if (jexc != 0)
+        return 0
+    ok
+    jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO(CategoryView__new_1(jm_getCategoryInterface_0(this_v)), l_document))
+    if (jexc != 0)
+        return 0
+    ok
+    return l_document
+    return 0
+    return 0
+func CategoryComponent__m_view_0 this_v
+    return 0
+    return 0
+    return 0
+

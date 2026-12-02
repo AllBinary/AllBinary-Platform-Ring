@@ -1,0 +1,81 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass LicenseUtil extends Object
+LicenseUtil__sinit = 0
+LicenseUtil__sv_instance = 0
+func LicenseUtil__sget_instance
+    LicenseUtil__clinit()
+    return LicenseUtil__sv_instance
+    return 0
+func LicenseUtil__sset_instance v
+    LicenseUtil__clinit()
+    LicenseUtil__sv_instance = v
+    return v
+    return 0
+func LicenseUtil__clinit
+    if (LicenseUtil__sinit != 0)
+        return 0
+    ok
+    LicenseUtil__sinit = 1
+    Object__clinit()
+    LicenseUtil__sv_instance = LicenseUtil__new_0()
+    return 0
+    return 0
+func LicenseUtil__initFields this_v
+    return 0
+    return 0
+func LicenseUtil__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return LicenseUtil__initFields(this_v)
+    return 0
+func LicenseUtil__new_0
+    this_v = 0
+    LicenseUtil__clinit()
+    this_v = jnew(jcid_LicenseUtil, jsize_LicenseUtil)
+    LicenseUtil__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func LicenseUtil__s_getInstance_0
+    LicenseUtil__clinit()
+    return LicenseUtil__sget_instance()
+    return 0
+    return 0
+func LicenseUtil__m_init_0 this_v
+    return 0
+    return 0
+func LicenseUtil__m_isRunning_0 this_v
+    return 0
+    return 0
+    return 0
+func LicenseUtil__m_setRunning_1__pZ this_v, p_running
+    l_running = 0
+    l_running = p_running
+    return 0
+    return 0
+func LicenseUtil__m_shouldWait_1__pO this_v, p_commandListener
+    l_commandListener = 0
+    l_commandListener = p_commandListener
+    return jm_isRunning_0(this_v)
+    return 0
+    return 0
+

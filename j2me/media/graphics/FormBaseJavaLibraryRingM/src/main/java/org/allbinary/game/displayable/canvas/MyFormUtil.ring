@@ -1,0 +1,137 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.displayable.canvas
+// jclass MyFormUtil extends Object
+// jfield MyFormUtil logUtil commonStrings popupMenuRectangle
+MyFormUtil__sinit = 0
+MyFormUtil__sv_instance = 0
+func MyFormUtil__sget_instance
+    MyFormUtil__clinit()
+    return MyFormUtil__sv_instance
+    return 0
+func MyFormUtil__sset_instance v
+    MyFormUtil__clinit()
+    MyFormUtil__sv_instance = v
+    return v
+    return 0
+func MyFormUtil__clinit
+    if (MyFormUtil__sinit != 0)
+        return 0
+    ok
+    MyFormUtil__sinit = 1
+    Object__clinit()
+    MyFormUtil__sv_instance = MyFormUtil__new_0()
+    return 0
+    return 0
+func MyFormUtil__initFields this_v
+    MyFormUtil__uset_logUtil(this_v, LogUtil__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    MyFormUtil__uset_commonStrings(this_v, CommonStrings__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    MyFormUtil__uset_popupMenuRectangle(this_v, RectangleFactory__sget_SINGLETON())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func MyFormUtil__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return MyFormUtil__initFields(this_v)
+    return 0
+func MyFormUtil__new_0
+    this_v = 0
+    MyFormUtil__clinit()
+    this_v = jnew(jcid_MyFormUtil, jsize_MyFormUtil)
+    MyFormUtil__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func MyFormUtil__s_getInstance_0
+    MyFormUtil__clinit()
+    return MyFormUtil__sget_instance()
+    return 0
+    return 0
+func MyFormUtil__m_updateMeasurement_1__pO this_v, p_graphics
+    l_graphics = 0
+    l_font = 0
+    l_displayInfo = 0
+    l_features = 0
+    l_isOpenGL = 0
+    jtmp_1 = 0
+    l_TOTAL_CHAR_WIDTH = 0
+    l_width = 0
+    l_pointFactory = 0
+    l_graphics = p_graphics
+    l_font = jm_getFont_0(l_graphics)
+    if (jexc != 0)
+        return 0
+    ok
+    l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    l_features = Features__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    l_isOpenGL = jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))
+    if (jexc != 0)
+        return 0
+    ok
+    if (((jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()) != 0) and (l_isOpenGL != 0)) != 0)
+        jtmp_1 = 2
+    else
+        jtmp_1 = 3
+    ok
+    l_TOTAL_CHAR_WIDTH = jtmp_1
+    if (jexc != 0)
+        return 0
+    ok
+    l_width = MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_TOTAL_CHAR_WIDTH)
+    if (jexc != 0)
+        return 0
+    ok
+    l_pointFactory = PointFactory__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    if ((jm_getLastHeight_0(l_displayInfo) < 320) != 0)
+        MyFormUtil__uset_popupMenuRectangle(this_v, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, 0, 25), l_width, ji(((ji(jr_imul(jm_getHeight_0(l_font), 4))) + 2))))
+        if (jexc != 0)
+            return 0
+        ok
+    else
+        MyFormUtil__uset_popupMenuRectangle(this_v, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, 0, ji((jm_getLastHalfHeight_0(l_displayInfo) - 70))), l_width, (ji(jr_imul(jm_getHeight_0(l_font), 5)))))
+        if (jexc != 0)
+            return 0
+        ok
+    ok
+    return 0
+    return 0
+func MyFormUtil__m_getPopupMenuRectangle_0 this_v
+    return MyFormUtil__uget_popupMenuRectangle(this_v)
+    return 0
+    return 0
+

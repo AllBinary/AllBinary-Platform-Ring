@@ -1,0 +1,80 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2002 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.io.file.directory
+// jclass DirectoryFileVisitor extends Object implements VisitorInterface FileFilter
+DirectoryFileVisitor__sinit = 0
+func DirectoryFileVisitor__clinit
+    if (DirectoryFileVisitor__sinit != 0)
+        return 0
+    ok
+    DirectoryFileVisitor__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func DirectoryFileVisitor__initFields this_v
+    return 0
+    return 0
+func DirectoryFileVisitor__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    DirectoryFileVisitor__initFields(this_v)
+    return 0
+    return 0
+func DirectoryFileVisitor__new_0
+    this_v = 0
+    DirectoryFileVisitor__clinit()
+    this_v = jnew(jcid_DirectoryFileVisitor, jsize_DirectoryFileVisitor)
+    DirectoryFileVisitor__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func DirectoryFileVisitor__m_accept_1__pO this_v, p_arg0
+    l_arg0 = 0
+    l_arg0 = p_arg0
+    return jm_booleanValue_0((jm_visit_1__hO(this_v, l_arg0)))
+    return 0
+    return 0
+func DirectoryFileVisitor__m_visit_1__pO this_v, p_anyType
+    l_anyType = 0
+    l_file = 0
+    l_index = 0
+    l_aFile = 0
+    l_anyType = p_anyType
+    l_file = l_anyType
+    l_index = 1
+    l_aFile = jm_getParentFile_0(l_file)
+    if (jexc != 0)
+        return 0
+    ok
+    while 1
+        l_aFile = jm_getParentFile_0(l_aFile)
+        if not (((l_aFile) != 0) != 0) exit ok
+        l_index = ji((l_index + 1))
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    if (((jm_isDirectory_0(l_file) != 0) and ((l_index < 5) != 0)) != 0)
+        return 1
+    ok
+    return 0
+    return 0
+    return 0
+

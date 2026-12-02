@@ -1,0 +1,118 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.score
+// jclass HighScoresHelper2 extends HighScoresHelperBase
+// jfield HighScoresHelper2 circularIndexUtil selectedHighScores
+HighScoresHelper2__sinit = 0
+func HighScoresHelper2__clinit
+    if (HighScoresHelper2__sinit != 0)
+        return 0
+    ok
+    HighScoresHelper2__sinit = 1
+    HighScoresHelperBase__clinit()
+    return 0
+    return 0
+func HighScoresHelper2__initFields this_v
+    HighScoresHelper2__uset_circularIndexUtil(this_v, CircularIndexUtil__s_createInstanceAt_2__hII(0, 0))
+    if (jexc != 0)
+        return 0
+    ok
+    HighScoresHelper2__uset_selectedHighScores(this_v, NullHighScoresSingletonFactory__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func HighScoresHelper2__init_0 this_v
+    HighScoresHelperBase__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return HighScoresHelper2__initFields(this_v)
+    return 0
+func HighScoresHelper2__new_0
+    this_v = 0
+    HighScoresHelper2__clinit()
+    this_v = jnew(jcid_HighScoresHelper2, jsize_HighScoresHelper2)
+    HighScoresHelper2__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func HighScoresHelper2__m_setSelectedHighScores_1__pO this_v, p_selectedHighScores
+    l_selectedHighScores = 0
+    l_selectedHighScores = p_selectedHighScores
+    HighScoresHelper2__uset_selectedHighScores(this_v, l_selectedHighScores)
+    return 0
+    return 0
+func HighScoresHelper2__m_getSelectedHighScores_0 this_v
+    return HighScoresHelper2__uget_selectedHighScores(this_v)
+    return 0
+    return 0
+func HighScoresHelper2__m_setHighScoresArray_1__pA this_v, p_highScoresArrayP
+    l_highScoresArrayP = 0
+    l_highScoresArrayP = p_highScoresArrayP
+    HighScoresHelperBase__m_setHighScoresArray_1__hA(this_v, l_highScoresArrayP)
+    if (jexc != 0)
+        return 0
+    ok
+    jm_setSize_1__hI(HighScoresHelper2__uget_circularIndexUtil(this_v), jr_alen(HighScoresHelper2__uget_highScoresArrayP(this_v)))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_selectHighScores_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func HighScoresHelper2__m_selectHighScores_0 this_v
+    l_highScores = 0
+    l_index = 0
+    if ((jr_alen(HighScoresHelper2__uget_highScoresArrayP(this_v)) = 0) != 0)
+        jm_setSelectedHighScores_1__hU(this_v, NullHighScoresSingletonFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        return 0
+    ok
+    jm_next_0(HighScoresHelper2__uget_circularIndexUtil(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    l_highScores = jr_aget(HighScoresHelper2__uget_highScoresArrayP(this_v), jm_getIndex_0(HighScoresHelper2__uget_circularIndexUtil(this_v)))
+    if (jexc != 0)
+        return 0
+    ok
+    l_index = 0
+    while ((((jm_getTotal_0(l_highScores) < 1) != 0) and ((l_index < jr_alen(HighScoresHelper2__uget_highScoresArrayP(this_v))) != 0)) != 0)
+        l_highScores = jr_aget(HighScoresHelper2__uget_highScoresArrayP(this_v), jm_next_0(HighScoresHelper2__uget_circularIndexUtil(this_v)))
+        if (jexc != 0)
+            exit
+        ok
+        l_index = ji((l_index + 1))
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    jm_setSelectedHighScores_1__hO(this_v, l_highScores)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+

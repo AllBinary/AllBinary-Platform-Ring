@@ -1,0 +1,81 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage admin.taghelpers
+// jclass PaymentHelperFactory extends Object implements TagHelperFactoryInterface
+PaymentHelperFactory__sinit = 0
+PaymentHelperFactory__sv_CLASSNAME = 0
+func PaymentHelperFactory__sget_CLASSNAME
+    PaymentHelperFactory__clinit()
+    return PaymentHelperFactory__sv_CLASSNAME
+    return 0
+func PaymentHelperFactory__sset_CLASSNAME v
+    PaymentHelperFactory__clinit()
+    PaymentHelperFactory__sv_CLASSNAME = v
+    return v
+    return 0
+PaymentHelperFactory__sv_FACTORYNAME = 0
+func PaymentHelperFactory__sget_FACTORYNAME
+    PaymentHelperFactory__clinit()
+    return PaymentHelperFactory__sv_FACTORYNAME
+    return 0
+func PaymentHelperFactory__sset_FACTORYNAME v
+    PaymentHelperFactory__clinit()
+    PaymentHelperFactory__sv_FACTORYNAME = v
+    return v
+    return 0
+func PaymentHelperFactory__clinit
+    if (PaymentHelperFactory__sinit != 0)
+        return 0
+    ok
+    PaymentHelperFactory__sinit = 1
+    Object__clinit()
+    PaymentHelperFactory__sv_CLASSNAME = jr_str(jr_lit("jls_2566ff5bbe036173"))
+    PaymentHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("jls_c315df7c8b5d7e46"))
+    return 0
+    return 0
+func PaymentHelperFactory__initFields this_v
+    return 0
+    return 0
+func PaymentHelperFactory__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    PaymentHelperFactory__initFields(this_v)
+    return 0
+    return 0
+func PaymentHelperFactory__new_0
+    this_v = 0
+    PaymentHelperFactory__clinit()
+    this_v = jnew(jcid_PaymentHelperFactory, jsize_PaymentHelperFactory)
+    PaymentHelperFactory__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func PaymentHelperFactory__m_getInstance_2__pOO this_v, p_hashMap, p_pageContext
+    l_hashMap = 0
+    l_pageContext = 0
+    l_hashMap = p_hashMap
+    l_pageContext = p_pageContext
+    return HelperFactory__s_getInstance_4__hSSOO(PaymentHelperFactory__uget_FACTORYNAME(this_v), PaymentHelperFactory__uget_CLASSNAME(this_v), l_hashMap, l_pageContext)
+    return 0
+    return 0
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_2566ff5bbe036173"] = [97, 100, 109, 105, 110, 46, 116, 97, 103, 104, 101, 108, 112, 101, 114, 115, 46, 80, 97, 121, 109, 101, 110, 116, 72, 101, 108, 112, 101, 114]
+jlsc["jls_c315df7c8b5d7e46"] = [80, 97, 121, 109, 101, 110, 116, 72, 101, 108, 112, 101, 114, 70, 97, 99, 116, 111, 114, 121]
+

@@ -1,0 +1,225 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.graphics.geography.map.racetrack.drop
+// jclass RaceTrackDropCellPositionGenerator extends BaseDropCellPositionGenerator
+// jfield RaceTrackDropCellPositionGenerator list timeDelayHelper STRAIGHTAWAY raceTrackGeographicMap raceTrackGeographicMapCellTypeFactory basicArrayListUtil
+RaceTrackDropCellPositionGenerator__sinit = 0
+func RaceTrackDropCellPositionGenerator__clinit
+    if (RaceTrackDropCellPositionGenerator__sinit != 0)
+        return 0
+    ok
+    RaceTrackDropCellPositionGenerator__sinit = 1
+    BaseDropCellPositionGenerator__clinit()
+    return 0
+    return 0
+func RaceTrackDropCellPositionGenerator__initFields this_v
+    RaceTrackDropCellPositionGenerator__uset_list(this_v, BasicArrayListD__new_0())
+    if (jexc != 0)
+        return 0
+    ok
+    RaceTrackDropCellPositionGenerator__uset_STRAIGHTAWAY(this_v, 4)
+    if (jexc != 0)
+        return 0
+    ok
+    RaceTrackDropCellPositionGenerator__uset_raceTrackGeographicMap(this_v, NullRaceTrackGeographicMap__sget_NULL_RACE_TRACK_GEOGRAPHIC_MAP())
+    if (jexc != 0)
+        return 0
+    ok
+    RaceTrackDropCellPositionGenerator__uset_raceTrackGeographicMapCellTypeFactory(this_v, GeographicMapCellTypeFactory__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    RaceTrackDropCellPositionGenerator__uset_basicArrayListUtil(this_v, BasicArrayListUtil__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func RaceTrackDropCellPositionGenerator__init_0 this_v
+    BaseDropCellPositionGenerator__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    RaceTrackDropCellPositionGenerator__initFields(this_v)
+    RaceTrackDropCellPositionGenerator__uset_timeDelayHelper(this_v, TimeDelayHelper__new_1(10000))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func RaceTrackDropCellPositionGenerator__new_0
+    this_v = 0
+    RaceTrackDropCellPositionGenerator__clinit()
+    this_v = jnew(jcid_RaceTrackDropCellPositionGenerator, jsize_RaceTrackDropCellPositionGenerator)
+    RaceTrackDropCellPositionGenerator__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func RaceTrackDropCellPositionGenerator__m_init_0 this_v
+    jm_clear_0(RaceTrackDropCellPositionGenerator__uget_list(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO this_v, p_geographicMapCellPosition
+    l_geographicMapCellPosition = 0
+    l_raceTrackGeographicMapCellType = 0
+    l_raceTrackGeographicMapCellTypeFactory = 0
+    l_geographicMapCellPosition = p_geographicMapCellPosition
+    l_raceTrackGeographicMapCellType = jm_getCellTypeAt_1__hO(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this_v), l_geographicMapCellPosition)
+    if (jexc != 0)
+        return 0
+    ok
+    l_raceTrackGeographicMapCellTypeFactory = RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory(this_v)
+    if ((((l_raceTrackGeographicMapCellType = jgetf_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypeFactory)) != 0) or ((l_raceTrackGeographicMapCellType = jgetf_VERTICAL_STRAIGHT_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypeFactory)) != 0)) != 0)
+        return 1
+    ok
+    return 0
+    return 0
+    return 0
+func RaceTrackDropCellPositionGenerator__m_update_2__pOO this_v, p_allBinaryGameLayerManager, p_geographicMapInterface
+    l_allBinaryGameLayerManager = 0
+    l_geographicMapInterface = 0
+    l_baseRaceTrackGeographicMap = 0
+    l_roadGeographicMapCellHistory = 0
+    l_trackedList = 0
+    l_geographicMapCellPosition = 0
+    l_lastIndex = 0
+    l_total = 0
+    l_ahead = 0
+    l_index = 0
+    jfirst_N72918 = 0
+    l_size = 0
+    jfirst_N73353 = 0
+    l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
+    l_geographicMapInterface = p_geographicMapInterface
+    jm_init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    l_baseRaceTrackGeographicMap = l_geographicMapInterface
+    RaceTrackDropCellPositionGenerator__uset_raceTrackGeographicMap(this_v, l_baseRaceTrackGeographicMap)
+    RaceTrackDropCellPositionGenerator__uset_raceTrackGeographicMapCellTypeFactory(this_v, jm_getGeographicMapCellTypeFactory_0(l_baseRaceTrackGeographicMap))
+    if (jexc != 0)
+        return 0
+    ok
+    l_roadGeographicMapCellHistory = RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    l_trackedList = jm_getTracked_0(l_roadGeographicMapCellHistory)
+    if (jexc != 0)
+        return 0
+    ok
+    l_geographicMapCellPosition = 0
+    l_lastIndex = ji((jm_size_0(l_trackedList) - 1))
+    if (jexc != 0)
+        return 0
+    ok
+    l_total = 0
+    l_ahead = 0
+    l_index = l_lastIndex
+    jfirst_N72918 = 1
+    while 1
+        if (not (jfirst_N72918 != 0))
+            l_index = ji((l_index - 1))
+        ok
+        jfirst_N72918 = 0
+        if (not ((l_index > 0) != 0))
+            exit
+        ok
+        l_geographicMapCellPosition = jm_get_1__hI(l_trackedList, l_index)
+        if (jexc != 0)
+            exit
+        ok
+        l_total = 0
+        l_ahead = l_index
+        while (jm_isDropAllowedAt_1__hO(this_v, jm_get_1__hI(l_trackedList, l_ahead)) != 0)
+            l_total = ji((l_total + 1))
+            if ((l_total > RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY(this_v)) != 0)
+                jm_add_1__hO(RaceTrackDropCellPositionGenerator__uget_list(this_v), l_geographicMapCellPosition)
+                if (jexc != 0)
+                    exit
+                ok
+                exit
+            ok
+            l_ahead = ji((l_ahead + 1))
+            if ((l_ahead > l_lastIndex) != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            exit
+        ok
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    l_size = jm_size_0(RaceTrackDropCellPositionGenerator__uget_list(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    l_index = ji((l_size - 1))
+    jfirst_N73353 = 1
+    while 1
+        if (not (jfirst_N73353 != 0))
+            l_index = ji((l_index - 1))
+        ok
+        jfirst_N73353 = 0
+        if (not ((l_index >= 0) != 0))
+            exit
+        ok
+        jm_drop_2__hOI(this_v, l_allBinaryGameLayerManager, l_index)
+        if (jexc != 0)
+            exit
+        ok
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func RaceTrackDropCellPositionGenerator__m_processTick_1__pO this_v, p_allBinaryLayerManager
+    l_allBinaryLayerManager = 0
+    l_index = 0
+    l_allBinaryLayerManager = p_allBinaryLayerManager
+    if (jm_isTime_1__hL(RaceTrackDropCellPositionGenerator__uget_timeDelayHelper(this_v), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0)
+        l_index = jm_getRandomIndex_1__hO(RaceTrackDropCellPositionGenerator__uget_basicArrayListUtil(this_v), RaceTrackDropCellPositionGenerator__uget_list(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drop_2__hOI(this_v, l_allBinaryLayerManager, l_index)
+        if (jexc != 0)
+            return 0
+        ok
+    ok
+    return 0
+    return 0
+func RaceTrackDropCellPositionGenerator__m_drop_2__pOI this_v, p_allBinaryLayerManager, p_index
+    l_allBinaryLayerManager = 0
+    l_index = 0
+    l_allBinaryLayerManager = p_allBinaryLayerManager
+    l_index = p_index
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+

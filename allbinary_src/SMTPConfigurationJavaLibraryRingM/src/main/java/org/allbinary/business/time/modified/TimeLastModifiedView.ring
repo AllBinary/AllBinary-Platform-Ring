@@ -1,0 +1,95 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.time.modified
+// jclass TimeLastModifiedView extends Object implements DomNodeInterface
+// jfield TimeLastModifiedView timeLastModified
+TimeLastModifiedView__sinit = 0
+func TimeLastModifiedView__clinit
+    if (TimeLastModifiedView__sinit != 0)
+        return 0
+    ok
+    TimeLastModifiedView__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func TimeLastModifiedView__initFields this_v
+    return 0
+    return 0
+func TimeLastModifiedView__init_1 this_v, p_timeLastModified
+    l_timeLastModified = 0
+    l_timeLastModified = p_timeLastModified
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    TimeLastModifiedView__initFields(this_v)
+    jm_setTimeLastModified_1__hO(this_v, l_timeLastModified)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func TimeLastModifiedView__new_1 p_timeLastModified
+    this_v = 0
+    TimeLastModifiedView__clinit()
+    this_v = jnew(jcid_TimeLastModifiedView, jsize_TimeLastModifiedView)
+    TimeLastModifiedView__init_1(this_v, p_timeLastModified)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func TimeLastModifiedView__init_b_1 this_v, p_node
+    l_node = 0
+    l_node = p_node
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    TimeLastModifiedView__initFields(this_v)
+    jm_setTimeLastModified_1__hO(this_v, TimeLastModified__new_1(DomNodeHelper__s_getTextNodeValue_1__hO(l_node)))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func TimeLastModifiedView__new_b_1 p_node
+    this_v = 0
+    TimeLastModifiedView__clinit()
+    this_v = jnew(jcid_TimeLastModifiedView, jsize_TimeLastModifiedView)
+    TimeLastModifiedView__init_b_1(this_v, p_node)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func TimeLastModifiedView__m_toXmlNode_1__pO this_v, p_document
+    l_document = 0
+    l_document = p_document
+    return ModDomHelper__s_createTextNode_3__hOSS(l_document, jgetf_TIMECREATED(EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeLastModified_0(this_v)))
+    return 0
+    return 0
+func TimeLastModifiedView__m_getTimeLastModified_0 this_v
+    return TimeLastModifiedView__uget_timeLastModified(this_v)
+    return 0
+    return 0
+func TimeLastModifiedView__m_setTimeLastModified_1__pO this_v, p_timeLastModified
+    l_timeLastModified = 0
+    l_timeLastModified = p_timeLastModified
+    TimeLastModifiedView__uset_timeLastModified(this_v, l_timeLastModified)
+    return 0
+    return 0
+

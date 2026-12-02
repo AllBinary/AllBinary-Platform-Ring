@@ -1,0 +1,80 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.automation
+// jclass PointFactory extends Object
+PointFactory__sinit = 0
+PointFactory__sv_pointArray = 0
+func PointFactory__sget_pointArray
+    PointFactory__clinit()
+    return PointFactory__sv_pointArray
+    return 0
+func PointFactory__sset_pointArray v
+    PointFactory__clinit()
+    PointFactory__sv_pointArray = v
+    return v
+    return 0
+func PointFactory__clinit
+    if (PointFactory__sinit != 0)
+        return 0
+    ok
+    PointFactory__sinit = 1
+    Object__clinit()
+    PointFactory__sv_pointArray = jr_newArray2(3000, 3000)
+    return 0
+    return 0
+func PointFactory__initFields this_v
+    return 0
+    return 0
+func PointFactory__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    PointFactory__initFields(this_v)
+    return 0
+    return 0
+func PointFactory__new_0
+    this_v = 0
+    PointFactory__clinit()
+    this_v = jnew(jcid_PointFactory, jsize_PointFactory)
+    PointFactory__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func PointFactory__s_getInstance_2__pII p_x, p_y
+    l_x = 0
+    l_y = 0
+    l_point = 0
+    PointFactory__clinit()
+    l_x = p_x
+    l_y = p_y
+    l_point = jr_aget(jr_aget(PointFactory__sget_pointArray(), l_x), l_y)
+    if (jexc != 0)
+        return 0
+    ok
+    if ((l_point = 0) != 0)
+        jr_aset(jr_aget(PointFactory__sget_pointArray(), l_x), l_y, Point__new_2(l_x, l_y))
+        l_point = jr_aget(jr_aget(PointFactory__sget_pointArray(), l_x), l_y)
+        if (jexc != 0)
+            return 0
+        ok
+    ok
+    return l_point
+    return 0
+    return 0
+

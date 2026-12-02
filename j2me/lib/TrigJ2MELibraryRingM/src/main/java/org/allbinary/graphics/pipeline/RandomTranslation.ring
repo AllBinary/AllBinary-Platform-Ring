@@ -1,0 +1,84 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.pipeline
+// jclass RandomTranslation extends Object
+RandomTranslation__sinit = 0
+func RandomTranslation__clinit
+    if (RandomTranslation__sinit != 0)
+        return 0
+    ok
+    RandomTranslation__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+func RandomTranslation__initFields this_v
+    return 0
+    return 0
+func RandomTranslation__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return RandomTranslation__initFields(this_v)
+    return 0
+func RandomTranslation__new_0
+    this_v = 0
+    RandomTranslation__clinit()
+    this_v = jnew(jcid_RandomTranslation, jsize_RandomTranslation)
+    RandomTranslation__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func RandomTranslation__s_getInstance_2__pOI p_vector, p_howMuch
+    l_vector = 0
+    l_howMuch = 0
+    l_myRandomFactory = 0
+    l_x = 0
+    l_y = 0
+    l_graphicsPipe = 0
+    RandomTranslation__clinit()
+    l_vector = p_vector
+    l_howMuch = p_howMuch
+    l_myRandomFactory = MyRandomFactory__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    l_x = ji((0 - jm_getNextInt_1__hI(l_myRandomFactory, l_howMuch)))
+    if (jexc != 0)
+        return 0
+    ok
+    l_y = jm_getNextInt_1__hI(l_myRandomFactory, l_howMuch)
+    if (jexc != 0)
+        return 0
+    ok
+    l_graphicsPipe = BasicGraphicsPipeline__new_1(l_vector)
+    if (jexc != 0)
+        return 0
+    ok
+    jm_createMatrix_0(l_graphicsPipe)
+    if (jexc != 0)
+        return 0
+    ok
+    jm_translate_2__hII(l_graphicsPipe, l_x, l_y)
+    if (jexc != 0)
+        return 0
+    ok
+    return jm_getMatrix_0(l_graphicsPipe)
+    return 0
+    return 0
+

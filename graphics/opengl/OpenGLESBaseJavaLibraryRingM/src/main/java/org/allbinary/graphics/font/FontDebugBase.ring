@@ -1,0 +1,85 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.font
+// jclass FontDebugBase extends Object
+// jfield FontDebugBase SET_FONT
+FontDebugBase__sinit = 0
+FontDebugBase__sv_instanceBase = 0
+func FontDebugBase__sget_instanceBase
+    FontDebugBase__clinit()
+    return FontDebugBase__sv_instanceBase
+    return 0
+func FontDebugBase__sset_instanceBase v
+    FontDebugBase__clinit()
+    FontDebugBase__sv_instanceBase = v
+    return v
+    return 0
+func FontDebugBase__clinit
+    if (FontDebugBase__sinit != 0)
+        return 0
+    ok
+    FontDebugBase__sinit = 1
+    Object__clinit()
+    FontDebugBase__sv_instanceBase = FontDebugBase__new_0()
+    return 0
+    return 0
+func FontDebugBase__initFields this_v
+    FontDebugBase__uset_SET_FONT(this_v, jr_str(jr_lit("jls_ad4bc0c1f62ca99d")))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func FontDebugBase__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return FontDebugBase__initFields(this_v)
+    return 0
+func FontDebugBase__new_0
+    this_v = 0
+    FontDebugBase__clinit()
+    this_v = jnew(jcid_FontDebugBase, jsize_FontDebugBase)
+    FontDebugBase__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func FontDebugBase__s_getInstance_0
+    FontDebugBase__clinit()
+    return FontDebugBase__sget_instanceBase()
+    return 0
+    return 0
+func FontDebugBase__m_debugMetrics_4__pODOO this_v, p_currentFont, p_convertedTextSize, p_displayMetrics, p_stringBuffer
+    l_currentFont = 0
+    l_convertedTextSize = 0
+    l_displayMetrics = 0
+    l_stringBuffer = 0
+    l_currentFont = p_currentFont
+    l_convertedTextSize = p_convertedTextSize
+    l_displayMetrics = p_displayMetrics
+    l_stringBuffer = p_stringBuffer
+    return 0
+    return 0
+func FontDebugBase__m_debugDpi_2__pIO this_v, p_densityDpi, p_stringBuffer
+    l_densityDpi = 0
+    l_stringBuffer = 0
+    l_densityDpi = p_densityDpi
+    l_stringBuffer = p_stringBuffer
+    return 0
+    return 0
+func FontDebugBase__m_debugDimension_4__pODIO this_v, p_currentFont, p_convertedTextSize, p_longestDimensionTotalPixels, p_stringBuffer
+    l_currentFont = 0
+    l_convertedTextSize = 0
+    l_longestDimensionTotalPixels = 0
+    l_stringBuffer = 0
+    l_currentFont = p_currentFont
+    l_convertedTextSize = p_convertedTextSize
+    l_longestDimensionTotalPixels = p_longestDimensionTotalPixels
+    l_stringBuffer = p_stringBuffer
+    return 0
+    return 0
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_ad4bc0c1f62ca99d"] = [115, 101, 116, 70, 111, 110, 116]
+

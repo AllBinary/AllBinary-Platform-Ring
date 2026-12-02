@@ -1,0 +1,97 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage views.generic.address.shipping
+// jclass DeleteValidationView extends ShippingAddressView implements ValidationComponentInterface
+// jfield DeleteValidationView value
+DeleteValidationView__sinit = 0
+func DeleteValidationView__clinit
+    if (DeleteValidationView__sinit != 0)
+        return 0
+    ok
+    DeleteValidationView__sinit = 1
+    ShippingAddressView__clinit()
+    return 0
+    return 0
+func DeleteValidationView__initFields this_v
+    return 0
+    return 0
+func DeleteValidationView__init_1 this_v, p_transformInfoInterface
+    l_transformInfoInterface = 0
+    l_httpTransformInfoInterface = 0
+    l_transformInfoInterface = p_transformInfoInterface
+    ShippingAddressView__init_1(this_v, l_transformInfoInterface)
+    if (jexc != 0)
+        return 0
+    ok
+    DeleteValidationView__initFields(this_v)
+    l_httpTransformInfoInterface = jm_getTransformInfoInterface_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    DeleteValidationView__uset_value(this_v, jm_getParameter_1__hS(jm_getRequest_0(jm_getPageContext_0(l_httpTransformInfoInterface)), StreetAddressData__sget_ID()))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func DeleteValidationView__new_1 p_transformInfoInterface
+    this_v = 0
+    DeleteValidationView__clinit()
+    this_v = jnew(jcid_DeleteValidationView, jsize_DeleteValidationView)
+    DeleteValidationView__init_1(this_v, p_transformInfoInterface)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func DeleteValidationView__m_isValid_0 this_v
+    l_billingAddressesEntity = 0
+    if ((jm_getUserName_0(jm_getWeblisketSession_0(this_v)) != 0) != 0)
+        return 0
+    ok
+    l_billingAddressesEntity = ShippingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this_v)))
+    if (jexc != 0)
+        return 0
+    ok
+    DeleteValidationView__uset_streetAddress(this_v, jm_get_1__hO(l_billingAddressesEntity, Integer__new_1(DeleteValidationView__uget_value(this_v))))
+    if (jexc != 0)
+        return 0
+    ok
+    if ((DeleteValidationView__uget_streetAddress(this_v) = 0) != 0)
+        return 0
+    ok
+    return jm_isValid_0(DeleteValidationView__uget_streetAddress(this_v))
+    return 0
+    return 0
+func DeleteValidationView__m_validationInfo_0 this_v
+    return jm_validationInfo_0(DeleteValidationView__uget_streetAddress(this_v))
+    return 0
+    return 0
+func DeleteValidationView__m_toValidationInfoDoc_0 this_v
+    return 0
+    return 0
+    return 0
+func DeleteValidationView__m_toValidationInfoNode_1__pO this_v, p_document
+    l_document = 0
+    l_document = p_document
+    return 0
+    return 0
+    return 0
+func DeleteValidationView__m_getTransformInfoInterface_0 this_v
+    return ShippingAddressView__m_getTransformInfoInterface_0(this_v)
+    return 0
+    return 0
+

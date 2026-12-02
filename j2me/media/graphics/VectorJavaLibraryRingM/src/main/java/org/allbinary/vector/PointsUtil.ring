@@ -1,0 +1,198 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.vector
+// jclass PointsUtil extends Object
+PointsUtil__sinit = 0
+PointsUtil__sv_instance = 0
+func PointsUtil__sget_instance
+    PointsUtil__clinit()
+    return PointsUtil__sv_instance
+    return 0
+func PointsUtil__sset_instance v
+    PointsUtil__clinit()
+    PointsUtil__sv_instance = v
+    return v
+    return 0
+func PointsUtil__clinit
+    if (PointsUtil__sinit != 0)
+        return 0
+    ok
+    PointsUtil__sinit = 1
+    Object__clinit()
+    PointsUtil__sv_instance = PointsUtil__new_0()
+    return 0
+    return 0
+func PointsUtil__initFields this_v
+    return 0
+    return 0
+func PointsUtil__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return PointsUtil__initFields(this_v)
+    return 0
+func PointsUtil__new_0
+    this_v = 0
+    PointsUtil__clinit()
+    this_v = jnew(jcid_PointsUtil, jsize_PointsUtil)
+    PointsUtil__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func PointsUtil__s_getInstance_0
+    PointsUtil__clinit()
+    return PointsUtil__sget_instance()
+    return 0
+    return 0
+func PointsUtil__m_adjustXY_3__pAII this_v, p_points, p_x, p_y
+    l_points = 0
+    l_x = 0
+    l_y = 0
+    l_size = 0
+    l_newPoints = 0
+    l_index = 0
+    jfirst_N66026 = 0
+    l_size2 = 0
+    l_index2 = 0
+    jfirst_N66152 = 0
+    l_points = p_points
+    l_x = p_x
+    l_y = p_y
+    l_size = jr_alen(l_points)
+    l_newPoints = jr_newArray3(l_size, 0, 0)
+    if (jexc != 0)
+        return 0
+    ok
+    l_index = 0
+    jfirst_N66026 = 1
+    while 1
+        if (not (jfirst_N66026 != 0))
+            l_index = ji((l_index + 1))
+        ok
+        jfirst_N66026 = 0
+        if (not ((l_index < l_size) != 0))
+            exit
+        ok
+        l_size2 = jr_alen(jr_aget(l_points, l_index))
+        if (jexc != 0)
+            exit
+        ok
+        jr_aset(l_newPoints, l_index, jr_newArray2(l_size2, 2))
+        if (jexc != 0)
+            exit
+        ok
+        l_index2 = 0
+        jfirst_N66152 = 1
+        while 1
+            if (not (jfirst_N66152 != 0))
+                l_index2 = ji((l_index2 + 1))
+            ok
+            jfirst_N66152 = 0
+            if (not ((l_index2 < l_size2) != 0))
+                exit
+            ok
+            if ((jr_aget(jr_aget(jr_aget(l_points, l_index), l_index2), 0) != 1000) != 0)
+                jr_aset(jr_aget(jr_aget(l_newPoints, l_index), l_index2), 0, ji((jr_aget(jr_aget(jr_aget(l_points, l_index), l_index2), 0) + l_x)))
+                if (jexc != 0)
+                    exit
+                ok
+                jr_aset(jr_aget(jr_aget(l_newPoints, l_index), l_index2), 1, ji((jr_aget(jr_aget(jr_aget(l_points, l_index), l_index2), 1) + l_y)))
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                jr_aset(jr_aget(jr_aget(l_newPoints, l_index), l_index2), 0, 1000)
+                if (jexc != 0)
+                    exit
+                ok
+                jr_aset(jr_aget(jr_aget(l_newPoints, l_index), l_index2), 1, 1000)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+        end
+        if (jexc != 0)
+            exit
+        ok
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    return l_newPoints
+    return 0
+    return 0
+func PointsUtil__m_adjust_2__pAI this_v, p_points, p_both
+    l_points = 0
+    l_both = 0
+    l_points = p_points
+    l_both = p_both
+    return jm_adjust_3__hAII(this_v, l_points, l_both, l_both)
+    return 0
+    return 0
+func PointsUtil__m_adjust_3__pAII this_v, p_points, p_x, p_y
+    l_points = 0
+    l_x = 0
+    l_y = 0
+    l_newPoints = 0
+    l_index2 = 0
+    jfirst_N67001 = 0
+    l_points = p_points
+    l_x = p_x
+    l_y = p_y
+    l_newPoints = jr_newArray2(jr_alen(l_points), 2)
+    if (jexc != 0)
+        return 0
+    ok
+    l_index2 = 0
+    jfirst_N67001 = 1
+    while 1
+        if (not (jfirst_N67001 != 0))
+            l_index2 = ji((l_index2 + 1))
+        ok
+        jfirst_N67001 = 0
+        if (not ((l_index2 < jr_alen(l_points)) != 0))
+            exit
+        ok
+        if ((jr_aget(jr_aget(l_points, l_index2), 0) != 1000) != 0)
+            jr_aset(jr_aget(l_newPoints, l_index2), 0, ji((jr_aget(jr_aget(l_points, l_index2), 0) + l_x)))
+            if (jexc != 0)
+                exit
+            ok
+            jr_aset(jr_aget(l_newPoints, l_index2), 1, ji((jr_aget(jr_aget(l_points, l_index2), 1) + l_y)))
+            if (jexc != 0)
+                exit
+            ok
+        else
+            jr_aset(jr_aget(l_newPoints, l_index2), 0, 1000)
+            if (jexc != 0)
+                exit
+            ok
+            jr_aset(jr_aget(l_newPoints, l_index2), 1, 1000)
+            if (jexc != 0)
+                exit
+            ok
+        ok
+    end
+    if (jexc != 0)
+        return 0
+    ok
+    return l_newPoints
+    return 0
+    return 0
+

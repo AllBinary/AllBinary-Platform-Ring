@@ -1,0 +1,87 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>OtherGraphicsMediaLibraryPRing</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>OtherGraphicsMediaLibraryPRing</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../graphics/animation/vector/VectorAnimationBaseJavaLibraryRingM</module>
+
+        <module>../../graphics/animation/vector/VectorAnimationJ2MEJavaLibraryRingM</module>
+        <module>../../graphics/animation/vector/VectorAnimationJavaLibraryRingM</module>
+
+        <module>../../graphics/VectorJavaLibraryRingM</module>
+
+        <module>../../graphics/BoundsJavaLibraryRingM</module>
+
+        <module>../../../../graphics/opengl/OpenGLESNullImageJavaLibraryRingM</module>
+        <module>../../../../graphics/opengl/OpenGLESNullImageJ2MEJavaLibraryRingM</module>
+
+        <module>../../graphics/animation/image/AllBinaryImageAnimationJavaLibraryRingM</module>
+        <module>../../graphics/animation/sprite/AllBinarySpriteAnimationJavaLibraryRingM</module>
+
+        <!--
+        ../../
+        <module>../../../../../workring/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimationJavaLibraryRingM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../../workring/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimation2JavaLibraryRingM</module>
+        -->
+
+        <module>../../graphics/animation/image/ImageJ2MEJavaLibraryRingM</module>
+        <!--
+        <module>../../graphics/animation/image/ImageHTMLJavaLibraryRingM</module>
+        -->
+        <!--<module>../../graphics/animation/image/ImageJ2SEJavaLibraryRingM</module>-->
+        <!--
+        <module>../../graphics/animation/image/ImageAndroidJavaLibraryRingM</module>
+        -->
+        <!--
+        <module>../../graphics/animation/image/ImageSwtJ2SEJavaLibraryRingM</module>
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../../workring/j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryRingM</module>
+        <module>../../graphics/layer/AllBinaryTiledLayerJavaLibraryRingM</module>
+        -->
+
+        <!-- Not used in Platform Libraries -->
+        <module>../../graphics/GraphicsBasicImageJavaLibraryRingM</module>
+        <!--
+        -->
+        <module>../../graphics/animation/image/AllBinaryImageAnimationRotationJavaLibraryRingM</module>
+
+    </modules>
+
+</project>
+

@@ -1,0 +1,120 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.motion.button
+// jclass TouchButtonInput extends Input implements GameKeyEventSourceInterface
+// jfield TouchButtonInput logUtil gameKeyEventFactory TOUCH_BUTTON_SOURCE_ID gameKeyEvent
+TouchButtonInput__sinit = 0
+func TouchButtonInput__clinit
+    if (TouchButtonInput__sinit != 0)
+        return 0
+    ok
+    TouchButtonInput__sinit = 1
+    Input__clinit()
+    return 0
+    return 0
+func TouchButtonInput__initFields this_v
+    TouchButtonInput__uset_logUtil(this_v, LogUtil__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    TouchButtonInput__uset_gameKeyEventFactory(this_v, GameKeyEventFactory__s_getInstance_0())
+    if (jexc != 0)
+        return 0
+    ok
+    TouchButtonInput__uset_TOUCH_BUTTON_SOURCE_ID(this_v, jgetf_TOUCH_BUTTON_SOURCE_ID(TouchButtonInput__uget_gameKeyEventFactory(this_v)))
+    if (jexc != 0)
+        return 0
+    ok
+    TouchButtonInput__uset_gameKeyEvent(this_v, GameKeyEvent__sget_NONE())
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func TouchButtonInput__init_2 this_v, p_id, p_name
+    l_id = 0
+    l_name = 0
+    l_inputFactory = 0
+    l_id = p_id
+    l_name = p_name
+    Input__init_2(this_v, l_id, l_name)
+    if (jexc != 0)
+        return 0
+    ok
+    TouchButtonInput__initFields(this_v)
+    l_inputFactory = InputFactory__s_getInstance_0()
+    if (jexc != 0)
+        return 0
+    ok
+    jm_add_2__hIO(l_inputFactory, jm_getId_0(this_v), this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func TouchButtonInput__new_2 p_id, p_name
+    this_v = 0
+    TouchButtonInput__clinit()
+    this_v = jnew(jcid_TouchButtonInput, jsize_TouchButtonInput)
+    TouchButtonInput__init_2(this_v, p_id, p_name)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func TouchButtonInput__m_update_1__pO this_v, p_inputToGameKeyMapping
+    l_inputToGameKeyMapping = 0
+    l_gameKey = 0
+    l_e = 0
+    l_commonStrings = 0
+    l_inputToGameKeyMapping = p_inputToGameKeyMapping
+    while 1
+        l_gameKey = jm_getInstance_1__hI(l_inputToGameKeyMapping, jm_getId_0(this_v))
+        if (jexc != 0)
+            exit
+        ok
+        TouchButtonInput__uset_gameKeyEvent(this_v, jm_getInstanceForInput_2__hOO(TouchButtonInput__uget_gameKeyEventFactory(this_v), this_v, l_gameKey))
+        if (jexc != 0)
+            exit
+        ok
+        exit
+    end
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+        l_e = jexc
+        jexc = 0
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_put_4__hSOSU(TouchButtonInput__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_UPDATE(l_commonStrings), l_e)
+        if (jexc != 0)
+            return 0
+        ok
+    ok
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+func TouchButtonInput__m_getSourceId_0 this_v
+    return TouchButtonInput__uget_TOUCH_BUTTON_SOURCE_ID(this_v)
+    return 0
+    return 0
+func TouchButtonInput__m_getGameKeyEvent_0 this_v
+    return TouchButtonInput__uget_gameKeyEvent(this_v)
+    return 0
+    return 0
+

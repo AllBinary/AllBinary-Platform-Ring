@@ -1,0 +1,58 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.ag.game.vector
+// jclass HealthVectorData extends Object
+HealthVectorData__sinit = 0
+HealthVectorData__sv_points = 0
+func HealthVectorData__sget_points
+    HealthVectorData__clinit()
+    return HealthVectorData__sv_points
+    return 0
+func HealthVectorData__sset_points v
+    HealthVectorData__clinit()
+    HealthVectorData__sv_points = v
+    return v
+    return 0
+func HealthVectorData__clinit
+    if (HealthVectorData__sinit != 0)
+        return 0
+    ok
+    HealthVectorData__sinit = 1
+    Object__clinit()
+    HealthVectorData__sv_points = jr_arrayOfL([jr_arrayOfL([jr_arrayOfL([2, 1]), jr_arrayOfL([3, 2]), jr_arrayOfL([3, 2]), jr_arrayOfL([4, 1]), jr_arrayOfL([4, 1]), jr_arrayOfL([5, 1]), jr_arrayOfL([5, 1]), jr_arrayOfL([6, 2]), jr_arrayOfL([6, 2]), jr_arrayOfL([6, 3]), jr_arrayOfL([6, 3]), jr_arrayOfL([3, 6]), jr_arrayOfL([3, 6]), jr_arrayOfL([0, 3]), jr_arrayOfL([0, 3]), jr_arrayOfL([0, 2]), jr_arrayOfL([0, 2]), jr_arrayOfL([1, 1]), jr_arrayOfL([1, 1]), jr_arrayOfL([2, 1]), jr_arrayOfL([1000, 1000])])])
+    return 0
+    return 0
+func HealthVectorData__initFields this_v
+    return 0
+    return 0
+func HealthVectorData__init_0 this_v
+    Object__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return HealthVectorData__initFields(this_v)
+    return 0
+func HealthVectorData__new_0
+    this_v = 0
+    HealthVectorData__clinit()
+    this_v = jnew(jcid_HealthVectorData, jsize_HealthVectorData)
+    HealthVectorData__init_0(this_v)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+

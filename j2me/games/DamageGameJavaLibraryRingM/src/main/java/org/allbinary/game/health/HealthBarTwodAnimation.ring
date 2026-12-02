@@ -1,0 +1,74 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.health
+// jclass HealthBarTwodAnimation extends HealthBarAnimation
+HealthBarTwodAnimation__sinit = 0
+func HealthBarTwodAnimation__clinit
+    if (HealthBarTwodAnimation__sinit != 0)
+        return 0
+    ok
+    HealthBarTwodAnimation__sinit = 1
+    HealthBarAnimation__clinit()
+    return 0
+    return 0
+func HealthBarTwodAnimation__initFields this_v
+    return 0
+    return 0
+func HealthBarTwodAnimation__init_2 this_v, p_layerInterface, p_location
+    l_layerInterface = 0
+    l_location = 0
+    l_layerInterface = p_layerInterface
+    l_location = p_location
+    HealthBarAnimation__init_2(this_v, l_layerInterface, l_location)
+    if (jexc != 0)
+        return 0
+    ok
+    HealthBarTwodAnimation__initFields(this_v)
+    return 0
+    return 0
+func HealthBarTwodAnimation__new_2 p_layerInterface, p_location
+    this_v = 0
+    HealthBarTwodAnimation__clinit()
+    this_v = jnew(jcid_HealthBarTwodAnimation, jsize_HealthBarTwodAnimation)
+    HealthBarTwodAnimation__init_2(this_v, p_layerInterface, p_location)
+    if (jexc != 0)
+        return 0
+    ok
+    return this_v
+    return 0
+func HealthBarTwodAnimation__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
+    l_graphics = 0
+    l_x = 0
+    l_y = 0
+    l_ax = 0
+    l_graphics = p_graphics
+    l_x = p_x
+    l_y = p_y
+    l_ax = jm_getX_0(jm_getViewPosition_0(HealthBarTwodAnimation__uget_allbinaryLayer(this_v)))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_setBasicColorP3_3__hOUU(HealthBarTwodAnimation__uget_basicSetColorUtil(this_v), l_graphics, HealthBarTwodAnimation__uget_basicColor(this_v), HealthBarTwodAnimation__uget_colorP(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    jm_fillRect_4__hIIUU(l_graphics, l_ax, ji((jm_getY_0(this_v) - 1)), HealthBarTwodAnimation__uget_x2(this_v), HealthBarTwodAnimation__uget_thickness(this_v))
+    if (jexc != 0)
+        return 0
+    ok
+    return 0
+    return 0
+

@@ -1,0 +1,12 @@
+// Generated Code Do Not Modify
+// jpackage javax.microedition.khronos.opengles
+// jinterface GL
+GL__sinit = 0
+func GL__clinit
+    if (GL__sinit != 0)
+        return 0
+    ok
+    GL__sinit = 1
+    return 0
+    return 0
+
