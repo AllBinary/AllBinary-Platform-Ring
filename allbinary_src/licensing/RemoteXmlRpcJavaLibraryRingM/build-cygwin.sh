@@ -1,22 +1,27 @@
 #!/usr/bin/env bash
 
-# Checks the Ring files the Ring converter generated. The Ring files are the Goose converter's output
-# translated to Ring, so a project is one program like Goose: the hand written runtime, the Ring sources of the
-# dependencies (META-INF/ring/src of their jars) and this project are copied to one tree and
-# RingProgramGenerator writes jprogram.ring (class ids, every file, method dispatchers, field accessors, and stubs for
-# classes of dependencies Maven does not add, which are reported). Ring looks names up only when a line runs (an
-# undefined function, an unset variable or a call with another argument count in code that does not run is never
-# reported; -norun reports nothing), so the generator checks the program statically: missing classes, unresolved members,
-# undefined functions, argument counts, undeclared names, literal keys, duplicate functions, reserved names. Then
-# ring.exe runs the program: it parses the whole program first (an "Error (C<n>)" line: a syntax error or a function
-# defined twice), then runs the runtime setup and every static initializer (an "Error (R<n>)" line: a runtime error),
-# then prints "Ring program initialized". A static initializer that leaves a Java exception is reported ("Ring static
-# initializer X__clinit left exception E", every such line goes to the build log) and the exception is reset, so it does
-# not fail the module (Tier 3, as Hare and PocketLang); the run ends with "Ring static initializers run: N (K left an
-# exception)". An error line, a missing "Ring static initializers run:" or "Ring program initialized" line, a nonzero
-# exit (Ring exits 1 after an error) or the timeout (exit 124) fails the module. A later function equal to an earlier one
-# up to its parameter and local names (two Java overloads of the same Goose kinds) is dropped by the generator with a
-# "same function defined twice" note; any other duplicate fails.
+# Checks the Ring files the Ring converter (converter/ring, its own XSL) generated; the runtime class files in workring
+# J2SEForRingLibraryRingM are Ring source. A project is one program: the hand written runtime, the Ring sources of the
+# dependencies (META-INF/ring/src of their jars) and this project are copied to one tree and RingProgramGenerator writes
+# jprogram.ring (class ids, every file, method dispatchers, field accessors, and stubs for classes of dependencies Maven
+# does not add, which are reported). Ring looks names up only when a line runs (an undefined function, an unset variable
+# or a call with another argument count in code that does not run is never reported), so the generator checks the
+# program statically: missing classes, unresolved members, undefined functions, argument counts, undeclared names,
+# literal keys, duplicate functions, reserved names; any finding, or a generator exit status other than 0, fails the
+# module. The generator prints "Ring static initializers to run: N" and a key line "Ring static initializers key: <16 hex
+# digits>" that is random for each generation.
+# Then ring.exe runs the program (stdin /dev/null, timeout RING_RUN_SECONDS or the pom's flags, default 600 s): it parses
+# the whole program first (an "Error (C<n>)" line: a syntax error or a function defined twice), then runs the runtime
+# setup and every static initializer (an "Error (R<n>)" line: a Ring runtime error; Ring exits 1). A static initializer
+# that leaves a Java throwable is reported ("Ring static initializer X__clinit left exception E", every such line goes to
+# the build log) and the throwable reset, so it does not fail the module (Tier 3); the run then prints "Ring program
+# initialized", the key line and, LAST, "Ring static initializers run: N (K left an exception)". The module fails on an
+# Error (R|C) line, a nonzero exit (an error, a crash, an exit inside an initializer that is not 0), the timeout (124),
+# a missing end line, or when the last two non-empty lines of the run's standard output (CR stripped) are not exactly the
+# key line and the count line with N = the generator's to-run count and K = the reset lines of the run (an exit 0 inside
+# an initializer or a fake count line printed by one fails here). Ring integration s1 (2026-12-15).
+# A later function equal to an earlier one up to its parameter and local names (two Java overloads of the same kinds) is
+# dropped by the generator with a "same function defined twice" note; any other duplicate fails.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # compiler: ring.exe (RING_EXE in the environment overrides it); flags: the run's timeout in seconds
@@ -37,7 +42,7 @@ compiler="$(cygpath -u "${RING_EXE:-$6}")"
 read -r -a compiler_flags <<< "$7"
 artifact="$8"
 fail_on_error="${9:-true}"
-run_seconds="${compiler_flags[0]:-600}"
+run_seconds="${RING_RUN_SECONDS:-${compiler_flags[0]:-600}}"
 generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/ring/RingProgramGenerator.java"
 
 if [ ! -d "$source_dir" ]; then
@@ -107,45 +112,68 @@ fi
 cp -R "$source_dir/." "$tree/"
 echo "Ring files: $(find "$source_dir" -type f -name '*.ring' | wc -l)"
 
+fail() {
+    echo "Ring check: $1"
+    echo "Ring build failed: $artifact" >&2
+    echo "Ring build failed: $artifact"
+    if [ "$fail_on_error" = "true" ]; then
+        exit 1
+    fi
+    exit 0
+}
+
 # A deep project folder plus a deep package can pass the Windows 260 character path limit, so the program is made in a
 # short copy of the tree (a new folder of /tmp/ring_trees, not deleted: its jprogram.ring is the program that ran)
 mkdir -p /tmp/ring_trees
-short_tree="$(mktemp -d /tmp/ring_trees/ringXXXXXX)"
+short_tree="$(mktemp -d /tmp/ring_trees/ringXXXXXX)" || fail "no temporary tree"
 cp -R "$tree/." "$short_tree/"
-cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.ring)" || { echo "$generated"; exit 1; }
-echo "$generated"
-# The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^// j(class|interface) [A-Za-z0-9_]+" -r --include='*.ring' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
-cp jprogram.ring "$object_dir/"
+cd "$short_tree" || fail "no temporary tree"
 echo "Ring program tree: $short_tree"
+java "$generator" . jprogram.ring > generator.out 2> generator.err < /dev/null
+generator_status=$?
+generated="$(tr -d '\r' < generator.out)"
+echo "$generated"
+tr -d '\r' < generator.err
+[ "$generator_status" = "0" ] || fail "generator exit $generator_status"
+[ -s jprogram.ring ] || fail "generator wrote no jprogram.ring"
+to_run="$(echo "$generated" | grep -E '^Ring static initializers to run: [0-9]+$' | tail -1)"
+to_run="${to_run##* }"
+key_line="$(echo "$generated" | grep -E '^Ring static initializers key: [0-9a-f]{16}$' | tail -1)"
+[ -n "$to_run" ] && [ -n "$key_line" ] || fail "generator printed no to-run count or key line"
+# The classes the program has, so an optional dependency adder adds only classes no file defines
+grep -h -o -E "^// j(class|interface) [A-Za-z0-9_]+" -r --include='*.ring' . | perl -ne 'print "$1\n" if / (\S+)$/' | sort -u > "$object_dir/defined.txt"
+cp jprogram.ring "$object_dir/"
 
-errors=0
 # A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
 # does not have), a member or virtual method no class of the program has, a function no file defines or called with
 # another argument count, an undeclared name, a missing literal, a duplicate function, a reserved name or a syntax
 # finding: the module fails
 findings="$(echo "$generated" | grep -c -E '^Ring (missing class|unresolved|undefined function|arity|undeclared|missing literal|syntax|duplicate function|reserved|findings not shown):')"
-errors=$((errors + findings))
-# The run (stdin closed): the compile of the whole program, the runtime setup, the String literals and every static
-# initializer. An error line fails the run even when Ring exits 0 (a timeout exits 124). Ring runs in the tree folder
-# (a relative program path: the error lines name the file).
-output="$(cd "$short_tree" && timeout "$run_seconds" "$compiler" jprogram.ring < /dev/null 2>&1)"
-status=$?
-echo "$output" | grep -v -E '^Ring static initializer' | head -60
-# Every reset static initializer exception and the count line reach the build log
-echo "$output" | grep -E '^Ring static initializer'
-if [ "$status" != "0" ] || echo "$output" | grep -q -E 'Error \((R|C)[0-9]+\)' || ! echo "$output" | grep -q "^Ring static initializers run: " || ! echo "$output" | grep -q "^Ring program initialized"; then
-    echo "$output" | grep -E 'Error \((R|C)[0-9]+\)' | head -5
-    errors=$((errors + 1))
+[ "$findings" = "0" ] || fail "generator findings $findings"
+
+# The run (stdin closed): the parse of the whole program, the runtime setup, the String literals and every static
+# initializer. Ring runs in the tree folder (a relative program path: the error lines name the file).
+timeout -k 10 "$run_seconds" "$compiler" jprogram.ring > run.out 2> run.err < /dev/null
+run_status=$?
+tr -d '\r' < run.out > run.out.lf
+tr -d '\r' < run.err > run.err.lf
+cat run.out.lf run.err.lf > "$object_dir/run.out" 2>/dev/null
+# Every reset static initializer exception reaches the build log, the rest of the output as its tail
+grep -E '^Ring static initializer ' run.out.lf
+grep -v -E '^Ring static initializer ' run.out.lf | grep -v -E '^[[:space:]]*$' | tail -20
+tail -20 run.err.lf
+[ "$run_status" = "0" ] || fail "run exit $run_status (Ring error 1, timeout 124/137, crash or exit inside an initializer)"
+if grep -q -E 'Error \((R|C)[0-9]+\)' run.out.lf run.err.lf; then
+    grep -h -E 'Error \((R|C)[0-9]+\)' run.out.lf run.err.lf | head -5
+    fail "Ring error line in the run"
 fi
-if [ "$errors" = "0" ]; then
-    echo "Ring checked: $artifact"
-    exit 0
-fi
-echo "Ring errors: $errors (generator findings $findings, Ring run exit $status)"
-echo "Ring build failed: $artifact" >&2
-if [ "$fail_on_error" = "true" ]; then
-    exit 1
-fi
+grep -q -x "Ring program initialized" run.out.lf || fail "no \"Ring program initialized\" line"
+reports="$(grep -c -E '^Ring static initializer [A-Za-z0-9_]+__clinit left exception ' run.out.lf)"
+last_two="$(grep -v -E '^[[:space:]]*$' run.out.lf | tail -2)"
+expected="$key_line
+Ring static initializers run: $to_run ($reports left an exception)"
+[ "$last_two" = "$expected" ] || fail "the last two lines of the run are not the key line and \"Ring static initializers run: $to_run ($reports left an exception)\""
+echo "Ring run checked: $artifact ($to_run static initializers, $reports left an exception)"
+echo "Ring compiled: $artifact"
+echo "Ring checked: $artifact"
 exit 0
