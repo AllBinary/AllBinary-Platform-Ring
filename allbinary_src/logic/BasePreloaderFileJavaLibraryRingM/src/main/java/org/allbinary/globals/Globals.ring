@@ -111,7 +111,7 @@ func Globals__m_init_2__pOS__xClassLoader_String this_v, p_classLoader, p_pathSt
         if (jexc != 0)
             return 0
         ok
-        jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_classLoader))
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classOfObject(l_classLoader)))
         if (jexc != 0)
             return 0
         ok

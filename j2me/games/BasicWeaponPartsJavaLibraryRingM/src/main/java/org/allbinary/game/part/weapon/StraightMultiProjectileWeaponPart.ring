@@ -94,7 +94,7 @@ func StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLaye
     l_increment = 0
     l_next = 0
     l_index = 0
-    jfirst_N74369 = 0
+    jfirst_N68965 = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_angle = p_angle
     l_otherAngle = p_otherAngle
@@ -125,21 +125,21 @@ func StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLaye
         l_increment = jidiv(l_reducedWidth, (ji((StraightMultiProjectileWeaponPart__uget_total(this_v) - 1))))
         l_next = ji((0 - l_halfWidth))
         l_index = 0
-        jfirst_N74369 = 1
+        jfirst_N68965 = 1
         while 1
-            if (not (jfirst_N74369 != 0))
+            if (not (jfirst_N68965 != 0))
                 l_index = ji((l_index + 1))
             ok
-            jfirst_N74369 = 0
+            jfirst_N68965 = 0
             if (not ((l_index < StraightMultiProjectileWeaponPart__uget_total(this_v)) != 0))
                 exit
             ok
-            l_sine = (jlmul(l_next, jm_sin_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this_v), l_angle)))
+            l_sine = (ji(jr_imul(l_next, jm_sin_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this_v), l_angle))))
             if (jexc != 0)
                 exit
             ok
             l_beamX = ji((jldiv(l_sine, jgetf_SCALE(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this_v)))))
-            l_cosine = (jlmul(l_next, jm_cos_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this_v), l_angle)))
+            l_cosine = (ji(jr_imul(l_next, jm_cos_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this_v), l_angle))))
             if (jexc != 0)
                 exit
             ok
@@ -148,7 +148,7 @@ func StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLaye
             if (jexc != 0)
                 exit
             ok
-            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
+            jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer)
             if (jexc != 0)
                 exit
             ok

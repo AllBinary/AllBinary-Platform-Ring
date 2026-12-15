@@ -71,7 +71,7 @@ func AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animati
     l_width = p_width
     l_height = p_height
     l_animationInterface = p_animationInterface
-        l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), (jishr((ji(jr_imul(l_width, 3))), 1)), (jishr((ji(jr_imul(l_height, 3))), 1)))
+        l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(AnimationFrameToImageUtil__sget_instance())), (jishr((ji(jr_imul(l_width, 3))), 1)), (jishr((ji(jr_imul(l_height, 3))), 1)))
         if (jexc != 0)
             return 0
         ok
@@ -105,7 +105,7 @@ func AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation this
     l_width = p_width
     l_height = p_height
     l_animationInterface = p_animationInterface
-        l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), l_width, l_height)
+        l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(AnimationFrameToImageUtil__sget_instance())), l_width, l_height)
         if (jexc != 0)
             return 0
         ok

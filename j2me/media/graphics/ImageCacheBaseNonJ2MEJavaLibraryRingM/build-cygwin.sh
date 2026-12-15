@@ -19,7 +19,8 @@
 # Error (R|C) line, a nonzero exit (an error, a crash, an exit inside an initializer that is not 0), the timeout (124),
 # a missing end line, or when the last two non-empty lines of the run's standard output (CR stripped) are not exactly the
 # key line and the count line with N = the generator's to-run count and K = the reset lines of the run (an exit 0 inside
-# an initializer or a fake count line printed by one fails here). Ring integration s1 (2026-12-15).
+# an initializer or a fake count line printed by one fails here). Ring integration s1 (2026-12-15). newt2: large programs
+# are split into a run program and check parts parsed with -norun (see below); the generator JVM is capped at 3 GB.
 # A later function equal to an earlier one up to its parameter and local names (two Java overloads of the same kinds) is
 # dropped by the generator with a "same function defined twice" note; any other duplicate fails.
 # This project's sources are written to <output>/src.
@@ -129,7 +130,7 @@ short_tree="$(mktemp -d /tmp/ring_trees/ringXXXXXX)" || fail "no temporary tree"
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || fail "no temporary tree"
 echo "Ring program tree: $short_tree"
-java "$generator" . jprogram.ring > generator.out 2> generator.err < /dev/null
+java -Xmx3g "$generator" . jprogram.ring > generator.out 2> generator.err < /dev/null
 generator_status=$?
 generated="$(tr -d '\r' < generator.out)"
 echo "$generated"
@@ -151,6 +152,26 @@ cp jprogram.ring "$object_dir/"
 findings="$(echo "$generated" | grep -c -E '^Ring (missing class|unresolved|undefined function|arity|undeclared|missing literal|syntax|duplicate function|reserved|findings not shown):')"
 [ "$findings" = "0" ] || fail "generator findings $findings"
 
+# A program over RING_SPLIT_BYTES (generator default 12000000; ring.exe needs more than 4 GB to parse the 29 MB SWT
+# programs) is split by the generator: jprogram.ring is the run program (the functions the run reaches, dispatchers cut to
+# the classes the reached code makes) and jpart_1..K.ring the check parts (every other function and the whole text of every
+# cut dispatcher), which ring.exe parses here with -norun: a syntax error (an "Error (C<n>)" line, exit 1) in any part fails
+# the module. The generator's static checks (names, arity, literals) cover the whole program before the split.
+parts="$(echo "$generated" | grep -E '^Ring check parts: [0-9]+$' | tail -1)"
+parts="${parts##* }"
+[ -n "$parts" ] || fail "generator printed no check parts line"
+part=1
+while [ "$part" -le "$parts" ]; do
+    [ -s "jpart_$part.ring" ] || fail "check part $part/$parts missing"
+    timeout -k 10 1800 "$compiler" -norun "jpart_$part.ring" > "part_$part.out" 2>&1 < /dev/null
+    part_status=$?
+    if [ "$part_status" != "0" ] || tr -d '\r' < "part_$part.out" | grep -q -E 'Error \((R|C)[0-9]+\)'; then
+        tr -d '\r' < "part_$part.out" | grep -E 'Error \(' | head -5
+        fail "check part $part/$parts: exit $part_status"
+    fi
+    part=$((part + 1))
+done
+[ "$parts" = "0" ] || echo "Ring check parts parsed: $parts"
 # The run (stdin closed): the parse of the whole program, the runtime setup, the String literals and every static
 # initializer. Ring runs in the tree folder (a relative program path: the error lines name the file).
 timeout -k 10 "$run_seconds" "$compiler" jprogram.ring > run.out 2> run.err < /dev/null

@@ -85,7 +85,7 @@ func Log__m_toString_0 this_v
         if (jexc != 0)
             return 0
         ok
-        l_clazz = jr_classNameOf(Log__uget_anyType(this_v))
+        l_clazz = jr_classOfObject(Log__uget_anyType(this_v))
         if (jexc != 0)
             return 0
         ok

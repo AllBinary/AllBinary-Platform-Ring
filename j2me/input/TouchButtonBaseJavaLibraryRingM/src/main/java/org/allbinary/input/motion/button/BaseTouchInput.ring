@@ -59,7 +59,7 @@ func BaseTouchInput__m_getList_0 this_v
     return 0
     return 0
 func BaseTouchInput__m_toString_0 this_v
-        return jr_classNameOf(this_v)
+        return jm_getName_0(jr_classOfObject(this_v))
     return 0
     return 0
 

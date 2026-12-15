@@ -86,8 +86,8 @@ func PreLogUtil__s_putOE_4__pSOSO p_specialMessage, p_anyType, p_functionName, p
         if (jexc != 0)
             return 0
         ok
-        if ((jr_classNameOf(l_anyType) != 0) != 0)
-            l_className = jr_newString1(jr_classNameOf(l_anyType))
+        if ((jm_getName_0(jr_classOfObject(l_anyType)) != 0) != 0)
+            l_className = jr_newString1(jm_getName_0(jr_classOfObject(l_anyType)))
             if (jexc != 0)
                 return 0
             ok

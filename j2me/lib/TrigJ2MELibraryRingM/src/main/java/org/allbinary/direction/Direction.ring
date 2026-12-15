@@ -114,7 +114,7 @@ func Direction__m_toString_0 this_v
         if (jexc != 0)
             return 0
         ok
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getOtherName_0(this_v)))
+        jm_append_1__hO(l_stringBuffer, jm_getOtherName_0(this_v))
         if (jexc != 0)
             return 0
         ok

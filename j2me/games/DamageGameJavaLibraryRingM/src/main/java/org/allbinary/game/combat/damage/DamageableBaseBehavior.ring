@@ -61,7 +61,7 @@ func DamageableBaseBehavior__s_getInstance_0
     return 0
     return 0
 func DamageableBaseBehavior__m_getName_0 this_v
-        return jr_classNameOf(this_v)
+        return jm_getName_0(jr_classOfObject(this_v))
     return 0
     return 0
 func DamageableBaseBehavior__m_damage_2__pII this_v, p_damage, p_damageType

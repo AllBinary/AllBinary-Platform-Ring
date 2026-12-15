@@ -95,21 +95,21 @@ func OnDemandLoader__m_initAll_2__pOS__xImageCache_String this_v, p_imageCache, 
     l_portion = 0
     l_onDemandResources = 0
     l_onDemandIndex = 0
-    jfirst_N70819 = 0
+    jfirst_N67639 = 0
     l_imageCache = p_imageCache
     l_loadingString = p_loadingString
         l_index = 0
         l_portion = 120
         l_onDemandResources = 0
         l_onDemandIndex = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this_v))
-        jfirst_N70819 = 1
+        jfirst_N67639 = 1
         while 1
-            jfirst_N70819 = 0
+            jfirst_N67639 = 0
             l_onDemandIndex = ji(l_onDemandIndex - 1)
             if (not ((l_onDemandIndex >= 0) != 0))
                 exit
             ok
-            l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this_v), l_onDemandIndex)
+            l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this_v), l_onDemandIndex)
             if (jexc != 0)
                 exit
             ok
@@ -136,7 +136,7 @@ func OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayLis
     l_onDemandArray = 0
     l_onDemandResources = 0
     l_onDemandIndex = 0
-    jfirst_N71443 = 0
+    jfirst_N68263 = 0
     l_layerPlacementInterfaceBasicArrayListFactoryInterface = p_layerPlacementInterfaceBasicArrayListFactoryInterface
     l_imageCache = p_imageCache
     l_level = p_level
@@ -157,14 +157,14 @@ func OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayLis
         ok
         l_onDemandResources = 0
         l_onDemandIndex = jr_alen(l_onDemandArray)
-        jfirst_N71443 = 1
+        jfirst_N68263 = 1
         while 1
-            jfirst_N71443 = 0
+            jfirst_N68263 = 0
             l_onDemandIndex = ji(l_onDemandIndex - 1)
             if (not ((l_onDemandIndex >= 0) != 0))
                 exit
             ok
-            l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this_v), jr_aget(l_onDemandArray, l_onDemandIndex))
+            l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this_v), jr_aget(l_onDemandArray, l_onDemandIndex))
             if (jexc != 0)
                 exit
             ok

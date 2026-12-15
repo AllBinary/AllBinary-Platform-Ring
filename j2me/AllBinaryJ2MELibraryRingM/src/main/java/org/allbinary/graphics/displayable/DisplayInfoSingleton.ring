@@ -175,7 +175,7 @@ func DisplayInfoSingleton__s_getInstance_0
 func DisplayInfoSingleton__init_0 this_v
     l_size = 0
     l_index = 0
-    jfirst_N78942 = 0
+    jfirst_N69628 = 0
     Object__init_0(this_v)
     if (jexc != 0)
         return 0
@@ -183,12 +183,12 @@ func DisplayInfoSingleton__init_0 this_v
     DisplayInfoSingleton__initFields(this_v)
         l_size = jr_alen(DisplayInfoSingleton__uget_last(this_v))
         l_index = 0
-        jfirst_N78942 = 1
+        jfirst_N69628 = 1
         while 1
-            if (not (jfirst_N78942 != 0))
+            if (not (jfirst_N69628 != 0))
                 l_index = ji((l_index + 1))
             ok
-            jfirst_N78942 = 0
+            jfirst_N69628 = 0
             if (not ((l_index < l_size) != 0))
                 exit
             ok
@@ -700,7 +700,7 @@ func DisplayInfoSingleton__m_toString_0 this_v
     return 0
 func DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker this_v, p_stringBuffer
     l_stringBuffer = 0
-    jtmp_N88235 = 0
+    jtmp_N78921 = 0
     l_stringBuffer = p_stringBuffer
         jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(this_v))
         if (jexc != 0)
@@ -803,11 +803,11 @@ func DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker this_v, p_string
             return 0
         ok
         if (jm_isPortrait_0(this_v) != 0)
-            jtmp_N88235 = DisplayInfoSingleton__uget_PORTRAIT(this_v)
+            jtmp_N78921 = DisplayInfoSingleton__uget_PORTRAIT(this_v)
         else
-            jtmp_N88235 = DisplayInfoSingleton__uget_LANDSCAPE(this_v)
+            jtmp_N78921 = DisplayInfoSingleton__uget_LANDSCAPE(this_v)
         ok
-        jm_append_1(l_stringBuffer, jr_strOf(jtmp_N88235))
+        jm_append_1__hO(l_stringBuffer, jtmp_N78921)
         if (jexc != 0)
             return 0
         ok

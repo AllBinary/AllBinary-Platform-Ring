@@ -68,7 +68,7 @@ func DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager this_v, p_allBi
     l_layerInterface = 0
     l_dropLayerInterface = 0
     l_index = 0
-    jfirst_N70146 = 0
+    jfirst_N67918 = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
         l_list = jm_getList_0(this_v)
         if (jexc != 0)
@@ -81,12 +81,12 @@ func DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager this_v, p_allBi
         l_layerInterface = 0
         l_dropLayerInterface = 0
         l_index = 0
-        jfirst_N70146 = 1
+        jfirst_N67918 = 1
         while 1
-            if (not (jfirst_N70146 != 0))
+            if (not (jfirst_N67918 != 0))
                 l_index = ji((l_index + 1))
             ok
-            jfirst_N70146 = 0
+            jfirst_N67918 = 0
             if (not ((l_index < l_size) != 0))
                 exit
             ok
@@ -99,7 +99,7 @@ func DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager this_v, p_allBi
             if (jexc != 0)
                 exit
             ok
-            jm_append_1(l_allBinaryLayerManager, jr_strOf(l_layerInterface))
+            jm_append_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface)
             if (jexc != 0)
                 exit
             ok

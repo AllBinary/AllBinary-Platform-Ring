@@ -173,7 +173,7 @@ func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayO
     l_rectangleArrayOfArrays = 0
     l_resource = p_resource
     l_rectangleArrayOfArrays = p_rectangleArrayOfArrays
-        jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this_v), l_resource, l_rectangleArrayOfArrays)
+        jm_put_2__hSA__xString_RectangleAA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this_v), l_resource, l_rectangleArrayOfArrays)
         if (jexc != 0)
             return 0
         ok
@@ -199,7 +199,7 @@ func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__
     return 0
     return 0
 func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0 this_v
-        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(this_v)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this_v)))
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(this_v))), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this_v)))
     return 0
     return 0
 func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getHashtable_0 this_v

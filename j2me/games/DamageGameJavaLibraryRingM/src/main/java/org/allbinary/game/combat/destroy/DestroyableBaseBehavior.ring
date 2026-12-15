@@ -61,7 +61,7 @@ func DestroyableBaseBehavior__s_getInstance_0
     return 0
     return 0
 func DestroyableBaseBehavior__m_getName_0 this_v
-        return jr_classNameOf(this_v)
+        return jm_getName_0(jr_classOfObject(this_v))
     return 0
     return 0
 func DestroyableBaseBehavior__m_isDestroyed_0 this_v

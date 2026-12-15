@@ -69,7 +69,7 @@ func CollidableBaseBehavior__m_update_0 this_v
     return 0
     return 0
 func CollidableBaseBehavior__m_getName_0 this_v
-        return jr_classNameOf(this_v)
+        return jm_getName_0(jr_classOfObject(this_v))
     return 0
     return 0
 func CollidableBaseBehavior__m_setCollidable_1__pZ this_v, p_collidable
@@ -89,7 +89,7 @@ func CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_Collida
     l_allbinaryCollidableLayer = 0
     l_ownerLayer = p_ownerLayer
     l_allbinaryCollidableLayer = p_allbinaryCollidableLayer
-        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this_v))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(this_v)))))
+        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this_v))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jm_getName_0(jr_classOfObject(this_v))))))
         if (jexc != 0)
             return 0
         ok

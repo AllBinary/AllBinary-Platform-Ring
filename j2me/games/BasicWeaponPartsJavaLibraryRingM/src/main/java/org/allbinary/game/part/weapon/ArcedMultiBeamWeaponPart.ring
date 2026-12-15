@@ -77,7 +77,7 @@ func ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_
     l_next = 0
     l_weaponLayer = 0
     l_index = 0
-    jfirst_N73862 = 0
+    jfirst_N68501 = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_angle = p_angle
     l_otherAngle = p_otherAngle
@@ -88,12 +88,12 @@ func ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_
         l_next = 0
         l_weaponLayer = 0
         l_index = 0
-        jfirst_N73862 = 1
+        jfirst_N68501 = 1
         while 1
-            if (not (jfirst_N73862 != 0))
+            if (not (jfirst_N68501 != 0))
                 l_index = ji((l_index + 1))
             ok
-            jfirst_N73862 = 0
+            jfirst_N68501 = 0
             if (not ((l_index < ArcedMultiBeamWeaponPart__uget_total(this_v)) != 0))
                 exit
             ok
@@ -101,7 +101,7 @@ func ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_
             if (jexc != 0)
                 exit
             ok
-            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
+            jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer)
             if (jexc != 0)
                 exit
             ok

@@ -112,8 +112,8 @@ func LogUtil__m_putF_3__pSOS__xString_Any_String this_v, p_specialMessage, p_any
         if (jexc != 0)
             return 0
         ok
-        if ((jr_classNameOf(l_anyType) != 0) != 0)
-            l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))))
+        if ((jm_getName_0(jr_classOfObject(l_anyType)) != 0) != 0)
+            l_className = jr_newString1(jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))))
             if (jexc != 0)
                 return 0
             ok
@@ -171,7 +171,7 @@ func LogUtil__m_put_4__pSOSO__xString_Any_String_Any this_v, p_specialMessage, p
         if (jexc != 0)
             return 0
         ok
-        if ((jr_classNameOf(l_anyType) != 0) != 0)
+        if ((jm_getName_0(jr_classOfObject(l_anyType)) != 0) != 0)
             l_hashCodeValue = jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)
             if (jexc != 0)
                 return 0
@@ -180,7 +180,7 @@ func LogUtil__m_put_4__pSOSO__xString_Any_String_Any this_v, p_specialMessage, p
             if (jexc != 0)
                 return 0
             ok
-            l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)))
+            l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)))
             if (jexc != 0)
                 return 0
             ok

@@ -41,7 +41,7 @@ func NullUtil__initFields this_v
     if (jexc != 0)
         return 0
     ok
-    NullUtil__uset_NULL_CLASS(this_v, jr_classNameOf(NullUtil__uget_NULL_OBJECT(this_v)))
+    NullUtil__uset_NULL_CLASS(this_v, jr_classOfObject(NullUtil__uget_NULL_OBJECT(this_v)))
     if (jexc != 0)
         return 0
     ok

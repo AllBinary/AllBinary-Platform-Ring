@@ -77,7 +77,7 @@ func RegistrationConfiguration__m_write_0 this_v
     return 0
     return 0
 func RegistrationConfiguration__m_toString_0 this_v
-        return jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_3b63dd50e795ef73"))), jr_strOf(jm_getRegistrationCode_0(this_v))))
+        return jm_toString_0(jm_append_1__hO(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_3b63dd50e795ef73"))), jm_getRegistrationCode_0(this_v)))
     return 0
     return 0
 func RegistrationConfiguration__m_setRegistrationCode_1__pS this_v, p_registrationCode

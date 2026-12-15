@@ -96,7 +96,7 @@ func TsUtil__m_getRecord_2__pOI__xAny_int this_v, p_anyType, p_recordId
     l_recordId = 0
     l_recordStore = 0
     l_data = 0
-    jtmp_N75546 = 0
+    jtmp_N68113 = 0
     l_anyType = p_anyType
     l_recordId = p_recordId
         l_recordStore = l_anyType
@@ -106,16 +106,16 @@ func TsUtil__m_getRecord_2__pOI__xAny_int this_v, p_anyType, p_recordId
             if (jexc != 0)
                 return 0
             ok
-            jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0)
+            jm_getRecord_3__hIAI__xint_byteA_int(l_recordStore, l_recordId, l_data, 0)
             if (jexc != 0)
                 return 0
             ok
         if ((jr_alen(l_data) < 1) != 0)
-            jtmp_N75546 = jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
+            jtmp_N68113 = jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
         else
-            jtmp_N75546 = l_data
+            jtmp_N68113 = l_data
         ok
-        return jtmp_N75546
+        return jtmp_N68113
     return 0
     return 0
 func TsUtil__m_compareTo_2__pSS this_v, p_a, p_b
@@ -145,7 +145,7 @@ func TsUtil__m_equalsNotstring_2__pOO__xAny_Any this_v, p_anyType, p_object2
 func TsUtil__m_getClassClassLoader_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-        return jm_getClassLoader_0(jr_classNameOf(l_anyType))
+        return jm_getClassLoader_0(jr_classOfObject(l_anyType))
     return 0
     return 0
 func TsUtil__m_toNumberFromChar_1__pC this_v, p_value

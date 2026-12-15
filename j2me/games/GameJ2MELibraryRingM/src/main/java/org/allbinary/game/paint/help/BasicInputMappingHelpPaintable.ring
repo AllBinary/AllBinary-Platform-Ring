@@ -71,7 +71,7 @@ func BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input this_v, p_s
     l_gameKey = 0
     l_list = 0
     l_index = 0
-    jfirst_N69665 = 0
+    jfirst_N67709 = 0
     l_selectedGameKey = p_selectedGameKey
     l_selectedInput = p_selectedInput
         l_gameKeyMapping = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())
@@ -92,12 +92,12 @@ func BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input this_v, p_s
         l_gameKey = 0
         l_list = 0
         l_index = 0
-        jfirst_N69665 = 1
+        jfirst_N67709 = 1
         while 1
-            if (not (jfirst_N69665 != 0))
+            if (not (jfirst_N67709 != 0))
                 l_index = ji((l_index + 1))
             ok
-            jfirst_N69665 = 0
+            jfirst_N67709 = 0
             if (not ((l_index < l_size) != 0))
                 exit
             ok
@@ -117,7 +117,7 @@ func BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input this_v, p_s
             if (jexc != 0)
                 exit
             ok
-            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this_v, l_list)))))
+            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jm_get_1__hO__xBasicArrayList(this_v, l_list))))
             if (jexc != 0)
                 exit
             ok
@@ -125,7 +125,7 @@ func BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input this_v, p_s
         if (jexc != 0)
             return 0
         ok
-        HelpPaintable__m_setInputInfoP_1__hA(this_v, l_keyInfo)
+        HelpPaintable__m_setInputInfoP_1__hA__xStringA(this_v, l_keyInfo)
         if (jexc != 0)
             return 0
         ok
@@ -139,7 +139,7 @@ func BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList this_v, p_keyL
     l_key = 0
     l_size = 0
     l_index = 0
-    jfirst_N70340 = 0
+    jfirst_N68384 = 0
     l_keyList = p_keyList
         l_commonSeps = CommonSeps__s_getInstance_0()
         if (jexc != 0)
@@ -156,12 +156,12 @@ func BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList this_v, p_keyL
             return 0
         ok
         l_index = 0
-        jfirst_N70340 = 1
+        jfirst_N68384 = 1
         while 1
-            if (not (jfirst_N70340 != 0))
+            if (not (jfirst_N68384 != 0))
                 l_index = ji((l_index + 1))
             ok
-            jfirst_N70340 = 0
+            jfirst_N68384 = 0
             if (not ((l_index < l_size) != 0))
                 exit
             ok

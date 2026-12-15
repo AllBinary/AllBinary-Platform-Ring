@@ -150,7 +150,7 @@ func NullClip__m_getLevel_0 this_v
     return 0
     return 0
 func NullClip__m_getLineInfo_0 this_v
-        return Info__new_2(jr_classNameOf(this_v), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
+        return Info__new_2(jr_classOfObject(this_v), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
     return 0
     return 0
 func NullClip__m_open_0 this_v

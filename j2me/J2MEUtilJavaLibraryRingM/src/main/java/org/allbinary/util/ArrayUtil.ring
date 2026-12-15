@@ -56,7 +56,7 @@ func ArrayUtil__m_copyOf_2__pAI__xAnyA_int this_v, p_original, p_newLength
     l_newLength = 0
     l_original = p_original
     l_newLength = p_newLength
-        return jm_copyOfType_3__hAIU(this_v, l_original, l_newLength, jr_classNameOf(l_original))
+        return jm_copyOfType_3__hAIU(this_v, l_original, l_newLength, jr_classOfObject(l_original))
     return 0
     return 0
 func ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class this_v, p_original, p_newLength, p_newType
@@ -220,18 +220,18 @@ func ArrayUtil__m_reverse_1__pA__xintA this_v, p_intArray
     l_temp = 0
     l_size = 0
     l_index = 0
-    jfirst_N70021 = 0
+    jfirst_N68923 = 0
     l_intArray = p_intArray
         l_length = ji((jr_alen(l_intArray) - 1))
         l_temp = 0
         l_size = jidiv(l_length, 2)
         l_index = 0
-        jfirst_N70021 = 1
+        jfirst_N68923 = 1
         while 1
-            if (not (jfirst_N70021 != 0))
+            if (not (jfirst_N68923 != 0))
                 l_index = ji((l_index + 1))
             ok
-            jfirst_N70021 = 0
+            jfirst_N68923 = 0
             if (not ((l_index <= l_size) != 0))
                 exit
             ok
@@ -262,9 +262,9 @@ func ArrayUtil__m_flip_3__pAII__xintA_int_int this_v, p_intArray, p_width, p_hei
     l_index = 0
     l_rowIndex = 0
     l_y = 0
-    jfirst_N70424 = 0
+    jfirst_N69326 = 0
     l_x = 0
-    jfirst_N70432 = 0
+    jfirst_N69334 = 0
     l_intArray = p_intArray
     l_width = p_width
     l_height = p_height
@@ -273,22 +273,22 @@ func ArrayUtil__m_flip_3__pAII__xintA_int_int this_v, p_intArray, p_width, p_hei
         l_index = 0
         l_rowIndex = 0
         l_y = 0
-        jfirst_N70424 = 1
+        jfirst_N69326 = 1
         while 1
-            if (not (jfirst_N70424 != 0))
+            if (not (jfirst_N69326 != 0))
                 l_y = ji((l_y + 1))
             ok
-            jfirst_N70424 = 0
+            jfirst_N69326 = 0
             if (not ((l_y <= jidiv(l_length, 2)) != 0))
                 exit
             ok
             l_x = 0
-            jfirst_N70432 = 1
+            jfirst_N69334 = 1
             while 1
-                if (not (jfirst_N70432 != 0))
+                if (not (jfirst_N69334 != 0))
                     l_x = ji((l_x + 1))
                 ok
-                jfirst_N70432 = 0
+                jfirst_N69334 = 0
                 if (not ((l_x < l_width) != 0))
                     exit
                 ok
@@ -323,9 +323,9 @@ func ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA this_v, p_twoDime
     l_endIndex = 0
     l_endIndex2 = 0
     l_index = 0
-    jfirst_N71144 = 0
+    jfirst_N70046 = 0
     l_index2 = 0
-    jfirst_N71191 = 0
+    jfirst_N70093 = 0
     l_twoDimensionalIntArray = p_twoDimensionalIntArray
         l_stringBuffer = StringMaker__new_0()
         if (jexc != 0)
@@ -341,12 +341,12 @@ func ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA this_v, p_twoDime
             return 0
         ok
         l_index = 0
-        jfirst_N71144 = 1
+        jfirst_N70046 = 1
         while 1
-            if (not (jfirst_N71144 != 0))
+            if (not (jfirst_N70046 != 0))
                 l_index = ji((l_index + 1))
             ok
-            jfirst_N71144 = 0
+            jfirst_N70046 = 0
             if (not ((l_index < l_endIndex) != 0))
                 exit
             ok
@@ -355,12 +355,12 @@ func ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA this_v, p_twoDime
                 exit
             ok
             l_index2 = 0
-            jfirst_N71191 = 1
+            jfirst_N70093 = 1
             while 1
-                if (not (jfirst_N71191 != 0))
+                if (not (jfirst_N70093 != 0))
                     l_index2 = ji((l_index2 + 1))
                 ok
-                jfirst_N71191 = 0
+                jfirst_N70093 = 0
                 if (not ((l_index2 < l_endIndex2) != 0))
                     exit
                 ok
@@ -396,7 +396,7 @@ func ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA this_v, p_objectArray
     l_stringBuffer = 0
     l_commonSeps = 0
     l_index = 0
-    jfirst_N71693 = 0
+    jfirst_N70595 = 0
     l_objectArray = p_objectArray
         l_stringBuffer = StringMaker__new_0()
         if (jexc != 0)
@@ -407,12 +407,12 @@ func ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA this_v, p_objectArray
             return 0
         ok
         l_index = 0
-        jfirst_N71693 = 1
+        jfirst_N70595 = 1
         while 1
-            if (not (jfirst_N71693 != 0))
+            if (not (jfirst_N70595 != 0))
                 l_index = ji((l_index + 1))
             ok
-            jfirst_N71693 = 0
+            jfirst_N70595 = 0
             if (not ((l_index < jr_alen(l_objectArray)) != 0))
                 exit
             ok
@@ -436,7 +436,7 @@ func ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA this_v, p_byteArray
     l_stringBuffer = 0
     l_commonSeps = 0
     l_index = 0
-    jfirst_N72073 = 0
+    jfirst_N70975 = 0
     l_byteArray = p_byteArray
         l_stringBuffer = StringMaker__new_0()
         if (jexc != 0)
@@ -447,12 +447,12 @@ func ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA this_v, p_byteArray
             return 0
         ok
         l_index = 0
-        jfirst_N72073 = 1
+        jfirst_N70975 = 1
         while 1
-            if (not (jfirst_N72073 != 0))
+            if (not (jfirst_N70975 != 0))
                 l_index = ji((l_index + 1))
             ok
-            jfirst_N72073 = 0
+            jfirst_N70975 = 0
             if (not ((l_index < jr_alen(l_byteArray)) != 0))
                 exit
             ok

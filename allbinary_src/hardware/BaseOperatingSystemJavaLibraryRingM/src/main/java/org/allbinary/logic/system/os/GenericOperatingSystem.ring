@@ -65,7 +65,7 @@ func GenericOperatingSystem__init_0 this_v
                 return 0
             ok
         ok
-        if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getArch_0(l_systemProperties)) != 0)
+        if (jm_isEmpty_1__hU__xString(l_stringValidationUtil, jm_getArch_0(l_systemProperties)) != 0)
             GenericOperatingSystem__uset_osArch(this_v, l_EMPTY_STRING)
         else
             GenericOperatingSystem__uset_osArch(this_v, jm_getArch_0(l_systemProperties))
@@ -73,7 +73,7 @@ func GenericOperatingSystem__init_0 this_v
                 return 0
             ok
         ok
-        if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getVersion_0(l_systemProperties)) != 0)
+        if (jm_isEmpty_1__hU__xString(l_stringValidationUtil, jm_getVersion_0(l_systemProperties)) != 0)
             GenericOperatingSystem__uset_osVersion(this_v, l_EMPTY_STRING)
         else
             GenericOperatingSystem__uset_osVersion(this_v, jm_getVersion_0(l_systemProperties))
@@ -152,7 +152,7 @@ func GenericOperatingSystem__m_toString_0 this_v
         if (jexc != 0)
             return 0
         ok
-        jm_append_1(l_osBuffer, jr_strOf(jm_getArch_0(this_v)))
+        jm_append_1__hO(l_osBuffer, jm_getArch_0(this_v))
         if (jexc != 0)
             return 0
         ok
@@ -160,7 +160,7 @@ func GenericOperatingSystem__m_toString_0 this_v
         if (jexc != 0)
             return 0
         ok
-        jm_append_1(l_osBuffer, jr_strOf(jm_getVersion_0(this_v)))
+        jm_append_1__hO(l_osBuffer, jm_getVersion_0(this_v))
         if (jexc != 0)
             return 0
         ok

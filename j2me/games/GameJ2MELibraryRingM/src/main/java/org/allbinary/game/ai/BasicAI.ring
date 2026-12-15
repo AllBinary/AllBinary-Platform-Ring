@@ -129,7 +129,7 @@ func BasicAI__m_getGameInput_0 this_v
     return 0
     return 0
 func BasicAI__m_getName_0 this_v
-        return jr_classNameOf(this_v)
+        return jm_getName_0(jr_classOfObject(this_v))
     return 0
     return 0
 func BasicAI__m_toString_0 this_v
@@ -150,7 +150,7 @@ func BasicAI__m_toString_0 this_v
         if (jexc != 0)
             return 0
         ok
-        jm_append_1__hS(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this_v)))
+        jm_append_1__hU(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this_v)))
         if (jexc != 0)
             return 0
         ok

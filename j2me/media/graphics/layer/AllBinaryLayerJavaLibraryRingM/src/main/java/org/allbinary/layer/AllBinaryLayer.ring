@@ -73,7 +73,7 @@ func AllBinaryLayer__init_3 this_v, p_name, p_rectangle, p_viewPosition
         ok
         AllBinaryLayer__initFields(this_v)
         l_localName = 0
-        l_localName = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v))))
+        l_localName = jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v))))
         if (jexc != 0)
             return 0
         ok
@@ -82,7 +82,7 @@ func AllBinaryLayer__init_3 this_v, p_name, p_rectangle, p_viewPosition
         if (jexc != 0)
             return 0
         ok
-        jm_setPosition_3__hIII(this_v, jm_getX_0(l_point), jm_getY_0(l_point), jm_getZ_0(l_point))
+        jm_setPosition_3__hUUU(this_v, jm_getX_0(l_point), jm_getY_0(l_point), jm_getZ_0(l_point))
         if (jexc != 0)
             return 0
         ok
@@ -297,7 +297,7 @@ func AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker this_v, p_stringBuffer
         if (jexc != 0)
             return 0
         ok
-        jm_append_1(l_stringBuffer, jr_strOf(AllBinaryLayer__sget_TYPE()))
+        jm_append_1__hS(l_stringBuffer, AllBinaryLayer__sget_TYPE())
         if (jexc != 0)
             return 0
         ok
@@ -309,7 +309,7 @@ func AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker this_v, p_stringBuffer
         if (jexc != 0)
             return 0
         ok
-        jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings))
+        jm_append_1__hU(l_stringBuffer, jgetf_X_LABEL(l_positionStrings))
         if (jexc != 0)
             return 0
         ok
@@ -321,7 +321,7 @@ func AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker this_v, p_stringBuffer
         if (jexc != 0)
             return 0
         ok
-        jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings))
+        jm_append_1__hU(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings))
         if (jexc != 0)
             return 0
         ok
@@ -333,7 +333,7 @@ func AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker this_v, p_stringBuffer
         if (jexc != 0)
             return 0
         ok
-        jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings))
+        jm_append_1__hU(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings))
         if (jexc != 0)
             return 0
         ok

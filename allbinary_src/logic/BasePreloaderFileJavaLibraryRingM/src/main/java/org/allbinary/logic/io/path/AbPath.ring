@@ -84,7 +84,11 @@ func AbPath__s_createAbPath_0
             if (jexc != 0)
                 exit
             ok
-            return AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING)
+            jreturn_N66708 = AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING)
+            if (jexc != 0)
+                exit
+            ok
+            return jreturn_N66708
             exit
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
@@ -246,7 +250,7 @@ func AbPath__m_toString_0 this_v
                 return 0
             ok
         ok
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getPath_0(this_v)))
+        jm_append_1__hO(l_stringBuffer, jm_getPath_0(this_v))
         if (jexc != 0)
             return 0
         ok
