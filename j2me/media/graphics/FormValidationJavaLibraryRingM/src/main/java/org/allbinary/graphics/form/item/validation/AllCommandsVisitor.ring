@@ -35,7 +35,7 @@ func AllCommandsVisitor__init_0 this_v
     AllCommandsVisitor__initFields(this_v)
     return 0
     return 0
-func AllCommandsVisitor__new_0
+func AllCommandsVisitor__new_0 
     this_v = 0
     AllCommandsVisitor__clinit()
     this_v = jnew(jcid_AllCommandsVisitor, jsize_AllCommandsVisitor)
@@ -45,10 +45,10 @@ func AllCommandsVisitor__new_0
     ok
     return this_v
     return 0
-func AllCommandsVisitor__m_visit_1__pO this_v, p_anyType
+func AllCommandsVisitor__m_visit_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    return jgetf_TRUE(BooleanFactory__s_getInstance_0())
+        return jgetf_TRUE(BooleanFactory__s_getInstance_0())
     return 0
     return 0
 

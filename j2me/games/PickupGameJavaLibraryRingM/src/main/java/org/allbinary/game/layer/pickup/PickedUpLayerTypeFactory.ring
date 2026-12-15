@@ -86,7 +86,7 @@ func PickedUpLayerTypeFactory__init_0 this_v
     ok
     return PickedUpLayerTypeFactory__initFields(this_v)
     return 0
-func PickedUpLayerTypeFactory__new_0
+func PickedUpLayerTypeFactory__new_0 
     this_v = 0
     PickedUpLayerTypeFactory__clinit()
     this_v = jnew(jcid_PickedUpLayerTypeFactory, jsize_PickedUpLayerTypeFactory)
@@ -98,7 +98,7 @@ func PickedUpLayerTypeFactory__new_0
     return 0
 func PickedUpLayerTypeFactory__s_getInstance_0
     PickedUpLayerTypeFactory__clinit()
-    return PickedUpLayerTypeFactory__sget_instance()
+        return PickedUpLayerTypeFactory__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

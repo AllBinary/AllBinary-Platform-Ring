@@ -35,7 +35,7 @@ func AnimationFactoryInitializationVisitor__init_0 this_v
     ok
     return AnimationFactoryInitializationVisitor__initFields(this_v)
     return 0
-func AnimationFactoryInitializationVisitor__new_0
+func AnimationFactoryInitializationVisitor__new_0 
     this_v = 0
     AnimationFactoryInitializationVisitor__clinit()
     this_v = jnew(jcid_AnimationFactoryInitializationVisitor, jsize_AnimationFactoryInitializationVisitor)
@@ -52,47 +52,47 @@ func AnimationFactoryInitializationVisitor__m_toString_0 this_v
     l_commonSeps = 0
     l_commonLabels = 0
     l_stringBuffer = 0
-    l_commonSeps = CommonSeps__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_commonLabels = CommonLabels__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendfloat_1__hD(jm_append_1__hS(l_stringBuffer, jgetf_DX_LABEL(PositionStrings__s_getInstance_0())), jr_f32(AnimationFactoryInitializationVisitor__uget_dx(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendfloat_1__hD(jm_append_1__hS(l_stringBuffer, jgetf_DY_LABEL(PositionStrings__s_getInstance_0())), jr_f32(AnimationFactoryInitializationVisitor__uget_dy(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, AnimationFactoryInitializationVisitor__uget_width(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, AnimationFactoryInitializationVisitor__uget_height(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_commonSeps = CommonSeps__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_commonLabels = CommonLabels__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendfloat_1__hD(jm_append_1__hS(l_stringBuffer, jgetf_DX_LABEL(PositionStrings__s_getInstance_0())), jr_f32(AnimationFactoryInitializationVisitor__uget_dx(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendfloat_1__hD(jm_append_1__hS(l_stringBuffer, jgetf_DY_LABEL(PositionStrings__s_getInstance_0())), jr_f32(AnimationFactoryInitializationVisitor__uget_dy(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, AnimationFactoryInitializationVisitor__uget_width(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, AnimationFactoryInitializationVisitor__uget_height(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 

@@ -40,24 +40,24 @@ func RightOrientationInputToGameKeyEventAction__initFields this_v
     return 0
 func RightOrientationInputToGameKeyEventAction__s_getInstance_0
     RightOrientationInputToGameKeyEventAction__clinit()
-    if ((RightOrientationInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        RightOrientationInputToGameKeyEventAction__sset_instance(RightOrientationInputToGameKeyEventAction__new_0())
-        if (jexc != 0)
-            return 0
+        if ((RightOrientationInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            RightOrientationInputToGameKeyEventAction__sset_instance(RightOrientationInputToGameKeyEventAction__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return RightOrientationInputToGameKeyEventAction__sget_instance()
+        return RightOrientationInputToGameKeyEventAction__sget_instance()
     return 0
     return 0
 func RightOrientationInputToGameKeyEventAction__init_0 this_v
-    GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_227d29b9460c6a4f")), jgetf_RIGHT(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    RightOrientationInputToGameKeyEventAction__initFields(this_v)
+        GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_227d29b9460c6a4f")), jgetf_RIGHT(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        RightOrientationInputToGameKeyEventAction__initFields(this_v)
     return 0
     return 0
-func RightOrientationInputToGameKeyEventAction__new_0
+func RightOrientationInputToGameKeyEventAction__new_0 
     this_v = 0
     RightOrientationInputToGameKeyEventAction__clinit()
     this_v = jnew(jcid_RightOrientationInputToGameKeyEventAction, jsize_RightOrientationInputToGameKeyEventAction)

@@ -40,7 +40,7 @@ func HardwareFactory__initFields this_v
     return 0
 func HardwareFactory__s_getInstance_0
     HardwareFactory__clinit()
-    return HardwareFactory__sget_instance()
+        return HardwareFactory__sget_instance()
     return 0
     return 0
 func HardwareFactory__init_0 this_v
@@ -51,7 +51,7 @@ func HardwareFactory__init_0 this_v
     HardwareFactory__initFields(this_v)
     return 0
     return 0
-func HardwareFactory__new_0
+func HardwareFactory__new_0 
     this_v = 0
     HardwareFactory__clinit()
     this_v = jnew(jcid_HardwareFactory, jsize_HardwareFactory)
@@ -67,33 +67,33 @@ func HardwareFactory__s_getInstance_1__pO p_os
     l_e = 0
     HardwareFactory__clinit()
     l_os = p_os
-    while 1
-        l_operatingSystems = OperatingSystems__s_getInstance_0()
-        if (jexc != 0)
+        while 1
+            l_operatingSystems = OperatingSystems__s_getInstance_0()
+            if (jexc != 0)
+                exit
+            ok
+            if ((jm_compareTo_1__hS(jm_getName_0(l_os), jgetf_LINUX(l_operatingSystems)) = 0) != 0)
+                return LinuxHardware__new_0()
+            but ((jm_indexOf_1__hS(jm_getName_0(l_os), jgetf_WINDOWS(l_operatingSystems)) >= 0) != 0)
+                return WindowsHardware__new_0()
+            ok
+            jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_fb05a5cd33138504")), jm_getName_0(l_os))))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jthrow(l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        if ((jm_compareTo_1__hS(jm_getName_0(l_os), jgetf_LINUX(l_operatingSystems)) = 0) != 0)
-            return LinuxHardware__new_0()
-        but ((jm_indexOf_1__hS(jm_getName_0(l_os), jgetf_WINDOWS(l_operatingSystems)) >= 0) != 0)
-            return WindowsHardware__new_0()
-        ok
-        jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_fb05a5cd33138504")), jm_getName_0(l_os))))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jthrow(l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

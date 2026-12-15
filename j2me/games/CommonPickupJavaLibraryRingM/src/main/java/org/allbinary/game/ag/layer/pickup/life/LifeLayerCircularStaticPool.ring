@@ -37,10 +37,10 @@ func LifeLayerCircularStaticPool__init_2 this_v, p_allbinaryLayerFactoryInterfac
         return 0
     ok
     LifeLayerCircularStaticPool__initFields(this_v)
-    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this_v, l_allbinaryLayerFactoryInterface, l_total)
-    if (jexc != 0)
-        return 0
-    ok
+        AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this_v, l_allbinaryLayerFactoryInterface, l_total)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LifeLayerCircularStaticPool__new_2 p_allbinaryLayerFactoryInterface, p_total
@@ -53,25 +53,25 @@ func LifeLayerCircularStaticPool__new_2 p_allbinaryLayerFactoryInterface, p_tota
     ok
     return this_v
     return 0
-func LifeLayerCircularStaticPool__m_visit_1__pO this_v, p_sourceLayerInterface
+func LifeLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer this_v, p_sourceLayerInterface
     l_sourceLayerInterface = 0
     l_lifeLayer = 0
     l_lifeInterfaceCompositeInterface = 0
     l_lifeInterface = 0
     l_sourceLayerInterface = p_sourceLayerInterface
-    l_lifeLayer = jm_getNextInstance_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_lifeInterfaceCompositeInterface = l_sourceLayerInterface
-    l_lifeInterface = jm_getLifeInterface_0(l_lifeInterfaceCompositeInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_visit_1__hO(l_lifeLayer, l_lifeInterface)
-    if (jexc != 0)
-        return 0
-    ok
+        l_lifeLayer = jm_getNextInstance_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        l_lifeInterfaceCompositeInterface = l_sourceLayerInterface
+        l_lifeInterface = jm_getLifeInterface_0(l_lifeInterfaceCompositeInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_visit_1__hO__xLife(l_lifeLayer, l_lifeInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

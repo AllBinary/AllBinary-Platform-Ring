@@ -45,7 +45,7 @@ func EarlySoundsFactory__init_0 this_v
     ok
     return EarlySoundsFactory__initFields(this_v)
     return 0
-func EarlySoundsFactory__new_0
+func EarlySoundsFactory__new_0 
     this_v = 0
     EarlySoundsFactory__clinit()
     this_v = jnew(jcid_EarlySoundsFactory, jsize_EarlySoundsFactory)
@@ -58,31 +58,31 @@ func EarlySoundsFactory__new_0
 func EarlySoundsFactory__m_getSoundInterfaceArray_0 this_v
     l_soundInterfaceArray = 0
     l_index = 0
-    jtmp_1 = 0
-    jtmp_2 = 0
-    l_soundInterfaceArray = jr_newArray(2)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jtmp_1 = l_index
-    l_index = ji(l_index + 1)
-    jr_aset(l_soundInterfaceArray, jtmp_1, SelectSound__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    jtmp_2 = l_index
-    l_index = ji(l_index + 1)
-    jr_aset(l_soundInterfaceArray, jtmp_2, ErrorSound__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    return l_soundInterfaceArray
+    jtmp_N66527 = 0
+    jtmp_N66577 = 0
+        l_soundInterfaceArray = jr_newArray(2)
+        if (jexc != 0)
+            return 0
+        ok
+        l_index = 0
+        jtmp_N66527 = l_index
+        l_index = ji(l_index + 1)
+        jr_aset(l_soundInterfaceArray, jtmp_N66527, SelectSound__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        jtmp_N66577 = l_index
+        l_index = ji(l_index + 1)
+        jr_aset(l_soundInterfaceArray, jtmp_N66577, ErrorSound__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        return l_soundInterfaceArray
     return 0
     return 0
 func EarlySoundsFactory__s_getInstance_0
     EarlySoundsFactory__clinit()
-    return EarlySoundsFactory__sget_instance()
+        return EarlySoundsFactory__sget_instance()
     return 0
     return 0
 

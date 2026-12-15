@@ -49,13 +49,13 @@ func Features__initFields this_v
     return 0
 func Features__s_getInstance_0
     Features__clinit()
-    if ((Features__sget_SINGLETON() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        Features__sset_SINGLETON(Features__new_0())
-        if (jexc != 0)
-            return 0
+        if ((Features__sget_SINGLETON() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            Features__sset_SINGLETON(Features__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return Features__sget_SINGLETON()
+        return Features__sget_SINGLETON()
     return 0
     return 0
 func Features__init_0 this_v
@@ -64,21 +64,21 @@ func Features__init_0 this_v
         return 0
     ok
     Features__initFields(this_v)
-    Features__uset_list(this_v, BasicArrayListD__new_0())
-    if (jexc != 0)
-        return 0
-    ok
-    Features__uset_defaultList(this_v, BasicArrayListD__new_0())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        Features__uset_list(this_v, BasicArrayListD__new_0())
+        if (jexc != 0)
+            return 0
+        ok
+        Features__uset_defaultList(this_v, BasicArrayListD__new_0())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_init_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func Features__new_0
+func Features__new_0 
     this_v = 0
     Features__clinit()
     this_v = jnew(jcid_Features, jsize_Features)
@@ -88,74 +88,74 @@ func Features__new_0
     ok
     return this_v
     return 0
-func Features__m_addDefault_1__pO this_v, p_gameFeature
+func Features__m_addDefault_1__pO__xFeature this_v, p_gameFeature
     l_gameFeature = 0
     l_gameFeature = p_gameFeature
-    jm_add_1__hO(this_v, l_gameFeature)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((not (jm_contains_1__hO(Features__uget_defaultList(this_v), l_gameFeature) != 0)) != 0)
-        jm_add_1__hO(Features__uget_defaultList(this_v), l_gameFeature)
+        jm_add_1__hO__xFeature(this_v, l_gameFeature)
         if (jexc != 0)
             return 0
         ok
-    ok
+        if ((not (jm_contains_1__hO__xFeature(Features__uget_defaultList(this_v), l_gameFeature) != 0)) != 0)
+            jm_add_1__hO__xFeature(Features__uget_defaultList(this_v), l_gameFeature)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
-func Features__m_add_1__pO this_v, p_gameFeature
+func Features__m_add_1__pO__xFeature this_v, p_gameFeature
     l_gameFeature = 0
     l_gameFeature = p_gameFeature
-    if ((not (jm_contains_1__hO(Features__uget_list(this_v), l_gameFeature) != 0)) != 0)
-        jm_putF_3__hSOS(Features__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this_v, jgetf_ADD(Features__uget_commonStrings(this_v)))
-        if (jexc != 0)
-            return 0
+        if ((not (jm_contains_1__hO__xFeature(Features__uget_list(this_v), l_gameFeature) != 0)) != 0)
+            jm_putF_3__hSOS(Features__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this_v, jgetf_ADD(Features__uget_commonStrings(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_add_1__hO__xFeature(Features__uget_list(this_v), l_gameFeature)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_add_1__hO(Features__uget_list(this_v), l_gameFeature)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
-func Features__m_removeDefault_1__pO this_v, p_gameFeature
+func Features__m_removeDefault_1__pO__xFeature this_v, p_gameFeature
     l_gameFeature = 0
     l_gameFeature = p_gameFeature
-    jm_putF_3__hSOS(Features__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this_v, jr_str(jr_lit("jls_de10b8502e63f822")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_remove_1__hO(this_v, l_gameFeature)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_remove_1__hO(Features__uget_defaultList(this_v), l_gameFeature)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(Features__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this_v, jr_str(jr_lit("jls_de10b8502e63f822")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_remove_1__hO__xFeature(this_v, l_gameFeature)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_remove_1__hO__xFeature(Features__uget_defaultList(this_v), l_gameFeature)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func Features__m_remove_1__pO this_v, p_gameFeature
+func Features__m_remove_1__pO__xFeature this_v, p_gameFeature
     l_gameFeature = 0
     l_gameFeature = p_gameFeature
-    if (jm_contains_1__hO(Features__uget_list(this_v), l_gameFeature) != 0)
-        jm_putF_3__hSOS(Features__uget_logUtil(this_v), jgetf_START(Features__uget_commonStrings(this_v)), this_v, jgetf_REMOVE(Features__uget_commonStrings(this_v)))
-        if (jexc != 0)
-            return 0
+        if (jm_contains_1__hO__xFeature(Features__uget_list(this_v), l_gameFeature) != 0)
+            jm_putF_3__hSOS(Features__uget_logUtil(this_v), jgetf_START(Features__uget_commonStrings(this_v)), this_v, jgetf_REMOVE(Features__uget_commonStrings(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_remove_1__hO__xFeature(Features__uget_list(this_v), l_gameFeature)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_remove_1__hO(Features__uget_list(this_v), l_gameFeature)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 func Features__m_init_0 this_v
@@ -165,131 +165,131 @@ func Features__m_init_0 this_v
     l_touchFeatureFactory = 0
     l_operatingSystemInterface = 0
     l_e = 0
-    while 1
-        l_gameFeatureFactory = GameFeatureFactory__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        l_inputFeatureFactory = InputFeatureFactory__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        l_sensorFeatureFactory = SensorFeatureFactory__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        l_touchFeatureFactory = TouchFeatureFactory__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        jm_addDefault_1__hU(this_v, jgetf_ARTIFICIAL_INTELLEGENCE_PROCESSOR(l_gameFeatureFactory))
-        if (jexc != 0)
-            exit
-        ok
-        jm_addDefault_1__hU(this_v, jgetf_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(l_gameFeatureFactory))
-        if (jexc != 0)
-            exit
-        ok
-        jm_addDefault_1__hU(this_v, jgetf_GAME_INPUT_LAYER_PROCESSOR(l_gameFeatureFactory))
-        if (jexc != 0)
-            exit
-        ok
-        jm_addDefault_1__hU(this_v, jgetf_TICKABLE_LAYER_PROCESSOR(l_gameFeatureFactory))
-        if (jexc != 0)
-            exit
-        ok
-        jm_addDefault_1__hU(this_v, jgetf_MULTI_KEY_PRESS(l_inputFeatureFactory))
-        if (jexc != 0)
-            exit
-        ok
-        jm_addDefault_1__hU(this_v, jgetf_REMOVE_DUPLICATE_KEY_PRESSES(l_inputFeatureFactory))
-        if (jexc != 0)
-            exit
-        ok
-        jm_addDefault_1__hU(this_v, jgetf_SCREEN_SHAKE(l_gameFeatureFactory))
-        if (jexc != 0)
-            exit
-        ok
-        jm_addDefault_1__hU(this_v, jgetf_POST_IMAGE_LOADING_MODIFICATION(l_gameFeatureFactory))
-        if (jexc != 0)
-            exit
-        ok
-        l_operatingSystemInterface = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())
-        if (jexc != 0)
-            exit
-        ok
-        if (jm_isOverScan_0(l_operatingSystemInterface) != 0)
-            jm_addDefault_1__hU(this_v, jgetf_NO_ORIENTATION(l_sensorFeatureFactory))
+        while 1
+            l_gameFeatureFactory = GameFeatureFactory__s_getInstance_0()
             if (jexc != 0)
                 exit
             ok
-            jm_addDefault_1__hU(this_v, jgetf_HIDE_SCREEN_BUTTONS(l_touchFeatureFactory))
+            l_inputFeatureFactory = InputFeatureFactory__s_getInstance_0()
             if (jexc != 0)
                 exit
+            ok
+            l_sensorFeatureFactory = SensorFeatureFactory__s_getInstance_0()
+            if (jexc != 0)
+                exit
+            ok
+            l_touchFeatureFactory = TouchFeatureFactory__s_getInstance_0()
+            if (jexc != 0)
+                exit
+            ok
+            jm_addDefault_1__hU(this_v, jgetf_ARTIFICIAL_INTELLEGENCE_PROCESSOR(l_gameFeatureFactory))
+            if (jexc != 0)
+                exit
+            ok
+            jm_addDefault_1__hU(this_v, jgetf_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(l_gameFeatureFactory))
+            if (jexc != 0)
+                exit
+            ok
+            jm_addDefault_1__hU(this_v, jgetf_GAME_INPUT_LAYER_PROCESSOR(l_gameFeatureFactory))
+            if (jexc != 0)
+                exit
+            ok
+            jm_addDefault_1__hU(this_v, jgetf_TICKABLE_LAYER_PROCESSOR(l_gameFeatureFactory))
+            if (jexc != 0)
+                exit
+            ok
+            jm_addDefault_1__hU(this_v, jgetf_MULTI_KEY_PRESS(l_inputFeatureFactory))
+            if (jexc != 0)
+                exit
+            ok
+            jm_addDefault_1__hU(this_v, jgetf_REMOVE_DUPLICATE_KEY_PRESSES(l_inputFeatureFactory))
+            if (jexc != 0)
+                exit
+            ok
+            jm_addDefault_1__hU(this_v, jgetf_SCREEN_SHAKE(l_gameFeatureFactory))
+            if (jexc != 0)
+                exit
+            ok
+            jm_addDefault_1__hU(this_v, jgetf_POST_IMAGE_LOADING_MODIFICATION(l_gameFeatureFactory))
+            if (jexc != 0)
+                exit
+            ok
+            l_operatingSystemInterface = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())
+            if (jexc != 0)
+                exit
+            ok
+            if (jm_isOverScan_0(l_operatingSystemInterface) != 0)
+                jm_addDefault_1__hU(this_v, jgetf_NO_ORIENTATION(l_sensorFeatureFactory))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_addDefault_1__hU(this_v, jgetf_HIDE_SCREEN_BUTTONS(l_touchFeatureFactory))
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                jm_addDefault_1__hU(this_v, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_addDefault_1__hU(this_v, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            jm_addDefault_1__hU(this_v, jgetf_TOUCH_ENABLED(l_touchFeatureFactory))
+            if (jexc != 0)
+                exit
+            ok
+            jm_addDefault_1__hU(this_v, jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()))
+            if (jexc != 0)
+                exit
+            ok
+            jm_addDefault_1__hU(this_v, jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0()))
+            if (jexc != 0)
+                exit
+            ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(Features__uget_commonStrings(this_v)), this_v, jgetf_INIT(Features__uget_commonStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if (jexc != 0)
+            return 0
+        ok
+    return 0
+    return 0
+func Features__m_isDefault_1__pO__xFeature this_v, p_gameFeature
+    l_gameFeature = 0
+    l_gameFeature = p_gameFeature
+        return jm_contains_1__hO__xFeature(Features__uget_defaultList(this_v), l_gameFeature)
+    return 0
+    return 0
+func Features__m_isFeature_1__pO__xFeature this_v, p_gameFeature
+    l_gameFeature = 0
+    l_gameFeature = p_gameFeature
+        return jm_contains_1__hO__xFeature(Features__uget_list(this_v), l_gameFeature)
+    return 0
+    return 0
+func Features__m_toggle_1__pO__xFeature this_v, p_gameFeature
+    l_gameFeature = 0
+    l_gameFeature = p_gameFeature
+        if (jm_isFeature_1__hO__xFeature(this_v, l_gameFeature) != 0)
+            jm_remove_1__hO__xFeature(this_v, l_gameFeature)
+            if (jexc != 0)
+                return 0
             ok
         else
-            jm_addDefault_1__hU(this_v, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))
+            jm_add_1__hO__xFeature(this_v, l_gameFeature)
             if (jexc != 0)
-                exit
-            ok
-            jm_addDefault_1__hU(this_v, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory))
-            if (jexc != 0)
-                exit
+                return 0
             ok
         ok
-        jm_addDefault_1__hU(this_v, jgetf_TOUCH_ENABLED(l_touchFeatureFactory))
-        if (jexc != 0)
-            exit
-        ok
-        jm_addDefault_1__hU(this_v, jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()))
-        if (jexc != 0)
-            exit
-        ok
-        jm_addDefault_1__hU(this_v, jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0()))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(Features__uget_commonStrings(this_v)), this_v, jgetf_INIT(Features__uget_commonStrings(this_v)), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func Features__m_isDefault_1__pO this_v, p_gameFeature
-    l_gameFeature = 0
-    l_gameFeature = p_gameFeature
-    return jm_contains_1__hO(Features__uget_defaultList(this_v), l_gameFeature)
-    return 0
-    return 0
-func Features__m_isFeature_1__pO this_v, p_gameFeature
-    l_gameFeature = 0
-    l_gameFeature = p_gameFeature
-    return jm_contains_1__hO(Features__uget_list(this_v), l_gameFeature)
-    return 0
-    return 0
-func Features__m_toggle_1__pO this_v, p_gameFeature
-    l_gameFeature = 0
-    l_gameFeature = p_gameFeature
-    if (jm_isFeature_1__hO(this_v, l_gameFeature) != 0)
-        jm_remove_1__hO(this_v, l_gameFeature)
-        if (jexc != 0)
-            return 0
-        ok
-    else
-        jm_add_1__hO(this_v, l_gameFeature)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

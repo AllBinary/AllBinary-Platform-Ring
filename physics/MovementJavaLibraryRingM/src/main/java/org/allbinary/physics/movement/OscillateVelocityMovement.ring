@@ -35,13 +35,13 @@ func OscillateVelocityMovement__init_3 this_v, p_speedBasicDecimal, p_oscillateM
     l_speedBasicDecimal = p_speedBasicDecimal
     l_oscillateMin = p_oscillateMin
     l_oscillateMax = p_oscillateMax
-    BasicConstantVelocityMovement__init_2(this_v, l_speedBasicDecimal, VelocityProperties__new_2(ji(jm_getUnscaled_0(l_speedBasicDecimal)), ji(jm_getUnscaled_0(l_speedBasicDecimal))))
-    if (jexc != 0)
-        return 0
-    ok
-    OscillateVelocityMovement__initFields(this_v)
-    OscillateVelocityMovement__uset_oscillateMin(this_v, l_oscillateMin)
-    OscillateVelocityMovement__uset_oscillateMax(this_v, l_oscillateMax)
+        BasicConstantVelocityMovement__init_2(this_v, l_speedBasicDecimal, VelocityProperties__new_2(ji(jm_getUnscaled_0(l_speedBasicDecimal)), ji(jm_getUnscaled_0(l_speedBasicDecimal))))
+        if (jexc != 0)
+            return 0
+        ok
+        OscillateVelocityMovement__initFields(this_v)
+        OscillateVelocityMovement__uset_oscillateMin(this_v, l_oscillateMin)
+        OscillateVelocityMovement__uset_oscillateMax(this_v, l_oscillateMax)
     return 0
     return 0
 func OscillateVelocityMovement__new_3 p_speedBasicDecimal, p_oscillateMin, p_oscillateMax
@@ -54,31 +54,31 @@ func OscillateVelocityMovement__new_3 p_speedBasicDecimal, p_oscillateMin, p_osc
     ok
     return this_v
     return 0
-func OscillateVelocityMovement__m_process_1__pO this_v, p_layer
+func OscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer this_v, p_layer
     l_layer = 0
     l_layer = p_layer
-    BasicConstantVelocityMovement__m_process_1__hO(this_v, l_layer)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((OscillateVelocityMovement__uget_oscillate(this_v) < OscillateVelocityMovement__uget_oscillateMin(this_v)) != 0)
-        OscillateVelocityMovement__uset_oscillatePositive(this_v, 1)
-    but ((OscillateVelocityMovement__uget_oscillate(this_v) > OscillateVelocityMovement__uget_oscillateMax(this_v)) != 0)
-        OscillateVelocityMovement__uset_oscillatePositive(this_v, 0)
-    ok
-    if (OscillateVelocityMovement__uget_oscillatePositive(this_v) != 0)
-        OscillateVelocityMovement__uset_oscillate(this_v, ji((OscillateVelocityMovement__uget_oscillate(this_v) + 1)))
-        jm_addint_1__hI(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this_v)), 2000)
+        BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this_v, l_layer)
         if (jexc != 0)
             return 0
         ok
-    else
-        OscillateVelocityMovement__uset_oscillate(this_v, ji((OscillateVelocityMovement__uget_oscillate(this_v) - 1)))
-        jm_subtractint_1__hI(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this_v)), 2000)
-        if (jexc != 0)
-            return 0
+        if ((OscillateVelocityMovement__uget_oscillate(this_v) < OscillateVelocityMovement__uget_oscillateMin(this_v)) != 0)
+            OscillateVelocityMovement__uset_oscillatePositive(this_v, 1)
+        but ((OscillateVelocityMovement__uget_oscillate(this_v) > OscillateVelocityMovement__uget_oscillateMax(this_v)) != 0)
+            OscillateVelocityMovement__uset_oscillatePositive(this_v, 0)
         ok
-    ok
+        if (OscillateVelocityMovement__uget_oscillatePositive(this_v) != 0)
+            OscillateVelocityMovement__uset_oscillate(this_v, ji((OscillateVelocityMovement__uget_oscillate(this_v) + 1)))
+            jm_addint_1__hI(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this_v)), 2000)
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            OscillateVelocityMovement__uset_oscillate(this_v, ji((OscillateVelocityMovement__uget_oscillate(this_v) - 1)))
+            jm_subtractint_1__hI(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this_v)), 2000)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 

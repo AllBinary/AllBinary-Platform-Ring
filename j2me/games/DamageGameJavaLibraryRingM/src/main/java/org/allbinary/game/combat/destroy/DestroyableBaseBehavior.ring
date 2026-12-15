@@ -45,7 +45,7 @@ func DestroyableBaseBehavior__init_0 this_v
     ok
     return DestroyableBaseBehavior__initFields(this_v)
     return 0
-func DestroyableBaseBehavior__new_0
+func DestroyableBaseBehavior__new_0 
     this_v = 0
     DestroyableBaseBehavior__clinit()
     this_v = jnew(jcid_DestroyableBaseBehavior, jsize_DestroyableBaseBehavior)
@@ -57,18 +57,18 @@ func DestroyableBaseBehavior__new_0
     return 0
 func DestroyableBaseBehavior__s_getInstance_0
     DestroyableBaseBehavior__clinit()
-    return DestroyableBaseBehavior__sget_instance()
+        return DestroyableBaseBehavior__sget_instance()
     return 0
     return 0
 func DestroyableBaseBehavior__m_getName_0 this_v
-    return jr_classNameOf(this_v)
+        return jr_classNameOf(this_v)
     return 0
     return 0
 func DestroyableBaseBehavior__m_isDestroyed_0 this_v
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DestroyableBaseBehavior__m_setDestroyed_1__pZ this_v, p_destroyed

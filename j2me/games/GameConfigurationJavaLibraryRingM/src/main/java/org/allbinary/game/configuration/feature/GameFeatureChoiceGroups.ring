@@ -62,7 +62,7 @@ func GameFeatureChoiceGroups__init_0 this_v
     GameFeatureChoiceGroups__initFields(this_v)
     return 0
     return 0
-func GameFeatureChoiceGroups__new_0
+func GameFeatureChoiceGroups__new_0 
     this_v = 0
     GameFeatureChoiceGroups__clinit()
     this_v = jnew(jcid_GameFeatureChoiceGroups, jsize_GameFeatureChoiceGroups)
@@ -74,27 +74,27 @@ func GameFeatureChoiceGroups__new_0
     return 0
 func GameFeatureChoiceGroups__s_getExclusiveInstance_0
     GameFeatureChoiceGroups__clinit()
-    return GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive()
+        return GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive()
     return 0
     return 0
 func GameFeatureChoiceGroups__s_getMultipleInstance_0
     GameFeatureChoiceGroups__clinit()
-    return GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple()
+        return GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple()
     return 0
     return 0
 func GameFeatureChoiceGroups__m_get_0 this_v
-    return GameFeatureChoiceGroups__uget_hashtable(this_v)
+        return GameFeatureChoiceGroups__uget_hashtable(this_v)
     return 0
     return 0
-func GameFeatureChoiceGroups__m_add_2__pSO this_v, p_name, p_list
+func GameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList this_v, p_name, p_list
     l_name = 0
     l_list = 0
     l_name = p_name
     l_list = p_list
-    jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(this_v), l_name, l_list)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_put_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__uget_hashtable(this_v), l_name, l_list)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

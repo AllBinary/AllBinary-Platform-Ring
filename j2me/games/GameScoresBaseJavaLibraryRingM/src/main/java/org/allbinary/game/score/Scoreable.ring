@@ -47,7 +47,7 @@ func Scoreable__init_1 this_v, p_points
         return 0
     ok
     Scoreable__initFields(this_v)
-    Scoreable__uset_points(this_v, l_points)
+        Scoreable__uset_points(this_v, l_points)
     return 0
     return 0
 func Scoreable__new_1 p_points
@@ -63,23 +63,23 @@ func Scoreable__new_1 p_points
 func Scoreable__m_addPoints_1__pI this_v, p_points
     l_points = 0
     l_points = p_points
-    Scoreable__uset_points(this_v, ji((Scoreable__uget_points(this_v) + l_points)))
+        Scoreable__uset_points(this_v, ji((Scoreable__uget_points(this_v) + l_points)))
     return 0
     return 0
 func Scoreable__m_removePoints_1__pI this_v, p_points
     l_points = 0
     l_points = p_points
-    Scoreable__uset_points(this_v, ji((Scoreable__uget_points(this_v) - l_points)))
+        Scoreable__uset_points(this_v, ji((Scoreable__uget_points(this_v) - l_points)))
     return 0
     return 0
 func Scoreable__m_setPoints_1__pI this_v, p_points
     l_points = 0
     l_points = p_points
-    Scoreable__uset_points(this_v, l_points)
+        Scoreable__uset_points(this_v, l_points)
     return 0
     return 0
 func Scoreable__m_getPoints_0 this_v
-    return Scoreable__uget_points(this_v)
+        return Scoreable__uget_points(this_v)
     return 0
     return 0
 

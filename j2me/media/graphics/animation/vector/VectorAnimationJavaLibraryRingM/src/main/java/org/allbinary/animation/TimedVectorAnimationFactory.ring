@@ -34,7 +34,7 @@ func TimedVectorAnimationFactory__init_0 this_v
     ok
     return TimedVectorAnimationFactory__initFields(this_v)
     return 0
-func TimedVectorAnimationFactory__new_0
+func TimedVectorAnimationFactory__new_0 
     this_v = 0
     TimedVectorAnimationFactory__clinit()
     this_v = jnew(jcid_TimedVectorAnimationFactory, jsize_TimedVectorAnimationFactory)
@@ -44,12 +44,12 @@ func TimedVectorAnimationFactory__new_0
     ok
     return this_v
     return 0
-func TimedVectorAnimationFactory__m_getInstance_2__pAO this_v, p_points, p_basicColor
+func TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor this_v, p_points, p_basicColor
     l_points = 0
     l_basicColor = 0
     l_points = p_points
     l_basicColor = p_basicColor
-    return TimedVectorAnimation__new_3(l_points, l_basicColor, AnimationBehavior__s_getInstance_0())
+        return TimedVectorAnimation__new_3(l_points, l_basicColor, AnimationBehavior__s_getInstance_0())
     return 0
     return 0
 

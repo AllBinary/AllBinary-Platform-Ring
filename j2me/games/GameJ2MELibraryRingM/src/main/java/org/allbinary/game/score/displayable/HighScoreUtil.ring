@@ -71,15 +71,15 @@ func HighScoreUtil__init_7 this_v, p_highScoresFactoryInterface, p_highScoresHel
         return 0
     ok
     HighScoreUtil__initFields(this_v)
-    HighScoreUtil__uset_highScoresFactoryInterface(this_v, l_highScoresFactoryInterface)
-    HighScoreUtil__uset_highScoresHelper(this_v, l_highScoresHelper)
-    HighScoreUtil__uset_highScoresArray(this_v, jm_getHighScoresArray_0(HighScoreUtil__uget_highScoresHelper(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    HighScoreUtil__uset_highScore(this_v, l_highScore)
-    HighScoreUtil__uset_abeClientInformation(this_v, l_abeClientInformation)
-    HighScoreUtil__uset_gameInfo(this_v, l_gameInfo)
+        HighScoreUtil__uset_highScoresFactoryInterface(this_v, l_highScoresFactoryInterface)
+        HighScoreUtil__uset_highScoresHelper(this_v, l_highScoresHelper)
+        HighScoreUtil__uset_highScoresArray(this_v, jm_getHighScoresArray_0(HighScoreUtil__uget_highScoresHelper(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        HighScoreUtil__uset_highScore(this_v, l_highScore)
+        HighScoreUtil__uset_abeClientInformation(this_v, l_abeClientInformation)
+        HighScoreUtil__uset_gameInfo(this_v, l_gameInfo)
     return 0
     return 0
 func HighScoreUtil__new_7 p_highScoresFactoryInterface, p_highScoresHelper, p_abeClientInformation, p_gameInfo, p_cmdListener, p_name, p_highScore
@@ -92,28 +92,28 @@ func HighScoreUtil__new_7 p_highScoresFactoryInterface, p_highScoresHelper, p_ab
     ok
     return this_v
     return 0
-func HighScoreUtil__m_setHighScoresArray_1__pA this_v, p_highScoresArray
+func HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA this_v, p_highScoresArray
     l_highScoresArray = 0
     l_highScoresArray = p_highScoresArray
-    HighScoreUtil__uset_highScoresArray(this_v, l_highScoresArray)
-    HighScoreUtil__uset_firstTime(this_v, 0)
-    jm_saveHighScore_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        HighScoreUtil__uset_highScoresArray(this_v, l_highScoresArray)
+        HighScoreUtil__uset_firstTime(this_v, 0)
+        jm_saveHighScore_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func HighScoreUtil__m_update_1__pS this_v, p_name
     l_name = 0
     l_name = p_name
-    jm_save_3__hOOS(HighScoreNamePersistanceSingleton__s_getInstance_0(), HighScoreUtil__uget_abeClientInformation(this_v), HighScoreUtil__uget_gameInfo(this_v), l_name)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setName_1__hS(HighScoreUtil__uget_highScore(this_v), l_name)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_save_3__hOOS(HighScoreNamePersistanceSingleton__s_getInstance_0(), HighScoreUtil__uget_abeClientInformation(this_v), HighScoreUtil__uget_gameInfo(this_v), l_name)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setName_1__hS(HighScoreUtil__uget_highScore(this_v), l_name)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func HighScoreUtil__m_saveHighScore_0 this_v
@@ -121,73 +121,73 @@ func HighScoreUtil__m_saveHighScore_0 this_v
     l_highScores = 0
     l_highScoresAsString = 0
     l_index = 0
-    jfirst_N80081 = 0
-    jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoreUtil__uget_commonStrings(this_v))), jm_toString_1__hO(StringUtil__s_getInstance_0(), HighScoreUtil__uget_highScore(this_v)))), this_v, jr_str(jr_lit("jls_a3e56dd859883685")))
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jr_alen(HighScoreUtil__uget_highScoresArray(this_v))
-    if (((HighScoreUtil__uget_firstTime(this_v) != 0) and ((l_size = 0) != 0)) != 0)
-        jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(this_v), jr_str(jr_lit("jls_09b0612f2607d98c")), this_v, jr_str(jr_lit("jls_a3e56dd859883685")))
+    jfirst_N80167 = 0
+        jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoreUtil__uget_commonStrings(this_v))), jm_toString_1__hO(StringUtil__s_getInstance_0(), HighScoreUtil__uget_highScore(this_v)))), this_v, jr_str(jr_lit("jls_a3e56dd859883685")))
         if (jexc != 0)
             return 0
         ok
-        jm_fetchHighScores_2__hOO(HighScoreUtil__uget_highScoresFactoryInterface(this_v), HighScoreUtil__uget_gameInfo(this_v), this_v)
+        l_size = jr_alen(HighScoreUtil__uget_highScoresArray(this_v))
+        if (((HighScoreUtil__uget_firstTime(this_v) != 0) and ((l_size = 0) != 0)) != 0)
+            jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(this_v), jr_str(jr_lit("jls_09b0612f2607d98c")), this_v, jr_str(jr_lit("jls_a3e56dd859883685")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_fetchHighScores_2__hOO(HighScoreUtil__uget_highScoresFactoryInterface(this_v), HighScoreUtil__uget_gameInfo(this_v), this_v)
+            if (jexc != 0)
+                return 0
+            ok
+            return 0
+        ok
+        l_highScores = 0
+        l_highScoresAsString = 0
+        l_index = 0
+        jfirst_N80167 = 1
+        while 1
+            if (not (jfirst_N80167 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N80167 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_highScores = jr_aget(HighScoreUtil__uget_highScoresArray(this_v), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            jm_addHighScore_1__hO(l_highScores, HighScoreUtil__uget_highScore(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            l_highScoresAsString = jm_toString_0(l_highScores)
+            if (jexc != 0)
+                exit
+            ok
+            jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_be407255949b5b85"))), l_highScoresAsString)), this_v, jr_str(jr_lit("jls_a3e56dd859883685")))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
             return 0
         ok
-        return 0
-    ok
-    l_highScores = 0
-    l_highScoresAsString = 0
-    l_index = 0
-    jfirst_N80081 = 1
-    while 1
-        if (not (jfirst_N80081 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N80081 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_highScores = jr_aget(HighScoreUtil__uget_highScoresArray(this_v), l_index)
+        jm_setHighScoresArray_1__hA(HighScoreUtil__uget_highScoresHelper(this_v), HighScoreUtil__uget_highScoresArray(this_v))
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_addHighScore_1__hO(l_highScores, HighScoreUtil__uget_highScore(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        l_highScoresAsString = jm_toString_0(l_highScores)
-        if (jexc != 0)
-            exit
-        ok
-        jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_be407255949b5b85"))), l_highScoresAsString)), this_v, jr_str(jr_lit("jls_a3e56dd859883685")))
-        if (jexc != 0)
-            exit
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setHighScoresArray_1__hA(HighScoreUtil__uget_highScoresHelper(this_v), HighScoreUtil__uget_highScoresArray(this_v))
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func HighScoreUtil__m_submit_1__pO this_v, p_myCanvas
+func HighScoreUtil__m_submit_1__pO__xMyCanvas this_v, p_myCanvas
     l_myCanvas = 0
     l_commandListener = 0
     l_myCanvas = p_myCanvas
-    l_commandListener = jm_getCustomCommandListener_0(l_myCanvas)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_commandAction_2__hOO(l_commandListener, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND(), l_myCanvas)
-    if (jexc != 0)
-        return 0
-    ok
+        l_commandListener = jm_getCustomCommandListener_0(l_myCanvas)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_commandAction_2__hOO(l_commandListener, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND(), l_myCanvas)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -28,14 +28,14 @@ func BasicArrayListD__initFields this_v
     return 0
     return 0
 func BasicArrayListD__init_0 this_v
-    BasicArrayListS__init_1(this_v, 7)
-    if (jexc != 0)
-        return 0
-    ok
-    BasicArrayListD__initFields(this_v)
+        BasicArrayListS__init_1(this_v, 7)
+        if (jexc != 0)
+            return 0
+        ok
+        BasicArrayListD__initFields(this_v)
     return 0
     return 0
-func BasicArrayListD__new_0
+func BasicArrayListD__new_0 
     this_v = 0
     BasicArrayListD__clinit()
     this_v = jnew(jcid_BasicArrayListD, jsize_BasicArrayListD)

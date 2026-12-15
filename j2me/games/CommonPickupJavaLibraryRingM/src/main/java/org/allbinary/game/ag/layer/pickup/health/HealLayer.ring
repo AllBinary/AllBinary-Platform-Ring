@@ -28,14 +28,14 @@ func HealLayer__initFields this_v
     return 0
     return 0
 func HealLayer__init_0 this_v
-    AllBinaryLayer__init_3(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0())
-    if (jexc != 0)
-        return 0
-    ok
-    HealLayer__initFields(this_v)
+        AllBinaryLayer__init_3(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0())
+        if (jexc != 0)
+            return 0
+        ok
+        HealLayer__initFields(this_v)
     return 0
     return 0
-func HealLayer__new_0
+func HealLayer__new_0 
     this_v = 0
     HealLayer__clinit()
     this_v = jnew(jcid_HealLayer, jsize_HealLayer)
@@ -45,25 +45,25 @@ func HealLayer__new_0
     ok
     return this_v
     return 0
-func HealLayer__m_paint_1__pO this_v, p_graphics
+func HealLayer__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0
     return 0
-func HealLayer__m_visit_1__pO this_v, p_healthInterface
+func HealLayer__m_visit_1__pO__xHealthInterface this_v, p_healthInterface
     l_healthInterface = 0
     l_healthInterface = p_healthInterface
-    if (jm_isAlive_0(l_healthInterface) != 0)
-        jm_healMax_0(l_healthInterface)
-        if (jexc != 0)
-            return 0
+        if (jm_isAlive_0(l_healthInterface) != 0)
+            jm_healMax_0(l_healthInterface)
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_putF_3__hSOS(HealLayer__uget_logUtil(this_v), jr_str(jr_lit("jls_3aadde9aa20f07e2")), this_v, jr_str(jr_lit("jls_e246c779473efd5b")))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    else
-        jm_putF_3__hSOS(HealLayer__uget_logUtil(this_v), jr_str(jr_lit("jls_3aadde9aa20f07e2")), this_v, jr_str(jr_lit("jls_e246c779473efd5b")))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

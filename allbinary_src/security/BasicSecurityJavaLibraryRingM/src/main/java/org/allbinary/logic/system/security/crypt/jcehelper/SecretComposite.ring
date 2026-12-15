@@ -44,9 +44,9 @@ func SecretComposite__init_3 this_v, p_secretKey, p_cipher, p_key
         return 0
     ok
     SecretComposite__initFields(this_v)
-    SecretComposite__uset_secretKey(this_v, l_secretKey)
-    SecretComposite__uset_cipher(this_v, l_cipher)
-    SecretComposite__uset_key(this_v, l_key)
+        SecretComposite__uset_secretKey(this_v, l_secretKey)
+        SecretComposite__uset_cipher(this_v, l_cipher)
+        SecretComposite__uset_key(this_v, l_key)
     return 0
     return 0
 func SecretComposite__new_3 p_secretKey, p_cipher, p_key
@@ -59,61 +59,61 @@ func SecretComposite__new_3 p_secretKey, p_cipher, p_key
     ok
     return this_v
     return 0
-func SecretComposite__m_encrypt_1__pA this_v, p_array
+func SecretComposite__m_encrypt_1__pA__xbyteA this_v, p_array
     l_array = 0
     l_array = p_array
-    l_array = jm_mutilate_1__hA(this_v, l_array)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_2__hUO(SecretComposite__uget_cipher(this_v), Cipher__sget_ENCRYPT_MODE(), SecretComposite__uget_secretKey(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_doFinal_1__hA(SecretComposite__uget_cipher(this_v), l_array)
+        l_array = jm_mutilate_1__hA(this_v, l_array)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_init_2__hUO(SecretComposite__uget_cipher(this_v), Cipher__sget_ENCRYPT_MODE(), SecretComposite__uget_secretKey(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_doFinal_1__hA(SecretComposite__uget_cipher(this_v), l_array)
     return 0
     return 0
-func SecretComposite__m_decrypt_1__pA this_v, p_array
+func SecretComposite__m_decrypt_1__pA__xbyteA this_v, p_array
     l_array = 0
     l_array = p_array
-    jm_init_2__hUO(SecretComposite__uget_cipher(this_v), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_mutilate_1__hU(this_v, jm_doFinal_1__hA(SecretComposite__uget_cipher(this_v), l_array))
+        jm_init_2__hUO(SecretComposite__uget_cipher(this_v), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_mutilate_1__hU(this_v, jm_doFinal_1__hA(SecretComposite__uget_cipher(this_v), l_array))
     return 0
     return 0
-func SecretComposite__m_mutilate_1__pA this_v, p_array
+func SecretComposite__m_mutilate_1__pA__xbyteA this_v, p_array
     l_array = 0
     l_index = 0
     jfirst_N66844 = 0
     l_value = 0
     l_array = p_array
-    l_index = 0
-    jfirst_N66844 = 1
-    while 1
-        if (not (jfirst_N66844 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N66844 = 0
-        if (not ((l_index < jr_alen(SecretComposite__uget_key(this_v))) != 0))
-            exit
-        ok
-        l_value = jr_aget(SecretComposite__uget_key(this_v), l_index)
-        if (jexc != 0)
-            exit
-        ok
-        if ((((l_value < 8) != 0) and ((l_value > 0) != 0)) != 0)
-            l_array = jm_xorByte_2__hAI(SecretComposite__uget_byteUtil(this_v), l_array, l_value)
+        l_index = 0
+        jfirst_N66844 = 1
+        while 1
+            if (not (jfirst_N66844 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N66844 = 0
+            if (not ((l_index < jr_alen(SecretComposite__uget_key(this_v))) != 0))
+                exit
+            ok
+            l_value = jr_aget(SecretComposite__uget_key(this_v), l_index)
             if (jexc != 0)
                 exit
             ok
+            if ((((l_value < 8) != 0) and ((l_value > 0) != 0)) != 0)
+                l_array = jm_xorByte_2__hAI(SecretComposite__uget_byteUtil(this_v), l_array, l_value)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_array
+        return l_array
     return 0
     return 0
 

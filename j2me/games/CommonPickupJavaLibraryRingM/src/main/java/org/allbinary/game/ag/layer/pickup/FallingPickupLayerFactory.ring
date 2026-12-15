@@ -34,7 +34,7 @@ func FallingPickupLayerFactory__init_0 this_v
     ok
     return FallingPickupLayerFactory__initFields(this_v)
     return 0
-func FallingPickupLayerFactory__new_0
+func FallingPickupLayerFactory__new_0 
     this_v = 0
     FallingPickupLayerFactory__clinit()
     this_v = jnew(jcid_FallingPickupLayerFactory, jsize_FallingPickupLayerFactory)
@@ -45,7 +45,7 @@ func FallingPickupLayerFactory__new_0
     return this_v
     return 0
 func FallingPickupLayerFactory__m_getInstance_0 this_v
-    return FallingPickupLayer__new_1(RemoteInfo__sget_REMOTE_INFO())
+        return FallingPickupLayer__new_1(RemoteInfo__sget_REMOTE_INFO())
     return 0
     return 0
 

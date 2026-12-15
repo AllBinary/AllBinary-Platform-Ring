@@ -39,7 +39,7 @@ func SensorGameUpdateProcessor__init_0 this_v
     ok
     return SensorGameUpdateProcessor__initFields(this_v)
     return 0
-func SensorGameUpdateProcessor__new_0
+func SensorGameUpdateProcessor__new_0 
     this_v = 0
     SensorGameUpdateProcessor__clinit()
     this_v = jnew(jcid_SensorGameUpdateProcessor, jsize_SensorGameUpdateProcessor)
@@ -49,39 +49,39 @@ func SensorGameUpdateProcessor__new_0
     ok
     return this_v
     return 0
-func SensorGameUpdateProcessor__m_setInputSensor_1__pO this_v, p_inputSensor
+func SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor this_v, p_inputSensor
     l_inputSensor = 0
     l_inputSensor = p_inputSensor
-    SensorGameUpdateProcessor__uset_inputSensor(this_v, l_inputSensor)
+        SensorGameUpdateProcessor__uset_inputSensor(this_v, l_inputSensor)
     return 0
     return 0
 func SensorGameUpdateProcessor__m_getInputSensor_0 this_v
-    return SensorGameUpdateProcessor__uget_inputSensor(this_v)
+        return SensorGameUpdateProcessor__uget_inputSensor(this_v)
     return 0
     return 0
-func SensorGameUpdateProcessor__m_process_1__pO this_v, p_anyType
+func SensorGameUpdateProcessor__m_process_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
     return 0
     return 0
-func SensorGameUpdateProcessor__m_sendNotifications_1__pO this_v, p_anyType
+func SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
     return 0
     return 0
 func SensorGameUpdateProcessor__m_isAnySensor_0 this_v
-    if ((SensorGameUpdateProcessor__uget_inputSensor(this_v) = NoAllBinarySensor__s_getInstance_0()) != 0)
-        return 0
-    else
-        return 1
-    ok
+        if ((SensorGameUpdateProcessor__uget_inputSensor(this_v) = NoAllBinarySensor__s_getInstance_0()) != 0)
+            return 0
+        else
+            return 1
+        ok
     return 0
     return 0
 func SensorGameUpdateProcessor__m_setNoSensors_0 this_v
-    jm_setInputSensor_1__hU(this_v, NoAllBinarySensor__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setInputSensor_1__hU(this_v, NoAllBinarySensor__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

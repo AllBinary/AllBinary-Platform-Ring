@@ -34,7 +34,7 @@ func NormalJ2MEGameInputMapping__init_0 this_v
     ok
     return NormalJ2MEGameInputMapping__initFields(this_v)
     return 0
-func NormalJ2MEGameInputMapping__new_0
+func NormalJ2MEGameInputMapping__new_0 
     this_v = 0
     NormalJ2MEGameInputMapping__clinit()
     this_v = jnew(jcid_NormalJ2MEGameInputMapping, jsize_NormalJ2MEGameInputMapping)
@@ -45,7 +45,7 @@ func NormalJ2MEGameInputMapping__new_0
     return this_v
     return 0
 func NormalJ2MEGameInputMapping__m_getDefault_0 this_v
-    return jm_getInputMapping_0(NormalJ2MEDefaultGameInputMapping__new_0())
+        return jm_getInputMapping_0(NormalJ2MEDefaultGameInputMapping__new_0())
     return 0
     return 0
 

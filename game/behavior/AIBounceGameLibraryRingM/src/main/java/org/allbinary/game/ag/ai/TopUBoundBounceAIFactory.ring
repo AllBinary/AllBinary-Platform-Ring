@@ -34,7 +34,7 @@ func TopUBoundBounceAIFactory__init_0 this_v
     ok
     return TopUBoundBounceAIFactory__initFields(this_v)
     return 0
-func TopUBoundBounceAIFactory__new_0
+func TopUBoundBounceAIFactory__new_0 
     this_v = 0
     TopUBoundBounceAIFactory__clinit()
     this_v = jnew(jcid_TopUBoundBounceAIFactory, jsize_TopUBoundBounceAIFactory)
@@ -44,7 +44,7 @@ func TopUBoundBounceAIFactory__new_0
     ok
     return this_v
     return 0
-func TopUBoundBounceAIFactory__m_getInstance_3__pOOO this_v, p_hashtable, p_ownerLayerInterface, p_gameInput
+func TopUBoundBounceAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput this_v, p_hashtable, p_ownerLayerInterface, p_gameInput
     l_hashtable = 0
     l_ownerLayerInterface = 0
     l_gameInput = 0
@@ -59,36 +59,36 @@ func TopUBoundBounceAIFactory__m_getInstance_3__pOOO this_v, p_hashtable, p_owne
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    l_velocityInterfaceCompositeInterface = l_ownerLayerInterface
-    l_velocityInterface = jm_getVelocityProperties_0(l_velocityInterfaceCompositeInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    l_maxDistancePerTick = (jishr(jm_getMaxForwardVelocity_0(l_velocityInterface), jm_getScaledFactor_0(jm_getVelocityXBasicDecimalP_0(l_velocityInterface))))
-    if (jexc != 0)
-        return 0
-    ok
-    l_halfWidth = ji((ji((ji(jr_imul(jm_getWidth_0(l_ownerLayerInterface), 2)) + l_maxDistancePerTick)) + 1))
-    if (jexc != 0)
-        return 0
-    ok
-    l_halfHeight = ji((ji((ji(jr_imul(jm_getHeight_0(l_ownerLayerInterface), 2)) + l_maxDistancePerTick)) + 1))
-    if (jexc != 0)
-        return 0
-    ok
-    l_point = jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_halfWidth, ji((l_halfHeight + 60)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_rectangle = Rectangle__new_3(l_point, (ji((ji((jm_getLastWidth_0(l_displayInfo) - l_halfWidth)) - jm_getX_0(l_point)))), (ji((ji((jm_getLastHeight_0(l_displayInfo) - l_halfHeight)) - jm_getY_0(l_point)))))
-    if (jexc != 0)
-        return 0
-    ok
-    return BoundBounceAI__new_4(l_ownerLayerInterface, l_gameInput, TopULayerBounds__new_1(l_rectangle), ReverseVelocityBoundsVisitor__new_1(l_ownerLayerInterface))
+        l_velocityInterfaceCompositeInterface = l_ownerLayerInterface
+        l_velocityInterface = jm_getVelocityProperties_0(l_velocityInterfaceCompositeInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        l_maxDistancePerTick = (jishr(jm_getMaxForwardVelocity_0(l_velocityInterface), jm_getScaledFactor_0(jm_getVelocityXBasicDecimalP_0(l_velocityInterface))))
+        if (jexc != 0)
+            return 0
+        ok
+        l_halfWidth = ji((ji((ji(jr_imul(jm_getWidth_0(l_ownerLayerInterface), 2)) + l_maxDistancePerTick)) + 1))
+        if (jexc != 0)
+            return 0
+        ok
+        l_halfHeight = ji((ji((ji(jr_imul(jm_getHeight_0(l_ownerLayerInterface), 2)) + l_maxDistancePerTick)) + 1))
+        if (jexc != 0)
+            return 0
+        ok
+        l_point = jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_halfWidth, ji((l_halfHeight + 60)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_rectangle = Rectangle__new_3(l_point, (ji((ji((jm_getLastWidth_0(l_displayInfo) - l_halfWidth)) - jm_getX_0(l_point)))), (ji((ji((jm_getLastHeight_0(l_displayInfo) - l_halfHeight)) - jm_getY_0(l_point)))))
+        if (jexc != 0)
+            return 0
+        ok
+        return BoundBounceAI__new_4(l_ownerLayerInterface, l_gameInput, TopULayerBounds__new_1(l_rectangle), ReverseVelocityBoundsVisitor__new_1(l_ownerLayerInterface))
     return 0
     return 0
 

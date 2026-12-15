@@ -34,7 +34,7 @@ func BasicArrayListCacheable__init_0 this_v
     ok
     return BasicArrayListCacheable__initFields(this_v)
     return 0
-func BasicArrayListCacheable__new_0
+func BasicArrayListCacheable__new_0 
     this_v = 0
     BasicArrayListCacheable__clinit()
     this_v = jnew(jcid_BasicArrayListCacheable, jsize_BasicArrayListCacheable)
@@ -45,7 +45,7 @@ func BasicArrayListCacheable__new_0
     return this_v
     return 0
 func BasicArrayListCacheable__m_getKey_0 this_v
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 

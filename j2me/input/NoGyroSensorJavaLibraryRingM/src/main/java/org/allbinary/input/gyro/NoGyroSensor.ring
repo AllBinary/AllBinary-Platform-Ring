@@ -33,13 +33,13 @@ func NoGyroSensor__init_0 this_v
         return 0
     ok
     NoGyroSensor__initFields(this_v)
-    jm_putF_3__hSOS(NoGyroSensor__uget_logUtil(this_v), jgetf_START(NoGyroSensor__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(NoGyroSensor__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(NoGyroSensor__uget_logUtil(this_v), jgetf_START(NoGyroSensor__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(NoGyroSensor__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func NoGyroSensor__new_0
+func NoGyroSensor__new_0 
     this_v = 0
     NoGyroSensor__clinit()
     this_v = jnew(jcid_NoGyroSensor, jsize_NoGyroSensor)
@@ -50,7 +50,7 @@ func NoGyroSensor__new_0
     return this_v
     return 0
 func NoGyroSensor__m_getOrientation_0 this_v
-    return Orientation__sget_NONE()
+        return Orientation__sget_NONE()
     return 0
     return 0
 func NoGyroSensor__m_onSensorChange_0 this_v

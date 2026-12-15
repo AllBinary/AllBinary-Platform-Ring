@@ -45,7 +45,7 @@ func NullAllBinaryGameCanvas__init_0 this_v
     ok
     return NullAllBinaryGameCanvas__initFields(this_v)
     return 0
-func NullAllBinaryGameCanvas__new_0
+func NullAllBinaryGameCanvas__new_0 
     this_v = 0
     NullAllBinaryGameCanvas__clinit()
     this_v = jnew(jcid_NullAllBinaryGameCanvas, jsize_NullAllBinaryGameCanvas)
@@ -56,51 +56,51 @@ func NullAllBinaryGameCanvas__new_0
     return this_v
     return 0
 func NullAllBinaryGameCanvas__m_getLayerManager_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func NullAllBinaryGameCanvas__m_addCommand_1__pO this_v, p_cmd
+func NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand this_v, p_cmd
     l_cmd = 0
     l_cmd = p_cmd
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func NullAllBinaryGameCanvas__m_getHeight_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func NullAllBinaryGameCanvas__m_getWidth_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func NullAllBinaryGameCanvas__m_removeCommand_1__pO this_v, p_cmd
+func NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand this_v, p_cmd
     l_cmd = 0
     l_cmd = p_cmd
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func NullAllBinaryGameCanvas__m_setCommandListener_1__pO this_v, p_l
+func NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener this_v, p_l
     l_l = 0
     l_l = p_l
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

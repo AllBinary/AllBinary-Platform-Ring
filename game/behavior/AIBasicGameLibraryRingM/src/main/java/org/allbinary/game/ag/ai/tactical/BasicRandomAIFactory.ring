@@ -34,7 +34,7 @@ func BasicRandomAIFactory__init_0 this_v
     ok
     return BasicRandomAIFactory__initFields(this_v)
     return 0
-func BasicRandomAIFactory__new_0
+func BasicRandomAIFactory__new_0 
     this_v = 0
     BasicRandomAIFactory__clinit()
     this_v = jnew(jcid_BasicRandomAIFactory, jsize_BasicRandomAIFactory)
@@ -44,7 +44,7 @@ func BasicRandomAIFactory__new_0
     ok
     return this_v
     return 0
-func BasicRandomAIFactory__m_getInstance_3__pOOO this_v, p_hashtable, p_ownerLayerInterface, p_gameInput
+func BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput this_v, p_hashtable, p_ownerLayerInterface, p_gameInput
     l_hashtable = 0
     l_ownerLayerInterface = 0
     l_gameInput = 0
@@ -53,21 +53,21 @@ func BasicRandomAIFactory__m_getInstance_3__pOOO this_v, p_hashtable, p_ownerLay
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    l_visitor = jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR())
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_visitor = 0) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_08b14a310e209c91"))))
+        l_visitor = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_AI_VISITOR())
         if (jexc != 0)
             return 0
         ok
-    ok
-    l_inputProbability = jm_get_1__hO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY())
-    if (jexc != 0)
-        return 0
-    ok
-    return BasicRandomAI__new_4(l_ownerLayerInterface, l_gameInput, l_inputProbability, l_visitor)
+        if ((l_visitor = 0) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_08b14a310e209c91"))))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        l_inputProbability = jm_get_1__hO__xAny(l_hashtable, InputProbability__sget_INPUT_PROBABILITY())
+        if (jexc != 0)
+            return 0
+        ok
+        return BasicRandomAI__new_4(l_ownerLayerInterface, l_gameInput, l_inputProbability, l_visitor)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

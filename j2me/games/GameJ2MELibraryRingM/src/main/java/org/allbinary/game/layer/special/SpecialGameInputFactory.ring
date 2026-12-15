@@ -45,7 +45,7 @@ func SpecialGameInputFactory__init_0 this_v
     ok
     return SpecialGameInputFactory__initFields(this_v)
     return 0
-func SpecialGameInputFactory__new_0
+func SpecialGameInputFactory__new_0 
     this_v = 0
     SpecialGameInputFactory__clinit()
     this_v = jnew(jcid_SpecialGameInputFactory, jsize_SpecialGameInputFactory)

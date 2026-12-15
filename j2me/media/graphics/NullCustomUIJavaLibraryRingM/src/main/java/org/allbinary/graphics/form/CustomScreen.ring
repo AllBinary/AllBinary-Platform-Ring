@@ -20,7 +20,7 @@ func CustomScreen__init_0 this_v
     ok
     return CustomScreen__initFields(this_v)
     return 0
-func CustomScreen__new_0
+func CustomScreen__new_0 
     this_v = 0
     CustomScreen__clinit()
     this_v = jnew(jcid_CustomScreen, jsize_CustomScreen)

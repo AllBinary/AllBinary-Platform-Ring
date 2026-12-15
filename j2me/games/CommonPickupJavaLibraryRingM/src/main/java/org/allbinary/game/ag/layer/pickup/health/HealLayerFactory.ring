@@ -34,7 +34,7 @@ func HealLayerFactory__init_0 this_v
     ok
     return HealLayerFactory__initFields(this_v)
     return 0
-func HealLayerFactory__new_0
+func HealLayerFactory__new_0 
     this_v = 0
     HealLayerFactory__clinit()
     this_v = jnew(jcid_HealLayerFactory, jsize_HealLayerFactory)
@@ -45,7 +45,7 @@ func HealLayerFactory__new_0
     return this_v
     return 0
 func HealLayerFactory__m_getInstance_0 this_v
-    return HealLayer__new_0()
+        return HealLayer__new_0()
     return 0
     return 0
 

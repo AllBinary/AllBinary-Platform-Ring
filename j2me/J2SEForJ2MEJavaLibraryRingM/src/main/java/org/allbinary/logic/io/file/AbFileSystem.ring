@@ -54,7 +54,7 @@ func AbFileSystem__init_0 this_v
     ok
     return AbFileSystem__initFields(this_v)
     return 0
-func AbFileSystem__new_0
+func AbFileSystem__new_0 
     this_v = 0
     AbFileSystem__clinit()
     this_v = jnew(jcid_AbFileSystem, jsize_AbFileSystem)
@@ -66,53 +66,53 @@ func AbFileSystem__new_0
     return 0
 func AbFileSystem__s_getInstance_0
     AbFileSystem__clinit()
-    return AbFileSystem__sget_instance()
+        return AbFileSystem__sget_instance()
     return 0
     return 0
 func AbFileSystem__m_isDirectoryOrFile_1__pS this_v, p_path
     l_path = 0
     l_file = 0
     l_path = p_path
-    l_file = File__new_1(l_path)
-    if (jexc != 0)
-        return 0
-    ok
-    return ((jm_isDirectory_0(l_file) != 0) or (jm_isFile_0(l_file) != 0))
+        l_file = File__new_1(l_path)
+        if (jexc != 0)
+            return 0
+        ok
+        return ((jm_isDirectory_0(l_file) != 0) or (jm_isFile_0(l_file) != 0))
     return 0
     return 0
 func AbFileSystem__m_isDirectory_1__pS this_v, p_path
     l_path = 0
     l_path = p_path
-    return jm_isDirectory_0(File__new_1(l_path))
+        return jm_isDirectory_0(File__new_1(l_path))
     return 0
     return 0
 func AbFileSystem__m_getFilesAsStringArrayForPath_1__pS this_v, p_currentDirPath
     l_currentDirPath = 0
     l_file = 0
     l_currentDirPath = p_currentDirPath
-    l_file = File__new_1(l_currentDirPath)
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_exists_0(l_file) != 0)
-        return jm_list_0(l_file)
-    else
-        return jm_getArrayInstance_0(StringUtil__s_getInstance_0())
-    ok
+        l_file = File__new_1(l_currentDirPath)
+        if (jexc != 0)
+            return 0
+        ok
+        if (jm_exists_0(l_file) != 0)
+            return jm_list_0(l_file)
+        else
+            return jm_getArrayInstance_0(StringUtil__s_getInstance_0())
+        ok
     return 0
     return 0
 func AbFileSystem__m_readAsString_1__pS this_v, p_fileName
     l_fileName = 0
     l_bytes = 0
     l_fileName = p_fileName
-    l_bytes = jr_newArray(1000000)
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_readAsString_2__hSA(this_v, l_fileName, l_bytes)
+        l_bytes = jr_newArray(1000000)
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_readAsString_2__hSA(this_v, l_fileName, l_bytes)
     return 0
     return 0
-func AbFileSystem__m_readAsString_2__pSA this_v, p_fileName, p_bytes
+func AbFileSystem__m_readAsString_2__pSA__xString_byteA this_v, p_fileName, p_bytes
     l_fileName = 0
     l_bytes = 0
     l_closeable = 0
@@ -122,76 +122,76 @@ func AbFileSystem__m_readAsString_2__pSA this_v, p_fileName, p_bytes
     jsave_N70581 = 0
     l_fileName = p_fileName
     l_bytes = p_bytes
-    l_closeable = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    while 1
-        l_idFile = FileInputStream__new_1(l_fileName)
-        if (jexc != 0)
-            exit
-        ok
-        l_closeable = l_idFile
-        l_size = jm_read_1__hA(l_idFile, l_bytes)
-        if (jexc != 0)
-            exit
-        ok
-        if ((l_size > 0) != 0)
-            return jr_newString3(l_bytes, 0, l_size)
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(AbFileSystem__uget_logUtil(this_v), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_44caf6cd209b48f2")), l_e)
+        l_closeable = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
         if (jexc != 0)
             return 0
         ok
-    ok
-    jsave_N70581 = jexc
-    jexc = 0
-    jm_close_1__hO(this_v, l_closeable)
-    if (jexc != 0)
-        return 0
-    ok
-    if (jexc = 0)
-        jexc = jsave_N70581
-    ok
-    if (jexc != 0)
-        return 0
-    ok
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        while 1
+            l_idFile = FileInputStream__new_1(l_fileName)
+            if (jexc != 0)
+                exit
+            ok
+            l_closeable = l_idFile
+            l_size = jm_read_1__hA(l_idFile, l_bytes)
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_size > 0) != 0)
+                return jr_newString3(l_bytes, 0, l_size)
+            ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(AbFileSystem__uget_logUtil(this_v), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_44caf6cd209b48f2")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jsave_N70581 = jexc
+        jexc = 0
+            jm_close_1__hO__xAny(this_v, l_closeable)
+            if (jexc != 0)
+                return 0
+            ok
+        if (jexc = 0)
+            jexc = jsave_N70581
+        ok
+        if (jexc != 0)
+            return 0
+        ok
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
-func AbFileSystem__m_close_1__pO this_v, p_closeable
+func AbFileSystem__m_close_1__pO__xAny this_v, p_closeable
     l_closeable = 0
     l_inputStream = 0
     l_e = 0
     l_closeable = p_closeable
-    while 1
-        if ((l_closeable != 0) != 0)
-            l_inputStream = (l_closeable)
-            jm_close_0(l_inputStream)
-            if (jexc != 0)
-                exit
+        while 1
+            if ((l_closeable != 0) != 0)
+                l_inputStream = (l_closeable)
+                jm_close_0(l_inputStream)
+                if (jexc != 0)
+                    exit
+                ok
             ok
+            return 1
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(AbFileSystem__uget_logUtil(this_v), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this_v)), this_v, jgetf_CLOSE(AbFileSystem__uget_commonStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            return 0
         ok
-        return 1
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(AbFileSystem__uget_logUtil(this_v), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this_v)), this_v, jgetf_CLOSE(AbFileSystem__uget_commonStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-        return 0
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func AbFileSystem__s_main_1__pA p_args
@@ -199,14 +199,14 @@ func AbFileSystem__s_main_1__pA p_args
     l_isDirectory = 0
     AbFileSystem__clinit()
     l_args = p_args
-    l_isDirectory = jm_isDirectory_1__hS(AbFileSystem__s_getInstance_0(), jr_str(jr_lit("jls_05e95479c4c60468")))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_println(jr_concat(jr_str(jr_lit("jls_4491089aeb83361d")), jr_strOfBool(l_isDirectory)))
-    if (jexc != 0)
-        return 0
-    ok
+        l_isDirectory = jm_isDirectory_1__hS(AbFileSystem__s_getInstance_0(), jr_str(jr_lit("jls_05e95479c4c60468")))
+        if (jexc != 0)
+            return 0
+        ok
+        jr_println(jr_concat(jr_str(jr_lit("jls_4491089aeb83361d")), jr_strOfBool(l_isDirectory)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

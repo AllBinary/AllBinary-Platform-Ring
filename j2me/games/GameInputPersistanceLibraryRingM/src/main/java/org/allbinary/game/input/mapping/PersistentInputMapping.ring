@@ -65,13 +65,13 @@ func PersistentInputMapping__initFields this_v
     return 0
 func PersistentInputMapping__s_getNullInstance_0
     PersistentInputMapping__clinit()
-    if ((PersistentInputMapping__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        PersistentInputMapping__sset_instance(PersistentInputMapping__new_1(jgetf_SAVED_INPUT_CONFIGURATION_RECORD_ID(GamePersistanceStrings__s_getInstance_0())))
-        if (jexc != 0)
-            return 0
+        if ((PersistentInputMapping__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            PersistentInputMapping__sset_instance(PersistentInputMapping__new_1(jgetf_SAVED_INPUT_CONFIGURATION_RECORD_ID(GamePersistanceStrings__s_getInstance_0())))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return PersistentInputMapping__sget_instance()
+        return PersistentInputMapping__sget_instance()
     return 0
     return 0
 func PersistentInputMapping__init_1 this_v, p_name
@@ -82,10 +82,10 @@ func PersistentInputMapping__init_1 this_v, p_name
         return 0
     ok
     PersistentInputMapping__initFields(this_v)
-    PersistentInputMapping__uset_inputPersistance(this_v, InputPersistance__new_1(l_name))
-    if (jexc != 0)
-        return 0
-    ok
+        PersistentInputMapping__uset_inputPersistance(this_v, InputPersistance__new_1(l_name))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PersistentInputMapping__new_1 p_name
@@ -99,67 +99,67 @@ func PersistentInputMapping__new_1 p_name
     return this_v
     return 0
 func PersistentInputMapping__m_getTotalMapped_0 this_v
-    return jm_size_0(jm_getHashtable_0(jm_getInputMapping_0(this_v)))
+        return jm_size_0(jm_getHashtable_0(jm_getInputMapping_0(this_v)))
     return 0
     return 0
 func PersistentInputMapping__m_isDefaultNew_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func PersistentInputMapping__m_getDefault_0 this_v
-    return InputToGameKeyMapping__s_getNullInstance_0()
+        return InputToGameKeyMapping__s_getNullInstance_0()
     return 0
     return 0
-func PersistentInputMapping__m_setDefault_1__pO this_v, p_abeClientInformation
+func PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface this_v, p_abeClientInformation
     l_abeClientInformation = 0
     l_abeClientInformation = p_abeClientInformation
-    jm_removeAll_0(jm_getInputMapping_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addMapping_1__hO(jm_getInputMapping_0(this_v), jm_getDefault_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_save_1__hO(this_v, l_abeClientInformation)
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func PersistentInputMapping__m_update_1__pO this_v, p_abeClientInformation
-    l_abeClientInformation = 0
-    l_abeClientInformation = p_abeClientInformation
-    jm_deleteAll_1__hO(PersistentInputMapping__uget_inputPersistance(this_v), l_abeClientInformation)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_save_1__hO(this_v, l_abeClientInformation)
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func PersistentInputMapping__m_save_1__pO this_v, p_abeClientInformation
-    l_abeClientInformation = 0
-    l_abeClientInformation = p_abeClientInformation
-    jm_save_2__hOU(PersistentInputMapping__uget_inputPersistance(this_v), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setInputToGameKeyMapping_1__hO(PersistentInputMapping__uget_inputMappingEvent(this_v), jm_getInputMapping_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_getInputMappingEventListenerInterface_0(this_v) != 0) != 0)
-        jm_onInputMappingEvent_1__hO(jm_getInputMappingEventListenerInterface_0(this_v), PersistentInputMapping__uget_inputMappingEvent(this_v))
+        jm_removeAll_0(jm_getInputMapping_0(this_v))
         if (jexc != 0)
             return 0
         ok
-    ok
+        jm_addMapping_1__hO(jm_getInputMapping_0(this_v), jm_getDefault_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_save_1__hO__xAbeClientInformationInterface(this_v, l_abeClientInformation)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PersistentInputMapping__m_init_1__pO this_v, p_abeClientInformation
+func PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface this_v, p_abeClientInformation
+    l_abeClientInformation = 0
+    l_abeClientInformation = p_abeClientInformation
+        jm_deleteAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this_v), l_abeClientInformation)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_save_1__hO__xAbeClientInformationInterface(this_v, l_abeClientInformation)
+        if (jexc != 0)
+            return 0
+        ok
+    return 0
+    return 0
+func PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface this_v, p_abeClientInformation
+    l_abeClientInformation = 0
+    l_abeClientInformation = p_abeClientInformation
+        jm_save_2__hOU(PersistentInputMapping__uget_inputPersistance(this_v), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setInputToGameKeyMapping_1__hO(PersistentInputMapping__uget_inputMappingEvent(this_v), jm_getInputMapping_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((jm_getInputMappingEventListenerInterface_0(this_v) != 0) != 0)
+            jm_onInputMappingEvent_1__hO(jm_getInputMappingEventListenerInterface_0(this_v), PersistentInputMapping__uget_inputMappingEvent(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+    return 0
+    return 0
+func PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface this_v, p_abeClientInformation
     l_abeClientInformation = 0
     l_e = 0
     l_list = 0
@@ -170,152 +170,152 @@ func PersistentInputMapping__m_init_1__pO this_v, p_abeClientInformation
     l_mappedToInput = 0
     l_gameActionInput = 0
     l_index = 0
-    jfirst_N72051 = 0
+    jfirst_N72094 = 0
     l_stringBuffer = 0
     l_abeClientInformation = p_abeClientInformation
-    jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this_v), jgetf_START(PersistentInputMapping__uget_commonStrings(this_v)), this_v, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    while 1
-        jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this_v), l_abeClientInformation)
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(PersistentInputMapping__uget_commonStrings(this_v)), this_v, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this_v)), l_e)
+        jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this_v), jgetf_START(PersistentInputMapping__uget_commonStrings(this_v)), this_v, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this_v)))
         if (jexc != 0)
             return 0
         ok
-        jm_deleteRecoreStore_1__hO(PersistentInputMapping__uget_inputPersistance(this_v), l_abeClientInformation)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_setDefault_1__hO(this_v, l_abeClientInformation)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this_v), l_abeClientInformation)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
-    l_list = jm_getList_0(PersistentInputMapping__uget_inputPersistance(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_totalMappedTo = 0
-    l_size = jm_size_0(l_list)
-    if (jexc != 0)
-        return 0
-    ok
-    l_hashtable = 0
-    l_enumeration = 0
-    l_mappedToInput = 0
-    l_gameActionInput = 0
-    l_index = 0
-    jfirst_N72051 = 1
-    while 1
-        if (not (jfirst_N72051 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N72051 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_hashtable = jr_aget(jgetf_objectArray(l_list), l_index)
-        if (jexc != 0)
-            exit
-        ok
-        l_enumeration = jm_keys_0(l_hashtable)
-        if (jexc != 0)
-            exit
-        ok
-        while (jm_hasMoreElements_1__hO(PersistentInputMapping__uget_enumerationUtil(this_v), l_enumeration) != 0)
-            l_mappedToInput = jm_nextElement_1__hO(PersistentInputMapping__uget_enumerationUtil(this_v), l_enumeration)
+        while 1
+            jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this_v), l_abeClientInformation)
             if (jexc != 0)
                 exit
             ok
-            l_gameActionInput = jm_get_1__hO(l_hashtable, l_mappedToInput)
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(PersistentInputMapping__uget_commonStrings(this_v)), this_v, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this_v), l_abeClientInformation)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_setDefault_1__hO__xAbeClientInformationInterface(this_v, l_abeClientInformation)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this_v), l_abeClientInformation)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if (jexc != 0)
+            return 0
+        ok
+        l_list = jm_getList_0(PersistentInputMapping__uget_inputPersistance(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_totalMappedTo = 0
+        l_size = jm_size_0(l_list)
+        if (jexc != 0)
+            return 0
+        ok
+        l_hashtable = 0
+        l_enumeration = 0
+        l_mappedToInput = 0
+        l_gameActionInput = 0
+        l_index = 0
+        jfirst_N72094 = 1
+        while 1
+            if (not (jfirst_N72094 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N72094 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_hashtable = jr_aget(jgetf_objectArray(l_list), l_index)
             if (jexc != 0)
                 exit
             ok
-            l_totalMappedTo = ji((l_totalMappedTo + 1))
-            jm_add_2__hOO(jm_getInputMapping_0(this_v), l_gameActionInput, l_mappedToInput)
+            l_enumeration = jm_keys_0(l_hashtable)
+            if (jexc != 0)
+                exit
+            ok
+            while (jm_hasMoreElements_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this_v), l_enumeration) != 0)
+                l_mappedToInput = jm_nextElement_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this_v), l_enumeration)
+                if (jexc != 0)
+                    exit
+                ok
+                l_gameActionInput = jm_get_1__hO__xInput(l_hashtable, l_mappedToInput)
+                if (jexc != 0)
+                    exit
+                ok
+                l_totalMappedTo = ji((l_totalMappedTo + 1))
+                jm_add_2__hOO__xInput_Input(jm_getInputMapping_0(this_v), l_gameActionInput, l_mappedToInput)
+                if (jexc != 0)
+                    exit
+                ok
+            end
             if (jexc != 0)
                 exit
             ok
         end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c0307beea0a432e0")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jm_getTotalMapped_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1103767f1c8dad6f")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, l_totalMappedTo)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c0307beea0a432e0")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jm_getTotalMapped_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1103767f1c8dad6f")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, l_totalMappedTo)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO this_v, p_inputMappingEventListenerInterface
+func PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface this_v, p_inputMappingEventListenerInterface
     l_inputMappingEventListenerInterface = 0
     l_inputMappingEventListenerInterface = p_inputMappingEventListenerInterface
-    PersistentInputMapping__uset_inputMappingEventListenerInterface(this_v, l_inputMappingEventListenerInterface)
+        PersistentInputMapping__uset_inputMappingEventListenerInterface(this_v, l_inputMappingEventListenerInterface)
     return 0
     return 0
 func PersistentInputMapping__m_getInputMappingEventListenerInterface_0 this_v
-    return PersistentInputMapping__uget_inputMappingEventListenerInterface(this_v)
+        return PersistentInputMapping__uget_inputMappingEventListenerInterface(this_v)
     return 0
     return 0
 func PersistentInputMapping__m_getInputMapping_0 this_v
-    return PersistentInputMapping__uget_inputMapping(this_v)
+        return PersistentInputMapping__uget_inputMapping(this_v)
     return 0
     return 0
-func PersistentInputMapping__m_isDelete_1__pO this_v, p_input
+func PersistentInputMapping__m_isDelete_1__pO__xInput this_v, p_input
     l_input = 0
     l_input = p_input
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PersistentInputMapping__m_isSystemInput_1__pO this_v, p_input
+func PersistentInputMapping__m_isSystemInput_1__pO__xInput this_v, p_input
     l_input = 0
     l_input = p_input
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

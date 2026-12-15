@@ -46,7 +46,7 @@ func ColorChangeEventHandler__init_0 this_v
     ColorChangeEventHandler__initFields(this_v)
     return 0
     return 0
-func ColorChangeEventHandler__new_0
+func ColorChangeEventHandler__new_0 
     this_v = 0
     ColorChangeEventHandler__clinit()
     this_v = jnew(jcid_ColorChangeEventHandler, jsize_ColorChangeEventHandler)
@@ -58,7 +58,7 @@ func ColorChangeEventHandler__new_0
     return 0
 func ColorChangeEventHandler__s_getInstance_0
     ColorChangeEventHandler__clinit()
-    return ColorChangeEventHandler__sget_eventHandler()
+        return ColorChangeEventHandler__sget_eventHandler()
     return 0
     return 0
 

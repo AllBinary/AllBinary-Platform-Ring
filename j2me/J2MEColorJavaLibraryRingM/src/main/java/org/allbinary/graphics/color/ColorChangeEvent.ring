@@ -35,11 +35,11 @@ func ColorChangeEvent__initFields this_v
 func ColorChangeEvent__init_1 this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    AllBinaryEventObject__init_1(this_v, l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
-    ColorChangeEvent__initFields(this_v)
+        AllBinaryEventObject__init_1(this_v, l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
+        ColorChangeEvent__initFields(this_v)
     return 0
     return 0
 func ColorChangeEvent__new_1 p_anyType
@@ -52,14 +52,14 @@ func ColorChangeEvent__new_1 p_anyType
     ok
     return this_v
     return 0
-func ColorChangeEvent__m_setBasicColorP_1__pO this_v, p_basicColor
+func ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor this_v, p_basicColor
     l_basicColor = 0
     l_basicColor = p_basicColor
-    ColorChangeEvent__uset_basicColor(this_v, l_basicColor)
+        ColorChangeEvent__uset_basicColor(this_v, l_basicColor)
     return 0
     return 0
 func ColorChangeEvent__m_getBasicColorP_0 this_v
-    return ColorChangeEvent__uget_basicColor(this_v)
+        return ColorChangeEvent__uget_basicColor(this_v)
     return 0
     return 0
 

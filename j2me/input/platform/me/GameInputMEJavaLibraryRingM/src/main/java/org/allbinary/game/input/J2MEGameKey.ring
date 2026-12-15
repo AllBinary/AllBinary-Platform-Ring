@@ -34,25 +34,25 @@ func J2MEGameKey__init_2 this_v, p_key, p_keyName
     l_inputFactory = 0
     l_key = p_key
     l_keyName = p_keyName
-    Input__init_2(this_v, l_key, l_keyName)
-    if (jexc != 0)
-        return 0
-    ok
-    J2MEGameKey__initFields(this_v)
-    l_id = jm_getId_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_id >= 0) != 0)
-        l_inputFactory = InputFactory__s_getInstance_0()
+        Input__init_2(this_v, l_key, l_keyName)
         if (jexc != 0)
             return 0
         ok
-        jm_add_2__hIO(l_inputFactory, l_id, this_v)
+        J2MEGameKey__initFields(this_v)
+        l_id = jm_getId_0(this_v)
         if (jexc != 0)
             return 0
         ok
-    ok
+        if ((l_id >= 0) != 0)
+            l_inputFactory = InputFactory__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_add_2__hIO(l_inputFactory, l_id, this_v)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func J2MEGameKey__new_2 p_key, p_keyName
@@ -66,7 +66,7 @@ func J2MEGameKey__new_2 p_key, p_keyName
     return this_v
     return 0
 func J2MEGameKey__m_toString_0 this_v
-    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_440b1c7dbbf08e1d"))), Input__m_toString_0(this_v)))
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_440b1c7dbbf08e1d"))), Input__m_toString_0(this_v)))
     return 0
     return 0
 func J2MEGameKey__s_getString_1__pI p_keyCode
@@ -74,15 +74,15 @@ func J2MEGameKey__s_getString_1__pI p_keyCode
     l_input = 0
     J2MEGameKey__clinit()
     l_keyCode = p_keyCode
-    l_input = jm_getInstanceById_1__hI(InputFactory__s_getInstance_0(), l_keyCode)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_input != 0) != 0)
-        return jm_getName_0(l_input)
-    else
-        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-    ok
+        l_input = jm_getInstanceById_1__hI(InputFactory__s_getInstance_0(), l_keyCode)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_input != 0) != 0)
+            return jm_getName_0(l_input)
+        else
+            return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

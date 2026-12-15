@@ -45,7 +45,7 @@ func NullRecordComparator__init_0 this_v
     ok
     return NullRecordComparator__initFields(this_v)
     return 0
-func NullRecordComparator__new_0
+func NullRecordComparator__new_0 
     this_v = 0
     NullRecordComparator__clinit()
     this_v = jnew(jcid_NullRecordComparator, jsize_NullRecordComparator)
@@ -55,12 +55,12 @@ func NullRecordComparator__new_0
     ok
     return this_v
     return 0
-func NullRecordComparator__m_compare_2__pAA this_v, p_rec1, p_rec2
+func NullRecordComparator__m_compare_2__pAA__xbyteA_byteA this_v, p_rec1, p_rec2
     l_rec1 = 0
     l_rec2 = 0
     l_rec1 = p_rec1
     l_rec2 = p_rec2
-    return 0
+        return 0
     return 0
     return 0
 

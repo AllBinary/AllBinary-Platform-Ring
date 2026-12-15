@@ -40,24 +40,24 @@ func DownTouchInputToGameKeyEventAction__initFields this_v
     return 0
 func DownTouchInputToGameKeyEventAction__s_getInstance_0
     DownTouchInputToGameKeyEventAction__clinit()
-    if ((DownTouchInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        DownTouchInputToGameKeyEventAction__sset_instance(DownTouchInputToGameKeyEventAction__new_0())
-        if (jexc != 0)
-            return 0
+        if ((DownTouchInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            DownTouchInputToGameKeyEventAction__sset_instance(DownTouchInputToGameKeyEventAction__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return DownTouchInputToGameKeyEventAction__sget_instance()
+        return DownTouchInputToGameKeyEventAction__sget_instance()
     return 0
     return 0
 func DownTouchInputToGameKeyEventAction__init_0 this_v
-    GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_f6026153c29eb60a")), jgetf_DOWN(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    DownTouchInputToGameKeyEventAction__initFields(this_v)
+        GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_f6026153c29eb60a")), jgetf_DOWN(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        DownTouchInputToGameKeyEventAction__initFields(this_v)
     return 0
     return 0
-func DownTouchInputToGameKeyEventAction__new_0
+func DownTouchInputToGameKeyEventAction__new_0 
     this_v = 0
     DownTouchInputToGameKeyEventAction__clinit()
     this_v = jnew(jcid_DownTouchInputToGameKeyEventAction, jsize_DownTouchInputToGameKeyEventAction)

@@ -35,12 +35,12 @@ func ArrayAI__init_3 this_v, p_artificialIntelligenceInterface, p_ownerLayerInte
     l_artificialIntelligenceInterface = p_artificialIntelligenceInterface
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    BasicAI__init_2(this_v, l_ownerLayerInterface, l_gameInput)
-    if (jexc != 0)
-        return 0
-    ok
-    ArrayAI__initFields(this_v)
-    ArrayAI__uset_artificialIntelligenceInterfaceArray(this_v, l_artificialIntelligenceInterface)
+        BasicAI__init_2(this_v, l_ownerLayerInterface, l_gameInput)
+        if (jexc != 0)
+            return 0
+        ok
+        ArrayAI__initFields(this_v)
+        ArrayAI__uset_artificialIntelligenceInterfaceArray(this_v, l_artificialIntelligenceInterface)
     return 0
     return 0
 func ArrayAI__new_3 p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput
@@ -53,35 +53,35 @@ func ArrayAI__new_3 p_artificialIntelligenceInterface, p_ownerLayerInterface, p_
     ok
     return this_v
     return 0
-func ArrayAI__m_processAI_1__pO this_v, p_allBinaryLayerManager
+func ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_size = 0
     l_index = 0
-    jfirst_N70194 = 0
+    jfirst_N70209 = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    l_size = jr_alen(ArrayAI__uget_artificialIntelligenceInterfaceArray(this_v))
-    l_index = 0
-    jfirst_N70194 = 1
-    while 1
-        if (not (jfirst_N70194 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N70194 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        jm_processAI_1__hO(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this_v), l_index), l_allBinaryLayerManager)
+        l_size = jr_alen(ArrayAI__uget_artificialIntelligenceInterfaceArray(this_v))
+        l_index = 0
+        jfirst_N70209 = 1
+        while 1
+            if (not (jfirst_N70209 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N70209 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this_v), l_index), l_allBinaryLayerManager)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func ArrayAI__m_getArtificialIntelligenceInterface_0 this_v
-    return ArrayAI__uget_artificialIntelligenceInterfaceArray(this_v)
+        return ArrayAI__uget_artificialIntelligenceInterfaceArray(this_v)
     return 0
     return 0
 

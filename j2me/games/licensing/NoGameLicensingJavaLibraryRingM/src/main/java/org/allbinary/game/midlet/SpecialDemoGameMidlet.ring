@@ -36,11 +36,11 @@ func SpecialDemoGameMidlet__init_4 this_v, p_clientInformationFactory, p_license
     l_licenseLoadingType = p_licenseLoadingType
     l_demoSetupFactory = p_demoSetupFactory
     l_licenseCheckRunnableFactory = p_licenseCheckRunnableFactory
-    DemoGameMidlet__init_1(this_v, l_clientInformationFactory)
-    if (jexc != 0)
-        return 0
-    ok
-    SpecialDemoGameMidlet__initFields(this_v)
+        DemoGameMidlet__init_1(this_v, l_clientInformationFactory)
+        if (jexc != 0)
+            return 0
+        ok
+        SpecialDemoGameMidlet__initFields(this_v)
     return 0
     return 0
 func SpecialDemoGameMidlet__new_4 p_clientInformationFactory, p_licenseLoadingType, p_demoSetupFactory, p_licenseCheckRunnableFactory
@@ -57,10 +57,10 @@ func SpecialDemoGameMidlet__m_initView_0 this_v
     return 0
     return 0
 func SpecialDemoGameMidlet__m_preInit_0 this_v
-    jm_init_0(LicenseServerInitFileUtil__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jm_init_0(LicenseServerInitFileUtil__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

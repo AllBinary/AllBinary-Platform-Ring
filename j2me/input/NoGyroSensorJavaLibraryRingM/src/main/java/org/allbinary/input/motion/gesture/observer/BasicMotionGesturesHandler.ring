@@ -40,7 +40,7 @@ func BasicMotionGesturesHandler__initFields this_v
     return 0
 func BasicMotionGesturesHandler__s_getInstance_0
     BasicMotionGesturesHandler__clinit()
-    return BasicMotionGesturesHandler__sget_SINGLETON()
+        return BasicMotionGesturesHandler__sget_SINGLETON()
     return 0
     return 0
 func BasicMotionGesturesHandler__init_0 this_v
@@ -51,7 +51,7 @@ func BasicMotionGesturesHandler__init_0 this_v
     BasicMotionGesturesHandler__initFields(this_v)
     return 0
     return 0
-func BasicMotionGesturesHandler__new_0
+func BasicMotionGesturesHandler__new_0 
     this_v = 0
     BasicMotionGesturesHandler__clinit()
     this_v = jnew(jcid_BasicMotionGesturesHandler, jsize_BasicMotionGesturesHandler)
@@ -61,17 +61,17 @@ func BasicMotionGesturesHandler__new_0
     ok
     return this_v
     return 0
-func BasicMotionGesturesHandler__m_process_2__pOO this_v, p_eventObject, p_eventListenerInterface
+func BasicMotionGesturesHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface this_v, p_eventObject, p_eventListenerInterface
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_baseMotionGestureEventListener = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    l_baseMotionGestureEventListener = l_eventListenerInterface
-    jm_onMotionGestureEvent_1__hO(l_baseMotionGestureEventListener, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        l_baseMotionGestureEventListener = l_eventListenerInterface
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(l_baseMotionGestureEventListener, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

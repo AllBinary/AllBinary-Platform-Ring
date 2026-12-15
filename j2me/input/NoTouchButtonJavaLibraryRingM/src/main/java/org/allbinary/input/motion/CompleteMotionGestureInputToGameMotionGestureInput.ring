@@ -50,7 +50,7 @@ func CompleteMotionGestureInputToGameMotionGestureInput__init_0 this_v
     ok
     return CompleteMotionGestureInputToGameMotionGestureInput__initFields(this_v)
     return 0
-func CompleteMotionGestureInputToGameMotionGestureInput__new_0
+func CompleteMotionGestureInputToGameMotionGestureInput__new_0 
     this_v = 0
     CompleteMotionGestureInputToGameMotionGestureInput__clinit()
     this_v = jnew(jcid_CompleteMotionGestureInputToGameMotionGestureInput, jsize_CompleteMotionGestureInputToGameMotionGestureInput)
@@ -62,14 +62,14 @@ func CompleteMotionGestureInputToGameMotionGestureInput__new_0
     return 0
 func CompleteMotionGestureInputToGameMotionGestureInput__s_getInstance_0
     CompleteMotionGestureInputToGameMotionGestureInput__clinit()
-    return CompleteMotionGestureInputToGameMotionGestureInput__sget_instance()
+        return CompleteMotionGestureInputToGameMotionGestureInput__sget_instance()
     return 0
     return 0
 func CompleteMotionGestureInputToGameMotionGestureInput__m_init_0 this_v
-    PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_366d5909d86472fa")), this_v, jgetf_INIT(CompleteMotionGestureInputToGameMotionGestureInput__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_366d5909d86472fa")), this_v, jgetf_INIT(CompleteMotionGestureInputToGameMotionGestureInput__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

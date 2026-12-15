@@ -54,7 +54,7 @@ func InGameOptionsFormFactory__init_0 this_v
     ok
     return InGameOptionsFormFactory__initFields(this_v)
     return 0
-func InGameOptionsFormFactory__new_0
+func InGameOptionsFormFactory__new_0 
     this_v = 0
     InGameOptionsFormFactory__clinit()
     this_v = jnew(jcid_InGameOptionsFormFactory, jsize_InGameOptionsFormFactory)
@@ -66,16 +66,16 @@ func InGameOptionsFormFactory__new_0
     return 0
 func InGameOptionsFormFactory__s_getInstance_0
     InGameOptionsFormFactory__clinit()
-    if ((InGameOptionsFormFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        InGameOptionsFormFactory__sset_instance(InGameOptionsFormFactory__new_0())
-        if (jexc != 0)
-            return 0
+        if ((InGameOptionsFormFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            InGameOptionsFormFactory__sset_instance(InGameOptionsFormFactory__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return InGameOptionsFormFactory__sget_instance()
+        return InGameOptionsFormFactory__sget_instance()
     return 0
     return 0
-func InGameOptionsFormFactory__m_init_5__pOOSOO this_v, p_commandListener, p_initInterface, p_title, p_backgrounBasicColor, p_foregroundBasicColor
+func InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor this_v, p_commandListener, p_initInterface, p_title, p_backgrounBasicColor, p_foregroundBasicColor
     l_commandListener = 0
     l_initInterface = 0
     l_title = 0
@@ -88,38 +88,38 @@ func InGameOptionsFormFactory__m_init_5__pOOSOO this_v, p_commandListener, p_ini
     l_title = p_title
     l_backgrounBasicColor = p_backgrounBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-    while 1
-        if ((InGameOptionsFormFactory__uget_SINGLETON(this_v) = CommandForm__s_getNullCommandForm_0()) != 0)
-            jm_init_0(l_initInterface)
-            if (jexc != 0)
-                exit
+        while 1
+            if ((InGameOptionsFormFactory__uget_SINGLETON(this_v) = CommandForm__s_getNullCommandForm_0()) != 0)
+                jm_init_0(l_initInterface)
+                if (jexc != 0)
+                    exit
+                ok
+                InGameOptionsFormFactory__uset_SINGLETON(this_v, InGameOptionsForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor))
+                if (jexc != 0)
+                    exit
+                ok
             ok
-            InGameOptionsFormFactory__uset_SINGLETON(this_v, InGameOptionsForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor))
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0)
-                exit
+                return 0
+            ok
+            jm_put_4__hSOSU(InGameOptionsFormFactory__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_INIT(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
             ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(InGameOptionsFormFactory__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_INIT(l_commonStrings), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func InGameOptionsFormFactory__m_get_0 this_v
-    return InGameOptionsFormFactory__uget_SINGLETON(this_v)
+        return InGameOptionsFormFactory__uget_SINGLETON(this_v)
     return 0
     return 0
 

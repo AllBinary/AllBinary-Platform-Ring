@@ -35,7 +35,7 @@ func DemoGameMidletState__init_0 this_v
     DemoGameMidletState__initFields(this_v)
     return 0
     return 0
-func DemoGameMidletState__new_0
+func DemoGameMidletState__new_0 
     this_v = 0
     DemoGameMidletState__clinit()
     this_v = jnew(jcid_DemoGameMidletState, jsize_DemoGameMidletState)

@@ -39,12 +39,12 @@ func RelativeLayerRelationship__init_3 this_v, p_layer, p_point, p_typesAllowedL
     l_layer = p_layer
     l_point = p_point
     l_typesAllowedList = p_typesAllowedList
-    RelativeRelationship__init_2(this_v, l_point, l_typesAllowedList)
-    if (jexc != 0)
-        return 0
-    ok
-    RelativeLayerRelationship__initFields(this_v)
-    RelativeLayerRelationship__uset_layer(this_v, l_layer)
+        RelativeRelationship__init_2(this_v, l_point, l_typesAllowedList)
+        if (jexc != 0)
+            return 0
+        ok
+        RelativeLayerRelationship__initFields(this_v)
+        RelativeLayerRelationship__uset_layer(this_v, l_layer)
     return 0
     return 0
 func RelativeLayerRelationship__new_3 p_layer, p_point, p_typesAllowedList
@@ -58,15 +58,15 @@ func RelativeLayerRelationship__new_3 p_layer, p_point, p_typesAllowedList
     return this_v
     return 0
 func RelativeLayerRelationship__m_getX_0 this_v
-    return ji((jm_getXP_0(RelativeLayerRelationship__uget_layer(this_v)) + RelativeRelationship__m_getX_0(this_v)))
+        return ji((jm_getXP_0(RelativeLayerRelationship__uget_layer(this_v)) + RelativeRelationship__m_getX_0(this_v)))
     return 0
     return 0
 func RelativeLayerRelationship__m_getY_0 this_v
-    return ji((jm_getYP_0(RelativeLayerRelationship__uget_layer(this_v)) + RelativeRelationship__m_getY_0(this_v)))
+        return ji((jm_getYP_0(RelativeLayerRelationship__uget_layer(this_v)) + RelativeRelationship__m_getY_0(this_v)))
     return 0
     return 0
 func RelativeLayerRelationship__m_getZ_0 this_v
-    return ji((jm_getZP_0(RelativeLayerRelationship__uget_layer(this_v)) + RelativeRelationship__m_getZ_0(this_v)))
+        return ji((jm_getZP_0(RelativeLayerRelationship__uget_layer(this_v)) + RelativeRelationship__m_getZ_0(this_v)))
     return 0
     return 0
 

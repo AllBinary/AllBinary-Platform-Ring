@@ -34,7 +34,7 @@ func MidletFactoryInterface__init_0 this_v
     ok
     return MidletFactoryInterface__initFields(this_v)
     return 0
-func MidletFactoryInterface__new_0
+func MidletFactoryInterface__new_0 
     this_v = 0
     MidletFactoryInterface__clinit()
     this_v = jnew(jcid_MidletFactoryInterface, jsize_MidletFactoryInterface)
@@ -45,7 +45,7 @@ func MidletFactoryInterface__new_0
     return this_v
     return 0
 func MidletFactoryInterface__m_getInstance_0 this_v
-    return AllBinaryMidlet__s_getNullInstance_0()
+        return AllBinaryMidlet__s_getNullInstance_0()
     return 0
     return 0
 

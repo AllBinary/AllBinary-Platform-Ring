@@ -36,10 +36,10 @@ func BufferedLineReader__init_1 this_v, p_file
         return 0
     ok
     BufferedLineReader__initFields(this_v)
-    BufferedLineReader__uset_tmpIn(this_v, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_file))))
-    if (jexc != 0)
-        return 0
-    ok
+        BufferedLineReader__uset_tmpIn(this_v, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BufferedLineReader__new_1 p_file
@@ -58,19 +58,19 @@ func BufferedLineReader__m_readUpToLines_1__pL this_v, p_readAheadIndex
     return 0
     return 0
 func BufferedLineReader__m_readLine_0 this_v
-    return jm_readLine_0(BufferedLineReader__uget_tmpIn(this_v))
+        return jm_readLine_0(BufferedLineReader__uget_tmpIn(this_v))
     return 0
     return 0
 func BufferedLineReader__m_ready_0 this_v
-    return jm_ready_0(BufferedLineReader__uget_tmpIn(this_v))
+        return jm_ready_0(BufferedLineReader__uget_tmpIn(this_v))
     return 0
     return 0
 func BufferedLineReader__m_getSize_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func BufferedLineReader__m_getCurrent_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 

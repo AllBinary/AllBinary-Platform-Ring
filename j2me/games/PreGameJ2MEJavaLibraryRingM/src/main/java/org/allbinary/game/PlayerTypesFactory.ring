@@ -58,7 +58,7 @@ func PlayerTypesFactory__init_0 this_v
     ok
     return PlayerTypesFactory__initFields(this_v)
     return 0
-func PlayerTypesFactory__new_0
+func PlayerTypesFactory__new_0 
     this_v = 0
     PlayerTypesFactory__clinit()
     this_v = jnew(jcid_PlayerTypesFactory, jsize_PlayerTypesFactory)
@@ -70,7 +70,7 @@ func PlayerTypesFactory__new_0
     return 0
 func PlayerTypesFactory__s_getInstance_0
     PlayerTypesFactory__clinit()
-    return PlayerTypesFactory__sget_SINGLETON()
+        return PlayerTypesFactory__sget_SINGLETON()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

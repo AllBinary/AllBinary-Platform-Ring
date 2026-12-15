@@ -51,7 +51,7 @@ func LifeResources__init_0 this_v
     LifeResources__initFields(this_v)
     return 0
     return 0
-func LifeResources__new_0
+func LifeResources__new_0 
     this_v = 0
     LifeResources__clinit()
     this_v = jnew(jcid_LifeResources, jsize_LifeResources)
@@ -63,7 +63,7 @@ func LifeResources__new_0
     return 0
 func LifeResources__s_getInstance_0
     LifeResources__clinit()
-    return LifeResources__sget_SINGLETON()
+        return LifeResources__sget_SINGLETON()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

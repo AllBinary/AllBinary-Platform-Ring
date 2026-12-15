@@ -45,21 +45,21 @@ func HealPickedUpLayerInterfaceFactory__initFields this_v
     return 0
 func HealPickedUpLayerInterfaceFactory__s_init_0
     HealPickedUpLayerInterfaceFactory__clinit()
-    HealPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(HealPickedUpLayerInterfaceFactory__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        HealPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(HealPickedUpLayerInterfaceFactory__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func HealPickedUpLayerInterfaceFactory__init_0 this_v
-    PickedUpLayerInterfaceFactory__init_3(this_v, jgetf_HEAL(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(HealthResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(HealthResources__s_getInstance_0())), 0))
-    if (jexc != 0)
-        return 0
-    ok
-    HealPickedUpLayerInterfaceFactory__initFields(this_v)
+        PickedUpLayerInterfaceFactory__init_3(this_v, jgetf_HEAL(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(HealthResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(HealthResources__s_getInstance_0())), 0))
+        if (jexc != 0)
+            return 0
+        ok
+        HealPickedUpLayerInterfaceFactory__initFields(this_v)
     return 0
     return 0
-func HealPickedUpLayerInterfaceFactory__new_0
+func HealPickedUpLayerInterfaceFactory__new_0 
     this_v = 0
     HealPickedUpLayerInterfaceFactory__clinit()
     this_v = jnew(jcid_HealPickedUpLayerInterfaceFactory, jsize_HealPickedUpLayerInterfaceFactory)
@@ -70,21 +70,21 @@ func HealPickedUpLayerInterfaceFactory__new_0
     return this_v
     return 0
 func HealPickedUpLayerInterfaceFactory__m_getTotal_0 this_v
-    return 1
+        return 1
     return 0
     return 0
 func HealPickedUpLayerInterfaceFactory__s_getInstance_0
     HealPickedUpLayerInterfaceFactory__clinit()
-    return HealPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface()
+        return HealPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface()
     return 0
     return 0
-func HealPickedUpLayerInterfaceFactory__m_process_1__pO this_v, p_sourceLayerInterface
+func HealPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer this_v, p_sourceLayerInterface
     l_sourceLayerInterface = 0
     l_sourceLayerInterface = p_sourceLayerInterface
-    jm_visit_1__hO(HealPickedUpLayerInterfaceFactory__uget_pool(this_v), l_sourceLayerInterface)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_visit_1__hO__xAllBinaryLayer(HealPickedUpLayerInterfaceFactory__uget_pool(this_v), l_sourceLayerInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

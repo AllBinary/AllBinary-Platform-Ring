@@ -46,7 +46,7 @@ func PickupLayerCircularStaticPool__init_0 this_v
     PickupLayerCircularStaticPool__initFields(this_v)
     return 0
     return 0
-func PickupLayerCircularStaticPool__new_0
+func PickupLayerCircularStaticPool__new_0 
     this_v = 0
     PickupLayerCircularStaticPool__clinit()
     this_v = jnew(jcid_PickupLayerCircularStaticPool, jsize_PickupLayerCircularStaticPool)
@@ -58,10 +58,10 @@ func PickupLayerCircularStaticPool__new_0
     return 0
 func PickupLayerCircularStaticPool__s_getInstance_0
     PickupLayerCircularStaticPool__clinit()
-    return PickupLayerCircularStaticPool__sget_SINGLETON()
+        return PickupLayerCircularStaticPool__sget_SINGLETON()
     return 0
     return 0
-func PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII this_v, p_pickedUpLayerInterfaceFactoryInterface, p_x, p_y, p_z
+func PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int this_v, p_pickedUpLayerInterfaceFactoryInterface, p_x, p_y, p_z
     l_pickedUpLayerInterfaceFactoryInterface = 0
     l_x = 0
     l_y = 0
@@ -71,19 +71,19 @@ func PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII this_v, p_pickedUp
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    l_pickupLayer = jm_getNextInstance_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_initXYZ_3__hIII(l_pickupLayer, l_x, l_y, l_z)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_2__hOU(l_pickupLayer, l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(l_pickedUpLayerInterfaceFactoryInterface))
-    if (jexc != 0)
-        return 0
-    ok
-    return l_pickupLayer
+        l_pickupLayer = jm_getNextInstance_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_initXYZ_3__hIII(l_pickupLayer, l_x, l_y, l_z)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_init_2__hOU(l_pickupLayer, l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(l_pickedUpLayerInterfaceFactoryInterface))
+        if (jexc != 0)
+            return 0
+        ok
+        return l_pickupLayer
     return 0
     return 0
 

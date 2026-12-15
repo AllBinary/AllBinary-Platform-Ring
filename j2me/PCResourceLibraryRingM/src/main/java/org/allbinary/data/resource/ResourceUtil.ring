@@ -53,7 +53,7 @@ func ResourceUtil__initFields this_v
     return 0
 func ResourceUtil__s_getInstance_0
     ResourceUtil__clinit()
-    return ResourceUtil__sget_instance()
+        return ResourceUtil__sget_instance()
     return 0
     return 0
 func ResourceUtil__init_0 this_v
@@ -64,7 +64,7 @@ func ResourceUtil__init_0 this_v
     ResourceUtil__initFields(this_v)
     return 0
     return 0
-func ResourceUtil__new_0
+func ResourceUtil__new_0 
     this_v = 0
     ResourceUtil__clinit()
     this_v = jnew(jcid_ResourceUtil, jsize_ResourceUtil)
@@ -79,11 +79,11 @@ func ResourceUtil__m_setLoadingPaths_2__pSS this_v, p_path, p_ext
     l_ext = 0
     l_path = p_path
     l_ext = p_ext
-    ResourceUtil__uset_path(this_v, l_path)
-    ResourceUtil__uset_ext(this_v, l_ext)
+        ResourceUtil__uset_path(this_v, l_path)
+        ResourceUtil__uset_ext(this_v, l_ext)
     return 0
     return 0
-func ResourceUtil__m_setClassLoader_1__pO this_v, p_classLoader
+func ResourceUtil__m_setClassLoader_1__pO__xClassLoader this_v, p_classLoader
     l_classLoader = 0
     l_classLoader = p_classLoader
     return 0
@@ -92,23 +92,23 @@ func ResourceUtil__m_getResourceAsStream_1__pS this_v, p_resource
     l_resource = 0
     l_inputStream = 0
     l_resource = p_resource
-    l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this_v, l_resource, 2)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_inputStream = 0) != 0)
-        l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this_v, l_resource, 1)
+        l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this_v, l_resource, 2)
         if (jexc != 0)
             return 0
         ok
         if ((l_inputStream = 0) != 0)
-            jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_b667dc9f8bec306d"))), l_resource))))
+            l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this_v, l_resource, 1)
             if (jexc != 0)
                 return 0
             ok
+            if ((l_inputStream = 0) != 0)
+                jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_b667dc9f8bec306d"))), l_resource))))
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
         ok
-    ok
-    return l_inputStream
+        return l_inputStream
     return 0
     return 0
 func ResourceUtil__m_getResourceAsStreamAtStart_2__pSI this_v, p_resource, p_startIndex
@@ -118,25 +118,25 @@ func ResourceUtil__m_getResourceAsStreamAtStart_2__pSI this_v, p_resource, p_sta
     l_byteArray = 0
     l_resource = p_resource
     l_startIndex = p_startIndex
-    l_inputStream = FileInputStream__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), ResourceUtil__uget_path(this_v)), l_resource), ResourceUtil__uget_ext(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_inputStream != 0) != 0)
-        l_byteArray = jr_newArray(jm_available_0(l_inputStream))
+        l_inputStream = FileInputStream__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), ResourceUtil__uget_path(this_v)), l_resource), ResourceUtil__uget_ext(this_v))))
         if (jexc != 0)
             return 0
         ok
-        jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray)
-        if (jexc != 0)
-            return 0
+        if ((l_inputStream != 0) != 0)
+            l_byteArray = jr_newArray(jm_available_0(l_inputStream))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray)
+            if (jexc != 0)
+                return 0
+            ok
+            return ByteArrayInputStream__new_1(l_byteArray)
         ok
-        return ByteArrayInputStream__new_1(l_byteArray)
-    ok
-    return l_inputStream
+        return l_inputStream
     return 0
     return 0
-func ResourceUtil__m_addResource_2__pSO this_v, p_resource, p_value
+func ResourceUtil__m_addResource_2__pSO__xString_Integer this_v, p_resource, p_value
     l_resource = 0
     l_value = 0
     l_resource = p_resource

@@ -41,32 +41,32 @@ func NumberStringHud__init_6 this_v, p_prependString, p_max, p_location, p_direc
     l_direction = p_direction
     l_bufferZone = p_bufferZone
     l_basicColor = p_basicColor
-    BasicHud__init_4(this_v, l_location, l_direction, l_bufferZone, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    NumberStringHud__initFields(this_v)
-    NumberStringHud__uset_prependString(this_v, l_prependString)
-    NumberStringHud__uset_PREPEND_STRING(this_v, jm_toCharArray_0(l_prependString))
-    if (jexc != 0)
-        return 0
-    ok
-    NumberStringHud__uset_valueString(this_v, jr_aget(jgetf_NUMBER_CHAR_ARRAYS(PrimitiveLongSingleton__s_getInstance_0()), 0))
-    if (jexc != 0)
-        return 0
-    ok
-    NumberStringHud__uset_primitiveLongUtil(this_v, PrimitiveLongUtil__s_createPowerOfTen_1__hI(ji((l_max + 1))))
-    if (jexc != 0)
-        return 0
-    ok
-    NumberStringHud__uset_max(this_v, l_max)
-    NumberStringHud__uset_value(this_v, 0)
-    if ((l_direction = 0) != 0)
-        jthrow(RuntimeException__new_1(jgetf_DIRECTION_EXCEPTION(BasicHudFactory__s_getInstance_0())))
+        BasicHud__init_4(this_v, l_location, l_direction, l_bufferZone, l_basicColor)
         if (jexc != 0)
             return 0
         ok
-    ok
+        NumberStringHud__initFields(this_v)
+        NumberStringHud__uset_prependString(this_v, l_prependString)
+        NumberStringHud__uset_PREPEND_STRING(this_v, jm_toCharArray_0(l_prependString))
+        if (jexc != 0)
+            return 0
+        ok
+        NumberStringHud__uset_valueString(this_v, jr_aget(jgetf_NUMBER_CHAR_ARRAYS(PrimitiveLongSingleton__s_getInstance_0()), 0))
+        if (jexc != 0)
+            return 0
+        ok
+        NumberStringHud__uset_primitiveLongUtil(this_v, PrimitiveLongUtil__s_createPowerOfTen_1__hI(ji((l_max + 1))))
+        if (jexc != 0)
+            return 0
+        ok
+        NumberStringHud__uset_max(this_v, l_max)
+        NumberStringHud__uset_value(this_v, 0)
+        if ((l_direction = 0) != 0)
+            jthrow(RuntimeException__new_1(jgetf_DIRECTION_EXCEPTION(BasicHudFactory__s_getInstance_0())))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func NumberStringHud__new_6 p_prependString, p_max, p_location, p_direction, p_bufferZone, p_basicColor
@@ -79,73 +79,73 @@ func NumberStringHud__new_6 p_prependString, p_max, p_location, p_direction, p_b
     ok
     return this_v
     return 0
-func NumberStringHud__m_updateMeasurement_1__pO this_v, p_graphics
+func NumberStringHud__m_updateMeasurement_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
-    l_font = jm_getFont_0(l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    NumberStringHud__uset_offset(this_v, ji((jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this_v)) + MyFontProcessor__s_defaultCharWidth_1__hO(l_font))))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicHud__m_updateMeasurement_1__hO(this_v, l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
+        l_font = jm_getFont_0(l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        NumberStringHud__uset_offset(this_v, ji((jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this_v)) + MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font))))
+        if (jexc != 0)
+            return 0
+        ok
+        BasicHud__m_updateMeasurement_1__hO__xGraphics(this_v, l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func NumberStringHud__m_get_0 this_v
-    return NumberStringHud__uget_value(this_v)
+        return NumberStringHud__uget_value(this_v)
     return 0
     return 0
 func NumberStringHud__m_add_1__pI this_v, p_value
     l_value = 0
     l_value = p_value
-    jm_set_1__hI(this_v, ji((NumberStringHud__uget_value(this_v) + l_value)))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_set_1__hI(this_v, ji((NumberStringHud__uget_value(this_v) + l_value)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func NumberStringHud__m_set_1__pI this_v, p_value
     l_value = 0
     l_value = p_value
-    NumberStringHud__uset_value(this_v, l_value)
-    if ((NumberStringHud__uget_value(this_v) > NumberStringHud__uget_max(this_v)) != 0)
-        NumberStringHud__uset_value(this_v, 0)
-    ok
-    NumberStringHud__uset_valueString(this_v, jm_getCharArray_1__hI(NumberStringHud__uget_primitiveLongUtil(this_v), NumberStringHud__uget_value(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    NumberStringHud__uset_valueTotalDigits(this_v, jm_getCurrentTotalDigits_0(NumberStringHud__uget_primitiveLongUtil(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        NumberStringHud__uset_value(this_v, l_value)
+        if ((NumberStringHud__uget_value(this_v) > NumberStringHud__uget_max(this_v)) != 0)
+            NumberStringHud__uset_value(this_v, 0)
+        ok
+        NumberStringHud__uset_valueString(this_v, jm_getCharArray_1__hI(NumberStringHud__uget_primitiveLongUtil(this_v), NumberStringHud__uget_value(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        NumberStringHud__uset_valueTotalDigits(this_v, jm_getCurrentTotalDigits_0(NumberStringHud__uget_primitiveLongUtil(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func NumberStringHud__m_reduce_1__pI this_v, p_value
     l_value = 0
     l_value = p_value
-    jm_set_1__hI(this_v, ji((NumberStringHud__uget_value(this_v) - l_value)))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_set_1__hI(this_v, ji((NumberStringHud__uget_value(this_v) - l_value)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func NumberStringHud__m_paint_1__pO this_v, p_graphics
+func NumberStringHud__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    BasicHud__m_paintDX_8__hOAIIAIII(this_v, l_graphics, NumberStringHud__uget_PREPEND_STRING(this_v), 0, jr_alen(NumberStringHud__uget_PREPEND_STRING(this_v)), NumberStringHud__uget_valueString(this_v), 0, NumberStringHud__uget_valueTotalDigits(this_v), NumberStringHud__uget_offset(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        BasicHud__m_paintDX_8__hOAIIAIII(this_v, l_graphics, NumberStringHud__uget_PREPEND_STRING(this_v), 0, jr_alen(NumberStringHud__uget_PREPEND_STRING(this_v)), NumberStringHud__uget_valueString(this_v), 0, NumberStringHud__uget_valueTotalDigits(this_v), NumberStringHud__uget_offset(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func NumberStringHud__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
+func NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int this_v, p_graphics, p_x, p_y
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -156,29 +156,29 @@ func NumberStringHud__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_process_1__hO(NumberStringHud__uget_myFontProcessor(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    l_charArray = NumberStringHud__uget_PREPEND_STRING(this_v)
-    l_len = jr_alen(NumberStringHud__uget_PREPEND_STRING(this_v))
-    l_charArray2 = NumberStringHud__uget_valueString(this_v)
-    l_len2 = NumberStringHud__uget_valueTotalDigits(this_v)
-    jm_setBasicColorP_2__hOU(NumberStringHud__uget_basicSetColorUtil(this_v), l_graphics, jm_getBasicColorP_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0, l_len2, ji((l_x - NumberStringHud__uget_offset(this_v))), l_y, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_process_1__hO__xGraphics(NumberStringHud__uget_myFontProcessor(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        l_charArray = NumberStringHud__uget_PREPEND_STRING(this_v)
+        l_len = jr_alen(NumberStringHud__uget_PREPEND_STRING(this_v))
+        l_charArray2 = NumberStringHud__uget_valueString(this_v)
+        l_len2 = NumberStringHud__uget_valueTotalDigits(this_v)
+        jm_setBasicColorP_2__hOU(NumberStringHud__uget_basicSetColorUtil(this_v), l_graphics, jm_getBasicColorP_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0, l_len2, ji((l_x - NumberStringHud__uget_offset(this_v))), l_y, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func NumberStringHud__m_paintThreed_1__pO this_v, p_graphics
+func NumberStringHud__m_paintThreed_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0

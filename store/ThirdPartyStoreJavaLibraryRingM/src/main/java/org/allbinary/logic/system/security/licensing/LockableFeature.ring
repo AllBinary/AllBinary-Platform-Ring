@@ -36,7 +36,7 @@ func LockableFeature__init_1 this_v, p_name
         return 0
     ok
     LockableFeature__initFields(this_v)
-    LockableFeature__uset_name(this_v, l_name)
+        LockableFeature__uset_name(this_v, l_name)
     return 0
     return 0
 func LockableFeature__new_1 p_name
@@ -50,7 +50,7 @@ func LockableFeature__new_1 p_name
     return this_v
     return 0
 func LockableFeature__m_getName_0 this_v
-    return LockableFeature__uget_name(this_v)
+        return LockableFeature__uget_name(this_v)
     return 0
     return 0
 

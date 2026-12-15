@@ -36,7 +36,7 @@ func ProgressPaintable__init_1 this_v, p_progressCanvas
         return 0
     ok
     ProgressPaintable__initFields(this_v)
-    ProgressPaintable__uset_progressCanvas(this_v, l_progressCanvas)
+        ProgressPaintable__uset_progressCanvas(this_v, l_progressCanvas)
     return 0
     return 0
 func ProgressPaintable__new_1 p_progressCanvas
@@ -49,13 +49,13 @@ func ProgressPaintable__new_1 p_progressCanvas
     ok
     return this_v
     return 0
-func ProgressPaintable__m_paint_1__pO this_v, p_graphics
+func ProgressPaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paint2_1__hO(ProgressPaintable__uget_progressCanvas(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paint2_1__hO__xGraphics(ProgressPaintable__uget_progressCanvas(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

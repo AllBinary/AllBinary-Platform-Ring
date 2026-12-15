@@ -81,7 +81,7 @@ func BasicHudFactory__initFields this_v
     return 0
 func BasicHudFactory__s_getInstance_0
     BasicHudFactory__clinit()
-    return BasicHudFactory__sget_instance()
+        return BasicHudFactory__sget_instance()
     return 0
     return 0
 func BasicHudFactory__init_0 this_v
@@ -92,7 +92,7 @@ func BasicHudFactory__init_0 this_v
     BasicHudFactory__initFields(this_v)
     return 0
     return 0
-func BasicHudFactory__new_0
+func BasicHudFactory__new_0 
     this_v = 0
     BasicHudFactory__clinit()
     this_v = jnew(jcid_BasicHudFactory, jsize_BasicHudFactory)

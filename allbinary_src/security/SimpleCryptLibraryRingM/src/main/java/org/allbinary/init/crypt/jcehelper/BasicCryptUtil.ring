@@ -58,7 +58,7 @@ func BasicCryptUtil__init_0 this_v
     ok
     return BasicCryptUtil__initFields(this_v)
     return 0
-func BasicCryptUtil__new_0
+func BasicCryptUtil__new_0 
     this_v = 0
     BasicCryptUtil__clinit()
     this_v = jnew(jcid_BasicCryptUtil, jsize_BasicCryptUtil)
@@ -70,10 +70,10 @@ func BasicCryptUtil__new_0
     return 0
 func BasicCryptUtil__s_getInstance_0
     BasicCryptUtil__clinit()
-    return BasicCryptUtil__sget_instance()
+        return BasicCryptUtil__sget_instance()
     return 0
     return 0
-func BasicCryptUtil__m_getDecryptedInputStream_2__pOO this_v, p_inputStream, p_cryptInterface
+func BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface this_v, p_inputStream, p_cryptInterface
     l_inputStream = 0
     l_cryptInterface = 0
     l_buffer = 0
@@ -83,46 +83,46 @@ func BasicCryptUtil__m_getDecryptedInputStream_2__pOO this_v, p_inputStream, p_c
     l_index = 0
     l_inputStream = p_inputStream
     l_cryptInterface = p_cryptInterface
-    l_buffer = ByteArrayOutputStream__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_ch = 0
-    while (1 != 0)
-        l_ch = jm_read_0(l_inputStream)
-        if (jexc != 0)
-            exit
-        ok
-        if ((l_ch = ((-1))) != 0)
-            exit
-        ok
-        jm_write_1__hI(l_buffer, l_ch)
-        if (jexc != 0)
-            exit
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    l_decrypted = jm_decrypt_1__hU(l_cryptInterface, jm_toByteArray_0(l_buffer))
-    if (jexc != 0)
-        return 0
-    ok
-    l_decryptedString = jr_newString1(l_decrypted)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = jm_indexOf_1__hS(l_decryptedString, BasicCryptUtil__uget_XML_START(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_index > 0) != 0)
-        l_decryptedString = jm_substring_1__hI(l_decryptedString, l_index)
+        l_buffer = ByteArrayOutputStream__new_0()
         if (jexc != 0)
             return 0
         ok
-    ok
-    return ByteArrayInputStream__new_1(jm_getByteArray_1__hS(BasicCryptUtil__uget_tsUtil(this_v), l_decryptedString))
+        l_ch = 0
+        while (1 != 0)
+            l_ch = jm_read_0(l_inputStream)
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_ch = ((-1))) != 0)
+                exit
+            ok
+            jm_write_1__hI(l_buffer, l_ch)
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        l_decrypted = jm_decrypt_1__hU(l_cryptInterface, jm_toByteArray_0(l_buffer))
+        if (jexc != 0)
+            return 0
+        ok
+        l_decryptedString = jr_newString1(l_decrypted)
+        if (jexc != 0)
+            return 0
+        ok
+        l_index = jm_indexOf_1__hS(l_decryptedString, BasicCryptUtil__uget_XML_START(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_index > 0) != 0)
+            l_decryptedString = jm_substring_1__hI(l_decryptedString, l_index)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        return ByteArrayInputStream__new_1(jm_getByteArray_1__hS(BasicCryptUtil__uget_tsUtil(this_v), l_decryptedString))
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -40,15 +40,15 @@ func CachePolicy__init_3 this_v, p_name, p_maxTime, p_maxSize
         return 0
     ok
     CachePolicy__initFields(this_v)
-    CachePolicy__uset_name(this_v, l_name)
-    jm_setMaxTime_1__hL(this_v, l_maxTime)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setMaxSize_1__hL(this_v, l_maxSize)
-    if (jexc != 0)
-        return 0
-    ok
+        CachePolicy__uset_name(this_v, l_name)
+        jm_setMaxTime_1__hL(this_v, l_maxTime)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setMaxSize_1__hL(this_v, l_maxSize)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func CachePolicy__new_3 p_name, p_maxTime, p_maxSize
@@ -62,27 +62,27 @@ func CachePolicy__new_3 p_name, p_maxTime, p_maxSize
     return this_v
     return 0
 func CachePolicy__m_getMaxTime_0 this_v
-    return CachePolicy__uget_maxTime(this_v)
+        return CachePolicy__uget_maxTime(this_v)
     return 0
     return 0
 func CachePolicy__m_setMaxTime_1__pL this_v, p_maxTime
     l_maxTime = 0
     l_maxTime = p_maxTime
-    CachePolicy__uset_maxTime(this_v, l_maxTime)
+        CachePolicy__uset_maxTime(this_v, l_maxTime)
     return 0
     return 0
 func CachePolicy__m_getMaxSize_0 this_v
-    return CachePolicy__uget_maxSize(this_v)
+        return CachePolicy__uget_maxSize(this_v)
     return 0
     return 0
 func CachePolicy__m_setMaxSize_1__pL this_v, p_maxSize
     l_maxSize = 0
     l_maxSize = p_maxSize
-    CachePolicy__uset_maxSize(this_v, l_maxSize)
+        CachePolicy__uset_maxSize(this_v, l_maxSize)
     return 0
     return 0
 func CachePolicy__m_getName_0 this_v
-    return CachePolicy__uget_name(this_v)
+        return CachePolicy__uget_name(this_v)
     return 0
     return 0
 

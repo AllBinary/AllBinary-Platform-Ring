@@ -49,7 +49,7 @@ func DamageUtil__initFields this_v
     return 0
 func DamageUtil__s_getInstance_0
     DamageUtil__clinit()
-    return DamageUtil__sget_instance()
+        return DamageUtil__sget_instance()
     return 0
     return 0
 func DamageUtil__init_0 this_v
@@ -60,7 +60,7 @@ func DamageUtil__init_0 this_v
     DamageUtil__initFields(this_v)
     return 0
     return 0
-func DamageUtil__new_0
+func DamageUtil__new_0 
     this_v = 0
     DamageUtil__clinit()
     this_v = jnew(jcid_DamageUtil, jsize_DamageUtil)
@@ -70,18 +70,18 @@ func DamageUtil__new_0
     ok
     return this_v
     return 0
-func DamageUtil__m_process_2__pOO this_v, p_damageableInterface, p_damageableInterface2
+func DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface this_v, p_damageableInterface, p_damageableInterface2
     l_damageableInterface = 0
     l_damageableInterface2 = 0
     l_damageableInterface = p_damageableInterface
     l_damageableInterface2 = p_damageableInterface2
-    jm_damage_2__hII(l_damageableInterface, jm_getDamage_1__hI(l_damageableInterface2, 0), 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_damage_2__hII(l_damageableInterface, jm_getDamage_1__hI(l_damageableInterface2, 0), 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func DamageUtil__m_debugDamage_2__pOO this_v, p_collidableInterfaceCompositeInterface1, p_collidableInterfaceCompositeInterface
+func DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer this_v, p_collidableInterfaceCompositeInterface1, p_collidableInterfaceCompositeInterface
     l_collidableInterfaceCompositeInterface1 = 0
     l_collidableInterfaceCompositeInterface = 0
     l_collidableDestroyableDamageableLayer = 0
@@ -89,45 +89,45 @@ func DamageUtil__m_debugDamage_2__pOO this_v, p_collidableInterfaceCompositeInte
     l_stringBuffer = 0
     l_collidableInterfaceCompositeInterface1 = p_collidableInterfaceCompositeInterface1
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
-    l_collidableDestroyableDamageableLayer = l_collidableInterfaceCompositeInterface
-    l_damage = jm_getDamage_1__hI(l_collidableDestroyableDamageableLayer, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_damage > 20000) != 0)
-        l_stringBuffer = StringMaker__new_0()
+        l_collidableDestroyableDamageableLayer = l_collidableInterfaceCompositeInterface
+        l_damage = jm_getDamage_1__hI(l_collidableDestroyableDamageableLayer, 0)
         if (jexc != 0)
             return 0
         ok
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_2fd21c0b9d0ae712")))
-        if (jexc != 0)
-            return 0
+        if ((l_damage > 20000) != 0)
+            l_stringBuffer = StringMaker__new_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_2fd21c0b9d0ae712")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_collidableInterfaceCompositeInterface1))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_8d186d2c85914c1e")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_collidableInterfaceCompositeInterface))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_a9fb3675d82a72d5")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_appendint_1__hI(l_stringBuffer, l_damage)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_putF_3__hSOS__xString_CollidableCompositeLayer_String(DamageUtil__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this_v))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_append_1__hS(l_stringBuffer, jm_toString_0(l_collidableInterfaceCompositeInterface1))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_8d186d2c85914c1e")))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_append_1__hS(l_stringBuffer, jm_toString_0(l_collidableInterfaceCompositeInterface))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_a9fb3675d82a72d5")))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_appendint_1__hI(l_stringBuffer, l_damage)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_putF_3__hSOS(DamageUtil__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -20,7 +20,7 @@ func CollisionProcessor__init_0 this_v
     ok
     return CollisionProcessor__initFields(this_v)
     return 0
-func CollisionProcessor__new_0
+func CollisionProcessor__new_0 
     this_v = 0
     CollisionProcessor__clinit()
     this_v = jnew(jcid_CollisionProcessor, jsize_CollisionProcessor)
@@ -30,12 +30,12 @@ func CollisionProcessor__new_0
     ok
     return this_v
     return 0
-func CollisionProcessor__m_isCollision_2__pOO this_v, p_myLayer, p_myLayer2
+func CollisionProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer this_v, p_myLayer, p_myLayer2
     l_myLayer = 0
     l_myLayer2 = 0
     l_myLayer = p_myLayer
     l_myLayer2 = p_myLayer2
-    return 0
+        return 0
     return 0
     return 0
 

@@ -53,14 +53,14 @@ func Direction__init_4 this_v, p_name, p_otherName, p_value, p_frameFactor
         return 0
     ok
     Direction__initFields(this_v)
-    Direction__uset_name(this_v, l_name)
-    Direction__uset_otherName(this_v, l_otherName)
-    Direction__uset_value(this_v, l_value)
-    Direction__uset_frameFactor(this_v, l_frameFactor)
-    jr_aset(Direction__sget_directionArray(), l_value, this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        Direction__uset_name(this_v, l_name)
+        Direction__uset_otherName(this_v, l_otherName)
+        Direction__uset_value(this_v, l_value)
+        Direction__uset_frameFactor(this_v, l_frameFactor)
+        jr_aset(Direction__sget_directionArray(), l_value, this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func Direction__new_4 p_name, p_otherName, p_value, p_frameFactor
@@ -77,56 +77,56 @@ func Direction__s_getInstance_1__pI p_direction
     l_direction = 0
     Direction__clinit()
     l_direction = p_direction
-    return jr_aget(Direction__sget_directionArray(), l_direction)
+        return jr_aget(Direction__sget_directionArray(), l_direction)
     return 0
     return 0
 func Direction__m_getValue_0 this_v
-    return Direction__uget_value(this_v)
+        return Direction__uget_value(this_v)
     return 0
     return 0
 func Direction__m_getFrameFactor_0 this_v
-    return Direction__uget_frameFactor(this_v)
+        return Direction__uget_frameFactor(this_v)
     return 0
     return 0
 func Direction__m_getOtherName_0 this_v
-    return Direction__uget_otherName(this_v)
+        return Direction__uget_otherName(this_v)
     return 0
     return 0
 func Direction__m_getName_0 this_v
-    return Direction__uget_name(this_v)
+        return Direction__uget_name(this_v)
     return 0
     return 0
 func Direction__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_29dc3cf1b162ef00")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_getName_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5fff04fe332a7bba")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getOtherName_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_06241f176de8f913")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, Direction__uget_value(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_29dc3cf1b162ef00")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5fff04fe332a7bba")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1(l_stringBuffer, jr_strOf(jm_getOtherName_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_06241f176de8f913")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, Direction__uget_value(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

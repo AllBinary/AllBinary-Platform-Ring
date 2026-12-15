@@ -47,15 +47,15 @@ func Feature__init_1 this_v, p_name
         return 0
     ok
     Feature__initFields(this_v)
-    Feature__uset_name(this_v, l_name)
-    Feature__s_add_2__hSO(l_name, this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_1__hO(ChangedGameFeatureListener__s_getInstance_0(), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        Feature__uset_name(this_v, l_name)
+        Feature__s_add_2__hSO(l_name, this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_1__hO(ChangedGameFeatureListener__s_getInstance_0(), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func Feature__new_1 p_name
@@ -72,7 +72,7 @@ func Feature__s_getInstance_1__pS p_name
     l_name = 0
     Feature__clinit()
     l_name = p_name
-    return jm_get_1__hS(Feature__sget_hashtable(), l_name)
+        return jm_get_1__hS(Feature__sget_hashtable(), l_name)
     return 0
     return 0
 func Feature__s_add_2__pSO p_name, p_gameFeature
@@ -81,18 +81,18 @@ func Feature__s_add_2__pSO p_name, p_gameFeature
     Feature__clinit()
     l_name = p_name
     l_gameFeature = p_gameFeature
-    jm_put_2__hSO(Feature__sget_hashtable(), l_name, l_gameFeature)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_put_2__hSO__xString_Feature(Feature__sget_hashtable(), l_name, l_gameFeature)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func Feature__m_toString_0 this_v
-    return jm_getName_0(this_v)
+        return jm_getName_0(this_v)
     return 0
     return 0
 func Feature__m_getName_0 this_v
-    return Feature__uget_name(this_v)
+        return Feature__uget_name(this_v)
     return 0
     return 0
 

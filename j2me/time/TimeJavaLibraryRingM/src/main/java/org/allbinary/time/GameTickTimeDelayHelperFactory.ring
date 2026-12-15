@@ -40,7 +40,7 @@ func GameTickTimeDelayHelperFactory__initFields this_v
     return 0
 func GameTickTimeDelayHelperFactory__s_getInstance_0
     GameTickTimeDelayHelperFactory__clinit()
-    return GameTickTimeDelayHelperFactory__sget_instance()
+        return GameTickTimeDelayHelperFactory__sget_instance()
     return 0
     return 0
 func GameTickTimeDelayHelperFactory__init_0 this_v
@@ -51,7 +51,7 @@ func GameTickTimeDelayHelperFactory__init_0 this_v
     GameTickTimeDelayHelperFactory__initFields(this_v)
     return 0
     return 0
-func GameTickTimeDelayHelperFactory__new_0
+func GameTickTimeDelayHelperFactory__new_0 
     this_v = 0
     GameTickTimeDelayHelperFactory__clinit()
     this_v = jnew(jcid_GameTickTimeDelayHelperFactory, jsize_GameTickTimeDelayHelperFactory)

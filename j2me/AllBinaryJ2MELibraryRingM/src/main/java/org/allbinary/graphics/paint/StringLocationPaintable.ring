@@ -36,7 +36,7 @@ func StringLocationPaintable__init_1 this_v, p_value
         return 0
     ok
     StringLocationPaintable__initFields(this_v)
-    StringLocationPaintable__uset_value(this_v, l_value)
+        StringLocationPaintable__uset_value(this_v, l_value)
     return 0
     return 0
 func StringLocationPaintable__new_1 p_value
@@ -49,17 +49,17 @@ func StringLocationPaintable__new_1 p_value
     ok
     return this_v
     return 0
-func StringLocationPaintable__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
+func StringLocationPaintable__m_paintXY_3__pOII__xGraphics_int_int this_v, p_graphics, p_x, p_y
     l_graphics = 0
     l_x = 0
     l_y = 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_drawString_4__hSIII(l_graphics, StringLocationPaintable__uget_value(this_v), l_x, l_y, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_drawString_4__hSIII(l_graphics, StringLocationPaintable__uget_value(this_v), l_x, l_y, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

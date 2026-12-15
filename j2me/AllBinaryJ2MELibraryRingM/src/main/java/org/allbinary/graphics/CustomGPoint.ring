@@ -43,7 +43,7 @@ func CustomGPoint__s_getInstance_1__pO p_point
     l_point = 0
     CustomGPoint__clinit()
     l_point = p_point
-    return CustomGPoint__new_3(jm_getX_0(l_point), jm_getY_0(l_point), jm_getZ_0(l_point))
+        return CustomGPoint__new_3(jm_getX_0(l_point), jm_getY_0(l_point), jm_getZ_0(l_point))
     return 0
     return 0
 func CustomGPoint__s_getInstance3_2__pII p_x, p_y
@@ -52,7 +52,7 @@ func CustomGPoint__s_getInstance3_2__pII p_x, p_y
     CustomGPoint__clinit()
     l_x = p_x
     l_y = p_y
-    return CustomGPoint__new_3(l_x, l_y, 3)
+        return CustomGPoint__new_3(l_x, l_y, 3)
     return 0
     return 0
 func CustomGPoint__init_3 this_v, p_x, p_y, p_z
@@ -62,11 +62,11 @@ func CustomGPoint__init_3 this_v, p_x, p_y, p_z
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    GPoint__init_3(this_v, l_x, l_y, l_z)
-    if (jexc != 0)
-        return 0
-    ok
-    CustomGPoint__initFields(this_v)
+        GPoint__init_3(this_v, l_x, l_y, l_z)
+        if (jexc != 0)
+            return 0
+        ok
+        CustomGPoint__initFields(this_v)
     return 0
     return 0
 func CustomGPoint__new_3 p_x, p_y, p_z
@@ -82,31 +82,31 @@ func CustomGPoint__new_3 p_x, p_y, p_z
 func CustomGPoint__m_setX_1__pI this_v, p_x
     l_x = 0
     l_x = p_x
-    CustomGPoint__uset_cx(this_v, l_x)
+        CustomGPoint__uset_cx(this_v, l_x)
     return 0
     return 0
 func CustomGPoint__m_getX_0 this_v
-    return CustomGPoint__uget_cx(this_v)
+        return CustomGPoint__uget_cx(this_v)
     return 0
     return 0
 func CustomGPoint__m_setY_1__pI this_v, p_y
     l_y = 0
     l_y = p_y
-    CustomGPoint__uset_cy(this_v, l_y)
+        CustomGPoint__uset_cy(this_v, l_y)
     return 0
     return 0
 func CustomGPoint__m_getY_0 this_v
-    return CustomGPoint__uget_cy(this_v)
+        return CustomGPoint__uget_cy(this_v)
     return 0
     return 0
 func CustomGPoint__m_setZ_1__pI this_v, p_z
     l_z = 0
     l_z = p_z
-    CustomGPoint__uset_cz(this_v, l_z)
+        CustomGPoint__uset_cz(this_v, l_z)
     return 0
     return 0
 func CustomGPoint__m_getZ_0 this_v
-    return CustomGPoint__uget_cz(this_v)
+        return CustomGPoint__uget_cz(this_v)
     return 0
     return 0
 

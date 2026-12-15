@@ -50,7 +50,7 @@ func SWTJOGLProcessor__init_0 this_v
     ok
     return SWTJOGLProcessor__initFields(this_v)
     return 0
-func SWTJOGLProcessor__new_0
+func SWTJOGLProcessor__new_0 
     this_v = 0
     SWTJOGLProcessor__clinit()
     this_v = jnew(jcid_SWTJOGLProcessor, jsize_SWTJOGLProcessor)
@@ -62,10 +62,10 @@ func SWTJOGLProcessor__new_0
     return 0
 func SWTJOGLProcessor__s_getInstance_0
     SWTJOGLProcessor__clinit()
-    return SWTJOGLProcessor__sget_instance()
+        return SWTJOGLProcessor__sget_instance()
     return 0
     return 0
-func SWTJOGLProcessor__m_init_2__pOO this_v, p_display, p_comp
+func SWTJOGLProcessor__m_init_2__pOO__xAny_Any this_v, p_display, p_comp
     l_display = 0
     l_comp = 0
     l_display = p_display
@@ -73,16 +73,16 @@ func SWTJOGLProcessor__m_init_2__pOO this_v, p_display, p_comp
     return 0
     return 0
 func SWTJOGLProcessor__m_isHolderCreated_0 this_v
-    return jgetf_isCreated(SWTJOGLProcessor__uget_glHolder(this_v))
+        return jgetf_isCreated(SWTJOGLProcessor__uget_glHolder(this_v))
     return 0
     return 0
-func SWTJOGLProcessor__m_setRenderer_1__pO this_v, p_renderer
+func SWTJOGLProcessor__m_setRenderer_1__pO__xAny this_v, p_renderer
     l_renderer = 0
     l_renderer = p_renderer
     return 0
     return 0
 func SWTJOGLProcessor__m_isJOGL_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func SWTJOGLProcessor__m_createSurface_0 this_v
@@ -91,7 +91,7 @@ func SWTJOGLProcessor__m_createSurface_0 this_v
 func SWTJOGLProcessor__m_onSurfaceCreated_0 this_v
     return 0
     return 0
-func SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO this_v, p_event
+func SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny this_v, p_event
     l_event = 0
     l_event = p_event
     return 0
@@ -109,7 +109,7 @@ func SWTJOGLProcessor__m_onSurfaceChangedWH_2__pII this_v, p_width, p_height
 func SWTJOGLProcessor__m_addListener_0 this_v
     return 0
     return 0
-func SWTJOGLProcessor__m_addListeners_1__pO this_v, p_midlet
+func SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet this_v, p_midlet
     l_midlet = 0
     l_midlet = p_midlet
     return 0
@@ -129,23 +129,23 @@ func SWTJOGLProcessor__m_setCustom_3__pIID this_v, p_width, p_height, p_ratio
     l_ratio = p_ratio
     return 0
     return 0
-func SWTJOGLProcessor__m_setRatioProcessor_1__pO this_v, p_ratioProcessor
+func SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor this_v, p_ratioProcessor
     l_ratioProcessor = 0
     l_ratioProcessor = p_ratioProcessor
     return 0
     return 0
-func SWTJOGLProcessor__m_charWidth_2__pOC this_v, p_font, p_ch
+func SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char this_v, p_font, p_ch
     l_font = 0
     l_ch = 0
     l_font = p_font
     l_ch = p_ch
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func SWTJOGLProcessor__m_charsWidth_4__pOAII this_v, p_font, p_ch, p_offset, p_length
+func SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int this_v, p_font, p_ch, p_offset, p_length
     l_font = 0
     l_ch = 0
     l_offset = 0
@@ -154,24 +154,24 @@ func SWTJOGLProcessor__m_charsWidth_4__pOAII this_v, p_font, p_ch, p_offset, p_l
     l_ch = p_ch
     l_offset = p_offset
     l_length = p_length
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func SWTJOGLProcessor__m_stringWidth_2__pOS this_v, p_font, p_str
+func SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String this_v, p_font, p_str
     l_font = 0
     l_str = 0
     l_font = p_font
     l_str = p_str
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func SWTJOGLProcessor__m_substringWidth_4__pOSII this_v, p_font, p_str, p_offset, p_len
+func SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int this_v, p_font, p_str, p_offset, p_len
     l_font = 0
     l_str = 0
     l_offset = 0
@@ -180,10 +180,10 @@ func SWTJOGLProcessor__m_substringWidth_4__pOSII this_v, p_font, p_str, p_offset
     l_str = p_str
     l_offset = p_offset
     l_len = p_len
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // jclass SWTJOGLProcessor_1 extends GLHolder
@@ -209,7 +209,7 @@ func SWTJOGLProcessor_1__new_1 p_jouter
     ok
     return this_v
     return 0
-func SWTJOGLProcessor_1__m_run_1__pO this_v, p_renderer
+func SWTJOGLProcessor_1__m_run_1__pO__xAny this_v, p_renderer
     l_renderer = 0
     l_renderer = p_renderer
     return 0

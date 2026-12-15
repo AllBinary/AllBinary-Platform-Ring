@@ -45,7 +45,7 @@ func NullEmulatorView__init_0 this_v
     ok
     return NullEmulatorView__initFields(this_v)
     return 0
-func NullEmulatorView__new_0
+func NullEmulatorView__new_0 
     this_v = 0
     NullEmulatorView__clinit()
     this_v = jnew(jcid_NullEmulatorView, jsize_NullEmulatorView)
@@ -55,17 +55,17 @@ func NullEmulatorView__new_0
     ok
     return this_v
     return 0
-func NullEmulatorView__m_setMidlet_1__pO this_v, p_midlet
+func NullEmulatorView__m_setMidlet_1__pO__xMIDlet this_v, p_midlet
     l_midlet = 0
     l_midlet = p_midlet
     return 0
     return 0
-func NullEmulatorView__m_onEmulatorInitComplete_1__pO this_v, p_midletActivity
+func NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny this_v, p_midletActivity
     l_midletActivity = 0
     l_midletActivity = p_midletActivity
     return 0
     return 0
-func NullEmulatorView__m_onSetDisplayable_1__pO this_v, p_displayable
+func NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable this_v, p_displayable
     l_displayable = 0
     l_displayable = p_displayable
     return 0

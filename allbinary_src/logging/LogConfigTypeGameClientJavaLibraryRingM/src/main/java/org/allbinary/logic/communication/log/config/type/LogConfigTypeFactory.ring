@@ -53,7 +53,7 @@ func LogConfigTypeFactory__initFields this_v
     return 0
 func LogConfigTypeFactory__s_getInstance_0
     LogConfigTypeFactory__clinit()
-    return LogConfigTypeFactory__sget_instance()
+        return LogConfigTypeFactory__sget_instance()
     return 0
     return 0
 func LogConfigTypeFactory__init_0 this_v
@@ -62,17 +62,17 @@ func LogConfigTypeFactory__init_0 this_v
         return 0
     ok
     LogConfigTypeFactory__initFields(this_v)
-    jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_FACTORYERROR(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xLogConfigType(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_FACTORYERROR(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func LogConfigTypeFactory__new_0
+func LogConfigTypeFactory__new_0 
     this_v = 0
     LogConfigTypeFactory__clinit()
     this_v = jnew(jcid_LogConfigTypeFactory, jsize_LogConfigTypeFactory)

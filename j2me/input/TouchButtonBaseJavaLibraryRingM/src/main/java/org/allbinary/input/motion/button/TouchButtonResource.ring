@@ -30,8 +30,8 @@ func TouchButtonResource__init_2 this_v, p_resource, p_hint
         return 0
     ok
     TouchButtonResource__initFields(this_v)
-    TouchButtonResource__uset_RESOURCE(this_v, l_resource)
-    TouchButtonResource__uset_HINT(this_v, l_hint)
+        TouchButtonResource__uset_RESOURCE(this_v, l_resource)
+        TouchButtonResource__uset_HINT(this_v, l_hint)
     return 0
     return 0
 func TouchButtonResource__new_2 p_resource, p_hint

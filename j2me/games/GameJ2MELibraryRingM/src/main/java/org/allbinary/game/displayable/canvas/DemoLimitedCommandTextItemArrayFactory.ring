@@ -50,7 +50,7 @@ func DemoLimitedCommandTextItemArrayFactory__init_0 this_v
     ok
     return DemoLimitedCommandTextItemArrayFactory__initFields(this_v)
     return 0
-func DemoLimitedCommandTextItemArrayFactory__new_0
+func DemoLimitedCommandTextItemArrayFactory__new_0 
     this_v = 0
     DemoLimitedCommandTextItemArrayFactory__clinit()
     this_v = jnew(jcid_DemoLimitedCommandTextItemArrayFactory, jsize_DemoLimitedCommandTextItemArrayFactory)
@@ -62,11 +62,11 @@ func DemoLimitedCommandTextItemArrayFactory__new_0
     return 0
 func DemoLimitedCommandTextItemArrayFactory__s_getInstance_0
     DemoLimitedCommandTextItemArrayFactory__clinit()
-    return DemoLimitedCommandTextItemArrayFactory__sget_instance()
+        return DemoLimitedCommandTextItemArrayFactory__sget_instance()
     return 0
     return 0
 func DemoLimitedCommandTextItemArrayFactory__m_getCommandTextItemArrayFactory_0 this_v
-    return DemoLimitedCommandTextItemArrayFactory__uget_commandTextItemArrayFactory(this_v)
+        return DemoLimitedCommandTextItemArrayFactory__uget_commandTextItemArrayFactory(this_v)
     return 0
     return 0
 

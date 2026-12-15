@@ -40,7 +40,7 @@ func MusicThreadPool__initFields this_v
     return 0
 func MusicThreadPool__s_getInstance_0
     MusicThreadPool__clinit()
-    return MusicThreadPool__sget_THREAD_POOL()
+        return MusicThreadPool__sget_THREAD_POOL()
     return 0
     return 0
 func MusicThreadPool__init_3 this_v, p_poolName, p_numThreads, p_priority
@@ -50,11 +50,11 @@ func MusicThreadPool__init_3 this_v, p_poolName, p_numThreads, p_priority
     l_poolName = p_poolName
     l_numThreads = p_numThreads
     l_priority = p_priority
-    ThreadPool__init_3(this_v, l_poolName, l_numThreads, l_priority)
-    if (jexc != 0)
-        return 0
-    ok
-    MusicThreadPool__initFields(this_v)
+        ThreadPool__init_3(this_v, l_poolName, l_numThreads, l_priority)
+        if (jexc != 0)
+            return 0
+        ok
+        MusicThreadPool__initFields(this_v)
     return 0
     return 0
 func MusicThreadPool__new_3 p_poolName, p_numThreads, p_priority
@@ -67,35 +67,35 @@ func MusicThreadPool__new_3 p_poolName, p_numThreads, p_priority
     ok
     return this_v
     return 0
-func MusicThreadPool__m_runTask_1__pO this_v, p_task
+func MusicThreadPool__m_runTask_1__pO__xRunnable this_v, p_task
     l_task = 0
     l_task = p_task
-    jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this_v), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this_v, jgetf_ADD_TASK(MusicThreadPool__uget_threadPoolStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    ThreadPool__m_runTask_1__hO(this_v, l_task)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this_v), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this_v, jgetf_ADD_TASK(MusicThreadPool__uget_threadPoolStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        ThreadPool__m_runTask_1__hO__xRunnable(this_v, l_task)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func MusicThreadPool__m_startTask_1__pO this_v, p_task
+func MusicThreadPool__m_startTask_1__pO__xRunnable this_v, p_task
     l_task = 0
     l_task = p_task
-    jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this_v), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_TASK(MusicThreadPool__uget_threadPoolStrings(this_v))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this_v, jgetf_RUN(MusicThreadPool__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this_v), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_TASK(MusicThreadPool__uget_threadPoolStrings(this_v))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this_v, jgetf_RUN(MusicThreadPool__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func MusicThreadPool__m_completedTask_1__pO this_v, p_task
+func MusicThreadPool__m_completedTask_1__pO__xRunnable this_v, p_task
     l_task = 0
     l_task = p_task
-    jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this_v), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_COMPLETE_TASK(MusicThreadPool__uget_threadPoolStrings(this_v))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this_v, jgetf_RUN(MusicThreadPool__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this_v), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_COMPLETE_TASK(MusicThreadPool__uget_threadPoolStrings(this_v))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this_v, jgetf_RUN(MusicThreadPool__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

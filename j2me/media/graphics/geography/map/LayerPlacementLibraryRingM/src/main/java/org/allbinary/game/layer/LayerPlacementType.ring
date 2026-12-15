@@ -36,7 +36,7 @@ func LayerPlacementType__init_1 this_v, p_type
         return 0
     ok
     LayerPlacementType__initFields(this_v)
-    LayerPlacementType__uset_type(this_v, l_type)
+        LayerPlacementType__uset_type(this_v, l_type)
     return 0
     return 0
 func LayerPlacementType__new_1 p_type
@@ -50,13 +50,13 @@ func LayerPlacementType__new_1 p_type
     return this_v
     return 0
 func LayerPlacementType__m_getType_0 this_v
-    return LayerPlacementType__uget_type(this_v)
+        return LayerPlacementType__uget_type(this_v)
     return 0
     return 0
 func LayerPlacementType__m_setType_1__pI this_v, p_type
     l_type = 0
     l_type = p_type
-    LayerPlacementType__uset_type(this_v, l_type)
+        LayerPlacementType__uset_type(this_v, l_type)
     return 0
     return 0
 

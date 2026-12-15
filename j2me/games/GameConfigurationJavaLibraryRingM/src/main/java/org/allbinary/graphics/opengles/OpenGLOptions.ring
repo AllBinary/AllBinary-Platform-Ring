@@ -34,7 +34,7 @@ func OpenGLOptions__init_0 this_v
     ok
     return OpenGLOptions__initFields(this_v)
     return 0
-func OpenGLOptions__new_0
+func OpenGLOptions__new_0 
     this_v = 0
     OpenGLOptions__clinit()
     this_v = jnew(jcid_OpenGLOptions, jsize_OpenGLOptions)
@@ -49,56 +49,56 @@ func OpenGLOptions__m_init_0 this_v
     l_openGLMultipleList = 0
     l_openGLVersionSelectorMultipleList = 0
     l_openGLImageColorMultipleList = 0
-    l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_OPENGL_OPTIONS(l_openGLFeatureFactory)) != 0)
-        l_openGLMultipleList = BasicArrayListD__new_0()
+        l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_add_1__hU(l_openGLMultipleList, jgetf_OPENGL(l_openGLFeatureFactory))
-        if (jexc != 0)
-            return 0
+        if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_OPENGL_OPTIONS(l_openGLFeatureFactory)) != 0)
+            l_openGLMultipleList = BasicArrayListD__new_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_add_1__hU(l_openGLMultipleList, jgetf_OPENGL(l_openGLFeatureFactory))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str(jr_lit("jls_992823317bf8666a")), l_openGLMultipleList)
+            if (jexc != 0)
+                return 0
+            ok
+            l_openGLVersionSelectorMultipleList = BasicArrayListD__new_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_add_1__hU(l_openGLVersionSelectorMultipleList, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_add_1__hU(l_openGLVersionSelectorMultipleList, jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jr_lit("jls_943142479ae25f41")), l_openGLVersionSelectorMultipleList)
+            if (jexc != 0)
+                return 0
+            ok
+            l_openGLImageColorMultipleList = BasicArrayListD__new_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_add_1__hU(l_openGLImageColorMultipleList, jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_add_1__hU(l_openGLImageColorMultipleList, jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jr_lit("jls_2577da45bbc28354")), l_openGLImageColorMultipleList)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_add_2__hSO(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str(jr_lit("jls_992823317bf8666a")), l_openGLMultipleList)
-        if (jexc != 0)
-            return 0
-        ok
-        l_openGLVersionSelectorMultipleList = BasicArrayListD__new_0()
-        if (jexc != 0)
-            return 0
-        ok
-        jm_add_1__hU(l_openGLVersionSelectorMultipleList, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_add_1__hU(l_openGLVersionSelectorMultipleList, jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jr_lit("jls_943142479ae25f41")), l_openGLVersionSelectorMultipleList)
-        if (jexc != 0)
-            return 0
-        ok
-        l_openGLImageColorMultipleList = BasicArrayListD__new_0()
-        if (jexc != 0)
-            return 0
-        ok
-        jm_add_1__hU(l_openGLImageColorMultipleList, jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_add_1__hU(l_openGLImageColorMultipleList, jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jr_lit("jls_2577da45bbc28354")), l_openGLImageColorMultipleList)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

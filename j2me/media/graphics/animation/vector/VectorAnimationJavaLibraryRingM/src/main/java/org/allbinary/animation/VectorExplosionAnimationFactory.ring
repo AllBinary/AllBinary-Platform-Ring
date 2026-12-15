@@ -46,11 +46,11 @@ func VectorExplosionAnimationFactory__init_2 this_v, p_basicColor, p_animationBe
         return 0
     ok
     VectorExplosionAnimationFactory__initFields(this_v)
-    VectorExplosionAnimationFactory__uset_animationBehaviorFactory(this_v, l_animationBehaviorFactory)
-    jm_setBasicColorP_1__hO(this_v, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
+        VectorExplosionAnimationFactory__uset_animationBehaviorFactory(this_v, l_animationBehaviorFactory)
+        jm_setBasicColorP_1__hO__xBasicColor(this_v, l_basicColor)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func VectorExplosionAnimationFactory__new_2 p_basicColor, p_animationBehaviorFactory
@@ -63,37 +63,37 @@ func VectorExplosionAnimationFactory__new_2 p_basicColor, p_animationBehaviorFac
     ok
     return this_v
     return 0
-func VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO this_v, p_animationInterface
+func VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation this_v, p_animationInterface
     l_animationInterface = 0
     l_vectorRotationAnimationInterface = 0
     l_frame = 0
     l_framePoints = 0
     l_points = 0
     l_animationInterface = p_animationInterface
-    l_vectorRotationAnimationInterface = l_animationInterface
-    l_frame = jm_getFrame_0(l_vectorRotationAnimationInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    l_framePoints = jm_getPoints_1__hI(l_vectorRotationAnimationInterface, l_frame)
-    if (jexc != 0)
-        return 0
-    ok
-    l_points = jm_getInstance_3__hAIU(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this_v), l_framePoints, 6, jgetf_ROTATION(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return VectorRotationAnimation__new_3(l_points, jm_getBasicColorP_0(this_v), jm_getOrCreateInstance_0(VectorExplosionAnimationFactory__uget_animationBehaviorFactory(this_v)))
+        l_vectorRotationAnimationInterface = l_animationInterface
+        l_frame = jm_getFrame_0(l_vectorRotationAnimationInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        l_framePoints = jm_getPoints_1__hI(l_vectorRotationAnimationInterface, l_frame)
+        if (jexc != 0)
+            return 0
+        ok
+        l_points = jm_getInstance_3__hAIU(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this_v), l_framePoints, 6, jgetf_ROTATION(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return VectorRotationAnimation__new_3(l_points, jm_getBasicColorP_0(this_v), jm_getOrCreateInstance_0(VectorExplosionAnimationFactory__uget_animationBehaviorFactory(this_v)))
     return 0
     return 0
-func VectorExplosionAnimationFactory__m_setBasicColorP_1__pO this_v, p_basicColor
+func VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor this_v, p_basicColor
     l_basicColor = 0
     l_basicColor = p_basicColor
-    VectorExplosionAnimationFactory__uset_basicColor(this_v, l_basicColor)
+        VectorExplosionAnimationFactory__uset_basicColor(this_v, l_basicColor)
     return 0
     return 0
 func VectorExplosionAnimationFactory__m_getBasicColorP_0 this_v
-    return VectorExplosionAnimationFactory__uget_basicColor(this_v)
+        return VectorExplosionAnimationFactory__uget_basicColor(this_v)
     return 0
     return 0
 

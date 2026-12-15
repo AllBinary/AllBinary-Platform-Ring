@@ -36,7 +36,7 @@ func PointsLayerFactory__init_1 this_v, p_points
         return 0
     ok
     PointsLayerFactory__initFields(this_v)
-    PointsLayerFactory__uset_points(this_v, l_points)
+        PointsLayerFactory__uset_points(this_v, l_points)
     return 0
     return 0
 func PointsLayerFactory__new_1 p_points
@@ -50,7 +50,7 @@ func PointsLayerFactory__new_1 p_points
     return this_v
     return 0
 func PointsLayerFactory__m_getInstance_0 this_v
-    return PointsLayer__new_1(PointsLayerFactory__uget_points(this_v))
+        return PointsLayer__new_1(PointsLayerFactory__uget_points(this_v))
     return 0
     return 0
 

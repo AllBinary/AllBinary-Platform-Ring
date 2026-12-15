@@ -40,7 +40,7 @@ func GLHolder__init_0 this_v
     GLHolder__initFields(this_v)
     return 0
     return 0
-func GLHolder__new_0
+func GLHolder__new_0 
     this_v = 0
     GLHolder__clinit()
     this_v = jnew(jcid_GLHolder, jsize_GLHolder)
@@ -50,12 +50,12 @@ func GLHolder__new_0
     ok
     return this_v
     return 0
-func GLHolder__m_runOnSurfaceCreated_1__pO this_v, p_renderer
+func GLHolder__m_runOnSurfaceCreated_1__pO__xAny this_v, p_renderer
     l_renderer = 0
     l_renderer = p_renderer
     return 0
     return 0
-func GLHolder__m_runOnSurfaceChanged_3__pOII this_v, p_renderer, p_width, p_height
+func GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int this_v, p_renderer, p_width, p_height
     l_renderer = 0
     l_width = 0
     l_height = 0
@@ -64,7 +64,7 @@ func GLHolder__m_runOnSurfaceChanged_3__pOII this_v, p_renderer, p_width, p_heig
     l_height = p_height
     return 0
     return 0
-func GLHolder__m_run_1__pO this_v, p_renderer
+func GLHolder__m_run_1__pO__xAny this_v, p_renderer
     l_renderer = 0
     l_renderer = p_renderer
     return 0

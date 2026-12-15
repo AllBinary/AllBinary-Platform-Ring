@@ -45,7 +45,7 @@ func AnalogInputBuilder__init_0 this_v
     ok
     return AnalogInputBuilder__initFields(this_v)
     return 0
-func AnalogInputBuilder__new_0
+func AnalogInputBuilder__new_0 
     this_v = 0
     AnalogInputBuilder__clinit()
     this_v = jnew(jcid_AnalogInputBuilder, jsize_AnalogInputBuilder)
@@ -57,69 +57,69 @@ func AnalogInputBuilder__new_0
     return 0
 func AnalogInputBuilder__s_getInstance_0
     AnalogInputBuilder__clinit()
-    return AnalogInputBuilder__sget_instance()
+        return AnalogInputBuilder__sget_instance()
     return 0
     return 0
-func AnalogInputBuilder__m_disable_2__pAO this_v, p_inputProcessorArray, p_collidableDestroyableDamageableLayer
+func AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer this_v, p_inputProcessorArray, p_collidableDestroyableDamageableLayer
     l_inputProcessorArray = 0
     l_collidableDestroyableDamageableLayer = 0
     l_inputProcessorArray = p_inputProcessorArray
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
-    jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(l_inputProcessorArray, Canvas__sget_DOWN(), SpecialDownGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(l_inputProcessorArray, Canvas__sget_RIGHT(), SpecialRightGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(l_inputProcessorArray, Canvas__sget_LEFT(), SpecialLeftGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM0(), Special1GameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM5(), Special3GameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
-    if (jexc != 0)
-        return 0
-    ok
+        jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(l_inputProcessorArray, Canvas__sget_DOWN(), SpecialDownGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(l_inputProcessorArray, Canvas__sget_RIGHT(), SpecialRightGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(l_inputProcessorArray, Canvas__sget_LEFT(), SpecialLeftGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM0(), Special1GameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM5(), Special3GameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func AnalogInputBuilder__m_enable_2__pAO this_v, p_inputProcessorArray, p_collidableDestroyableDamageableLayer
+func AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer this_v, p_inputProcessorArray, p_collidableDestroyableDamageableLayer
     l_inputProcessorArray = 0
     l_collidableDestroyableDamageableLayer = 0
     l_inputProcessorArray = p_inputProcessorArray
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
-    jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialAnalogUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(l_inputProcessorArray, Canvas__sget_DOWN(), SpecialAnalogDownGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(l_inputProcessorArray, Canvas__sget_RIGHT(), SpecialAnalogRightGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(l_inputProcessorArray, Canvas__sget_LEFT(), SpecialAnalogLeftGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM0(), SpecialAnalogLeftTriggerGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM5(), SpecialAnalogRightTriggerGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
-    if (jexc != 0)
-        return 0
-    ok
+        jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialAnalogUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(l_inputProcessorArray, Canvas__sget_DOWN(), SpecialAnalogDownGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(l_inputProcessorArray, Canvas__sget_RIGHT(), SpecialAnalogRightGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(l_inputProcessorArray, Canvas__sget_LEFT(), SpecialAnalogLeftGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM0(), SpecialAnalogLeftTriggerGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM5(), SpecialAnalogRightTriggerGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

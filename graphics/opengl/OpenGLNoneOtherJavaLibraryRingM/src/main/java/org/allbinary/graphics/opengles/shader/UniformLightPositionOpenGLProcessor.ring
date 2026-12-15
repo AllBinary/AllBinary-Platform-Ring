@@ -49,7 +49,7 @@ func UniformLightPositionOpenGLProcessor__new_2 p_shaderComposite, p_handleIndex
     ok
     return this_v
     return 0
-func UniformLightPositionOpenGLProcessor__m_process_2__pOO this_v, p_gl, p_unused
+func UniformLightPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any this_v, p_gl, p_unused
     l_gl = 0
     l_unused = 0
     l_gl = p_gl

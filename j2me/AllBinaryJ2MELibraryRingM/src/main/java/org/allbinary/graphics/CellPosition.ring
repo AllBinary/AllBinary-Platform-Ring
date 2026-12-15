@@ -42,9 +42,9 @@ func CellPosition__init_4 this_v, p_column, p_row, p_columns, p_rows
         return 0
     ok
     CellPosition__initFields(this_v)
-    CellPosition__uset_column(this_v, l_column)
-    CellPosition__uset_row(this_v, l_row)
-    CellPosition__uset_id(this_v, ji(((ji(jr_imul(l_row, l_columns))) + l_column)))
+        CellPosition__uset_column(this_v, l_column)
+        CellPosition__uset_row(this_v, l_row)
+        CellPosition__uset_id(this_v, ji(((ji(jr_imul(l_row, l_columns))) + l_column)))
     return 0
     return 0
 func CellPosition__new_4 p_column, p_row, p_columns, p_rows
@@ -58,22 +58,22 @@ func CellPosition__new_4 p_column, p_row, p_columns, p_rows
     return this_v
     return 0
 func CellPosition__m_getColumn_0 this_v
-    return CellPosition__uget_column(this_v)
+        return CellPosition__uget_column(this_v)
     return 0
     return 0
 func CellPosition__m_getRow_0 this_v
-    return CellPosition__uget_row(this_v)
+        return CellPosition__uget_row(this_v)
     return 0
     return 0
 func CellPosition__m_toString_0 this_v
-    return CellPosition__s_toStringColRow_2__hII(jm_getColumn_0(this_v), jm_getRow_0(this_v))
+        return CellPosition__s_toStringColRow_2__hII(jm_getColumn_0(this_v), jm_getRow_0(this_v))
     return 0
     return 0
 func CellPosition__s_toStringCellPosition_1__pO p_basicGeographicMapCellPosition
     l_basicGeographicMapCellPosition = 0
     CellPosition__clinit()
     l_basicGeographicMapCellPosition = p_basicGeographicMapCellPosition
-    return CellPosition__s_toStringColRow_2__hII(jm_getColumn_0(l_basicGeographicMapCellPosition), jm_getRow_0(l_basicGeographicMapCellPosition))
+        return CellPosition__s_toStringColRow_2__hII(jm_getColumn_0(l_basicGeographicMapCellPosition), jm_getRow_0(l_basicGeographicMapCellPosition))
     return 0
     return 0
 func CellPosition__s_toStringColRow_2__pII p_i_column, p_i_row
@@ -84,39 +84,39 @@ func CellPosition__s_toStringColRow_2__pII p_i_column, p_i_row
     CellPosition__clinit()
     l_i_column = p_i_column
     l_i_row = p_i_row
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_commonSeps = CommonSeps__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_PARENTHESIS_OPEN(l_commonSeps))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, l_i_column)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_COMMA(l_commonSeps))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, l_i_row)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_PARENTHESIS_CLOSE(l_commonSeps))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_commonSeps = CommonSeps__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_PARENTHESIS_OPEN(l_commonSeps))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, l_i_column)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_COMMA(l_commonSeps))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, l_i_row)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_PARENTHESIS_CLOSE(l_commonSeps))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 func CellPosition__m_getId_0 this_v
-    return CellPosition__uget_id(this_v)
+        return CellPosition__uget_id(this_v)
     return 0
     return 0
 

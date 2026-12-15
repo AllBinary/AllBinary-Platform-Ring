@@ -45,7 +45,7 @@ func NoDebug__init_0 this_v
     ok
     return NoDebug__initFields(this_v)
     return 0
-func NoDebug__new_0
+func NoDebug__new_0 
     this_v = 0
     NoDebug__clinit()
     this_v = jnew(jcid_NoDebug, jsize_NoDebug)
@@ -57,7 +57,7 @@ func NoDebug__new_0
     return 0
 func NoDebug__s_getInstance_0
     NoDebug__clinit()
-    return NoDebug__sget_SINGLETON()
+        return NoDebug__sget_SINGLETON()
     return 0
     return 0
 func NoDebug__m_start_0 this_v
@@ -67,15 +67,15 @@ func NoDebug__m_stop_0 this_v
     return 0
     return 0
 func NoDebug__m_getMaxTime_0 this_v
-    return 10000
+        return 10000
     return 0
     return 0
 func NoDebug__m_getStartTime_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NoDebug__m_isRunning_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 

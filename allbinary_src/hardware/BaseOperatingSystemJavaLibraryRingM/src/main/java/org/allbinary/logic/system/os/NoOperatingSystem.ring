@@ -46,7 +46,7 @@ func NoOperatingSystem__init_0 this_v
     NoOperatingSystem__initFields(this_v)
     return 0
     return 0
-func NoOperatingSystem__new_0
+func NoOperatingSystem__new_0 
     this_v = 0
     NoOperatingSystem__clinit()
     this_v = jnew(jcid_NoOperatingSystem, jsize_NoOperatingSystem)

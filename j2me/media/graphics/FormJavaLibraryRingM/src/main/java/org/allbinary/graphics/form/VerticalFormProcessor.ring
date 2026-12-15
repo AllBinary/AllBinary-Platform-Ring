@@ -36,7 +36,7 @@ func VerticalFormProcessor__init_1 this_v, p_scrollCurrentSelectionForm
         return 0
     ok
     VerticalFormProcessor__initFields(this_v)
-    VerticalFormProcessor__uset_scrollCurrentSelectionForm(this_v, l_scrollCurrentSelectionForm)
+        VerticalFormProcessor__uset_scrollCurrentSelectionForm(this_v, l_scrollCurrentSelectionForm)
     return 0
     return 0
 func VerticalFormProcessor__new_1 p_scrollCurrentSelectionForm
@@ -50,14 +50,14 @@ func VerticalFormProcessor__new_1 p_scrollCurrentSelectionForm
     return this_v
     return 0
 func VerticalFormProcessor__m_process_0 this_v
-    jm_processVerticalForm_0(VerticalFormProcessor__uget_scrollCurrentSelectionForm(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jsetf_processor(VerticalFormProcessor__uget_scrollCurrentSelectionForm(this_v), Processor__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jm_processVerticalForm_0(VerticalFormProcessor__uget_scrollCurrentSelectionForm(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jsetf_processor(VerticalFormProcessor__uget_scrollCurrentSelectionForm(this_v), Processor__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

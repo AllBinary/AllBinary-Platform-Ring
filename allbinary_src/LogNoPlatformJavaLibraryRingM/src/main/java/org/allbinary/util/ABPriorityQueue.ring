@@ -34,7 +34,7 @@ func ABPriorityQueue__init_0 this_v
     ok
     return ABPriorityQueue__initFields(this_v)
     return 0
-func ABPriorityQueue__new_0
+func ABPriorityQueue__new_0 
     this_v = 0
     ABPriorityQueue__clinit()
     this_v = jnew(jcid_ABPriorityQueue, jsize_ABPriorityQueue)

@@ -32,11 +32,11 @@ func ScrollOverImmediateAI__init_2 this_v, p_ownerLayerInterface, p_gameInput
     l_gameInput = 0
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    BasicAI__init_2(this_v, l_ownerLayerInterface, l_gameInput)
-    if (jexc != 0)
-        return 0
-    ok
-    ScrollOverImmediateAI__initFields(this_v)
+        BasicAI__init_2(this_v, l_ownerLayerInterface, l_gameInput)
+        if (jexc != 0)
+            return 0
+        ok
+        ScrollOverImmediateAI__initFields(this_v)
     return 0
     return 0
 func ScrollOverImmediateAI__new_2 p_ownerLayerInterface, p_gameInput
@@ -49,7 +49,7 @@ func ScrollOverImmediateAI__new_2 p_ownerLayerInterface, p_gameInput
     ok
     return this_v
     return 0
-func ScrollOverImmediateAI__m_processAI_1__pO this_v, p_allBinaryLayerManager
+func ScrollOverImmediateAI__m_processAI_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_ownerLayerInterface = 0
     l_x = 0
@@ -60,62 +60,62 @@ func ScrollOverImmediateAI__m_processAI_1__pO this_v, p_allBinaryLayerManager
     l_height = 0
     l_displayInfo = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_x = jm_getXP_0(l_ownerLayerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    l_y = jm_getYP_0(l_ownerLayerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    l_x2 = jm_getX2_0(l_ownerLayerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    l_y2 = jm_getY2_0(l_ownerLayerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    l_width = jm_getWidth_0(l_ownerLayerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    l_height = jm_getHeight_0(l_ownerLayerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_x2 > jm_getLastWidth_0(l_displayInfo)) != 0)
-        jm_setPosition_3__hIII(l_ownerLayerInterface, 0, l_y, jm_getZP_0(l_ownerLayerInterface))
+        l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this_v)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if ((l_y2 > jm_getLastHeight_0(l_displayInfo)) != 0)
-        jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, 0, jm_getZP_0(l_ownerLayerInterface))
+        l_x = jm_getXP_0(l_ownerLayerInterface)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if ((l_x < 0) != 0)
-        jm_setPosition_3__hIII(l_ownerLayerInterface, ji((jm_getLastWidth_0(l_displayInfo) - l_width)), l_y, jm_getZP_0(l_ownerLayerInterface))
+        l_y = jm_getYP_0(l_ownerLayerInterface)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if ((l_y < 0) != 0)
-        jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, ji((jm_getLastHeight_0(l_displayInfo) - l_height)), jm_getZP_0(l_ownerLayerInterface))
+        l_x2 = jm_getX2_0(l_ownerLayerInterface)
         if (jexc != 0)
             return 0
         ok
-    ok
+        l_y2 = jm_getY2_0(l_ownerLayerInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        l_width = jm_getWidth_0(l_ownerLayerInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        l_height = jm_getHeight_0(l_ownerLayerInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_x2 > jm_getLastWidth_0(l_displayInfo)) != 0)
+            jm_setPosition_3__hIII(l_ownerLayerInterface, 0, l_y, jm_getZP_0(l_ownerLayerInterface))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if ((l_y2 > jm_getLastHeight_0(l_displayInfo)) != 0)
+            jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, 0, jm_getZP_0(l_ownerLayerInterface))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if ((l_x < 0) != 0)
+            jm_setPosition_3__hIII(l_ownerLayerInterface, ji((jm_getLastWidth_0(l_displayInfo) - l_width)), l_y, jm_getZP_0(l_ownerLayerInterface))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if ((l_y < 0) != 0)
+            jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, ji((jm_getLastHeight_0(l_displayInfo) - l_height)), jm_getZP_0(l_ownerLayerInterface))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 

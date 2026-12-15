@@ -35,7 +35,7 @@ func GameFeatureCanvas__init_0 this_v
     GameFeatureCanvas__initFields(this_v)
     return 0
     return 0
-func GameFeatureCanvas__new_0
+func GameFeatureCanvas__new_0 
     this_v = 0
     GameFeatureCanvas__clinit()
     this_v = jnew(jcid_GameFeatureCanvas, jsize_GameFeatureCanvas)
@@ -45,7 +45,7 @@ func GameFeatureCanvas__new_0
     ok
     return this_v
     return 0
-func GameFeatureCanvas__m_paint_1__pO this_v, p_graphics
+func GameFeatureCanvas__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0

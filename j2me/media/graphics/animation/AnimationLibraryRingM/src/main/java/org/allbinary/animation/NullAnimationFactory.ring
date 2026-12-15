@@ -66,7 +66,7 @@ func NullAnimationFactory__init_0 this_v
     NullAnimationFactory__initFields(this_v)
     return 0
     return 0
-func NullAnimationFactory__new_0
+func NullAnimationFactory__new_0 
     this_v = 0
     NullAnimationFactory__clinit()
     this_v = jnew(jcid_NullAnimationFactory, jsize_NullAnimationFactory)
@@ -78,22 +78,22 @@ func NullAnimationFactory__new_0
     return 0
 func NullAnimationFactory__s_getFactoryInstance_0
     NullAnimationFactory__clinit()
-    return NullAnimationFactory__sget_NULL_ANIMATION_FACTORY()
+        return NullAnimationFactory__sget_NULL_ANIMATION_FACTORY()
     return 0
     return 0
 func NullAnimationFactory__m_getInstance_1__pI this_v, p_instanceId
     l_instanceId = 0
     l_instanceId = p_instanceId
-    return NullAnimationFactory__uget_NULL_ANIMATION(this_v)
+        return NullAnimationFactory__uget_NULL_ANIMATION(this_v)
     return 0
     return 0
-func NullAnimationFactory__m_getInstanceAnimation_1__pO this_v, p_animationInterface
+func NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation this_v, p_animationInterface
     l_animationInterface = 0
     l_animationInterface = p_animationInterface
-    return NullAnimationFactory__uget_NULL_ANIMATION(this_v)
+        return NullAnimationFactory__uget_NULL_ANIMATION(this_v)
     return 0
     return 0
-func NullAnimationFactory__m_setInitialScale_1__pO this_v, p_scaleProperties
+func NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties this_v, p_scaleProperties
     l_scaleProperties = 0
     l_scaleProperties = p_scaleProperties
     return 0
@@ -121,7 +121,7 @@ func NullAnimationFactory_1__new_1 p_jouter
     ok
     return this_v
     return 0
-func NullAnimationFactory_1__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
+func NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int this_v, p_graphics, p_x, p_y
     l_graphics = 0
     l_x = 0
     l_y = 0

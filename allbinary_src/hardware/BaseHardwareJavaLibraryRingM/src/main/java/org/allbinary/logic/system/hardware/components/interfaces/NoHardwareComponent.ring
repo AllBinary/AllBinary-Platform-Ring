@@ -45,7 +45,7 @@ func NoHardwareComponent__init_0 this_v
     ok
     return NoHardwareComponent__initFields(this_v)
     return 0
-func NoHardwareComponent__new_0
+func NoHardwareComponent__new_0 
     this_v = 0
     NoHardwareComponent__clinit()
     this_v = jnew(jcid_NoHardwareComponent, jsize_NoHardwareComponent)
@@ -57,20 +57,20 @@ func NoHardwareComponent__new_0
     return 0
 func NoHardwareComponent__s_getInstance_0
     NoHardwareComponent__clinit()
-    return NoHardwareComponent__sget_instance()
+        return NoHardwareComponent__sget_instance()
     return 0
     return 0
-func NoHardwareComponent__m_compareTo_1__pO this_v, p_componentInterface
+func NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface this_v, p_componentInterface
     l_componentInterface = 0
     l_componentInterface = p_componentInterface
-    if ((this_v = l_componentInterface) != 0)
-        return 1
-    ok
-    return 0
+        if ((this_v = l_componentInterface) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
 func NoHardwareComponent__m_toString_0 this_v
-    return jgetf_NULL_STRING(StringUtil__s_getInstance_0())
+        return jgetf_NULL_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 

@@ -48,10 +48,10 @@ func LineAnimation__init_1 this_v, p_basicColor
         return 0
     ok
     LineAnimation__initFields(this_v)
-    jm_setBasicColorP_1__hO(this_v, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setBasicColorP_1__hO__xBasicColor(this_v, l_basicColor)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LineAnimation__new_1 p_basicColor
@@ -69,25 +69,25 @@ func LineAnimation__m_init_2__pII this_v, p_x, p_y
     l_y = 0
     l_x = p_x
     l_y = p_y
-    jr_aset(jr_aget(LineAnimation__uget_newLine(this_v), 0), 0, l_x)
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(jr_aget(LineAnimation__uget_newLine(this_v), 0), 1, l_y)
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(jr_aget(LineAnimation__uget_newLine(this_v), 1), 0, l_x)
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(jr_aget(LineAnimation__uget_newLine(this_v), 1), 1, l_y)
-    if (jexc != 0)
-        return 0
-    ok
-    LineAnimation__uset_tempLine(this_v, LineAnimation__uget_line(this_v))
-    LineAnimation__uset_line(this_v, LineAnimation__uget_newLine(this_v))
-    LineAnimation__uset_newLine(this_v, LineAnimation__uget_tempLine(this_v))
+        jr_aset(jr_aget(LineAnimation__uget_newLine(this_v), 0), 0, l_x)
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(jr_aget(LineAnimation__uget_newLine(this_v), 0), 1, l_y)
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(jr_aget(LineAnimation__uget_newLine(this_v), 1), 0, l_x)
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(jr_aget(LineAnimation__uget_newLine(this_v), 1), 1, l_y)
+        if (jexc != 0)
+            return 0
+        ok
+        LineAnimation__uset_tempLine(this_v, LineAnimation__uget_line(this_v))
+        LineAnimation__uset_line(this_v, LineAnimation__uget_newLine(this_v))
+        LineAnimation__uset_newLine(this_v, LineAnimation__uget_tempLine(this_v))
     return 0
     return 0
 func LineAnimation__m_setPosition_3__pIII this_v, p_x, p_y, p_z
@@ -97,28 +97,28 @@ func LineAnimation__m_setPosition_3__pIII this_v, p_x, p_y, p_z
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    jr_aset(jr_aget(LineAnimation__uget_newLine(this_v), 0), 0, jr_aget(jr_aget(LineAnimation__uget_line(this_v), 1), 0))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(jr_aget(LineAnimation__uget_newLine(this_v), 0), 1, jr_aget(jr_aget(LineAnimation__uget_line(this_v), 1), 1))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(jr_aget(LineAnimation__uget_newLine(this_v), 1), 0, l_x)
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(jr_aget(LineAnimation__uget_newLine(this_v), 1), 1, l_y)
-    if (jexc != 0)
-        return 0
-    ok
-    LineAnimation__uset_tempLine(this_v, LineAnimation__uget_line(this_v))
-    LineAnimation__uset_line(this_v, LineAnimation__uget_newLine(this_v))
-    LineAnimation__uset_newLine(this_v, LineAnimation__uget_tempLine(this_v))
+        jr_aset(jr_aget(LineAnimation__uget_newLine(this_v), 0), 0, jr_aget(jr_aget(LineAnimation__uget_line(this_v), 1), 0))
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(jr_aget(LineAnimation__uget_newLine(this_v), 0), 1, jr_aget(jr_aget(LineAnimation__uget_line(this_v), 1), 1))
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(jr_aget(LineAnimation__uget_newLine(this_v), 1), 0, l_x)
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(jr_aget(LineAnimation__uget_newLine(this_v), 1), 1, l_y)
+        if (jexc != 0)
+            return 0
+        ok
+        LineAnimation__uset_tempLine(this_v, LineAnimation__uget_line(this_v))
+        LineAnimation__uset_line(this_v, LineAnimation__uget_newLine(this_v))
+        LineAnimation__uset_newLine(this_v, LineAnimation__uget_tempLine(this_v))
     return 0
     return 0
-func LineAnimation__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
+func LineAnimation__m_paintXY_3__pOII__xGraphics_int_int this_v, p_graphics, p_x, p_y
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -126,31 +126,31 @@ func LineAnimation__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    l_currentLine = LineAnimation__uget_line(this_v)
-    jm_setBasicColorP3_3__hOOI(LineAnimation__uget_basicSetColorUtil(this_v), l_graphics, jm_getBasicColorP_0(this_v), jm_getColor_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawLine_4__hUUUU(l_graphics, jr_aget(jr_aget(l_currentLine, 0), 0), jr_aget(jr_aget(l_currentLine, 0), 1), jr_aget(jr_aget(l_currentLine, 1), 0), jr_aget(jr_aget(l_currentLine, 1), 1))
-    if (jexc != 0)
-        return 0
-    ok
+        l_currentLine = LineAnimation__uget_line(this_v)
+        jm_setBasicColorP3_3__hOOI(LineAnimation__uget_basicSetColorUtil(this_v), l_graphics, jm_getBasicColorP_0(this_v), jm_getColor_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawLine_4__hUUUU(l_graphics, jr_aget(jr_aget(l_currentLine, 0), 0), jr_aget(jr_aget(l_currentLine, 0), 1), jr_aget(jr_aget(l_currentLine, 1), 0), jr_aget(jr_aget(l_currentLine, 1), 1))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LineAnimation__m_nextFrame_0 this_v
     return 0
     return 0
 func LineAnimation__m_getBasicColorP_0 this_v
-    return Animation__m_getBasicColorP_0(this_v)
+        return Animation__m_getBasicColorP_0(this_v)
     return 0
     return 0
-func LineAnimation__m_setBasicColorP_1__pO this_v, p_basicColor
+func LineAnimation__m_setBasicColorP_1__pO__xBasicColor this_v, p_basicColor
     l_basicColor = 0
     l_basicColor = p_basicColor
-    Animation__m_setBasicColorP_1__hO(this_v, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
+        Animation__m_setBasicColorP_1__hO__xBasicColor(this_v, l_basicColor)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

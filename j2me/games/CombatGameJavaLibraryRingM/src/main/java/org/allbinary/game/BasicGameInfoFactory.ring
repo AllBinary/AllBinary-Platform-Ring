@@ -27,7 +27,7 @@ func BasicGameInfoFactory__initFields this_v
     return 0
 func BasicGameInfoFactory__s_getInstance_0
     BasicGameInfoFactory__clinit()
-    return BasicGameInfoFactory__sget_SINGLETON()
+        return BasicGameInfoFactory__sget_SINGLETON()
     return 0
     return 0
 func BasicGameInfoFactory__init_0 this_v
@@ -38,7 +38,7 @@ func BasicGameInfoFactory__init_0 this_v
     BasicGameInfoFactory__initFields(this_v)
     return 0
     return 0
-func BasicGameInfoFactory__new_0
+func BasicGameInfoFactory__new_0 
     this_v = 0
     BasicGameInfoFactory__clinit()
     this_v = jnew(jcid_BasicGameInfoFactory, jsize_BasicGameInfoFactory)
@@ -51,21 +51,21 @@ func BasicGameInfoFactory__new_0
 func BasicGameInfoFactory__m_init_1__pI this_v, p_total
     l_total = 0
     l_total = p_total
-    BasicGameInfoFactory__uset_currentReleaseIndex(this_v, 0)
-    BasicGameInfoFactory__uset_currentDestroyIndex(this_v, 0)
-    BasicGameInfoFactory__uset_total(this_v, l_total)
+        BasicGameInfoFactory__uset_currentReleaseIndex(this_v, 0)
+        BasicGameInfoFactory__uset_currentDestroyIndex(this_v, 0)
+        BasicGameInfoFactory__uset_total(this_v, l_total)
     return 0
     return 0
 func BasicGameInfoFactory__m_isPeaked_0 this_v
-    if ((BasicGameInfoFactory__uget_currentDestroyIndex(this_v) >= BasicGameInfoFactory__uget_total(this_v)) != 0)
-        return 1
-    else
-        return 0
-    ok
+        if ((BasicGameInfoFactory__uget_currentDestroyIndex(this_v) >= BasicGameInfoFactory__uget_total(this_v)) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
 func BasicGameInfoFactory__m_howManyLeft_0 this_v
-    return ji((BasicGameInfoFactory__uget_total(this_v) - BasicGameInfoFactory__uget_currentDestroyIndex(this_v)))
+        return ji((BasicGameInfoFactory__uget_total(this_v) - BasicGameInfoFactory__uget_currentDestroyIndex(this_v)))
     return 0
     return 0
 

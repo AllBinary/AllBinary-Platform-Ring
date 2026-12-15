@@ -62,8 +62,8 @@ func SimpleTextPaintable__init_2 this_v, p_text, p_basicColor
         return 0
     ok
     SimpleTextPaintable__initFields(this_v)
-    SimpleTextPaintable__uset_text(this_v, l_text)
-    SimpleTextPaintable__uset_basicColor(this_v, l_basicColor)
+        SimpleTextPaintable__uset_text(this_v, l_text)
+        SimpleTextPaintable__uset_basicColor(this_v, l_basicColor)
     return 0
     return 0
 func SimpleTextPaintable__new_2 p_text, p_basicColor
@@ -76,69 +76,69 @@ func SimpleTextPaintable__new_2 p_text, p_basicColor
     ok
     return this_v
     return 0
-func SimpleTextPaintable__m_updateMeasurement_1__pO this_v, p_graphics
+func SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
-    l_font = jm_getFont_0(l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    SimpleTextPaintable__uset_topScoresWidth(this_v, (jishr(jm_stringWidth_1__hS(l_font, SimpleTextPaintable__uget_text(this_v)), 1)))
-    if (jexc != 0)
-        return 0
-    ok
-    SimpleTextPaintable__uset_fontHeight(this_v, jm_getHeight_0(l_font))
-    if (jexc != 0)
-        return 0
-    ok
-    SimpleTextPaintable__uset_myFontProcessor(this_v, MyFontProcessor__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        l_font = jm_getFont_0(l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        SimpleTextPaintable__uset_topScoresWidth(this_v, (jishr(jm_stringWidth_1__hS(l_font, SimpleTextPaintable__uget_text(this_v)), 1)))
+        if (jexc != 0)
+            return 0
+        ok
+        SimpleTextPaintable__uset_fontHeight(this_v, jm_getHeight_0(l_font))
+        if (jexc != 0)
+            return 0
+        ok
+        SimpleTextPaintable__uset_myFontProcessor(this_v, MyFontProcessor__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func SimpleTextPaintable__m_paint_1__pO this_v, p_graphics
+func SimpleTextPaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_width = 0
     l_graphics = p_graphics
-    jm_process_1__hO(SimpleTextPaintable__uget_myFontProcessor(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    l_width = jr_aget(jm_getLast_0(SimpleTextPaintable__uget_displayInfoSingleton(this_v)), jgetf_WIDTH(SimpleTextPaintable__uget_displayInfoSingleton(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setColor_1__hI(l_graphics, jm_intValue_0(jm_getBasicColorP_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawString_4__hSIII(l_graphics, SimpleTextPaintable__uget_text(this_v), ji(((jishr(l_width, 1)) - SimpleTextPaintable__uget_topScoresWidth(this_v))), SimpleTextPaintable__uget_fontHeight(this_v), SimpleTextPaintable__uget_anchor(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        l_width = jr_aget(jm_getLast_0(SimpleTextPaintable__uget_displayInfoSingleton(this_v)), jgetf_WIDTH(SimpleTextPaintable__uget_displayInfoSingleton(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setColor_1__hI(l_graphics, jm_intValue_0(jm_getBasicColorP_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawString_4__hSIII(l_graphics, SimpleTextPaintable__uget_text(this_v), ji(((jishr(l_width, 1)) - SimpleTextPaintable__uget_topScoresWidth(this_v))), SimpleTextPaintable__uget_fontHeight(this_v), SimpleTextPaintable__uget_anchor(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func SimpleTextPaintable__m_setBasicColorP_1__pO this_v, p_basicColor
+func SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor this_v, p_basicColor
     l_basicColor = 0
     l_basicColor = p_basicColor
-    SimpleTextPaintable__uset_basicColor(this_v, l_basicColor)
+        SimpleTextPaintable__uset_basicColor(this_v, l_basicColor)
     return 0
     return 0
 func SimpleTextPaintable__m_getBasicColorP_0 this_v
-    return SimpleTextPaintable__uget_basicColor(this_v)
+        return SimpleTextPaintable__uget_basicColor(this_v)
     return 0
     return 0
 func SimpleTextPaintable__m_setText_1__pS this_v, p_text
     l_text = 0
     l_text = p_text
-    SimpleTextPaintable__uset_text(this_v, l_text)
-    SimpleTextPaintable__uset_myFontProcessor(this_v, SimpleTextPaintable__uget_updateMyFontProcessor(this_v))
+        SimpleTextPaintable__uset_text(this_v, l_text)
+        SimpleTextPaintable__uset_myFontProcessor(this_v, SimpleTextPaintable__uget_updateMyFontProcessor(this_v))
     return 0
     return 0
 func SimpleTextPaintable__m_getText_0 this_v
-    return SimpleTextPaintable__uget_text(this_v)
+        return SimpleTextPaintable__uget_text(this_v)
     return 0
     return 0
 

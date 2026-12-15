@@ -73,10 +73,10 @@ func GameMode__init_1 this_v, p_name
         return 0
     ok
     GameMode__initFields(this_v)
-    jm_setName_1__hS(this_v, l_name)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setName_1__hS(this_v, l_name)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameMode__new_1 p_name
@@ -92,15 +92,15 @@ func GameMode__new_1 p_name
 func GameMode__m_setName_1__pS this_v, p_name
     l_name = 0
     l_name = p_name
-    GameMode__uset_name(this_v, l_name)
+        GameMode__uset_name(this_v, l_name)
     return 0
     return 0
 func GameMode__m_getName_0 this_v
-    return GameMode__uget_name(this_v)
+        return GameMode__uget_name(this_v)
     return 0
     return 0
 func GameMode__m_toString_0 this_v
-    return jm_getName_0(this_v)
+        return jm_getName_0(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -56,11 +56,11 @@ func HudTimer__init_1 this_v, p_maxTime
         return 0
     ok
     HudTimer__initFields(this_v)
-    HudTimer__uset_primitiveLongUtil(this_v, PrimitiveLongUtil__s_createPowerOfTen_1__hI(l_maxTime))
-    if (jexc != 0)
-        return 0
-    ok
-    HudTimer__uset_maxTime(this_v, l_maxTime)
+        HudTimer__uset_primitiveLongUtil(this_v, PrimitiveLongUtil__s_createPowerOfTen_1__hI(l_maxTime))
+        if (jexc != 0)
+            return 0
+        ok
+        HudTimer__uset_maxTime(this_v, l_maxTime)
     return 0
     return 0
 func HudTimer__new_1 p_maxTime
@@ -74,57 +74,57 @@ func HudTimer__new_1 p_maxTime
     return this_v
     return 0
 func HudTimer__m_start_0 this_v
-    HudTimer__uset_hundredthTime(this_v, 0)
-    HudTimer__uset_startTime(this_v, jgetf_startTime(HudTimer__uget_gameTickTimeDelayHelper(this_v)))
+        HudTimer__uset_hundredthTime(this_v, 0)
+        HudTimer__uset_startTime(this_v, jgetf_startTime(HudTimer__uget_gameTickTimeDelayHelper(this_v)))
     return 0
     return 0
 func HudTimer__m_get_0 this_v
-    return HudTimer__uget_hundredthTime(this_v)
+        return HudTimer__uget_hundredthTime(this_v)
     return 0
     return 0
 func HudTimer__m_update_0 this_v
     l_lastLowerTime = 0
     l_currentTime = 0
-    l_lastLowerTime = HudTimer__uget_hundredthTime(this_v)
-    l_currentTime = (jlsub((jladd(HudTimer__uget_modifier(this_v), jgetf_startTime(HudTimer__uget_gameTickTimeDelayHelper(this_v)))), HudTimer__uget_startTime(this_v)))
-    if ((l_currentTime < 0) != 0)
-        l_currentTime = 0
-    ok
-    HudTimer__uset_hundredthTime(this_v, jldiv(l_currentTime, 100))
-    if ((HudTimer__uget_hundredthTime(this_v) >= HudTimer__uget_maxTime(this_v)) != 0)
-        if ((HudTimer__uget_startTime(this_v) > 0) != 0)
-            HudTimer__uset_hundrethsString(this_v, HudTimer__uget_MAX(this_v))
+        l_lastLowerTime = HudTimer__uget_hundredthTime(this_v)
+        l_currentTime = (jlsub((jladd(HudTimer__uget_modifier(this_v), jgetf_startTime(HudTimer__uget_gameTickTimeDelayHelper(this_v)))), HudTimer__uget_startTime(this_v)))
+        if ((l_currentTime < 0) != 0)
+            l_currentTime = 0
         ok
-    but ((l_lastLowerTime != HudTimer__uget_hundredthTime(this_v)) != 0)
-        HudTimer__uset_hundrethsString(this_v, jm_getCharArray_1__hI(HudTimer__uget_primitiveLongUtil(this_v), ji(HudTimer__uget_hundredthTime(this_v))))
-        if (jexc != 0)
-            return 0
+        HudTimer__uset_hundredthTime(this_v, jldiv(l_currentTime, 100))
+        if ((HudTimer__uget_hundredthTime(this_v) >= HudTimer__uget_maxTime(this_v)) != 0)
+            if ((HudTimer__uget_startTime(this_v) > 0) != 0)
+                HudTimer__uset_hundrethsString(this_v, HudTimer__uget_MAX(this_v))
+            ok
+        but ((l_lastLowerTime != HudTimer__uget_hundredthTime(this_v)) != 0)
+            HudTimer__uset_hundrethsString(this_v, jm_getCharArray_1__hI(HudTimer__uget_primitiveLongUtil(this_v), ji(HudTimer__uget_hundredthTime(this_v))))
+            if (jexc != 0)
+                return 0
+            ok
+            HudTimer__uset_totalDigits(this_v, jm_getCurrentTotalDigits_0(HudTimer__uget_primitiveLongUtil(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        HudTimer__uset_totalDigits(this_v, jm_getCurrentTotalDigits_0(HudTimer__uget_primitiveLongUtil(this_v)))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 func HudTimer__m_reduce_1__pI this_v, p_value
     l_value = 0
     l_value = p_value
-    HudTimer__uset_modifier(this_v, jlsub(HudTimer__uget_modifier(this_v), l_value))
+        HudTimer__uset_modifier(this_v, jlsub(HudTimer__uget_modifier(this_v), l_value))
     return 0
     return 0
 func HudTimer__m_add_1__pI this_v, p_value
     l_value = 0
     l_value = p_value
-    HudTimer__uset_modifier(this_v, jladd(HudTimer__uget_modifier(this_v), l_value))
+        HudTimer__uset_modifier(this_v, jladd(HudTimer__uget_modifier(this_v), l_value))
     return 0
     return 0
 func HudTimer__m_getTimeChars_0 this_v
-    return HudTimer__uget_hundrethsString(this_v)
+        return HudTimer__uget_hundrethsString(this_v)
     return 0
     return 0
 func HudTimer__m_getCurrentTotalDigits_0 this_v
-    return HudTimer__uget_totalDigits(this_v)
+        return HudTimer__uget_totalDigits(this_v)
     return 0
     return 0
 

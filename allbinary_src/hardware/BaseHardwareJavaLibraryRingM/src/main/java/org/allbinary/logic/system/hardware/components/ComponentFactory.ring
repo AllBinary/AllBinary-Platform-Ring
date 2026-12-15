@@ -98,7 +98,7 @@ func ComponentFactory__init_0 this_v
     ok
     return ComponentFactory__initFields(this_v)
     return 0
-func ComponentFactory__new_0
+func ComponentFactory__new_0 
     this_v = 0
     ComponentFactory__clinit()
     this_v = jnew(jcid_ComponentFactory, jsize_ComponentFactory)
@@ -110,7 +110,7 @@ func ComponentFactory__new_0
     return 0
 func ComponentFactory__s_getInstance_0
     ComponentFactory__clinit()
-    return ComponentFactory__sget_instance()
+        return ComponentFactory__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

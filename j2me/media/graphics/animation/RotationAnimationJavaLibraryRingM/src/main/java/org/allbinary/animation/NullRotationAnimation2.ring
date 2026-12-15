@@ -28,14 +28,14 @@ func NullRotationAnimation2__initFields this_v
     return 0
     return 0
 func NullRotationAnimation2__init_0 this_v
-    NullRotationAnimation__init_3(this_v, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), IndexedAnimationBehavior__new_2(1, 250))
-    if (jexc != 0)
-        return 0
-    ok
-    NullRotationAnimation2__initFields(this_v)
+        NullRotationAnimation__init_3(this_v, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), IndexedAnimationBehavior__new_2(1, 250))
+        if (jexc != 0)
+            return 0
+        ok
+        NullRotationAnimation2__initFields(this_v)
     return 0
     return 0
-func NullRotationAnimation2__new_0
+func NullRotationAnimation2__new_0 
     this_v = 0
     NullRotationAnimation2__clinit()
     this_v = jnew(jcid_NullRotationAnimation2, jsize_NullRotationAnimation2)
@@ -45,7 +45,7 @@ func NullRotationAnimation2__new_0
     ok
     return this_v
     return 0
-func NullRotationAnimation2__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
+func NullRotationAnimation2__m_paintXY_3__pOII__xGraphics_int_int this_v, p_graphics, p_x, p_y
     l_graphics = 0
     l_x = 0
     l_y = 0

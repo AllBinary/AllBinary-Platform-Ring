@@ -34,7 +34,7 @@ func SynchObject__init_0 this_v
     ok
     return SynchObject__initFields(this_v)
     return 0
-func SynchObject__new_0
+func SynchObject__new_0 
     this_v = 0
     SynchObject__clinit()
     this_v = jnew(jcid_SynchObject, jsize_SynchObject)

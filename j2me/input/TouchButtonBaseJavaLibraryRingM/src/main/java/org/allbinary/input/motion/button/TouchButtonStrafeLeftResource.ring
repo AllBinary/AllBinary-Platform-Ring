@@ -40,18 +40,18 @@ func TouchButtonStrafeLeftResource__initFields this_v
     return 0
 func TouchButtonStrafeLeftResource__s_getInstance_0
     TouchButtonStrafeLeftResource__clinit()
-    return TouchButtonStrafeLeftResource__sget_instance()
+        return TouchButtonStrafeLeftResource__sget_instance()
     return 0
     return 0
 func TouchButtonStrafeLeftResource__init_0 this_v
-    TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_de7d9cb2dd5417d0")), jr_str(jr_lit("jls_5b9296bbf7d0245a")))
-    if (jexc != 0)
-        return 0
-    ok
-    TouchButtonStrafeLeftResource__initFields(this_v)
+        TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_de7d9cb2dd5417d0")), jr_str(jr_lit("jls_5b9296bbf7d0245a")))
+        if (jexc != 0)
+            return 0
+        ok
+        TouchButtonStrafeLeftResource__initFields(this_v)
     return 0
     return 0
-func TouchButtonStrafeLeftResource__new_0
+func TouchButtonStrafeLeftResource__new_0 
     this_v = 0
     TouchButtonStrafeLeftResource__clinit()
     this_v = jnew(jcid_TouchButtonStrafeLeftResource, jsize_TouchButtonStrafeLeftResource)

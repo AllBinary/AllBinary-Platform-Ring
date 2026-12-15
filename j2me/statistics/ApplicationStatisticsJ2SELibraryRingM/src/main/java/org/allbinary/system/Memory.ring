@@ -34,7 +34,7 @@ func Memory__init_0 this_v
     ok
     return Memory__initFields(this_v)
     return 0
-func Memory__new_0
+func Memory__new_0 
     this_v = 0
     Memory__clinit()
     this_v = jnew(jcid_Memory, jsize_Memory)
@@ -47,35 +47,35 @@ func Memory__new_0
 func Memory__s_getInfo_0
     l_stringBuffer = 0
     Memory__clinit()
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_2417e2c35f2437f1")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendlong_1__hL(l_stringBuffer, jm_freeMemory_0(Runtime__s_getRuntime_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_32ac30e3e7ff7a88")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendlong_1__hL(l_stringBuffer, jm_maxMemory_0(Runtime__s_getRuntime_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_3db6dcc6f7c9a322")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendlong_1__hL(l_stringBuffer, jm_totalMemory_0(Runtime__s_getRuntime_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_2417e2c35f2437f1")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendlong_1__hL(l_stringBuffer, jm_freeMemory_0(Runtime__s_getRuntime_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_32ac30e3e7ff7a88")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendlong_1__hL(l_stringBuffer, jm_maxMemory_0(Runtime__s_getRuntime_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_3db6dcc6f7c9a322")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendlong_1__hL(l_stringBuffer, jm_totalMemory_0(Runtime__s_getRuntime_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -45,7 +45,7 @@ func FileFactory__init_0 this_v
     ok
     return FileFactory__initFields(this_v)
     return 0
-func FileFactory__new_0
+func FileFactory__new_0 
     this_v = 0
     FileFactory__clinit()
     this_v = jnew(jcid_FileFactory, jsize_FileFactory)
@@ -57,36 +57,36 @@ func FileFactory__new_0
     return 0
 func FileFactory__s_getInstance_0
     FileFactory__clinit()
-    return FileFactory__sget_instance()
+        return FileFactory__sget_instance()
     return 0
     return 0
 func FileFactory__m_getInstance_1__pS this_v, p_filePath
     l_filePath = 0
     l_filePath = p_filePath
-    return AbFile__s_createAbFileFromRawPath_1__hS(l_filePath)
+        return AbFile__s_createAbFileFromRawPath_1__hS(l_filePath)
     return 0
     return 0
-func FileFactory__m_getInstance_2__pOS this_v, p_file, p_childFilePath
+func FileFactory__m_getInstance_2__pOS__xAbFile_String this_v, p_file, p_childFilePath
     l_file = 0
     l_childFilePath = 0
     l_file = p_file
     l_childFilePath = p_childFilePath
-    return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath)
+        return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath)
     return 0
     return 0
 func FileFactory__m_isFile_1__pS this_v, p_path
     l_path = 0
     l_file = 0
     l_path = p_path
-    l_file = AbFile__s_createAbFile_1__hS(l_path)
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_exists_0(l_file) != 0)
-        return 1
-    else
-        return 0
-    ok
+        l_file = AbFile__s_createAbFile_1__hS(l_path)
+        if (jexc != 0)
+            return 0
+        ok
+        if (jm_exists_0(l_file) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
 

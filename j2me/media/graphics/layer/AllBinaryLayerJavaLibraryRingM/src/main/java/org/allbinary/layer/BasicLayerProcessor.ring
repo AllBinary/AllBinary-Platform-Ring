@@ -55,7 +55,7 @@ func BasicLayerProcessor__init_0 this_v
     BasicLayerProcessor__initFields(this_v)
     return 0
     return 0
-func BasicLayerProcessor__new_0
+func BasicLayerProcessor__new_0 
     this_v = 0
     BasicLayerProcessor__clinit()
     this_v = jnew(jcid_BasicLayerProcessor, jsize_BasicLayerProcessor)
@@ -65,28 +65,28 @@ func BasicLayerProcessor__new_0
     ok
     return this_v
     return 0
-func BasicLayerProcessor__m_add_1__pO this_v, p_layerInterface
+func BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer this_v, p_layerInterface
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    if ((not (jm_contains_1__hO(BasicLayerProcessor__uget_list(this_v), l_layerInterface) != 0)) != 0)
-        jm_add_1__hO(BasicLayerProcessor__uget_list(this_v), l_layerInterface)
+        if ((not (jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this_v), l_layerInterface) != 0)) != 0)
+            jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this_v), l_layerInterface)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+    return 0
+    return 0
+func BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
+    l_allBinaryLayerManager = 0
+    l_allBinaryLayerManager = p_allBinaryLayerManager
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))
         if (jexc != 0)
             return 0
         ok
-    ok
-    return 0
-    return 0
-func BasicLayerProcessor__m_process_1__pO this_v, p_allBinaryLayerManager
-    l_allBinaryLayerManager = 0
-    l_allBinaryLayerManager = p_allBinaryLayerManager
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func BasicLayerProcessor__m_getList_0 this_v
-    return BasicLayerProcessor__uget_list(this_v)
+        return BasicLayerProcessor__uget_list(this_v)
     return 0
     return 0
 

@@ -82,19 +82,19 @@ func GameInputMappingInstructionsCanvas__init_2 this_v, p_commandListener, p_all
     l_allBinaryGameLayerManager = 0
     l_commandListener = p_commandListener
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-    GameCommandCanvas__init_4(this_v, l_commandListener, GameInputMappingInstructionsCanvas__sget_NAME(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager))
-    if (jexc != 0)
-        return 0
-    ok
-    GameInputMappingInstructionsCanvas__initFields(this_v)
-    jm_putF_3__hSOS(GameInputMappingInstructionsCanvas__uget_logUtil(this_v), jgetf_START(GameInputMappingInstructionsCanvas__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(GameInputMappingInstructionsCanvas__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    GameInputMappingInstructionsCanvas__uset_colorFillPaintable(this_v, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
-    if (jexc != 0)
-        return 0
-    ok
+        GameCommandCanvas__init_4(this_v, l_commandListener, GameInputMappingInstructionsCanvas__sget_NAME(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager))
+        if (jexc != 0)
+            return 0
+        ok
+        GameInputMappingInstructionsCanvas__initFields(this_v)
+        jm_putF_3__hSOS(GameInputMappingInstructionsCanvas__uget_logUtil(this_v), jgetf_START(GameInputMappingInstructionsCanvas__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(GameInputMappingInstructionsCanvas__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        GameInputMappingInstructionsCanvas__uset_colorFillPaintable(this_v, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameInputMappingInstructionsCanvas__new_2 p_commandListener, p_allBinaryGameLayerManager
@@ -107,60 +107,60 @@ func GameInputMappingInstructionsCanvas__new_2 p_commandListener, p_allBinaryGam
     ok
     return this_v
     return 0
-func GameInputMappingInstructionsCanvas__m_initCommands_1__pO this_v, p_cmdListener
+func GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener this_v, p_cmdListener
     l_cmdListener = 0
     l_cmdListener = p_cmdListener
-    jm_removeAllCommands_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addCommand_1__hO(this_v, GameInputMappingInstructionsCanvas__sget_CLOSE())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setCommandListener_1__hO(this_v, l_cmdListener)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_removeAllCommands_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addCommand_1__hO(this_v, GameInputMappingInstructionsCanvas__sget_CLOSE())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setCommandListener_1__hO__xCommandListener(this_v, l_cmdListener)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func GameInputMappingInstructionsCanvas__m_paint_1__pO this_v, p_graphics
+func GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_halfWidth = 0
     l_beginWidth = 0
     l_graphics = p_graphics
-    jm_process_1__hO(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_paint_1__hO(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    l_halfWidth = jm_getLastHalfWidth_0(GameInputMappingInstructionsCanvas__uget_displayInfo(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_beginWidth = (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), GameInputMappingInstructionsCanvas__uget_TITLE(this_v)), 1))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setColor_1__hU(l_graphics, GameInputMappingInstructionsCanvas__uget_foregroundColor(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawString_4__hSIUI(l_graphics, GameInputMappingInstructionsCanvas__uget_TITLE(this_v), ji((l_halfWidth - l_beginWidth)), GameInputMappingInstructionsCanvas__uget_fontHeight(this_v), GameInputMappingInstructionsCanvas__uget_anchor(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawCenterStrings_6__hOAIUIU(GameInputMappingInstructionsCanvas__uget_drawStringUtil(this_v), l_graphics, GameInputMappingInstructionsCanvas__uget_instructions(this_v), jm_getLastWidth_0(GameInputMappingInstructionsCanvas__uget_displayInfo(this_v)), GameInputMappingInstructionsCanvas__uget_fontHeight(this_v), l_halfWidth, ji(jr_imul(3, GameInputMappingInstructionsCanvas__uget_fontHeight(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
-    GameCommandCanvas__m_paint_1__hO(this_v, l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_process_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_paint_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        l_halfWidth = jm_getLastHalfWidth_0(GameInputMappingInstructionsCanvas__uget_displayInfo(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_beginWidth = (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), GameInputMappingInstructionsCanvas__uget_TITLE(this_v)), 1))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setColor_1__hU(l_graphics, GameInputMappingInstructionsCanvas__uget_foregroundColor(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawString_4__hSIUI(l_graphics, GameInputMappingInstructionsCanvas__uget_TITLE(this_v), ji((l_halfWidth - l_beginWidth)), GameInputMappingInstructionsCanvas__uget_fontHeight(this_v), GameInputMappingInstructionsCanvas__uget_anchor(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawCenterStrings_6__hOAIUIU(GameInputMappingInstructionsCanvas__uget_drawStringUtil(this_v), l_graphics, GameInputMappingInstructionsCanvas__uget_instructions(this_v), jm_getLastWidth_0(GameInputMappingInstructionsCanvas__uget_displayInfo(this_v)), GameInputMappingInstructionsCanvas__uget_fontHeight(this_v), l_halfWidth, ji(jr_imul(3, GameInputMappingInstructionsCanvas__uget_fontHeight(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
+        GameCommandCanvas__m_paint_1__hO__xGraphics(this_v, l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

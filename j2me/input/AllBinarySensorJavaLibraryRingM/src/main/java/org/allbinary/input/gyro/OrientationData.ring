@@ -55,7 +55,7 @@ func OrientationData__init_0 this_v
     OrientationData__initFields(this_v)
     return 0
     return 0
-func OrientationData__new_0
+func OrientationData__new_0 
     this_v = 0
     OrientationData__clinit()
     this_v = jnew(jcid_OrientationData, jsize_OrientationData)
@@ -67,7 +67,7 @@ func OrientationData__new_0
     return 0
 func OrientationData__s_getInstance_0
     OrientationData__clinit()
-    return OrientationData__sget_SINGLETON()
+        return OrientationData__sget_SINGLETON()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

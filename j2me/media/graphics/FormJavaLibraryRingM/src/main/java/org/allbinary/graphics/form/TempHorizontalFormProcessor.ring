@@ -36,7 +36,7 @@ func TempHorizontalFormProcessor__init_1 this_v, p_scrollCurrentSelectionForm
         return 0
     ok
     TempHorizontalFormProcessor__initFields(this_v)
-    TempHorizontalFormProcessor__uset_scrollCurrentSelectionForm(this_v, l_scrollCurrentSelectionForm)
+        TempHorizontalFormProcessor__uset_scrollCurrentSelectionForm(this_v, l_scrollCurrentSelectionForm)
     return 0
     return 0
 func TempHorizontalFormProcessor__new_1 p_scrollCurrentSelectionForm
@@ -50,14 +50,14 @@ func TempHorizontalFormProcessor__new_1 p_scrollCurrentSelectionForm
     return this_v
     return 0
 func TempHorizontalFormProcessor__m_process_0 this_v
-    jm_processTempHorizontalForm_0(TempHorizontalFormProcessor__uget_scrollCurrentSelectionForm(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jsetf_processor(TempHorizontalFormProcessor__uget_scrollCurrentSelectionForm(this_v), Processor__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jm_processTempHorizontalForm_0(TempHorizontalFormProcessor__uget_scrollCurrentSelectionForm(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jsetf_processor(TempHorizontalFormProcessor__uget_scrollCurrentSelectionForm(this_v), Processor__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

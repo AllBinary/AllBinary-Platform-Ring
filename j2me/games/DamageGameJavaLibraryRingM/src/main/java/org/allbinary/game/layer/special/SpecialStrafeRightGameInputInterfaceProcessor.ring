@@ -30,11 +30,11 @@ func SpecialStrafeRightGameInputInterfaceProcessor__initFields this_v
 func SpecialStrafeRightGameInputInterfaceProcessor__init_1 this_v, p_collidableDestroyableDamageableLayer
     l_collidableDestroyableDamageableLayer = 0
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
-    SpecialGameInputInterfaceProcessor__init_1(this_v, l_collidableDestroyableDamageableLayer)
-    if (jexc != 0)
-        return 0
-    ok
-    SpecialStrafeRightGameInputInterfaceProcessor__initFields(this_v)
+        SpecialGameInputInterfaceProcessor__init_1(this_v, l_collidableDestroyableDamageableLayer)
+        if (jexc != 0)
+            return 0
+        ok
+        SpecialStrafeRightGameInputInterfaceProcessor__initFields(this_v)
     return 0
     return 0
 func SpecialStrafeRightGameInputInterfaceProcessor__new_1 p_collidableDestroyableDamageableLayer
@@ -47,15 +47,15 @@ func SpecialStrafeRightGameInputInterfaceProcessor__new_1 p_collidableDestroyabl
     ok
     return this_v
     return 0
-func SpecialStrafeRightGameInputInterfaceProcessor__m_processEvent_2__pOO this_v, p_allbinaryLayerManager, p_gameKeyEvent
+func SpecialStrafeRightGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent this_v, p_allbinaryLayerManager, p_gameKeyEvent
     l_allbinaryLayerManager = 0
     l_gameKeyEvent = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
-    jm_strafeRight_0(SpecialStrafeRightGameInputInterfaceProcessor__uget_specialGameInputInterface(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_strafeRight_0(SpecialStrafeRightGameInputInterfaceProcessor__uget_specialGameInputInterface(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

@@ -51,7 +51,7 @@ func TouchScreenFactory__init_0 this_v
     TouchScreenFactory__initFields(this_v)
     return 0
     return 0
-func TouchScreenFactory__new_0
+func TouchScreenFactory__new_0 
     this_v = 0
     TouchScreenFactory__clinit()
     this_v = jnew(jcid_TouchScreenFactory, jsize_TouchScreenFactory)
@@ -63,11 +63,11 @@ func TouchScreenFactory__new_0
     return 0
 func TouchScreenFactory__s_getInstance_0
     TouchScreenFactory__clinit()
-    return TouchScreenFactory__sget_SINGLETON()
+        return TouchScreenFactory__sget_SINGLETON()
     return 0
     return 0
 func TouchScreenFactory__m_isMultiTouch_0 this_v
-    return TouchScreenFactory__uget_multiTouch(this_v)
+        return TouchScreenFactory__uget_multiTouch(this_v)
     return 0
     return 0
 func TouchScreenFactory__m_setTouch_1__pZ this_v, p_touch
@@ -76,11 +76,11 @@ func TouchScreenFactory__m_setTouch_1__pZ this_v, p_touch
     return 0
     return 0
 func TouchScreenFactory__m_isTouch_0 this_v
-    return TouchScreenFactory__uget_touch(this_v)
+        return TouchScreenFactory__uget_touch(this_v)
     return 0
     return 0
 func TouchScreenFactory__m_getTouchScreenType_0 this_v
-    return TouchScreenFactory__uget_touchScreenType(this_v)
+        return TouchScreenFactory__uget_touchScreenType(this_v)
     return 0
     return 0
 

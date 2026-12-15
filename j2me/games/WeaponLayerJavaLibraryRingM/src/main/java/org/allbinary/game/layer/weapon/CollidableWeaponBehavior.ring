@@ -41,35 +41,35 @@ func CollidableWeaponBehavior__initFields this_v
     return 0
 func CollidableWeaponBehavior__s_getNullInstance_0
     CollidableWeaponBehavior__clinit()
-    if ((CollidableWeaponBehavior__sget_NULL_COLLIDABLE_WEAPON_BEHAVIOR() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        CollidableWeaponBehavior__sset_NULL_COLLIDABLE_WEAPON_BEHAVIOR(CollidableWeaponBehavior__new_1(0))
-        if (jexc != 0)
-            return 0
+        if ((CollidableWeaponBehavior__sget_NULL_COLLIDABLE_WEAPON_BEHAVIOR() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            CollidableWeaponBehavior__sset_NULL_COLLIDABLE_WEAPON_BEHAVIOR(CollidableWeaponBehavior__new_1(0))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return CollidableWeaponBehavior__sget_NULL_COLLIDABLE_WEAPON_BEHAVIOR()
+        return CollidableWeaponBehavior__sget_NULL_COLLIDABLE_WEAPON_BEHAVIOR()
     return 0
     return 0
 func CollidableWeaponBehavior__init_1 this_v, p_collidable
     l_collidable = 0
     l_collidable = p_collidable
-    CollidableDestroyableDamageableBehavior__init_1(this_v, l_collidable)
-    if (jexc != 0)
-        return 0
-    ok
-    CollidableWeaponBehavior__initFields(this_v)
-    jm_setCollided_1__hZ(this_v, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setCollidable_1__hZ(this_v, 1)
-    if (jexc != 0)
-        return 0
-    ok
-    CollidableWeaponBehavior__uset_collisionHelper(this_v, CollidableHelperFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        CollidableDestroyableDamageableBehavior__init_1(this_v, l_collidable)
+        if (jexc != 0)
+            return 0
+        ok
+        CollidableWeaponBehavior__initFields(this_v)
+        jm_setCollided_1__hZ(this_v, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setCollidable_1__hZ(this_v, 1)
+        if (jexc != 0)
+            return 0
+        ok
+        CollidableWeaponBehavior__uset_collisionHelper(this_v, CollidableHelperFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func CollidableWeaponBehavior__new_1 p_collidable
@@ -82,91 +82,91 @@ func CollidableWeaponBehavior__new_1 p_collidable
     ok
     return this_v
     return 0
-func CollidableWeaponBehavior__m_init_1__pO this_v, p_sourceLayerInterface
+func CollidableWeaponBehavior__m_init_1__pO__xAllBinaryLayer this_v, p_sourceLayerInterface
     l_sourceLayerInterface = 0
     l_sourceLayerInterface = p_sourceLayerInterface
-    jm_setCollided_1__hZ(this_v, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setOwnerLayerInterface_1__hO(CollidableWeaponBehavior__uget_collisionHelper(this_v), l_sourceLayerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func CollidableWeaponBehavior__m_isCollision_2__pOO this_v, p_ownerLayer, p_collisionLayer
-    l_ownerLayer = 0
-    l_collisionLayer = 0
-    l_ownerLayer = p_ownerLayer
-    l_collisionLayer = p_collisionLayer
-    if (jm_isCollidable_1__hO(CollidableWeaponBehavior__uget_collisionHelper(this_v), l_collisionLayer) != 0)
-        if ((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)) != 0)
-            return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this_v, l_ownerLayer, l_collisionLayer)
+        jm_setCollided_1__hZ(this_v, 0)
+        if (jexc != 0)
+            return 0
         ok
-    ok
+        jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(CollidableWeaponBehavior__uget_collisionHelper(this_v), l_sourceLayerInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-    return 0
-func CollidableWeaponBehavior__m_collide_2__pOO this_v, p_ownerLayer, p_collisionLayer
+func CollidableWeaponBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer this_v, p_ownerLayer, p_collisionLayer
     l_ownerLayer = 0
     l_collisionLayer = 0
     l_ownerLayer = p_ownerLayer
     l_collisionLayer = p_collisionLayer
-    CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this_v, l_ownerLayer, l_collisionLayer)
-    if (jexc != 0)
+        if (jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableWeaponBehavior__uget_collisionHelper(this_v), l_collisionLayer) != 0)
+            if ((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)) != 0)
+                return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this_v, l_ownerLayer, l_collisionLayer)
+            ok
+        ok
         return 0
-    ok
-    CollidableWeaponBehavior__uset_collided(this_v, 1)
     return 0
     return 0
-func CollidableWeaponBehavior__m_isCollisionInterface_2__pOO this_v, p_ownerLayer, p_collidableInterfaceCompositeInterface
+func CollidableWeaponBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer this_v, p_ownerLayer, p_collisionLayer
+    l_ownerLayer = 0
+    l_collisionLayer = 0
+    l_ownerLayer = p_ownerLayer
+    l_collisionLayer = p_collisionLayer
+        CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this_v, l_ownerLayer, l_collisionLayer)
+        if (jexc != 0)
+            return 0
+        ok
+        CollidableWeaponBehavior__uset_collided(this_v, 1)
+    return 0
+    return 0
+func CollidableWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface this_v, p_ownerLayer, p_collidableInterfaceCompositeInterface
     l_ownerLayer = 0
     l_collidableInterfaceCompositeInterface = 0
     l_layerInterface = 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
-    if (jm_isCollidable_1__hO(CollidableWeaponBehavior__uget_collisionHelper(this_v), l_collidableInterfaceCompositeInterface) != 0)
-        l_layerInterface = l_collidableInterfaceCompositeInterface
-        if ((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_layerInterface), 0)) != 0)
-            if (jm_isCollision_2__hOO(CollidableWeaponBehavior__uget_layerCollisionUtil(this_v), l_ownerLayer, l_layerInterface) != 0)
-                return 1
+        if (jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableWeaponBehavior__uget_collisionHelper(this_v), l_collidableInterfaceCompositeInterface) != 0)
+            l_layerInterface = l_collidableInterfaceCompositeInterface
+            if ((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_layerInterface), 0)) != 0)
+                if (jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableWeaponBehavior__uget_layerCollisionUtil(this_v), l_ownerLayer, l_layerInterface) != 0)
+                    return 1
+                ok
             ok
         ok
-    ok
+        return 0
     return 0
     return 0
-    return 0
-func CollidableWeaponBehavior__m_collideInterface_2__pOO this_v, p_ownerLayer, p_collidableInterfaceCompositeInterface
+func CollidableWeaponBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface this_v, p_ownerLayer, p_collidableInterfaceCompositeInterface
     l_ownerLayer = 0
     l_collidableInterfaceCompositeInterface = 0
     l_ownerDamageableInterface = 0
     l_damageableInterface = 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
-    l_ownerDamageableInterface = l_ownerLayer
-    l_damageableInterface = l_collidableInterfaceCompositeInterface
-    jm_process_2__hOO(CollidableWeaponBehavior__uget_damageUtil(this_v), l_ownerDamageableInterface, l_damageableInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    CollidableWeaponBehavior__uset_collided(this_v, 1)
+        l_ownerDamageableInterface = l_ownerLayer
+        l_damageableInterface = l_collidableInterfaceCompositeInterface
+        jm_process_2__hOO__xDamageableInterface_DamageableInterface(CollidableWeaponBehavior__uget_damageUtil(this_v), l_ownerDamageableInterface, l_damageableInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        CollidableWeaponBehavior__uset_collided(this_v, 1)
     return 0
     return 0
-func CollidableWeaponBehavior__m_getCollisionTypeWith_1__pO this_v, p_layerInterface
+func CollidableWeaponBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer this_v, p_layerInterface
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    return jgetf_COLLISION(CollisionTypeFactory__s_getInstance_0())
+        return jgetf_COLLISION(CollisionTypeFactory__s_getInstance_0())
     return 0
     return 0
 func CollidableWeaponBehavior__m_isCollided_0 this_v
-    return CollidableWeaponBehavior__uget_collided(this_v)
+        return CollidableWeaponBehavior__uget_collided(this_v)
     return 0
     return 0
 func CollidableWeaponBehavior__m_setCollided_1__pZ this_v, p_collided
     l_collided = 0
     l_collided = p_collided
-    CollidableWeaponBehavior__uset_collided(this_v, l_collided)
+        CollidableWeaponBehavior__uset_collided(this_v, l_collided)
     return 0
     return 0
 

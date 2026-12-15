@@ -49,11 +49,11 @@ func ABCustomForm__new_4 p_title, p_items, p_backgroundBasicColor, p_foregroundB
     return this_v
     return 0
 func ABCustomForm__m_getAllitems_0 this_v
-    return jr_newArray(0)
+        return jr_newArray(0)
     return 0
     return 0
 func ABCustomForm__m_size_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func ABCustomForm__m_setSelectedIndex_1__pI this_v, p_index
@@ -62,7 +62,7 @@ func ABCustomForm__m_setSelectedIndex_1__pI this_v, p_index
     return 0
     return 0
 func ABCustomForm__m_getSelectedIndex_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func ABCustomForm__m_deleteAll_0 this_v
@@ -73,20 +73,20 @@ func ABCustomForm__m_delete_1__pI this_v, p_itemNum
     l_itemNum = p_itemNum
     return 0
     return 0
-func ABCustomForm__m_append_1__pO this_v, p_item
+func ABCustomForm__m_append_1__pO__xABCustomItem this_v, p_item
     l_item = 0
     l_item = p_item
-    return ((-1))
+        return ((-1))
     return 0
     return 0
-func ABCustomForm__m_insert_2__pIO this_v, p_itemNum, p_item
+func ABCustomForm__m_insert_2__pIO__xint_ABCustomItem this_v, p_itemNum, p_item
     l_itemNum = 0
     l_item = 0
     l_itemNum = p_itemNum
     l_item = p_item
     return 0
     return 0
-func ABCustomForm__m_set_2__pIO this_v, p_itemNum, p_item
+func ABCustomForm__m_set_2__pIO__xint_ABCustomItem this_v, p_itemNum, p_item
     l_itemNum = 0
     l_item = 0
     l_itemNum = p_itemNum
@@ -96,23 +96,23 @@ func ABCustomForm__m_set_2__pIO this_v, p_itemNum, p_item
 func ABCustomForm__m_get_1__pI this_v, p_itemNum
     l_itemNum = 0
     l_itemNum = p_itemNum
-    return ABCustomItem__s_getNullInstance_0()
+        return ABCustomItem__s_getNullInstance_0()
     return 0
     return 0
 func ABCustomForm__m_getWidth_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ABCustomForm__m_paint_1__pO this_v, p_graphics
+func ABCustomForm__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0
     return 0
 func ABCustomForm__m_getTitle_0 this_v
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 

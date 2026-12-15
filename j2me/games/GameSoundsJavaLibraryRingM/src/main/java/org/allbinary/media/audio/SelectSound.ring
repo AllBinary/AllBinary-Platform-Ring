@@ -39,14 +39,14 @@ func SelectSound__initFields this_v
     return 0
     return 0
 func SelectSound__init_0 this_v
-    CompositeSound__init_1(this_v, jr_str(jr_lit("jls_2d6491cf32201534")))
-    if (jexc != 0)
-        return 0
-    ok
-    SelectSound__initFields(this_v)
+        CompositeSound__init_1(this_v, jr_str(jr_lit("jls_2d6491cf32201534")))
+        if (jexc != 0)
+            return 0
+        ok
+        SelectSound__initFields(this_v)
     return 0
     return 0
-func SelectSound__new_0
+func SelectSound__new_0 
     this_v = 0
     SelectSound__clinit()
     this_v = jnew(jcid_SelectSound, jsize_SelectSound)
@@ -58,7 +58,7 @@ func SelectSound__new_0
     return 0
 func SelectSound__s_getInstance_0
     SelectSound__clinit()
-    return SelectSound__sget_soundInterface()
+        return SelectSound__sget_soundInterface()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

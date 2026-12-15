@@ -30,15 +30,15 @@ func GameAdState__initFields this_v
 func GameAdState__init_1 this_v, p_adConfiguration
     l_adConfiguration = 0
     l_adConfiguration = p_adConfiguration
-    GameAdStateBase__init_1(this_v, l_adConfiguration)
-    if (jexc != 0)
-        return 0
-    ok
-    GameAdState__initFields(this_v)
-    jm_addListenerInterface_1__hO(VirtualKeyboardEventHandler__s_getInstance_0(), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        GameAdStateBase__init_1(this_v, l_adConfiguration)
+        if (jexc != 0)
+            return 0
+        ok
+        GameAdState__initFields(this_v)
+        jm_addListenerInterface_1__hO(VirtualKeyboardEventHandler__s_getInstance_0(), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameAdState__new_1 p_adConfiguration
@@ -51,18 +51,18 @@ func GameAdState__new_1 p_adConfiguration
     ok
     return this_v
     return 0
-func GameAdState__m_onVirtualKeyboardEvent_1__pO this_v, p_virtualKeyboardEvent
+func GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent this_v, p_virtualKeyboardEvent
     l_virtualKeyboardEvent = 0
     l_virtualKeyboardEvent = p_virtualKeyboardEvent
     return 0
     return 0
-func GameAdState__m_onEvent_1__pO this_v, p_eventObject
+func GameAdState__m_onEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
     l_eventObject = 0
     l_eventObject = p_eventObject
-    GameAdStateBase__m_onEvent_1__hO(this_v, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this_v, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

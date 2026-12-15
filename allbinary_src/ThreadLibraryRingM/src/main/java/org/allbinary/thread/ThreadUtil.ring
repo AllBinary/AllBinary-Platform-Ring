@@ -54,7 +54,7 @@ func ThreadUtil__init_0 this_v
     ok
     return ThreadUtil__initFields(this_v)
     return 0
-func ThreadUtil__new_0
+func ThreadUtil__new_0 
     this_v = 0
     ThreadUtil__clinit()
     this_v = jnew(jcid_ThreadUtil, jsize_ThreadUtil)
@@ -66,32 +66,32 @@ func ThreadUtil__new_0
     return 0
 func ThreadUtil__s_getInstance_0
     ThreadUtil__clinit()
-    return ThreadUtil__sget_instance()
+        return ThreadUtil__sget_instance()
     return 0
     return 0
-func ThreadUtil__m_isRunning_1__pO this_v, p_thread
+func ThreadUtil__m_isRunning_1__pO__xThread this_v, p_thread
     l_thread = 0
     l_thread = p_thread
-    if ((((l_thread != 0) != 0) and (jm_isAlive_0(l_thread) != 0)) != 0)
-        return 1
-    else
-        return 0
-    ok
+        if ((((l_thread != 0) != 0) and (jm_isAlive_0(l_thread) != 0)) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
-func ThreadUtil__m_join_1__pO this_v, p_thread
+func ThreadUtil__m_join_1__pO__xThread this_v, p_thread
     l_thread = 0
     l_thread = p_thread
-    if (jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), l_thread) != 0)
-        jm_putF_3__hSOS(ThreadUtil__uget_logUtil(this_v), jr_str(jr_lit("jls_2c3e22031e8f6cc5")), this_v, ThreadUtil__uget_JOIN(this_v))
-        if (jexc != 0)
-            return 0
+        if (jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), l_thread) != 0)
+            jm_putF_3__hSOS(ThreadUtil__uget_logUtil(this_v), jr_str(jr_lit("jls_2c3e22031e8f6cc5")), this_v, ThreadUtil__uget_JOIN(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_join_0(l_thread)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_join_0(l_thread)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

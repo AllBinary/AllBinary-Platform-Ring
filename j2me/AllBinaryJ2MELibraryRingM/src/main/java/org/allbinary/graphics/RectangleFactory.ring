@@ -56,7 +56,7 @@ func RectangleFactory__init_0 this_v
     ok
     return RectangleFactory__initFields(this_v)
     return 0
-func RectangleFactory__new_0
+func RectangleFactory__new_0 
     this_v = 0
     RectangleFactory__clinit()
     this_v = jnew(jcid_RectangleFactory, jsize_RectangleFactory)

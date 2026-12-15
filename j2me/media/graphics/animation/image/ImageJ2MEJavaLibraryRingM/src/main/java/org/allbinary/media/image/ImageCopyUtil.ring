@@ -69,7 +69,7 @@ func ImageCopyUtil__initFields this_v
     return 0
 func ImageCopyUtil__s_getInstance_0
     ImageCopyUtil__clinit()
-    return ImageCopyUtil__sget_instance()
+        return ImageCopyUtil__sget_instance()
     return 0
     return 0
 func ImageCopyUtil__init_0 this_v
@@ -80,7 +80,7 @@ func ImageCopyUtil__init_0 this_v
     ImageCopyUtil__initFields(this_v)
     return 0
     return 0
-func ImageCopyUtil__new_0
+func ImageCopyUtil__new_0 
     this_v = 0
     ImageCopyUtil__clinit()
     this_v = jnew(jcid_ImageCopyUtil, jsize_ImageCopyUtil)
@@ -90,42 +90,42 @@ func ImageCopyUtil__new_0
     ok
     return this_v
     return 0
-func ImageCopyUtil__m_createImageForRotation_1__pO this_v, p_originalImage
+func ImageCopyUtil__m_createImageForRotation_1__pO__xImage this_v, p_originalImage
     l_originalImage = 0
     l_originalImage = p_originalImage
-    return jm_createImage_1__hO(this_v, l_originalImage)
+        return jm_createImage_1__hO__xImage(this_v, l_originalImage)
     return 0
     return 0
-func ImageCopyUtil__m_createImage_1__pO this_v, p_originalImage
+func ImageCopyUtil__m_createImage_1__pO__xImage this_v, p_originalImage
     l_originalImage = 0
     l_image = 0
     l_originalImage = p_originalImage
-    if ((not (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this_v), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this_v))) != 0)) != 0)
-        jm_put_4__hSOSO(ImageCopyUtil__uget_logUtil(this_v), ImageCopyUtil__uget_NO_COPY(this_v), this_v, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this_v)), Exception__new_0())
+        if ((not (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this_v), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this_v))) != 0)) != 0)
+            jm_put_4__hSOSO(ImageCopyUtil__uget_logUtil(this_v), ImageCopyUtil__uget_NO_COPY(this_v), this_v, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this_v)), Exception__new_0())
+            if (jexc != 0)
+                return 0
+            ok
+            return l_originalImage
+        ok
+        l_image = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this_v), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
         if (jexc != 0)
             return 0
         ok
-        return l_originalImage
-    ok
-    l_image = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this_v), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isMutable_0(l_image) != 0)
-        jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this_v))
-        if (jexc != 0)
-            return 0
+        if (jm_isMutable_0(l_image) != 0)
+            jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            return l_image
+        else
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_dea9fd9f3fc99b3a"))))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        return l_image
-    else
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_dea9fd9f3fc99b3a"))))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
-func ImageCopyUtil__m_createImageScale_3__pODZ this_v, p_originalImage, p_canvasScale, p_resize
+func ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean this_v, p_originalImage, p_canvasScale, p_resize
     l_originalImage = 0
     l_canvasScale = 0
     l_resize = 0
@@ -138,57 +138,57 @@ func ImageCopyUtil__m_createImageScale_3__pODZ this_v, p_originalImage, p_canvas
     l_originalImage = p_originalImage
     l_canvasScale = p_canvasScale
     l_resize = p_resize
-    if ((not (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this_v), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this_v))) != 0)) != 0)
-        jm_put_4__hSOSO(ImageCopyUtil__uget_logUtil(this_v), ImageCopyUtil__uget_NO_COPY(this_v), this_v, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this_v)), Exception__new_0())
+        if ((not (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this_v), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this_v))) != 0)) != 0)
+            jm_put_4__hSOSO(ImageCopyUtil__uget_logUtil(this_v), ImageCopyUtil__uget_NO_COPY(this_v), this_v, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this_v)), Exception__new_0())
+            if (jexc != 0)
+                return 0
+            ok
+            return l_originalImage
+        ok
+        l_newWidth = jr_d2i((jr_f32((jr_f32(jm_getWidth_0(l_originalImage)) * l_canvasScale))))
         if (jexc != 0)
             return 0
         ok
-        return l_originalImage
-    ok
-    l_newWidth = jr_d2i((jr_f32((jr_f32(jm_getWidth_0(l_originalImage)) * l_canvasScale))))
-    if (jexc != 0)
-        return 0
-    ok
-    l_newHeight = jr_d2i((jr_f32((jr_f32(jm_getHeight_0(l_originalImage)) * l_canvasScale))))
-    if (jexc != 0)
-        return 0
-    ok
-    if (l_resize != 0)
-        if ((l_newWidth < l_newHeight) != 0)
-            l_newWidth = l_newHeight
-        ok
-        if ((l_newHeight < l_newWidth) != 0)
-            l_newHeight = l_newWidth
-        ok
-    ok
-    l_image = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this_v), l_newWidth, l_newHeight)
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isMutable_0(l_image) != 0)
-        l_halfWidthDelta = jidiv((ji((l_newWidth - jm_getWidth_0(l_originalImage)))), 2)
+        l_newHeight = jr_d2i((jr_f32((jr_f32(jm_getHeight_0(l_originalImage)) * l_canvasScale))))
         if (jexc != 0)
             return 0
         ok
-        l_halfHeightDelta = jidiv((ji((l_newHeight - jm_getHeight_0(l_originalImage)))), 2)
+        if (l_resize != 0)
+            if ((l_newWidth < l_newHeight) != 0)
+                l_newWidth = l_newHeight
+            ok
+            if ((l_newHeight < l_newWidth) != 0)
+                l_newHeight = l_newWidth
+            ok
+        ok
+        l_image = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this_v), l_newWidth, l_newHeight)
         if (jexc != 0)
             return 0
         ok
-        l_graphics = jm_getGraphics_0(l_image)
-        if (jexc != 0)
-            return 0
+        if (jm_isMutable_0(l_image) != 0)
+            l_halfWidthDelta = jidiv((ji((l_newWidth - jm_getWidth_0(l_originalImage)))), 2)
+            if (jexc != 0)
+                return 0
+            ok
+            l_halfHeightDelta = jidiv((ji((l_newHeight - jm_getHeight_0(l_originalImage)))), 2)
+            if (jexc != 0)
+                return 0
+            ok
+            l_graphics = jm_getGraphics_0(l_image)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            return l_image
+        else
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_dea9fd9f3fc99b3a"))))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_drawImage_4__hOIII(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-        return l_image
-    else
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_dea9fd9f3fc99b3a"))))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

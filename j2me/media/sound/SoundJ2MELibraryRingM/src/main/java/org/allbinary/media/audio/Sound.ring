@@ -40,7 +40,7 @@ func Sound__init_1 this_v, p_resource
         return 0
     ok
     Sound__initFields(this_v)
-    Sound__uset_resource(this_v, l_resource)
+        Sound__uset_resource(this_v, l_resource)
     return 0
     return 0
 func Sound__new_1 p_resource
@@ -54,51 +54,51 @@ func Sound__new_1 p_resource
     return this_v
     return 0
 func Sound__m_getResource_0 this_v
-    return Sound__uget_resource(this_v)
+        return Sound__uget_resource(this_v)
     return 0
     return 0
 func Sound__m_getPlayerP_0 this_v
-    return Sound__uget_player(this_v)
+        return Sound__uget_player(this_v)
     return 0
     return 0
-func Sound__m_setPlayerP_1__pO this_v, p_player
+func Sound__m_setPlayerP_1__pO__xPlayer this_v, p_player
     l_player = 0
     l_player = p_player
-    Sound__uset_player(this_v, l_player)
+        Sound__uset_player(this_v, l_player)
     return 0
     return 0
 func Sound__m_init_0 this_v
     return 0
     return 0
 func Sound__m_getDuration_0 this_v
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 func Sound__m_run_0 this_v
     l_e = 0
     l_commonStrings = 0
-    while 1
-        jm_start_0(Sound__uget_player(this_v))
-        if (jexc != 0)
+        while 1
+            jm_start_0(Sound__uget_player(this_v))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            PreLogUtil__s_put_3__hSOS(jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_RUN(l_commonStrings))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        PreLogUtil__s_put_3__hSOS(jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_RUN(l_commonStrings))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 

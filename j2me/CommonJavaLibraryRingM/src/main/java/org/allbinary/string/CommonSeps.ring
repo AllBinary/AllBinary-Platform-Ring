@@ -150,7 +150,7 @@ func CommonSeps__init_0 this_v
     ok
     return CommonSeps__initFields(this_v)
     return 0
-func CommonSeps__new_0
+func CommonSeps__new_0 
     this_v = 0
     CommonSeps__clinit()
     this_v = jnew(jcid_CommonSeps, jsize_CommonSeps)
@@ -162,7 +162,7 @@ func CommonSeps__new_0
     return 0
 func CommonSeps__s_getInstance_0
     CommonSeps__clinit()
-    return CommonSeps__sget_instance()
+        return CommonSeps__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

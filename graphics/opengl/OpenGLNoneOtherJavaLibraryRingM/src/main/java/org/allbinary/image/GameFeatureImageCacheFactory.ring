@@ -34,7 +34,7 @@ func GameFeatureImageCacheFactory__init_0 this_v
     ok
     return GameFeatureImageCacheFactory__initFields(this_v)
     return 0
-func GameFeatureImageCacheFactory__new_0
+func GameFeatureImageCacheFactory__new_0 
     this_v = 0
     GameFeatureImageCacheFactory__clinit()
     this_v = jnew(jcid_GameFeatureImageCacheFactory, jsize_GameFeatureImageCacheFactory)
@@ -46,23 +46,23 @@ func GameFeatureImageCacheFactory__new_0
     return 0
 func GameFeatureImageCacheFactory__s_getInstance_0
     GameFeatureImageCacheFactory__clinit()
-    return ImageCacheFactory__s_getInstance_0()
+        return ImageCacheFactory__s_getInstance_0()
     return 0
     return 0
 func GameFeatureImageCacheFactory__s_init_0
     GameFeatureImageCacheFactory__clinit()
-    ImageCacheFactory__s_init_0()
-    if (jexc != 0)
-        return 0
-    ok
+        ImageCacheFactory__s_init_0()
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameFeatureImageCacheFactory__s_releaseAll_0
     GameFeatureImageCacheFactory__clinit()
-    jm_releaseAll_0(ImageCacheFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jm_releaseAll_0(ImageCacheFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

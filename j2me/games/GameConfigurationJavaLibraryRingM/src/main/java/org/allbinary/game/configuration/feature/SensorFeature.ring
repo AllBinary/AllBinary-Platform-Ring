@@ -30,11 +30,11 @@ func SensorFeature__initFields this_v
 func SensorFeature__init_1 this_v, p_name
     l_name = 0
     l_name = p_name
-    Feature__init_1(this_v, l_name)
-    if (jexc != 0)
-        return 0
-    ok
-    SensorFeature__initFields(this_v)
+        Feature__init_1(this_v, l_name)
+        if (jexc != 0)
+            return 0
+        ok
+        SensorFeature__initFields(this_v)
     return 0
     return 0
 func SensorFeature__new_1 p_name

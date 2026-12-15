@@ -45,7 +45,7 @@ func SWTRunnableProcessor__init_0 this_v
     ok
     return SWTRunnableProcessor__initFields(this_v)
     return 0
-func SWTRunnableProcessor__new_0
+func SWTRunnableProcessor__new_0 
     this_v = 0
     SWTRunnableProcessor__clinit()
     this_v = jnew(jcid_SWTRunnableProcessor, jsize_SWTRunnableProcessor)
@@ -57,10 +57,10 @@ func SWTRunnableProcessor__new_0
     return 0
 func SWTRunnableProcessor__s_getInstance_0
     SWTRunnableProcessor__clinit()
-    return SWTRunnableProcessor__sget_instanceR()
+        return SWTRunnableProcessor__sget_instanceR()
     return 0
     return 0
-func SWTRunnableProcessor__m_process_1__pO this_v, p_display
+func SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay this_v, p_display
     l_display = 0
     l_display = p_display
     return 0

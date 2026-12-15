@@ -55,7 +55,7 @@ func RegistrationConfiguration__init_0 this_v
     RegistrationConfiguration__initFields(this_v)
     return 0
     return 0
-func RegistrationConfiguration__new_0
+func RegistrationConfiguration__new_0 
     this_v = 0
     RegistrationConfiguration__clinit()
     this_v = jnew(jcid_RegistrationConfiguration, jsize_RegistrationConfiguration)
@@ -67,7 +67,7 @@ func RegistrationConfiguration__new_0
     return 0
 func RegistrationConfiguration__s_getInstance_0
     RegistrationConfiguration__clinit()
-    return RegistrationConfiguration__sget_SINGLETON()
+        return RegistrationConfiguration__sget_SINGLETON()
     return 0
     return 0
 func RegistrationConfiguration__m_read_0 this_v
@@ -77,17 +77,17 @@ func RegistrationConfiguration__m_write_0 this_v
     return 0
     return 0
 func RegistrationConfiguration__m_toString_0 this_v
-    return jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_3b63dd50e795ef73"))), jr_strOf(jm_getRegistrationCode_0(this_v))))
+        return jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_3b63dd50e795ef73"))), jr_strOf(jm_getRegistrationCode_0(this_v))))
     return 0
     return 0
 func RegistrationConfiguration__m_setRegistrationCode_1__pS this_v, p_registrationCode
     l_registrationCode = 0
     l_registrationCode = p_registrationCode
-    RegistrationConfiguration__uset_registrationCode(this_v, l_registrationCode)
+        RegistrationConfiguration__uset_registrationCode(this_v, l_registrationCode)
     return 0
     return 0
 func RegistrationConfiguration__m_getRegistrationCode_0 this_v
-    return RegistrationConfiguration__uget_registrationCode(this_v)
+        return RegistrationConfiguration__uget_registrationCode(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -28,14 +28,14 @@ func LifeLayer__initFields this_v
     return 0
     return 0
 func LifeLayer__init_0 this_v
-    AllBinaryLayer__init_3(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0())
-    if (jexc != 0)
-        return 0
-    ok
-    LifeLayer__initFields(this_v)
+        AllBinaryLayer__init_3(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0())
+        if (jexc != 0)
+            return 0
+        ok
+        LifeLayer__initFields(this_v)
     return 0
     return 0
-func LifeLayer__new_0
+func LifeLayer__new_0 
     this_v = 0
     LifeLayer__clinit()
     this_v = jnew(jcid_LifeLayer, jsize_LifeLayer)
@@ -45,18 +45,18 @@ func LifeLayer__new_0
     ok
     return this_v
     return 0
-func LifeLayer__m_paint_1__pO this_v, p_graphics
+func LifeLayer__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0
     return 0
-func LifeLayer__m_visit_1__pO this_v, p_lifeInterface
+func LifeLayer__m_visit_1__pO__xLife this_v, p_lifeInterface
     l_lifeInterface = 0
     l_lifeInterface = p_lifeInterface
-    jm_add_1__hI(l_lifeInterface, jr_i16(1))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hI(l_lifeInterface, jr_i16(1))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

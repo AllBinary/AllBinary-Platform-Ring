@@ -45,7 +45,7 @@ func LinuxOperatingSystemFactory__initFields this_v
     return 0
 func LinuxOperatingSystemFactory__s_getInstance_0
     LinuxOperatingSystemFactory__clinit()
-    return LinuxOperatingSystemFactory__sget_instance()
+        return LinuxOperatingSystemFactory__sget_instance()
     return 0
     return 0
 func LinuxOperatingSystemFactory__init_0 this_v
@@ -56,7 +56,7 @@ func LinuxOperatingSystemFactory__init_0 this_v
     LinuxOperatingSystemFactory__initFields(this_v)
     return 0
     return 0
-func LinuxOperatingSystemFactory__new_0
+func LinuxOperatingSystemFactory__new_0 
     this_v = 0
     LinuxOperatingSystemFactory__clinit()
     this_v = jnew(jcid_LinuxOperatingSystemFactory, jsize_LinuxOperatingSystemFactory)
@@ -72,55 +72,55 @@ func LinuxOperatingSystemFactory__m_getOperatingSystemInstance_0 this_v
     l_operatingSystemInterface = 0
     l_e = 0
     l_commonStrings = 0
-    while 1
-        l_operatingSystems = OperatingSystems__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        l_osName = jm_getName_0(SystemProperties__s_getInstance_0())
-        if (jexc != 0)
-            exit
-        ok
-        l_operatingSystemInterface = 0
-        if ((jm_compareTo_1__hS(l_osName, jgetf_LINUX(l_operatingSystems)) = 0) != 0)
-            l_operatingSystemInterface = LinuxOS__new_0()
+        while 1
+            l_operatingSystems = OperatingSystems__s_getInstance_0()
             if (jexc != 0)
                 exit
             ok
-        else
-            if (jm_isUnknownSpecificOSAllowed_0(l_operatingSystems) != 0)
+            l_osName = jm_getName_0(SystemProperties__s_getInstance_0())
+            if (jexc != 0)
+                exit
+            ok
+            l_operatingSystemInterface = 0
+            if ((jm_compareTo_1__hS(l_osName, jgetf_LINUX(l_operatingSystems)) = 0) != 0)
                 l_operatingSystemInterface = LinuxOS__new_0()
                 if (jexc != 0)
                     exit
                 ok
             else
-                jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_9cf7e460c6d0804f")), l_osName)))
-                if (jexc != 0)
-                    exit
+                if (jm_isUnknownSpecificOSAllowed_0(l_operatingSystems) != 0)
+                    l_operatingSystemInterface = LinuxOS__new_0()
+                    if (jexc != 0)
+                        exit
+                    ok
+                else
+                    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_9cf7e460c6d0804f")), l_osName)))
+                    if (jexc != 0)
+                        exit
+                    ok
                 ok
             ok
-        ok
-        return l_operatingSystemInterface
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0)
-            l_commonStrings = CommonStrings__s_getInstance_0()
-            if (jexc != 0)
-                return 0
+            return l_operatingSystemInterface
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0)
+                l_commonStrings = CommonStrings__s_getInstance_0()
+                if (jexc != 0)
+                    return 0
+                ok
+                jm_put_4__hSOSU(LinuxOperatingSystemFactory__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+                if (jexc != 0)
+                    return 0
+                ok
             ok
-            jm_put_4__hSOSU(LinuxOperatingSystemFactory__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_GET_INSTANCE(l_commonStrings), l_e)
-            if (jexc != 0)
-                return 0
-            ok
+            return NoOperatingSystem__sget_NO_OPERATING_SYSTEM()
         ok
-        return NoOperatingSystem__sget_NO_OPERATING_SYSTEM()
-    ok
-    if (jexc != 0)
-        return 0
-    ok
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

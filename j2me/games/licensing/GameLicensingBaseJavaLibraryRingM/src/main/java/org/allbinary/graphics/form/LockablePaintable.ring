@@ -40,7 +40,7 @@ func LockablePaintable__init_1 this_v, p_lockedIndex
         return 0
     ok
     LockablePaintable__initFields(this_v)
-    LockablePaintable__uset_lockedIndex(this_v, l_lockedIndex)
+        LockablePaintable__uset_lockedIndex(this_v, l_lockedIndex)
     return 0
     return 0
 func LockablePaintable__new_1 p_lockedIndex
@@ -53,7 +53,7 @@ func LockablePaintable__new_1 p_lockedIndex
     ok
     return this_v
     return 0
-func LockablePaintable__m_paint_4__pOIII this_v, p_graphics, p_currentIndex, p_x, p_y
+func LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int this_v, p_graphics, p_currentIndex, p_x, p_y
     l_graphics = 0
     l_currentIndex = 0
     l_x = 0
@@ -62,20 +62,20 @@ func LockablePaintable__m_paint_4__pOIII this_v, p_graphics, p_currentIndex, p_x
     l_currentIndex = p_currentIndex
     l_x = p_x
     l_y = p_y
-    if (((jm_isLocked_0(LockedUtil__s_getInstance_0()) != 0) and ((l_currentIndex >= jm_getLockedIndex_0(this_v)) != 0)) != 0)
-        jm_paintXY_3__hOII(jm_getAnimation_0(this_v), l_graphics, l_x, l_y)
-        if (jexc != 0)
-            return 0
+        if (((jm_isLocked_0(LockedUtil__s_getInstance_0()) != 0) and ((l_currentIndex >= jm_getLockedIndex_0(this_v)) != 0)) != 0)
+            jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this_v), l_graphics, l_x, l_y)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 func LockablePaintable__m_getLockedIndex_0 this_v
-    return LockablePaintable__uget_lockedIndex(this_v)
+        return LockablePaintable__uget_lockedIndex(this_v)
     return 0
     return 0
 func LockablePaintable__m_getAnimation_0 this_v
-    return LockablePaintable__uget_animation(this_v)
+        return LockablePaintable__uget_animation(this_v)
     return 0
     return 0
 

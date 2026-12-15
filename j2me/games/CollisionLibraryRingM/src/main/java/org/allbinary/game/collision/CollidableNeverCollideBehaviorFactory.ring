@@ -50,7 +50,7 @@ func CollidableNeverCollideBehaviorFactory__init_0 this_v
     ok
     return CollidableNeverCollideBehaviorFactory__initFields(this_v)
     return 0
-func CollidableNeverCollideBehaviorFactory__new_0
+func CollidableNeverCollideBehaviorFactory__new_0 
     this_v = 0
     CollidableNeverCollideBehaviorFactory__clinit()
     this_v = jnew(jcid_CollidableNeverCollideBehaviorFactory, jsize_CollidableNeverCollideBehaviorFactory)
@@ -62,11 +62,11 @@ func CollidableNeverCollideBehaviorFactory__new_0
     return 0
 func CollidableNeverCollideBehaviorFactory__s_getInstance_0
     CollidableNeverCollideBehaviorFactory__clinit()
-    return CollidableNeverCollideBehaviorFactory__sget_instanceC()
+        return CollidableNeverCollideBehaviorFactory__sget_instanceC()
     return 0
     return 0
 func CollidableNeverCollideBehaviorFactory__m_createBehavior_0 this_v
-    return CollidableNeverCollideBehaviorFactory__uget_instance(this_v)
+        return CollidableNeverCollideBehaviorFactory__uget_instance(this_v)
     return 0
     return 0
 

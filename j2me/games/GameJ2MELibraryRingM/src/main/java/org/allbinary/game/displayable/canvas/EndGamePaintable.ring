@@ -36,7 +36,7 @@ func EndGamePaintable__init_1 this_v, p_gameCanvas
         return 0
     ok
     EndGamePaintable__initFields(this_v)
-    EndGamePaintable__uset_gameCanvas(this_v, l_gameCanvas)
+        EndGamePaintable__uset_gameCanvas(this_v, l_gameCanvas)
     return 0
     return 0
 func EndGamePaintable__new_1 p_gameCanvas
@@ -49,13 +49,13 @@ func EndGamePaintable__new_1 p_gameCanvas
     ok
     return this_v
     return 0
-func EndGamePaintable__m_paint_1__pO this_v, p_graphics
+func EndGamePaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paintGameOver_1__hO(EndGamePaintable__uget_gameCanvas(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paintGameOver_1__hO__xGraphics(EndGamePaintable__uget_gameCanvas(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

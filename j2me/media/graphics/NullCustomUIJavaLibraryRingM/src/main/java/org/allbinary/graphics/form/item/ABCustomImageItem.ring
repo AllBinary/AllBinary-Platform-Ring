@@ -31,11 +31,11 @@ func ABCustomImageItem__init_6 this_v, p_label, p_image, p_layout, p_altText, p_
     l_altText = p_altText
     l_basicColor = p_basicColor
     l_yOffset = p_yOffset
-    ABCustomItem__init_3(this_v, l_label, l_basicColor, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    ABCustomImageItem__initFields(this_v)
+        ABCustomItem__init_3(this_v, l_label, l_basicColor, l_basicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        ABCustomImageItem__initFields(this_v)
     return 0
     return 0
 func ABCustomImageItem__new_6 p_label, p_image, p_layout, p_altText, p_basicColor, p_yOffset
@@ -49,7 +49,7 @@ func ABCustomImageItem__new_6 p_label, p_image, p_layout, p_altText, p_basicColo
     return this_v
     return 0
 func ABCustomImageItem__m_getImage_0 this_v
-    return NullImage__sget_NULL_IMAGE()
+        return NullImage__sget_NULL_IMAGE()
     return 0
     return 0
 

@@ -34,7 +34,7 @@ func VectorExplosionType__init_0 this_v
     ok
     return VectorExplosionType__initFields(this_v)
     return 0
-func VectorExplosionType__new_0
+func VectorExplosionType__new_0 
     this_v = 0
     VectorExplosionType__clinit()
     this_v = jnew(jcid_VectorExplosionType, jsize_VectorExplosionType)

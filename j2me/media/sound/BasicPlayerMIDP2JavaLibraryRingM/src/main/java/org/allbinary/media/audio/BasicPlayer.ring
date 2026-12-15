@@ -49,17 +49,17 @@ func BasicPlayer__init_0 this_v
         return 0
     ok
     BasicPlayer__initFields(this_v)
-    jm_setLoopCount_1__hI(this_v, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setState_1__hI(this_v, Player__sget_UNREALIZED())
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setLoopCount_1__hI(this_v, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setState_1__hI(this_v, Player__sget_UNREALIZED())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func BasicPlayer__new_0
+func BasicPlayer__new_0 
     this_v = 0
     BasicPlayer__clinit()
     this_v = jnew(jcid_BasicPlayer, jsize_BasicPlayer)
@@ -70,68 +70,68 @@ func BasicPlayer__new_0
     return this_v
     return 0
 func BasicPlayer__m_getContentType_0 this_v
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 func BasicPlayer__m_getControl_1__pS this_v, p_controlType
     l_controlType = 0
     l_controlType = p_controlType
-    return NullControl__new_0()
+        return NullControl__new_0()
     return 0
     return 0
 func BasicPlayer__m_getControls_0 this_v
-    return jr_newArray(0)
+        return jr_newArray(0)
     return 0
     return 0
 func BasicPlayer__m_close_0 this_v
     return 0
     return 0
-func BasicPlayer__m_addPlayerListener_1__pO this_v, p_playerListener
+func BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener this_v, p_playerListener
     l_playerListener = 0
     l_playerListener = p_playerListener
-    if ((not (jm_contains_1__hO(BasicPlayer__uget_listenersList(this_v), l_playerListener) != 0)) != 0)
-        jm_add_1__hO(BasicPlayer__uget_listenersList(this_v), l_playerListener)
+        if ((not (jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this_v), l_playerListener) != 0)) != 0)
+            jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this_v), l_playerListener)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+    return 0
+    return 0
+func BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener this_v, p_playerListener
+    l_playerListener = 0
+    l_playerListener = p_playerListener
+        jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this_v), l_playerListener)
         if (jexc != 0)
             return 0
         ok
-    ok
-    return 0
-    return 0
-func BasicPlayer__m_removePlayerListener_1__pO this_v, p_playerListener
-    l_playerListener = 0
-    l_playerListener = p_playerListener
-    jm_remove_1__hO(BasicPlayer__uget_listenersList(this_v), l_playerListener)
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func BasicPlayer__m_getState_0 this_v
-    return BasicPlayer__uget_stateP(this_v)
+        return BasicPlayer__uget_stateP(this_v)
     return 0
     return 0
 func BasicPlayer__m_setState_1__pI this_v, p_state
     l_state = 0
     l_state = p_state
-    BasicPlayer__uset_stateP(this_v, l_state)
+        BasicPlayer__uset_stateP(this_v, l_state)
     return 0
     return 0
 func BasicPlayer__m_getDuration_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func BasicPlayer__m_getMediaTime_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func BasicPlayer__m_getTimeBase_0 this_v
-    return BasicPlayer__uget_timeBase(this_v)
+        return BasicPlayer__uget_timeBase(this_v)
     return 0
     return 0
-func BasicPlayer__m_setTimeBase_1__pO this_v, p_timeBase
+func BasicPlayer__m_setTimeBase_1__pO__xTimeBase this_v, p_timeBase
     l_timeBase = 0
     l_timeBase = p_timeBase
-    BasicPlayer__uset_timeBase(this_v, l_timeBase)
+        BasicPlayer__uset_timeBase(this_v, l_timeBase)
     return 0
     return 0
 func BasicPlayer__m_deallocate_0 this_v
@@ -146,31 +146,31 @@ func BasicPlayer__m_realize_0 this_v
 func BasicPlayer__m_setLoopCount_1__pI this_v, p_count
     l_count = 0
     l_count = p_count
-    BasicPlayer__uset_loopCountP(this_v, l_count)
+        BasicPlayer__uset_loopCountP(this_v, l_count)
     return 0
     return 0
 func BasicPlayer__m_getLoopCount_0 this_v
-    return BasicPlayer__uget_loopCountP(this_v)
+        return BasicPlayer__uget_loopCountP(this_v)
     return 0
     return 0
 func BasicPlayer__m_setMediaTime_1__pL this_v, p_now
     l_now = 0
     l_now = p_now
-    return 0
+        return 0
     return 0
     return 0
 func BasicPlayer__m_start_0 this_v
-    jm_setState_1__hU(this_v, Player__sget_STARTED())
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setState_1__hU(this_v, Player__sget_STARTED())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicPlayer__m_stop_0 this_v
-    jm_setState_1__hI(this_v, Player__sget_PREFETCHED())
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setState_1__hI(this_v, Player__sget_PREFETCHED())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicPlayer__m_setVolume_2__pII this_v, p_leftVolume, p_rightVolume

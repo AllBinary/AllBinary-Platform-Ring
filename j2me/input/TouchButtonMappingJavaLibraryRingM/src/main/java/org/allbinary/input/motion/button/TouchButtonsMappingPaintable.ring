@@ -48,14 +48,14 @@ func TouchButtonsMappingPaintable__init_1 this_v, p_basicColor
         return 0
     ok
     TouchButtonsMappingPaintable__initFields(this_v)
-    TouchButtonsMappingPaintable__uset_foregroundColor(this_v, jm_intValue_0(l_basicColor))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        TouchButtonsMappingPaintable__uset_foregroundColor(this_v, jm_intValue_0(l_basicColor))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_init_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TouchButtonsMappingPaintable__new_1 p_basicColor
@@ -71,28 +71,28 @@ func TouchButtonsMappingPaintable__new_1 p_basicColor
 func TouchButtonsMappingPaintable__m_init_0 this_v
     l_e = 0
     l_commonStrings = 0
-    while 1
-        TouchButtonsMappingPaintable__uset_paintableTable(this_v, jm_createPaintableTable_0(this_v))
-        if (jexc != 0)
+        while 1
+            TouchButtonsMappingPaintable__uset_paintableTable(this_v, jm_createPaintableTable_0(this_v))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(TouchButtonsMappingPaintable__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_fe19d3efba193b9e")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(TouchButtonsMappingPaintable__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_fe19d3efba193b9e")), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func TouchButtonsMappingPaintable__m_createPaintableTable_0 this_v
@@ -102,113 +102,113 @@ func TouchButtonsMappingPaintable__m_createPaintableTable_0 this_v
     l_cellPositionFactory = 0
     l_commonButtons = 0
     l_index = 0
-    jfirst_N70377 = 0
+    jfirst_N70404 = 0
     l_rowIndex = 0
-    jfirst_N70385 = 0
-    l_totalColumns = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_totalRows = jm_getTotalRows_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_paintableTable = jr_newArray2(l_totalColumns, l_totalRows)
-    if (jexc != 0)
-        return 0
-    ok
-    l_cellPositionFactory = CellPositionFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_commonButtons = CommonButtons__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = ji((l_totalColumns - 1))
-    jfirst_N70377 = 1
-    while 1
-        if (not (jfirst_N70377 != 0))
-            l_index = ji((l_index - 1))
+    jfirst_N70412 = 0
+        l_totalColumns = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this_v))
+        if (jexc != 0)
+            return 0
         ok
-        jfirst_N70377 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
+        l_totalRows = jm_getTotalRows_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this_v))
+        if (jexc != 0)
+            return 0
         ok
-        l_rowIndex = ji((l_totalRows - 1))
-        jfirst_N70385 = 1
+        l_paintableTable = jr_newArray2(l_totalColumns, l_totalRows)
+        if (jexc != 0)
+            return 0
+        ok
+        l_cellPositionFactory = CellPositionFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_commonButtons = CommonButtons__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_index = ji((l_totalColumns - 1))
+        jfirst_N70404 = 1
         while 1
-            if (not (jfirst_N70385 != 0))
-                l_rowIndex = ji((l_rowIndex - 1))
+            if (not (jfirst_N70404 != 0))
+                l_index = ji((l_index - 1))
             ok
-            jfirst_N70385 = 0
-            if (not ((l_rowIndex >= 0) != 0))
+            jfirst_N70404 = 0
+            if (not ((l_index >= 0) != 0))
                 exit
             ok
-            jr_aset(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this_v), l_index), l_rowIndex, TouchButton__s_createButton_6__hUUUUII(jgetf_NONE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonBlankResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jm_getInstanceColRow_2__hII(l_cellPositionFactory, l_index, l_rowIndex), jm_getColumnsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this_v)), jm_getRowsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this_v))))
+            l_rowIndex = ji((l_totalRows - 1))
+            jfirst_N70412 = 1
+            while 1
+                if (not (jfirst_N70412 != 0))
+                    l_rowIndex = ji((l_rowIndex - 1))
+                ok
+                jfirst_N70412 = 0
+                if (not ((l_rowIndex >= 0) != 0))
+                    exit
+                ok
+                jr_aset(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this_v), l_index), l_rowIndex, TouchButton__s_createButton_6__hUUUUII(jgetf_NONE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonBlankResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jm_getInstanceColRow_2__hII(l_cellPositionFactory, l_index, l_rowIndex), jm_getColumnsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this_v)), jm_getRowsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this_v))))
+                if (jexc != 0)
+                    exit
+                ok
+            end
             if (jexc != 0)
                 exit
             ok
         end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_paintableTable
+        return l_paintableTable
     return 0
     return 0
-func TouchButtonsMappingPaintable__m_paint_1__pO this_v, p_graphics
+func TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_totalColumns = 0
     l_totalRows = 0
     l_index = 0
-    jfirst_N70882 = 0
+    jfirst_N70909 = 0
     l_rowIndex = 0
-    jfirst_N70890 = 0
+    jfirst_N70917 = 0
     l_graphics = p_graphics
-    l_totalColumns = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_totalRows = jm_getTotalRows_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = ji((l_totalColumns - 1))
-    jfirst_N70882 = 1
-    while 1
-        if (not (jfirst_N70882 != 0))
-            l_index = ji((l_index - 1))
+        l_totalColumns = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this_v))
+        if (jexc != 0)
+            return 0
         ok
-        jfirst_N70882 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
+        l_totalRows = jm_getTotalRows_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this_v))
+        if (jexc != 0)
+            return 0
         ok
-        l_rowIndex = ji((l_totalRows - 1))
-        jfirst_N70890 = 1
+        l_index = ji((l_totalColumns - 1))
+        jfirst_N70909 = 1
         while 1
-            if (not (jfirst_N70890 != 0))
-                l_rowIndex = ji((l_rowIndex - 1))
+            if (not (jfirst_N70909 != 0))
+                l_index = ji((l_index - 1))
             ok
-            jfirst_N70890 = 0
-            if (not ((l_rowIndex >= 0) != 0))
+            jfirst_N70909 = 0
+            if (not ((l_index >= 0) != 0))
                 exit
             ok
-            jm_paint_1__hO(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this_v), l_index), l_rowIndex), l_graphics)
+            l_rowIndex = ji((l_totalRows - 1))
+            jfirst_N70917 = 1
+            while 1
+                if (not (jfirst_N70917 != 0))
+                    l_rowIndex = ji((l_rowIndex - 1))
+                ok
+                jfirst_N70917 = 0
+                if (not ((l_rowIndex >= 0) != 0))
+                    exit
+                ok
+                jm_paint_1__hO__xGraphics(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this_v), l_index), l_rowIndex), l_graphics)
+                if (jexc != 0)
+                    exit
+                ok
+            end
             if (jexc != 0)
                 exit
             ok
         end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

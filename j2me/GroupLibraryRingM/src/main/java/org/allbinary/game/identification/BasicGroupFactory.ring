@@ -86,7 +86,7 @@ func BasicGroupFactory__init_0 this_v
     ok
     return BasicGroupFactory__initFields(this_v)
     return 0
-func BasicGroupFactory__new_0
+func BasicGroupFactory__new_0 
     this_v = 0
     BasicGroupFactory__clinit()
     this_v = jnew(jcid_BasicGroupFactory, jsize_BasicGroupFactory)
@@ -98,13 +98,13 @@ func BasicGroupFactory__new_0
     return 0
 func BasicGroupFactory__s_getInstance_0
     BasicGroupFactory__clinit()
-    if ((BasicGroupFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        BasicGroupFactory__sset_instance(BasicGroupFactory__new_0())
-        if (jexc != 0)
-            return 0
+        if ((BasicGroupFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            BasicGroupFactory__sset_instance(BasicGroupFactory__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return BasicGroupFactory__sget_instance()
+        return BasicGroupFactory__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

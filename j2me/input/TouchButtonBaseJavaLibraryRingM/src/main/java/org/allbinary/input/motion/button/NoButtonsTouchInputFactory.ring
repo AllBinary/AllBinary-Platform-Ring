@@ -45,7 +45,7 @@ func NoButtonsTouchInputFactory__init_0 this_v
     ok
     return NoButtonsTouchInputFactory__initFields(this_v)
     return 0
-func NoButtonsTouchInputFactory__new_0
+func NoButtonsTouchInputFactory__new_0 
     this_v = 0
     NoButtonsTouchInputFactory__clinit()
     this_v = jnew(jcid_NoButtonsTouchInputFactory, jsize_NoButtonsTouchInputFactory)
@@ -57,7 +57,7 @@ func NoButtonsTouchInputFactory__new_0
     return 0
 func NoButtonsTouchInputFactory__s_getInstance_0
     NoButtonsTouchInputFactory__clinit()
-    return NoButtonsTouchInputFactory__sget_instance()
+        return NoButtonsTouchInputFactory__sget_instance()
     return 0
     return 0
 

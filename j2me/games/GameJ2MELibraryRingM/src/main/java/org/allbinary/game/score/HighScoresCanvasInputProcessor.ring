@@ -31,12 +31,12 @@ func HighScoresCanvasInputProcessor__initFields this_v
 func HighScoresCanvasInputProcessor__init_1 this_v, p_highScoresCanvas
     l_highScoresCanvas = 0
     l_highScoresCanvas = p_highScoresCanvas
-    PlayerGameInput__init_3(this_v, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)))
-    if (jexc != 0)
-        return 0
-    ok
-    HighScoresCanvasInputProcessor__initFields(this_v)
-    HighScoresCanvasInputProcessor__uset_highScoresCanvas(this_v, l_highScoresCanvas)
+        PlayerGameInput__init_3(this_v, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)))
+        if (jexc != 0)
+            return 0
+        ok
+        HighScoresCanvasInputProcessor__initFields(this_v)
+        HighScoresCanvasInputProcessor__uset_highScoresCanvas(this_v, l_highScoresCanvas)
     return 0
     return 0
 func HighScoresCanvasInputProcessor__new_1 p_highScoresCanvas
@@ -55,52 +55,52 @@ func HighScoresCanvasInputProcessor__m_open_0 this_v
 func HighScoresCanvasInputProcessor__m_close_0 this_v
     return 0
     return 0
-func HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO this_v, p_gameKeyEvent
+func HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-    PlayerGameInput__m_onPressGameKeyEvent_1__hO(this_v, l_gameKeyEvent)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_update_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this_v, l_gameKeyEvent)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_update_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO this_v, p_gameKeyEvent
+func HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-    PlayerGameInput__m_onDownGameKeyEvent_1__hO(this_v, l_gameKeyEvent)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_update_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this_v, l_gameKeyEvent)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_update_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO this_v, p_gameKeyEvent
+func HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-    PlayerGameInput__m_onUpGameKeyEvent_1__hO(this_v, l_gameKeyEvent)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_update_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this_v, l_gameKeyEvent)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_update_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func HighScoresCanvasInputProcessor__m_paint_1__pO this_v, p_graphics
+func HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0
     return 0
 func HighScoresCanvasInputProcessor__m_getHighScoresCanvas_0 this_v
-    return HighScoresCanvasInputProcessor__uget_highScoresCanvas(this_v)
+        return HighScoresCanvasInputProcessor__uget_highScoresCanvas(this_v)
     return 0
     return 0
 

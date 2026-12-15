@@ -55,7 +55,7 @@ func VirtualKeyboardEventHandler__init_0 this_v
     VirtualKeyboardEventHandler__initFields(this_v)
     return 0
     return 0
-func VirtualKeyboardEventHandler__new_0
+func VirtualKeyboardEventHandler__new_0 
     this_v = 0
     VirtualKeyboardEventHandler__clinit()
     this_v = jnew(jcid_VirtualKeyboardEventHandler, jsize_VirtualKeyboardEventHandler)
@@ -67,72 +67,72 @@ func VirtualKeyboardEventHandler__new_0
     return 0
 func VirtualKeyboardEventHandler__s_getInstance_0
     VirtualKeyboardEventHandler__clinit()
-    return VirtualKeyboardEventHandler__sget_gameKeyEventHandler()
+        return VirtualKeyboardEventHandler__sget_gameKeyEventHandler()
     return 0
     return 0
-func VirtualKeyboardEventHandler__m_process_2__pOO this_v, p_eventObject, p_eventListenerInterface
+func VirtualKeyboardEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface this_v, p_eventObject, p_eventListenerInterface
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_virtualKeyboardEventListenerInterface = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    l_virtualKeyboardEventListenerInterface = l_eventListenerInterface
-    jm_onVirtualKeyboardEvent_1__hO(l_virtualKeyboardEventListenerInterface, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        l_virtualKeyboardEventListenerInterface = l_eventListenerInterface
+        jm_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent(l_virtualKeyboardEventListenerInterface, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func VirtualKeyboardEventHandler__m_open_0 this_v
     l_e = 0
-    while 1
-        Thread__s_sleep_1__hI(120)
-        if (jexc != 0)
+        while 1
+            Thread__s_sleep_1__hI(120)
+            if (jexc != 0)
+                exit
+            ok
+            jm_fireEvent_1__hO(this_v, VirtualKeyboardEventHandler__uget_SHOW_EVENT(this_v))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(VirtualKeyboardEventHandler__uget_logUtil(this_v), jgetf_EXCEPTION(VirtualKeyboardEventHandler__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_1c1d7a6e7ed6109b")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_fireEvent_1__hO(this_v, VirtualKeyboardEventHandler__uget_SHOW_EVENT(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(VirtualKeyboardEventHandler__uget_logUtil(this_v), jgetf_EXCEPTION(VirtualKeyboardEventHandler__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_1c1d7a6e7ed6109b")), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func VirtualKeyboardEventHandler__m_close_0 this_v
     l_e = 0
-    while 1
-        Thread__s_sleep_1__hI(120)
-        if (jexc != 0)
+        while 1
+            Thread__s_sleep_1__hI(120)
+            if (jexc != 0)
+                exit
+            ok
+            jm_fireEvent_1__hO(this_v, VirtualKeyboardEventHandler__uget_HIDE_EVENT(this_v))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(VirtualKeyboardEventHandler__uget_logUtil(this_v), jgetf_EXCEPTION(VirtualKeyboardEventHandler__uget_commonStrings(this_v)), this_v, jgetf_CLOSE(VirtualKeyboardEventHandler__uget_commonStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_fireEvent_1__hO(this_v, VirtualKeyboardEventHandler__uget_HIDE_EVENT(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(VirtualKeyboardEventHandler__uget_logUtil(this_v), jgetf_EXCEPTION(VirtualKeyboardEventHandler__uget_commonStrings(this_v)), this_v, jgetf_CLOSE(VirtualKeyboardEventHandler__uget_commonStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

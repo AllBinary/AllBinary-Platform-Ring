@@ -50,7 +50,7 @@ func CommandUriAction__init_0 this_v
     ok
     return CommandUriAction__initFields(this_v)
     return 0
-func CommandUriAction__new_0
+func CommandUriAction__new_0 
     this_v = 0
     CommandUriAction__clinit()
     this_v = jnew(jcid_CommandUriAction, jsize_CommandUriAction)
@@ -62,17 +62,17 @@ func CommandUriAction__new_0
     return 0
 func CommandUriAction__s_getInstance_0
     CommandUriAction__clinit()
-    return CommandUriAction__sget_instance()
+        return CommandUriAction__sget_instance()
     return 0
     return 0
-func CommandUriAction__m_add_2__pOS this_v, p_command, p_url
+func CommandUriAction__m_add_2__pOS__xCommand_String this_v, p_command, p_url
     l_command = 0
     l_url = 0
     l_command = p_command
     l_url = p_url
     return 0
     return 0
-func CommandUriAction__m_process_1__pO this_v, p_command
+func CommandUriAction__m_process_1__pO__xCommand this_v, p_command
     l_command = 0
     l_command = p_command
     return 0

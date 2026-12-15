@@ -50,7 +50,7 @@ func LastFetchHighScoresFactory__init_0 this_v
     ok
     return LastFetchHighScoresFactory__initFields(this_v)
     return 0
-func LastFetchHighScoresFactory__new_0
+func LastFetchHighScoresFactory__new_0 
     this_v = 0
     LastFetchHighScoresFactory__clinit()
     this_v = jnew(jcid_LastFetchHighScoresFactory, jsize_LastFetchHighScoresFactory)
@@ -62,13 +62,13 @@ func LastFetchHighScoresFactory__new_0
     return 0
 func LastFetchHighScoresFactory__s_getInstance_0
     LastFetchHighScoresFactory__clinit()
-    if ((LastFetchHighScoresFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        LastFetchHighScoresFactory__sset_instance(LastFetchHighScoresFactory__new_0())
-        if (jexc != 0)
-            return 0
+        if ((LastFetchHighScoresFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            LastFetchHighScoresFactory__sset_instance(LastFetchHighScoresFactory__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return LastFetchHighScoresFactory__sget_instance()
+        return LastFetchHighScoresFactory__sget_instance()
     return 0
     return 0
 

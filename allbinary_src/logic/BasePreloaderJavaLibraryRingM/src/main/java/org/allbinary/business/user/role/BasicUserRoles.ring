@@ -50,7 +50,7 @@ func BasicUserRoles__init_0 this_v
     ok
     return BasicUserRoles__initFields(this_v)
     return 0
-func BasicUserRoles__new_0
+func BasicUserRoles__new_0 
     this_v = 0
     BasicUserRoles__clinit()
     this_v = jnew(jcid_BasicUserRoles, jsize_BasicUserRoles)
@@ -62,7 +62,7 @@ func BasicUserRoles__new_0
     return 0
 func BasicUserRoles__s_getInstance_0
     BasicUserRoles__clinit()
-    return BasicUserRoles__sget_instance()
+        return BasicUserRoles__sget_instance()
     return 0
     return 0
 func BasicUserRoles__m_getRole_1__pS this_v, p_role
@@ -73,43 +73,43 @@ func BasicUserRoles__m_getRole_1__pS this_v, p_role
     jfirst_N66691 = 0
     l_userRole = 0
     l_role = p_role
-    l_roleVector = jm_getAll_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jm_size_0(l_roleVector)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N66691 = 1
-    while 1
-        if (not (jfirst_N66691 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N66691 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_userRole = jm_get_1__hI(l_roleVector, l_index)
+        l_roleVector = jm_getAll_0(this_v)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if ((jm_compareTo_1__hS(l_role, jm_toString_0(l_userRole)) = 0) != 0)
-            return l_userRole
+        l_size = jm_size_0(l_roleVector)
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    jthrow(Exception__new_1(jr_str(jr_lit("jls_ddef91348ef751aa"))))
-    if (jexc != 0)
-        return 0
-    ok
+        l_index = 0
+        jfirst_N66691 = 1
+        while 1
+            if (not (jfirst_N66691 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N66691 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_userRole = jm_get_1__hI(l_roleVector, l_index)
+            if (jexc != 0)
+                exit
+            ok
+            if ((jm_compareTo_1__hS(l_role, jm_toString_0(l_userRole)) = 0) != 0)
+                return l_userRole
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        jthrow(Exception__new_1(jr_str(jr_lit("jls_ddef91348ef751aa"))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicUserRoles__m_getAll_0 this_v
-    return BasicUserRoles__uget_roleVector(this_v)
+        return BasicUserRoles__uget_roleVector(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

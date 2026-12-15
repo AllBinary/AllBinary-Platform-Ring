@@ -34,7 +34,7 @@ func TerrainPatrolAIFactory__init_0 this_v
     ok
     return TerrainPatrolAIFactory__initFields(this_v)
     return 0
-func TerrainPatrolAIFactory__new_0
+func TerrainPatrolAIFactory__new_0 
     this_v = 0
     TerrainPatrolAIFactory__clinit()
     this_v = jnew(jcid_TerrainPatrolAIFactory, jsize_TerrainPatrolAIFactory)
@@ -44,18 +44,18 @@ func TerrainPatrolAIFactory__new_0
     ok
     return this_v
     return 0
-func TerrainPatrolAIFactory__m_getInstance_3__pOOO this_v, p_hashtable, p_ownerLayerInterface, p_gameInput
+func TerrainPatrolAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput this_v, p_hashtable, p_ownerLayerInterface, p_gameInput
     l_hashtable = 0
     l_ownerLayerInterface = 0
     l_gameInput = 0
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    jm_put_2__hUU(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE(), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 220))
-    if (jexc != 0)
-        return 0
-    ok
-    return TerrainPatrolAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput)
+        jm_put_2__hUU(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE(), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 220))
+        if (jexc != 0)
+            return 0
+        ok
+        return TerrainPatrolAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput)
     return 0
     return 0
 

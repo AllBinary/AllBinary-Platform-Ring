@@ -34,7 +34,7 @@ func RandomTranslation__init_0 this_v
     ok
     return RandomTranslation__initFields(this_v)
     return 0
-func RandomTranslation__new_0
+func RandomTranslation__new_0 
     this_v = 0
     RandomTranslation__clinit()
     this_v = jnew(jcid_RandomTranslation, jsize_RandomTranslation)
@@ -54,31 +54,31 @@ func RandomTranslation__s_getInstance_2__pOI p_vector, p_howMuch
     RandomTranslation__clinit()
     l_vector = p_vector
     l_howMuch = p_howMuch
-    l_myRandomFactory = MyRandomFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_x = ji((0 - jm_getNextInt_1__hI(l_myRandomFactory, l_howMuch)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_y = jm_getNextInt_1__hI(l_myRandomFactory, l_howMuch)
-    if (jexc != 0)
-        return 0
-    ok
-    l_graphicsPipe = BasicGraphicsPipeline__new_1(l_vector)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_createMatrix_0(l_graphicsPipe)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_translate_2__hII(l_graphicsPipe, l_x, l_y)
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_getMatrix_0(l_graphicsPipe)
+        l_myRandomFactory = MyRandomFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_x = ji((0 - jm_getNextInt_1__hI(l_myRandomFactory, l_howMuch)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_y = jm_getNextInt_1__hI(l_myRandomFactory, l_howMuch)
+        if (jexc != 0)
+            return 0
+        ok
+        l_graphicsPipe = BasicGraphicsPipeline__new_1(l_vector)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_createMatrix_0(l_graphicsPipe)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_translate_2__hII(l_graphicsPipe, l_x, l_y)
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_getMatrix_0(l_graphicsPipe)
     return 0
     return 0
 

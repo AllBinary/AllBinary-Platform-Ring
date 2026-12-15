@@ -20,7 +20,7 @@ func V__init_0 this_v
     ok
     return V__initFields(this_v)
     return 0
-func V__new_0
+func V__new_0 
     this_v = 0
     V__clinit()
     this_v = jnew(jcid_V, jsize_V)
@@ -31,7 +31,7 @@ func V__new_0
     return this_v
     return 0
 func V__m_getId_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 

@@ -45,7 +45,7 @@ func HttpData__initFields this_v
     return 0
 func HttpData__s_getInstance_0
     HttpData__clinit()
-    return HttpData__sget_instance()
+        return HttpData__sget_instance()
     return 0
     return 0
 func HttpData__init_0 this_v
@@ -55,16 +55,16 @@ func HttpData__init_0 this_v
         return 0
     ok
     HttpData__initFields(this_v)
-    l_commonSeps = CommonSeps__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    HttpData__uset_EQUALS(this_v, jgetf_EQUALS(l_commonSeps))
-    HttpData__uset_PARAM_SEP(this_v, jgetf_AMPERSAND(l_commonSeps))
-    HttpData__uset_URL_PARAM_SEP(this_v, jgetf_QUESTION(l_commonSeps))
+        l_commonSeps = CommonSeps__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        HttpData__uset_EQUALS(this_v, jgetf_EQUALS(l_commonSeps))
+        HttpData__uset_PARAM_SEP(this_v, jgetf_AMPERSAND(l_commonSeps))
+        HttpData__uset_URL_PARAM_SEP(this_v, jgetf_QUESTION(l_commonSeps))
     return 0
     return 0
-func HttpData__new_0
+func HttpData__new_0 
     this_v = 0
     HttpData__clinit()
     this_v = jnew(jcid_HttpData, jsize_HttpData)

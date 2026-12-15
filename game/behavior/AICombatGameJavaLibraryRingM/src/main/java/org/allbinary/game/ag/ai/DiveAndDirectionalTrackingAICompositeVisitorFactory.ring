@@ -34,7 +34,7 @@ func DiveAndDirectionalTrackingAICompositeVisitorFactory__init_0 this_v
     ok
     return DiveAndDirectionalTrackingAICompositeVisitorFactory__initFields(this_v)
     return 0
-func DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0
+func DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0 
     this_v = 0
     DiveAndDirectionalTrackingAICompositeVisitorFactory__clinit()
     this_v = jnew(jcid_DiveAndDirectionalTrackingAICompositeVisitorFactory, jsize_DiveAndDirectionalTrackingAICompositeVisitorFactory)
@@ -44,10 +44,10 @@ func DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0
     ok
     return this_v
     return 0
-func DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO this_v, p_diveBombAI
+func DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI this_v, p_diveBombAI
     l_diveBombAI = 0
     l_diveBombAI = p_diveBombAI
-    return Visitor__s_getInstance_0()
+        return Visitor__s_getInstance_0()
     return 0
     return 0
 

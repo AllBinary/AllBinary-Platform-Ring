@@ -34,7 +34,7 @@ func ABHashSet__init_0 this_v
     ok
     return ABHashSet__initFields(this_v)
     return 0
-func ABHashSet__new_0
+func ABHashSet__new_0 
     this_v = 0
     ABHashSet__clinit()
     this_v = jnew(jcid_ABHashSet, jsize_ABHashSet)

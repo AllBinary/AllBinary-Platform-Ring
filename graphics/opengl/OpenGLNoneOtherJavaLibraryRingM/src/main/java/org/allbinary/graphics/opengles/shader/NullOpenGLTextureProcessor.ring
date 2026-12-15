@@ -45,7 +45,7 @@ func NullOpenGLTextureProcessor__init_0 this_v
     ok
     return NullOpenGLTextureProcessor__initFields(this_v)
     return 0
-func NullOpenGLTextureProcessor__new_0
+func NullOpenGLTextureProcessor__new_0 
     this_v = 0
     NullOpenGLTextureProcessor__clinit()
     this_v = jnew(jcid_NullOpenGLTextureProcessor, jsize_NullOpenGLTextureProcessor)
@@ -57,7 +57,7 @@ func NullOpenGLTextureProcessor__new_0
     return 0
 func NullOpenGLTextureProcessor__s_getInstance_0
     NullOpenGLTextureProcessor__clinit()
-    return NullOpenGLTextureProcessor__sget_instance()
+        return NullOpenGLTextureProcessor__sget_instance()
     return 0
     return 0
 

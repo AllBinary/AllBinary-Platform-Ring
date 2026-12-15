@@ -36,7 +36,7 @@ func HorizontalItemIndexDx__init_1 this_v, p_scrollCurrentSelectionForm
         return 0
     ok
     HorizontalItemIndexDx__initFields(this_v)
-    HorizontalItemIndexDx__uset_scrollCurrentSelectionForm(this_v, l_scrollCurrentSelectionForm)
+        HorizontalItemIndexDx__uset_scrollCurrentSelectionForm(this_v, l_scrollCurrentSelectionForm)
     return 0
     return 0
 func HorizontalItemIndexDx__new_1 p_scrollCurrentSelectionForm
@@ -49,7 +49,7 @@ func HorizontalItemIndexDx__new_1 p_scrollCurrentSelectionForm
     ok
     return this_v
     return 0
-func HorizontalItemIndexDx__m_getDx_4__pIOII this_v, p_index, p_item, p_dx, p_dy
+func HorizontalItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int this_v, p_index, p_item, p_dx, p_dy
     l_index = 0
     l_item = 0
     l_dx = 0
@@ -58,7 +58,7 @@ func HorizontalItemIndexDx__m_getDx_4__pIOII this_v, p_index, p_item, p_dx, p_dy
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    return jm_getXHorizontalForm_4__hIOII(HorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this_v), l_index, l_item, l_dx, l_dy)
+        return jm_getXHorizontalForm_4__hIOII__xint_ABCustomItem_int_int(HorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this_v), l_index, l_item, l_dx, l_dy)
     return 0
     return 0
 

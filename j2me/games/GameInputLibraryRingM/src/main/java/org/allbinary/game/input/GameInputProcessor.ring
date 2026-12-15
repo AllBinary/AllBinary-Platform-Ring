@@ -40,7 +40,7 @@ func GameInputProcessor__initFields this_v
     return 0
 func GameInputProcessor__s_getInstance_0
     GameInputProcessor__clinit()
-    return GameInputProcessor__sget_instance()
+        return GameInputProcessor__sget_instance()
     return 0
     return 0
 func GameInputProcessor__init_0 this_v
@@ -51,7 +51,7 @@ func GameInputProcessor__init_0 this_v
     GameInputProcessor__initFields(this_v)
     return 0
     return 0
-func GameInputProcessor__new_0
+func GameInputProcessor__new_0 
     this_v = 0
     GameInputProcessor__clinit()
     this_v = jnew(jcid_GameInputProcessor, jsize_GameInputProcessor)
@@ -61,21 +61,21 @@ func GameInputProcessor__new_0
     ok
     return this_v
     return 0
-func GameInputProcessor__m_processEvent_2__pOO this_v, p_allbinaryLayerManager, p_gameKeyEvent
+func GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent this_v, p_allbinaryLayerManager, p_gameKeyEvent
     l_allbinaryLayerManager = 0
     l_gameKeyEvent = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
-func GameInputProcessor__m_processReleasedEvent_2__pOO this_v, p_allbinaryLayerManager, p_gameKeyEvent
+func GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent this_v, p_allbinaryLayerManager, p_gameKeyEvent
     l_allbinaryLayerManager = 0
     l_gameKeyEvent = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
-func GameInputProcessor__m_processAnalog_3__pOOI this_v, p_allbinaryLayerManager, p_gameKeyEvent, p_analogValue
+func GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int this_v, p_allbinaryLayerManager, p_gameKeyEvent, p_analogValue
     l_allbinaryLayerManager = 0
     l_gameKeyEvent = 0
     l_analogValue = 0
@@ -84,14 +84,14 @@ func GameInputProcessor__m_processAnalog_3__pOOI this_v, p_allbinaryLayerManager
     l_analogValue = p_analogValue
     return 0
     return 0
-func GameInputProcessor__m_process_2__pOO this_v, p_allbinaryLayerManager, p_keyAsInteger
+func GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer this_v, p_allbinaryLayerManager, p_keyAsInteger
     l_allbinaryLayerManager = 0
     l_keyAsInteger = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_keyAsInteger = p_keyAsInteger
     return 0
     return 0
-func GameInputProcessor__m_processReleased_2__pOO this_v, p_allbinaryLayerManager, p_keyAsInteger
+func GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer this_v, p_allbinaryLayerManager, p_keyAsInteger
     l_allbinaryLayerManager = 0
     l_keyAsInteger = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager

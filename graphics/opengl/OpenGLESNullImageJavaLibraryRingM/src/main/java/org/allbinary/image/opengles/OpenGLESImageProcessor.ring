@@ -45,7 +45,7 @@ func OpenGLESImageProcessor__init_0 this_v
     ok
     return OpenGLESImageProcessor__initFields(this_v)
     return 0
-func OpenGLESImageProcessor__new_0
+func OpenGLESImageProcessor__new_0 
     this_v = 0
     OpenGLESImageProcessor__clinit()
     this_v = jnew(jcid_OpenGLESImageProcessor, jsize_OpenGLESImageProcessor)
@@ -57,10 +57,10 @@ func OpenGLESImageProcessor__new_0
     return 0
 func OpenGLESImageProcessor__s_getInstance_0
     OpenGLESImageProcessor__clinit()
-    return OpenGLESImageProcessor__sget_instance()
+        return OpenGLESImageProcessor__sget_instance()
     return 0
     return 0
-func OpenGLESImageProcessor__m_translate_3__pODD this_v, p_gl, p_translateX, p_translateY
+func OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float this_v, p_gl, p_translateX, p_translateY
     l_gl = 0
     l_translateX = 0
     l_translateY = 0
@@ -69,14 +69,14 @@ func OpenGLESImageProcessor__m_translate_3__pODD this_v, p_gl, p_translateX, p_t
     l_translateY = p_translateY
     return 0
     return 0
-func OpenGLESImageProcessor__m_rotate_2__pOD this_v, p_gl, p_angle
+func OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float this_v, p_gl, p_angle
     l_gl = 0
     l_angle = 0
     l_gl = p_gl
     l_angle = p_angle
     return 0
     return 0
-func OpenGLESImageProcessor__m_scale_3__pODD this_v, p_gl, p_scaleX, p_scaleY
+func OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float this_v, p_gl, p_scaleX, p_scaleY
     l_gl = 0
     l_scaleX = 0
     l_scaleY = 0
@@ -85,7 +85,7 @@ func OpenGLESImageProcessor__m_scale_3__pODD this_v, p_gl, p_scaleX, p_scaleY
     l_scaleY = p_scaleY
     return 0
     return 0
-func OpenGLESImageProcessor__m_colorMask_5__pODDDD this_v, p_gl, p_red, p_green, p_blue, p_alpha
+func OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float this_v, p_gl, p_red, p_green, p_blue, p_alpha
     l_gl = 0
     l_red = 0
     l_green = 0

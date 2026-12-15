@@ -51,27 +51,27 @@ func PickupLayer__init_7 this_v, p_name, p_remoteInfo, p_total, p_pickedUpLayerI
     l_animationInterface = p_animationInterface
     l_rectangle = p_rectangle
     l_viewPosition = p_viewPosition
-    MultiPlayerGameLayer__init_5(this_v, l_remoteInfo, jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0()), l_name, l_rectangle, l_viewPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    PickupLayer__initFields(this_v)
-    jm_setCollidableInferface_1__hU(this_v, jm_createBehavior_0(CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setLayerWidth_1__hI(this_v, 10)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setLayerHeight_1__hI(this_v, 10)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_2__hOO(this_v, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface)
-    if (jexc != 0)
-        return 0
-    ok
+        MultiPlayerGameLayer__init_5(this_v, l_remoteInfo, jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0()), l_name, l_rectangle, l_viewPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        PickupLayer__initFields(this_v)
+        jm_setCollidableInferface_1__hU(this_v, jm_createBehavior_0(CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setLayerWidth_1__hI(this_v, 10)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setLayerHeight_1__hI(this_v, 10)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation(this_v, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PickupLayer__new_7 p_name, p_remoteInfo, p_total, p_pickedUpLayerInterfaceFactoryInterface, p_animationInterface, p_rectangle, p_viewPosition
@@ -84,17 +84,17 @@ func PickupLayer__new_7 p_name, p_remoteInfo, p_total, p_pickedUpLayerInterfaceF
     ok
     return this_v
     return 0
-func PickupLayer__m_init_2__pOO this_v, p_pickedUpLayerInterfaceFactoryInterface, p_animationInterface
+func PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation this_v, p_pickedUpLayerInterfaceFactoryInterface, p_animationInterface
     l_pickedUpLayerInterfaceFactoryInterface = 0
     l_animationInterface = 0
     l_pickedUpLayerInterfaceFactoryInterface = p_pickedUpLayerInterfaceFactoryInterface
     l_animationInterface = p_animationInterface
-    PickupLayer__uset_pickedUpLayerInterfaceFactoryInterface(this_v, l_pickedUpLayerInterfaceFactoryInterface)
-    PickupLayer__uset_animationInterface(this_v, l_animationInterface)
-    jm_setDestroyed_1__hZ(this_v, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        PickupLayer__uset_pickedUpLayerInterfaceFactoryInterface(this_v, l_pickedUpLayerInterfaceFactoryInterface)
+        PickupLayer__uset_animationInterface(this_v, l_animationInterface)
+        jm_setDestroyed_1__hZ(this_v, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PickupLayer__m_initXYZ_3__pIII this_v, p_x, p_y, p_z
@@ -104,85 +104,85 @@ func PickupLayer__m_initXYZ_3__pIII this_v, p_x, p_y, p_z
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    jm_setPosition_3__hIII(this_v, l_x, l_y, l_z)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setPosition_3__hIII(this_v, l_x, l_y, l_z)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PickupLayer__m_paint_1__pO this_v, p_graphics
+func PickupLayer__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_viewPosition = 0
     l_viewX = 0
     l_viewY = 0
     l_graphics = p_graphics
-    l_viewPosition = jm_getViewPosition_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_viewX = jm_getX_0(l_viewPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_viewY = jm_getY_0(l_viewPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_paintXY_3__hOII(PickupLayer__uget_animationInterface(this_v), l_graphics, l_viewX, l_viewY)
-    if (jexc != 0)
-        return 0
-    ok
+        l_viewPosition = jm_getViewPosition_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        l_viewX = jm_getX_0(l_viewPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        l_viewY = jm_getY_0(l_viewPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_paintXY_3__hOII__xGraphics_int_int(PickupLayer__uget_animationInterface(this_v), l_graphics, l_viewX, l_viewY)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PickupLayer__m_paintThreed_1__pO this_v, p_graphics
+func PickupLayer__m_paintThreed_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_viewPosition = 0
     l_viewX = 0
     l_viewY = 0
     l_graphics = p_graphics
-    l_viewPosition = jm_getViewPosition_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_viewX = jm_getX_0(l_viewPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_viewY = jm_getY_0(l_viewPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_paintThreedXYZ_4__hOIII(PickupLayer__uget_animationInterface(this_v), l_graphics, l_viewX, l_viewY, 3)
-    if (jexc != 0)
-        return 0
-    ok
+        l_viewPosition = jm_getViewPosition_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        l_viewX = jm_getX_0(l_viewPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        l_viewY = jm_getY_0(l_viewPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(PickupLayer__uget_animationInterface(this_v), l_graphics, l_viewX, l_viewY, 3)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PickupLayer__m_getPickedUpLayerInterfaceFactoryInterface_0 this_v
-    return PickupLayer__uget_pickedUpLayerInterfaceFactoryInterface(this_v)
+        return PickupLayer__uget_pickedUpLayerInterfaceFactoryInterface(this_v)
     return 0
     return 0
 func PickupLayer__m_setPickedUp_0 this_v
-    jm_setDestroyed_1__hZ(this_v, 1)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setDestroyed_1__hZ(this_v, 1)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PickupLayer__m_isDestroyed_0 this_v
-    return PickupLayer__uget_destroyed(this_v)
+        return PickupLayer__uget_destroyed(this_v)
     return 0
     return 0
 func PickupLayer__m_setDestroyed_1__pZ this_v, p_destroyed
     l_destroyed = 0
     l_destroyed = p_destroyed
-    PickupLayer__uset_destroyed(this_v, l_destroyed)
-    if (jm_isDestroyed_0(this_v) != 0)
-        jm_add_1__hO(DestroyedLayerProcessor__s_getInstance_0(), this_v)
-        if (jexc != 0)
-            return 0
+        PickupLayer__uset_destroyed(this_v, l_destroyed)
+        if (jm_isDestroyed_0(this_v) != 0)
+            jm_add_1__hO(DestroyedLayerProcessor__s_getInstance_0(), this_v)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 func PickupLayer__m_damage_2__pII this_v, p_damage, p_damageType
@@ -195,18 +195,18 @@ func PickupLayer__m_damage_2__pII this_v, p_damage, p_damageType
 func PickupLayer__m_getDamage_1__pI this_v, p_damageType
     l_damageType = 0
     l_damageType = p_damageType
+        return 0
     return 0
     return 0
-    return 0
-func PickupLayer__m_set_1__pO this_v, p_gl
+func PickupLayer__m_set_1__pO__xGL this_v, p_gl
     l_gl = 0
     l_openGLSurfaceChangedInterface = 0
     l_gl = p_gl
-    l_openGLSurfaceChangedInterface = PickupLayer__uget_animationInterface(this_v)
-    jm_set_1__hO(l_openGLSurfaceChangedInterface, l_gl)
-    if (jexc != 0)
-        return 0
-    ok
+        l_openGLSurfaceChangedInterface = PickupLayer__uget_animationInterface(this_v)
+        jm_set_1__hO__xGL(l_openGLSurfaceChangedInterface, l_gl)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

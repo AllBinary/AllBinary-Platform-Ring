@@ -50,7 +50,7 @@ func ShaderInitializer__init_0 this_v
     ok
     return ShaderInitializer__initFields(this_v)
     return 0
-func ShaderInitializer__new_0
+func ShaderInitializer__new_0 
     this_v = 0
     ShaderInitializer__clinit()
     this_v = jnew(jcid_ShaderInitializer, jsize_ShaderInitializer)
@@ -62,17 +62,17 @@ func ShaderInitializer__new_0
     return 0
 func ShaderInitializer__s_getInstance_0
     ShaderInitializer__clinit()
-    return ShaderInitializer__sget_instance()
+        return ShaderInitializer__sget_instance()
     return 0
     return 0
-func ShaderInitializer__m_init_3__pOAA this_v, p_gl, p_shader, p_attributeArray
+func ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA this_v, p_gl, p_shader, p_attributeArray
     l_gl = 0
     l_shader = 0
     l_attributeArray = 0
     l_gl = p_gl
     l_shader = p_shader
     l_attributeArray = p_attributeArray
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 

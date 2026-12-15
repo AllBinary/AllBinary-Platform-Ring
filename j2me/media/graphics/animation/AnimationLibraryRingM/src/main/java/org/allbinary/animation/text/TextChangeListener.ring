@@ -45,7 +45,7 @@ func TextChangeListener__init_0 this_v
     ok
     return TextChangeListener__initFields(this_v)
     return 0
-func TextChangeListener__new_0
+func TextChangeListener__new_0 
     this_v = 0
     TextChangeListener__clinit()
     this_v = jnew(jcid_TextChangeListener, jsize_TextChangeListener)
@@ -57,7 +57,7 @@ func TextChangeListener__new_0
     return 0
 func TextChangeListener__s_getInstance_0
     TextChangeListener__clinit()
-    return TextChangeListener__sget_instance()
+        return TextChangeListener__sget_instance()
     return 0
     return 0
 func TextChangeListener__m_onMeasure_0 this_v

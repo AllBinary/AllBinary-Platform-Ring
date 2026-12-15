@@ -35,7 +35,7 @@ func CharacterSet__init_0 this_v
     CharacterSet__initFields(this_v)
     return 0
     return 0
-func CharacterSet__new_0
+func CharacterSet__new_0 
     this_v = 0
     CharacterSet__clinit()
     this_v = jnew(jcid_CharacterSet, jsize_CharacterSet)
@@ -46,7 +46,7 @@ func CharacterSet__new_0
     return this_v
     return 0
 func CharacterSet__m_toString_0 this_v
-    return jr_str(jr_lit("jls_a4af2032032dbf2c"))
+        return jr_str(jr_lit("jls_a4af2032032dbf2c"))
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

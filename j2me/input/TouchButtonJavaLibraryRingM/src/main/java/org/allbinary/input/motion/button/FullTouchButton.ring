@@ -41,7 +41,7 @@ func FullTouchButton__s_createButton_6__pOOOOII p_touchButtonInput, p_touchButto
     l_cellPosition = p_cellPosition
     l_xBorder = p_xBorder
     l_yBorder = p_yBorder
-    return FullTouchButton__new_7(l_touchButtonInput, jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(l_touchButtonResource)), 0), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_HINT(l_touchButtonResource)), 0), l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder)
+        return FullTouchButton__new_7(l_touchButtonInput, jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(l_touchButtonResource)), 0), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_HINT(l_touchButtonResource)), 0), l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder)
     return 0
     return 0
 func FullTouchButton__init_7 this_v, p_touchButtonInput, p_animationInterface, p_hintAnimationInterface, p_rawRectangle, p_cellPosition, p_xBorder, p_yBorder
@@ -59,11 +59,11 @@ func FullTouchButton__init_7 this_v, p_touchButtonInput, p_animationInterface, p
     l_cellPosition = p_cellPosition
     l_xBorder = p_xBorder
     l_yBorder = p_yBorder
-    TouchButton__init_7(this_v, l_touchButtonInput, l_animationInterface, l_hintAnimationInterface, l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder)
-    if (jexc != 0)
-        return 0
-    ok
-    FullTouchButton__initFields(this_v)
+        TouchButton__init_7(this_v, l_touchButtonInput, l_animationInterface, l_hintAnimationInterface, l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder)
+        if (jexc != 0)
+            return 0
+        ok
+        FullTouchButton__initFields(this_v)
     return 0
     return 0
 func FullTouchButton__new_7 p_touchButtonInput, p_animationInterface, p_hintAnimationInterface, p_rawRectangle, p_cellPosition, p_xBorder, p_yBorder
@@ -82,52 +82,52 @@ func FullTouchButton__m_updateRectangle_0 this_v
     l_y = 0
     l_point = 0
     l_e = 0
-    while 1
-        l_pointFactory = PointFactory__s_getInstance_0()
-        if (jexc != 0)
+        while 1
+            l_pointFactory = PointFactory__s_getInstance_0()
+            if (jexc != 0)
+                exit
+            ok
+            l_x = ji(jr_imul(jm_getWidth_0(FullTouchButton__uget_rawRectangle(this_v)), jm_getColumn_0(FullTouchButton__uget_cellPositionP(this_v))))
+            if (jexc != 0)
+                exit
+            ok
+            l_y = ji(jr_imul(jm_getHeight_0(FullTouchButton__uget_rawRectangle(this_v)), jm_getRow_0(FullTouchButton__uget_cellPositionP(this_v))))
+            if (jexc != 0)
+                exit
+            ok
+            FullTouchButton__uset_rectangleP(this_v, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, l_x, l_y), ji((jm_getWidth_0(FullTouchButton__uget_rawRectangle(this_v)) + (ji(jr_imul(2, FullTouchButton__uget_xBorder(this_v)))))), ji((jm_getHeight_0(FullTouchButton__uget_rawRectangle(this_v)) + (ji(jr_imul(2, FullTouchButton__uget_yBorder(this_v))))))))
+            if (jexc != 0)
+                exit
+            ok
+            l_point = jm_getPoint_0(FullTouchButton__uget_rectangleP(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            FullTouchButton__uset_animationX(this_v, ji((jm_getX_0(l_point) + FullTouchButton__uget_xBorder(this_v))))
+            if (jexc != 0)
+                exit
+            ok
+            FullTouchButton__uset_animationY(this_v, ji((jm_getY_0(l_point) + FullTouchButton__uget_yBorder(this_v))))
+            if (jexc != 0)
+                exit
+            ok
+            FullTouchButton__uset_hintAnimationY(this_v, jishr(ji((FullTouchButton__uget_animationY(this_v) - jm_getHeight_0(FullTouchButton__uget_rectangleP(this_v)))), 1))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(FullTouchButton__uget_logUtil(this_v), jgetf_EXCEPTION(FullTouchButton__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_fe19d3efba193b9e")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        l_x = ji(jr_imul(jm_getWidth_0(FullTouchButton__uget_rawRectangle(this_v)), jm_getColumn_0(FullTouchButton__uget_cellPositionP(this_v))))
-        if (jexc != 0)
-            exit
-        ok
-        l_y = ji(jr_imul(jm_getHeight_0(FullTouchButton__uget_rawRectangle(this_v)), jm_getRow_0(FullTouchButton__uget_cellPositionP(this_v))))
-        if (jexc != 0)
-            exit
-        ok
-        FullTouchButton__uset_rectangleP(this_v, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, l_x, l_y), ji((jm_getWidth_0(FullTouchButton__uget_rawRectangle(this_v)) + (ji(jr_imul(2, FullTouchButton__uget_xBorder(this_v)))))), ji((jm_getHeight_0(FullTouchButton__uget_rawRectangle(this_v)) + (ji(jr_imul(2, FullTouchButton__uget_yBorder(this_v))))))))
-        if (jexc != 0)
-            exit
-        ok
-        l_point = jm_getPoint_0(FullTouchButton__uget_rectangleP(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        FullTouchButton__uset_animationX(this_v, ji((jm_getX_0(l_point) + FullTouchButton__uget_xBorder(this_v))))
-        if (jexc != 0)
-            exit
-        ok
-        FullTouchButton__uset_animationY(this_v, ji((jm_getY_0(l_point) + FullTouchButton__uget_yBorder(this_v))))
-        if (jexc != 0)
-            exit
-        ok
-        FullTouchButton__uset_hintAnimationY(this_v, jishr(ji((FullTouchButton__uget_animationY(this_v) - jm_getHeight_0(FullTouchButton__uget_rectangleP(this_v)))), 1))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(FullTouchButton__uget_logUtil(this_v), jgetf_EXCEPTION(FullTouchButton__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_fe19d3efba193b9e")), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

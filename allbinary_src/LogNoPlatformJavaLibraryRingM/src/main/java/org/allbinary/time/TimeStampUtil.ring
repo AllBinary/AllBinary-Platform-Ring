@@ -40,7 +40,7 @@ func TimeStampUtil__initFields this_v
     return 0
 func TimeStampUtil__s_getInstance_0
     TimeStampUtil__clinit()
-    return TimeStampUtil__sget_instance()
+        return TimeStampUtil__sget_instance()
     return 0
     return 0
 func TimeStampUtil__init_0 this_v
@@ -51,7 +51,7 @@ func TimeStampUtil__init_0 this_v
     TimeStampUtil__initFields(this_v)
     return 0
     return 0
-func TimeStampUtil__new_0
+func TimeStampUtil__new_0 
     this_v = 0
     TimeStampUtil__clinit()
     this_v = jnew(jcid_TimeStampUtil, jsize_TimeStampUtil)
@@ -62,10 +62,10 @@ func TimeStampUtil__new_0
     return this_v
     return 0
 func TimeStampUtil__m_getAsString_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

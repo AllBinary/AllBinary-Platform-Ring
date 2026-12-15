@@ -34,7 +34,7 @@ func TouchButtonVisitor__init_0 this_v
     ok
     return TouchButtonVisitor__initFields(this_v)
     return 0
-func TouchButtonVisitor__new_0
+func TouchButtonVisitor__new_0 
     this_v = 0
     TouchButtonVisitor__clinit()
     this_v = jnew(jcid_TouchButtonVisitor, jsize_TouchButtonVisitor)
@@ -44,7 +44,7 @@ func TouchButtonVisitor__new_0
     ok
     return this_v
     return 0
-func TouchButtonVisitor__m_process_2__pOS this_v, p_touchButtonInput, p_string
+func TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String this_v, p_touchButtonInput, p_string
     l_touchButtonInput = 0
     l_string = 0
     l_touchButtonInput = p_touchButtonInput

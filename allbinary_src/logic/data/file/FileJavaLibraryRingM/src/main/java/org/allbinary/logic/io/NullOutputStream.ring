@@ -45,7 +45,7 @@ func NullOutputStream__init_0 this_v
     ok
     return NullOutputStream__initFields(this_v)
     return 0
-func NullOutputStream__new_0
+func NullOutputStream__new_0 
     this_v = 0
     NullOutputStream__clinit()
     this_v = jnew(jcid_NullOutputStream, jsize_NullOutputStream)
@@ -60,7 +60,7 @@ func NullOutputStream__m_write_1__pI this_v, p_b
     l_b = p_b
     return 0
     return 0
-func NullOutputStream__m_write_3__pAII this_v, p_b, p_off, p_len
+func NullOutputStream__m_write_3__pAII__xbyteA_int_int this_v, p_b, p_off, p_len
     l_b = 0
     l_off = 0
     l_len = 0

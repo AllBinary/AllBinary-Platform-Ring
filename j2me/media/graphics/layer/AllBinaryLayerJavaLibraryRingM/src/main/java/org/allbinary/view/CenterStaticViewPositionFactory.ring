@@ -35,7 +35,7 @@ func CenterStaticViewPositionFactory__init_0 this_v
     CenterStaticViewPositionFactory__initFields(this_v)
     return 0
     return 0
-func CenterStaticViewPositionFactory__new_0
+func CenterStaticViewPositionFactory__new_0 
     this_v = 0
     CenterStaticViewPositionFactory__clinit()
     this_v = jnew(jcid_CenterStaticViewPositionFactory, jsize_CenterStaticViewPositionFactory)
@@ -49,11 +49,11 @@ func CenterStaticViewPositionFactory__m_getInstance_1__pI this_v, p_z
     l_z = 0
     l_displayInfoSingleton = 0
     l_z = p_z
-    l_displayInfoSingleton = DisplayInfoSingleton__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    return StaticViewPosition__new_3((jishr(jm_getLastWidth_0(l_displayInfoSingleton), 1)), (jishr(jm_getLastHeight_0(l_displayInfoSingleton), 1)), l_z)
+        l_displayInfoSingleton = DisplayInfoSingleton__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        return StaticViewPosition__new_3((jishr(jm_getLastWidth_0(l_displayInfoSingleton), 1)), (jishr(jm_getLastHeight_0(l_displayInfoSingleton), 1)), l_z)
     return 0
     return 0
 

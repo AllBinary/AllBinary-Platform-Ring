@@ -45,7 +45,7 @@ func SecondaryPlayerQueueFactory__init_0 this_v
     ok
     return SecondaryPlayerQueueFactory__initFields(this_v)
     return 0
-func SecondaryPlayerQueueFactory__new_0
+func SecondaryPlayerQueueFactory__new_0 
     this_v = 0
     SecondaryPlayerQueueFactory__clinit()
     this_v = jnew(jcid_SecondaryPlayerQueueFactory, jsize_SecondaryPlayerQueueFactory)
@@ -57,7 +57,7 @@ func SecondaryPlayerQueueFactory__new_0
     return 0
 func SecondaryPlayerQueueFactory__s_getInstance_0
     SecondaryPlayerQueueFactory__clinit()
-    return SecondaryPlayerQueueFactory__sget_SINGLETON()
+        return SecondaryPlayerQueueFactory__sget_SINGLETON()
     return 0
     return 0
 

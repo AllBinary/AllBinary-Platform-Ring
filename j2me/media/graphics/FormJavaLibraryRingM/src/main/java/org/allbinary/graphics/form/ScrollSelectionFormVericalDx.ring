@@ -36,7 +36,7 @@ func ScrollSelectionFormVericalDx__init_1 this_v, p_scrollSelectionForm
         return 0
     ok
     ScrollSelectionFormVericalDx__initFields(this_v)
-    ScrollSelectionFormVericalDx__uset_scrollSelectionForm(this_v, l_scrollSelectionForm)
+        ScrollSelectionFormVericalDx__uset_scrollSelectionForm(this_v, l_scrollSelectionForm)
     return 0
     return 0
 func ScrollSelectionFormVericalDx__new_1 p_scrollSelectionForm
@@ -49,7 +49,7 @@ func ScrollSelectionFormVericalDx__new_1 p_scrollSelectionForm
     ok
     return this_v
     return 0
-func ScrollSelectionFormVericalDx__m_getDx_4__pIOII this_v, p_index, p_item, p_dx, p_dy
+func ScrollSelectionFormVericalDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int this_v, p_index, p_item, p_dx, p_dy
     l_index = 0
     l_item = 0
     l_dx = 0
@@ -58,7 +58,7 @@ func ScrollSelectionFormVericalDx__m_getDx_4__pIOII this_v, p_index, p_item, p_d
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    return jm_getSelectedIndexForPointVerticalDx_4__hIOII(ScrollSelectionFormVericalDx__uget_scrollSelectionForm(this_v), l_index, l_item, l_dx, l_dy)
+        return jm_getSelectedIndexForPointVerticalDx_4__hIOII__xint_ABCustomItem_int_int(ScrollSelectionFormVericalDx__uget_scrollSelectionForm(this_v), l_index, l_item, l_dx, l_dy)
     return 0
     return 0
 

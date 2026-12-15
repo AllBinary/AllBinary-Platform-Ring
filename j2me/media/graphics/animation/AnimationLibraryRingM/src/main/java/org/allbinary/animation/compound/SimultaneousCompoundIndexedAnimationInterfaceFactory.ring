@@ -32,11 +32,11 @@ func SimultaneousCompoundIndexedAnimationInterfaceFactory__init_2 this_v, p_basi
     l_animationBehaviorFactory = 0
     l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    CompoundAnimationInterfaceFactory__init_2(this_v, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory)
-    if (jexc != 0)
-        return 0
-    ok
-    SimultaneousCompoundIndexedAnimationInterfaceFactory__initFields(this_v)
+        CompoundAnimationInterfaceFactory__init_2(this_v, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory)
+        if (jexc != 0)
+            return 0
+        ok
+        SimultaneousCompoundIndexedAnimationInterfaceFactory__initFields(this_v)
     return 0
     return 0
 func SimultaneousCompoundIndexedAnimationInterfaceFactory__new_2 p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory
@@ -52,13 +52,13 @@ func SimultaneousCompoundIndexedAnimationInterfaceFactory__new_2 p_basicAnimatio
 func SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI this_v, p_size
     l_size = 0
     l_size = p_size
-    return jr_newArray(l_size)
+        return jr_newArray(l_size)
     return 0
     return 0
-func SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA this_v, p_animationArray
+func SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA this_v, p_animationArray
     l_animationArray = 0
     l_animationArray = p_animationArray
-    return SimultaneousCompoundIndexedAnimation__new_2(l_animationArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory(this_v)))
+        return SimultaneousCompoundIndexedAnimation__new_2(l_animationArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory(this_v)))
     return 0
     return 0
 

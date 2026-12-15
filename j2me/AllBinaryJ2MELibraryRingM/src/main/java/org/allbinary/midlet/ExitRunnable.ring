@@ -48,9 +48,9 @@ func ExitRunnable__init_3 this_v, p_midlet, p_processor, p_isProgress
         return 0
     ok
     ExitRunnable__initFields(this_v)
-    ExitRunnable__uset_midlet(this_v, l_midlet)
-    ExitRunnable__uset_isProgress(this_v, l_isProgress)
-    ExitRunnable__uset_processor(this_v, l_processor)
+        ExitRunnable__uset_midlet(this_v, l_midlet)
+        ExitRunnable__uset_isProgress(this_v, l_isProgress)
+        ExitRunnable__uset_processor(this_v, l_processor)
     return 0
     return 0
 func ExitRunnable__new_3 p_midlet, p_processor, p_isProgress
@@ -66,41 +66,27 @@ func ExitRunnable__new_3 p_midlet, p_processor, p_isProgress
 func ExitRunnable__m_run_0 this_v
     l_e = 0
     l_e2 = 0
-    while 1
-        jm_putF_3__hSOS(ExitRunnable__uget_logUtil(this_v), jgetf_START_RUNNABLE(ExitRunnable__uget_commonStrings(this_v)), this_v, jgetf_RUN(ExitRunnable__uget_commonStrings(this_v)))
-        if (jexc != 0)
-            exit
-        ok
-        jm_destroyAppInRunnable_2__hZZ(ExitRunnable__uget_midlet(this_v), 0, ExitRunnable__uget_isProgress(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        jm_setDisplay_1__hU(ExitRunnable__uget_midlet(this_v), NullCanvas__sget_NULL_CANVAS())
-        if (jexc != 0)
-            exit
-        ok
-        jm_notifyDestroyed_0(ExitRunnable__uget_midlet(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        jm_putF_3__hSOS(ExitRunnable__uget_logUtil(this_v), jgetf_END_RUNNABLE(ExitRunnable__uget_commonStrings(this_v)), this_v, jgetf_RUN(ExitRunnable__uget_commonStrings(this_v)))
-        if (jexc != 0)
-            exit
-        ok
-        jm_process_0(ExitRunnable__uget_processor(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(ExitRunnable__uget_logUtil(this_v), jgetf_EXCEPTION(ExitRunnable__uget_commonStrings(this_v)), this_v, jgetf_RUN(ExitRunnable__uget_commonStrings(this_v)), l_e)
-        if (jexc != 0)
-            return 0
-        ok
         while 1
+            jm_putF_3__hSOS(ExitRunnable__uget_logUtil(this_v), jgetf_START_RUNNABLE(ExitRunnable__uget_commonStrings(this_v)), this_v, jgetf_RUN(ExitRunnable__uget_commonStrings(this_v)))
+            if (jexc != 0)
+                exit
+            ok
+            jm_destroyAppInRunnable_2__hZZ(ExitRunnable__uget_midlet(this_v), 0, ExitRunnable__uget_isProgress(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            jm_setDisplay_1__hU(ExitRunnable__uget_midlet(this_v), NullCanvas__sget_NULL_CANVAS())
+            if (jexc != 0)
+                exit
+            ok
+            jm_notifyDestroyed_0(ExitRunnable__uget_midlet(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            jm_putF_3__hSOS(ExitRunnable__uget_logUtil(this_v), jgetf_END_RUNNABLE(ExitRunnable__uget_commonStrings(this_v)), this_v, jgetf_RUN(ExitRunnable__uget_commonStrings(this_v)))
+            if (jexc != 0)
+                exit
+            ok
             jm_process_0(ExitRunnable__uget_processor(this_v))
             if (jexc != 0)
                 exit
@@ -108,9 +94,27 @@ func ExitRunnable__m_run_0 this_v
             exit
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-            l_e2 = jexc
+            l_e = jexc
             jexc = 0
             jm_put_4__hSOSU(ExitRunnable__uget_logUtil(this_v), jgetf_EXCEPTION(ExitRunnable__uget_commonStrings(this_v)), this_v, jgetf_RUN(ExitRunnable__uget_commonStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            while 1
+                jm_process_0(ExitRunnable__uget_processor(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+                exit
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+                l_e2 = jexc
+                jexc = 0
+                jm_put_4__hSOSU(ExitRunnable__uget_logUtil(this_v), jgetf_EXCEPTION(ExitRunnable__uget_commonStrings(this_v)), this_v, jgetf_RUN(ExitRunnable__uget_commonStrings(this_v)), l_e)
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
             if (jexc != 0)
                 return 0
             ok
@@ -118,10 +122,6 @@ func ExitRunnable__m_run_0 this_v
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 

@@ -68,7 +68,7 @@ func MotionGestureConfiguration__init_0 this_v
     MotionGestureConfiguration__initFields(this_v)
     return 0
     return 0
-func MotionGestureConfiguration__new_0
+func MotionGestureConfiguration__new_0 
     this_v = 0
     MotionGestureConfiguration__clinit()
     this_v = jnew(jcid_MotionGestureConfiguration, jsize_MotionGestureConfiguration)
@@ -78,96 +78,96 @@ func MotionGestureConfiguration__new_0
     ok
     return this_v
     return 0
-func MotionGestureConfiguration__m_addMotionGestureAction_2__pOO this_v, p_list, p_commandAction
+func MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent this_v, p_list, p_commandAction
     l_list = 0
     l_commandAction = 0
     l_list = p_list
     l_commandAction = p_commandAction
-    jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this_v), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(this_v), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func MotionGestureConfiguration__m_clearMotionGestureAction_0 this_v
-    jm_clear_0(MotionGestureConfiguration__uget_activeCommands(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_clear_0(MotionGestureConfiguration__uget_activeCommands(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func MotionGestureConfiguration__m_getAssociateCommandActionsList_0 this_v
-    return MotionGestureConfiguration__uget_activeCommands(this_v)
+        return MotionGestureConfiguration__uget_activeCommands(this_v)
     return 0
     return 0
 func MotionGestureConfiguration__m_isDiagonalMotionGestureAllowed_0 this_v
-    return MotionGestureConfiguration__uget_diagonalMotionGestureAllowed(this_v)
+        return MotionGestureConfiguration__uget_diagonalMotionGestureAllowed(this_v)
     return 0
     return 0
 func MotionGestureConfiguration__m_isExecutingActionsAllowed_0 this_v
-    return MotionGestureConfiguration__uget_executingActions(this_v)
+        return MotionGestureConfiguration__uget_executingActions(this_v)
     return 0
     return 0
 func MotionGestureConfiguration__m_setExecutingActionsAllowed_1__pZ this_v, p_executingActionAllowed
     l_executingActionAllowed = 0
     l_executingActionAllowed = p_executingActionAllowed
-    MotionGestureConfiguration__uset_executingActions(this_v, l_executingActionAllowed)
+        MotionGestureConfiguration__uset_executingActions(this_v, l_executingActionAllowed)
     return 0
     return 0
 func MotionGestureConfiguration__m_setDiagonalMotionGestureAllowed_1__pZ this_v, p_diagonalMotionGestureAllowed
     l_diagonalMotionGestureAllowed = 0
     l_diagonalMotionGestureAllowed = p_diagonalMotionGestureAllowed
-    MotionGestureConfiguration__uset_diagonalMotionGestureAllowed(this_v, l_diagonalMotionGestureAllowed)
+        MotionGestureConfiguration__uset_diagonalMotionGestureAllowed(this_v, l_diagonalMotionGestureAllowed)
     return 0
     return 0
 func MotionGestureConfiguration__m_getDiagonalTolerance_0 this_v
-    return MotionGestureConfiguration__uget_diagonalTolerance(this_v)
+        return MotionGestureConfiguration__uget_diagonalTolerance(this_v)
     return 0
     return 0
 func MotionGestureConfiguration__m_setDiagonalTolerance_1__pI this_v, p_diagonalTolerance
     l_diagonalTolerance = 0
     l_diagonalTolerance = p_diagonalTolerance
-    MotionGestureConfiguration__uset_diagonalTolerance(this_v, l_diagonalTolerance)
+        MotionGestureConfiguration__uset_diagonalTolerance(this_v, l_diagonalTolerance)
     return 0
     return 0
 func MotionGestureConfiguration__m_getMinimumMotionGesture_0 this_v
-    return MotionGestureConfiguration__uget_minimumMotionGesture(this_v)
+        return MotionGestureConfiguration__uget_minimumMotionGesture(this_v)
     return 0
     return 0
 func MotionGestureConfiguration__m_setMinimumMotionGesture_1__pI this_v, p_minimumMotionGesture
     l_minimumMotionGesture = 0
     l_minimumMotionGesture = p_minimumMotionGesture
-    MotionGestureConfiguration__uset_minimumMotionGesture(this_v, l_minimumMotionGesture)
+        MotionGestureConfiguration__uset_minimumMotionGesture(this_v, l_minimumMotionGesture)
     return 0
     return 0
 func MotionGestureConfiguration__m_getButton_0 this_v
-    return MotionGestureConfiguration__uget_button(this_v)
+        return MotionGestureConfiguration__uget_button(this_v)
     return 0
     return 0
 func MotionGestureConfiguration__m_setButton_1__pS this_v, p_button
     l_button = 0
     l_button = p_button
-    MotionGestureConfiguration__uset_button(this_v, l_button)
+        MotionGestureConfiguration__uset_button(this_v, l_button)
     return 0
     return 0
 func MotionGestureConfiguration__m_getColor_0 this_v
-    return MotionGestureConfiguration__uget_color(this_v)
+        return MotionGestureConfiguration__uget_color(this_v)
     return 0
     return 0
-func MotionGestureConfiguration__m_setColor_1__pO this_v, p_color
+func MotionGestureConfiguration__m_setColor_1__pO__xBasicColor this_v, p_color
     l_color = 0
     l_color = p_color
-    MotionGestureConfiguration__uset_color(this_v, l_color)
+        MotionGestureConfiguration__uset_color(this_v, l_color)
     return 0
     return 0
 func MotionGestureConfiguration__m_getMouseButtonMask_0 this_v
-    return MotionGestureConfiguration__uget_mouseButtonMask(this_v)
+        return MotionGestureConfiguration__uget_mouseButtonMask(this_v)
     return 0
     return 0
 func MotionGestureConfiguration__m_setMouseButtonMask_1__pI this_v, p_mouseButtonMask
     l_mouseButtonMask = 0
     l_mouseButtonMask = p_mouseButtonMask
-    MotionGestureConfiguration__uset_mouseButtonMask(this_v, l_mouseButtonMask)
+        MotionGestureConfiguration__uset_mouseButtonMask(this_v, l_mouseButtonMask)
     return 0
     return 0
 

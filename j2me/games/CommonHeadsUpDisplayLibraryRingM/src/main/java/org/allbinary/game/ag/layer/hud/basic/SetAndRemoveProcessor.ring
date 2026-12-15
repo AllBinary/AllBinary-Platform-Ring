@@ -36,7 +36,7 @@ func SetAndRemoveProcessor__init_1 this_v, p_updateMeasurementProcessor
         return 0
     ok
     SetAndRemoveProcessor__initFields(this_v)
-    SetAndRemoveProcessor__uset_updateMeasurementProcessor(this_v, l_updateMeasurementProcessor)
+        SetAndRemoveProcessor__uset_updateMeasurementProcessor(this_v, l_updateMeasurementProcessor)
     return 0
     return 0
 func SetAndRemoveProcessor__new_1 p_updateMeasurementProcessor
@@ -50,10 +50,10 @@ func SetAndRemoveProcessor__new_1 p_updateMeasurementProcessor
     return this_v
     return 0
 func SetAndRemoveProcessor__m_process_0 this_v
-    jm_setAndRemoveProcess_0(SetAndRemoveProcessor__uget_updateMeasurementProcessor(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setAndRemoveProcess_0(SetAndRemoveProcessor__uget_updateMeasurementProcessor(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

@@ -53,13 +53,13 @@ func MineWeaponResources__initFields this_v
     return 0
 func MineWeaponResources__s_getInstance_0
     MineWeaponResources__clinit()
-    if ((MineWeaponResources__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        MineWeaponResources__sset_instance(MineWeaponResources__new_0())
-        if (jexc != 0)
-            return 0
+        if ((MineWeaponResources__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            MineWeaponResources__sset_instance(MineWeaponResources__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return MineWeaponResources__sget_instance()
+        return MineWeaponResources__sget_instance()
     return 0
     return 0
 func MineWeaponResources__init_0 this_v
@@ -75,20 +75,20 @@ func MineWeaponResources__init_0 this_v
         return 0
     ok
     MineWeaponResources__initFields(this_v)
-    l_ROOT = jr_str(jr_lit("jls_8af86e22c0921807"))
-    l_SMALL = jr_str(jr_lit("jls_43ec54a7413ea052"))
-    l_MEDIUM = l_SMALL
-    l_SIZE_FOUR = l_SMALL
-    l_SIZE_FIVE = l_SMALL
-    l_SIZE_SIX = l_SMALL
-    l_SIZE = jr_arrayOfL([l_SMALL, l_MEDIUM, l_SIZE_FOUR, l_SIZE_FIVE, l_SIZE_SIX])
-    BasicGameResources__m_init_2__hSA(this_v, l_ROOT, l_SIZE)
-    if (jexc != 0)
-        return 0
-    ok
+        l_ROOT = jr_str(jr_lit("jls_8af86e22c0921807"))
+        l_SMALL = jr_str(jr_lit("jls_43ec54a7413ea052"))
+        l_MEDIUM = l_SMALL
+        l_SIZE_FOUR = l_SMALL
+        l_SIZE_FIVE = l_SMALL
+        l_SIZE_SIX = l_SMALL
+        l_SIZE = jr_arrayOfL([l_SMALL, l_MEDIUM, l_SIZE_FOUR, l_SIZE_FIVE, l_SIZE_SIX])
+        BasicGameResources__m_init_2__hSA(this_v, l_ROOT, l_SIZE)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func MineWeaponResources__new_0
+func MineWeaponResources__new_0 
     this_v = 0
     MineWeaponResources__clinit()
     this_v = jnew(jcid_MineWeaponResources, jsize_MineWeaponResources)

@@ -41,11 +41,11 @@ func FallingPickupLayer__initFields this_v
 func FallingPickupLayer__init_1 this_v, p_remoteInfo
     l_remoteInfo = 0
     l_remoteInfo = p_remoteInfo
-    PickupLayer__init_7(this_v, FallingPickupLayer__sget_NAME(), l_remoteInfo, 0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(), jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0())
-    if (jexc != 0)
-        return 0
-    ok
-    FallingPickupLayer__initFields(this_v)
+        PickupLayer__init_7(this_v, FallingPickupLayer__sget_NAME(), l_remoteInfo, 0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(), jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0())
+        if (jexc != 0)
+            return 0
+        ok
+        FallingPickupLayer__initFields(this_v)
     return 0
     return 0
 func FallingPickupLayer__new_1 p_remoteInfo
@@ -58,17 +58,17 @@ func FallingPickupLayer__new_1 p_remoteInfo
     ok
     return this_v
     return 0
-func FallingPickupLayer__m_processTick_1__pO this_v, p_allBinaryLayerManager
+func FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    jm_setPosition_3__hUUU(this_v, FallingPickupLayer__uget_x(this_v), ji((FallingPickupLayer__uget_y(this_v) + 1)), FallingPickupLayer__uget_z(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setPosition_3__hUUU(this_v, FallingPickupLayer__uget_x(this_v), ji((FallingPickupLayer__uget_y(this_v) + 1)), FallingPickupLayer__uget_z(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func FallingPickupLayer__m_implmentsTickableInterface_0 this_v
-    return 1
+        return 1
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -40,7 +40,7 @@ func ScrolledMotionGesturesHandler__initFields this_v
     return 0
 func ScrolledMotionGesturesHandler__s_getInstance_0
     ScrolledMotionGesturesHandler__clinit()
-    return ScrolledMotionGesturesHandler__sget_SINGLETON()
+        return ScrolledMotionGesturesHandler__sget_SINGLETON()
     return 0
     return 0
 func ScrolledMotionGesturesHandler__init_0 this_v
@@ -51,7 +51,7 @@ func ScrolledMotionGesturesHandler__init_0 this_v
     ScrolledMotionGesturesHandler__initFields(this_v)
     return 0
     return 0
-func ScrolledMotionGesturesHandler__new_0
+func ScrolledMotionGesturesHandler__new_0 
     this_v = 0
     ScrolledMotionGesturesHandler__clinit()
     this_v = jnew(jcid_ScrolledMotionGesturesHandler, jsize_ScrolledMotionGesturesHandler)
@@ -61,17 +61,17 @@ func ScrolledMotionGesturesHandler__new_0
     ok
     return this_v
     return 0
-func ScrolledMotionGesturesHandler__m_process_2__pOO this_v, p_eventObject, p_eventListenerInterface
+func ScrolledMotionGesturesHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface this_v, p_eventObject, p_eventListenerInterface
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_baseMotionGestureEventListener = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    l_baseMotionGestureEventListener = l_eventListenerInterface
-    jm_onScrolledMotionGestureEvent_1__hO(l_baseMotionGestureEventListener, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        l_baseMotionGestureEventListener = l_eventListenerInterface
+        jm_onScrolledMotionGestureEvent_1__hO__xMotionGestureEvent(l_baseMotionGestureEventListener, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

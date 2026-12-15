@@ -45,7 +45,7 @@ func PlatformAssetManager__init_0 this_v
     ok
     return PlatformAssetManager__initFields(this_v)
     return 0
-func PlatformAssetManager__new_0
+func PlatformAssetManager__new_0 
     this_v = 0
     PlatformAssetManager__clinit()
     this_v = jnew(jcid_PlatformAssetManager, jsize_PlatformAssetManager)
@@ -57,7 +57,7 @@ func PlatformAssetManager__new_0
     return 0
 func PlatformAssetManager__s_getInstance_0
     PlatformAssetManager__clinit()
-    return PlatformAssetManager__sget_instance()
+        return PlatformAssetManager__sget_instance()
     return 0
     return 0
 func PlatformAssetManager__m_getResourceAsStream_1__pS this_v, p_resource
@@ -65,15 +65,15 @@ func PlatformAssetManager__m_getResourceAsStream_1__pS this_v, p_resource
     l_resourceUtil = 0
     l_inputStream = 0
     l_resource = p_resource
-    l_resourceUtil = ResourceUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_inputStream = jm_getResourceAsStream_1__hS(l_resourceUtil, l_resource)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_inputStream
+        l_resourceUtil = ResourceUtil__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_inputStream = jm_getResourceAsStream_1__hS(l_resourceUtil, l_resource)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_inputStream
     return 0
     return 0
 

@@ -58,7 +58,7 @@ func StdUtil__init_0 this_v
     ok
     return StdUtil__initFields(this_v)
     return 0
-func StdUtil__new_0
+func StdUtil__new_0 
     this_v = 0
     StdUtil__clinit()
     this_v = jnew(jcid_StdUtil, jsize_StdUtil)
@@ -70,23 +70,23 @@ func StdUtil__new_0
     return 0
 func StdUtil__s_getInstance_0
     StdUtil__clinit()
-    return StdUtil__sget_instance()
+        return StdUtil__sget_instance()
     return 0
     return 0
 func StdUtil__m_createStack_0 this_v
-    return ABStack__new_0()
+        return ABStack__new_0()
     return 0
     return 0
 func StdUtil__m_createVector_0 this_v
-    return ABVector__new_0()
+        return ABVector__new_0()
     return 0
     return 0
 func StdUtil__m_createHashtable_0 this_v
-    return ABHashtable__new_0()
+        return ABHashtable__new_0()
     return 0
     return 0
 func StdUtil__m_createHashMap_0 this_v
-    return ABHashMap__new_0()
+        return ABHashMap__new_0()
     return 0
     return 0
 

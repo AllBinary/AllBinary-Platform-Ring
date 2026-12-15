@@ -38,8 +38,8 @@ func MainGameDemoStatePaintable__init_2 this_v, p_ownershipPaintableInterface, p
         return 0
     ok
     MainGameDemoStatePaintable__initFields(this_v)
-    MainGameDemoStatePaintable__uset_ownershipPaintableInterface(this_v, l_ownershipPaintableInterface)
-    MainGameDemoStatePaintable__uset_menuPaintableInterface(this_v, l_menuPaintableInterface)
+        MainGameDemoStatePaintable__uset_ownershipPaintableInterface(this_v, l_ownershipPaintableInterface)
+        MainGameDemoStatePaintable__uset_menuPaintableInterface(this_v, l_menuPaintableInterface)
     return 0
     return 0
 func MainGameDemoStatePaintable__new_2 p_ownershipPaintableInterface, p_menuPaintableInterface
@@ -52,25 +52,25 @@ func MainGameDemoStatePaintable__new_2 p_ownershipPaintableInterface, p_menuPain
     ok
     return this_v
     return 0
-func MainGameDemoStatePaintable__m_paint_1__pO this_v, p_graphics
+func MainGameDemoStatePaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paint_1__hO(MainGameDemoStatePaintable__uget_menuPaintableInterface(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_paint_1__hO(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_menuPaintableInterface(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func MainGameDemoStatePaintable__m_getOwnershipPaintableInterface_0 this_v
-    return MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this_v)
+        return MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this_v)
     return 0
     return 0
 func MainGameDemoStatePaintable__m_getMenuPaintableInterface_0 this_v
-    return MainGameDemoStatePaintable__uget_menuPaintableInterface(this_v)
+        return MainGameDemoStatePaintable__uget_menuPaintableInterface(this_v)
     return 0
     return 0
 

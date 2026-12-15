@@ -84,14 +84,14 @@ func Health__init_1 this_v, p_maxHealth
         return 0
     ok
     Health__initFields(this_v)
-    jm_setMaxHealth_1__hI(this_v, l_maxHealth)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setHealth_1__hI(this_v, l_maxHealth)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setMaxHealth_1__hI(this_v, l_maxHealth)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setHealth_1__hI(this_v, l_maxHealth)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func Health__new_1 p_maxHealth
@@ -108,36 +108,36 @@ func Health__m_heal_1__pI this_v, p_ahealth
     l_ahealth = 0
     l_newHealth = 0
     l_ahealth = p_ahealth
-    l_newHealth = ji((jm_getHealth_0(this_v) + l_ahealth))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_newHealth > jm_getMaxHealth_0(this_v)) != 0)
+        l_newHealth = ji((jm_getHealth_0(this_v) + l_ahealth))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_newHealth > jm_getMaxHealth_0(this_v)) != 0)
+            jm_setHealth_1__hI(this_v, jm_getMaxHealth_0(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_setHealth_1__hI(this_v, l_newHealth)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+    return 0
+    return 0
+func Health__m_healMax_0 this_v
         jm_setHealth_1__hI(this_v, jm_getMaxHealth_0(this_v))
         if (jexc != 0)
             return 0
         ok
-    else
-        jm_setHealth_1__hI(this_v, l_newHealth)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    return 0
-    return 0
-func Health__m_healMax_0 this_v
-    jm_setHealth_1__hI(this_v, jm_getMaxHealth_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func Health__m_isDamaged_0 this_v
-    if ((jm_getHealth_0(this_v) != jm_getMaxHealth_0(this_v)) != 0)
-        return 1
-    else
-        return 0
-    ok
+        if ((jm_getHealth_0(this_v) != jm_getMaxHealth_0(this_v)) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
 func Health__m_damage_1__pI this_v, p_ahealth
@@ -145,115 +145,115 @@ func Health__m_damage_1__pI this_v, p_ahealth
     l_stringBuffer = 0
     l_health = 0
     l_ahealth = p_ahealth
-    if ((l_ahealth < 0) != 0)
-        l_stringBuffer = StringMaker__new_0()
+        if ((l_ahealth < 0) != 0)
+            l_stringBuffer = StringMaker__new_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5d1afff1fe521892")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_appendint_1__hI(l_stringBuffer, l_ahealth)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            ForcedLogUtil__s_log_2__hSO(jm_toString_0(l_stringBuffer), this_v)
+            if (jexc != 0)
+                return 0
+            ok
+            return 0
+        ok
+        l_health = ji((jm_getHealth_0(this_v) - l_ahealth))
         if (jexc != 0)
             return 0
         ok
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5d1afff1fe521892")))
+        jm_setHealth_1__hI(this_v, l_health)
         if (jexc != 0)
             return 0
         ok
-        jm_appendint_1__hI(l_stringBuffer, l_ahealth)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_append_1__hS(l_stringBuffer, jm_toString_0(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-        ForcedLogUtil__s_log_2__hSO(jm_toString_0(l_stringBuffer), this_v)
-        if (jexc != 0)
-            return 0
-        ok
-        return 0
-    ok
-    l_health = ji((jm_getHealth_0(this_v) - l_ahealth))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setHealth_1__hI(this_v, l_health)
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func Health__m_isAlive_0 this_v
-    if ((jm_getHealth_0(this_v) <= 0) != 0)
-        return 0
-    else
-        return 1
-    ok
+        if ((jm_getHealth_0(this_v) <= 0) != 0)
+            return 0
+        else
+            return 1
+        ok
     return 0
     return 0
 func Health__m_getMaxHealth_0 this_v
-    return Health__uget_maxHealth(this_v)
+        return Health__uget_maxHealth(this_v)
     return 0
     return 0
 func Health__m_setMaxHealth_1__pI this_v, p_maxHealth
     l_maxHealth = 0
     l_maxHealth = p_maxHealth
-    Health__uset_maxHealth(this_v, l_maxHealth)
+        Health__uset_maxHealth(this_v, l_maxHealth)
     return 0
     return 0
 func Health__m_setHealth_1__pI this_v, p_health
     l_health = 0
     l_health = p_health
-    if ((l_health > jm_getMaxHealth_0(this_v)) != 0)
-        Health__uset_health(this_v, jm_getMaxHealth_0(this_v))
-        if (jexc != 0)
-            return 0
+        if ((l_health > jm_getMaxHealth_0(this_v)) != 0)
+            Health__uset_health(this_v, jm_getMaxHealth_0(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        but ((l_health < 0) != 0)
+            Health__uset_health(this_v, 0)
+        else
+            Health__uset_health(this_v, l_health)
         ok
-    but ((l_health < 0) != 0)
-        Health__uset_health(this_v, 0)
-    else
-        Health__uset_health(this_v, l_health)
-    ok
-    if ((Health__uget_healthListenerInterface(this_v) != 0) != 0)
-        jm_onHealthChange_0(Health__uget_healthListenerInterface(this_v))
-        if (jexc != 0)
-            return 0
+        if ((Health__uget_healthListenerInterface(this_v) != 0) != 0)
+            jm_onHealthChange_0(Health__uget_healthListenerInterface(this_v))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 func Health__m_getHealth_0 this_v
-    return Health__uget_health(this_v)
+        return Health__uget_health(this_v)
     return 0
     return 0
-func Health__m_addListener_1__pO this_v, p_healthGraphic
+func Health__m_addListener_1__pO__xHealthListenerInterface this_v, p_healthGraphic
     l_healthGraphic = 0
     l_healthGraphic = p_healthGraphic
-    Health__uset_healthListenerInterface(this_v, l_healthGraphic)
+        Health__uset_healthListenerInterface(this_v, l_healthGraphic)
     return 0
     return 0
 func Health__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, Health__sget_HEALTH_LABEL())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, Health__uget_health(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, Health__sget_MAX_HEALTH_LABEL())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, Health__uget_maxHealth(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, Health__sget_HEALTH_LABEL())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, Health__uget_health(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, Health__sget_MAX_HEALTH_LABEL())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, Health__uget_maxHealth(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

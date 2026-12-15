@@ -40,18 +40,18 @@ func TouchButtonUpResource__initFields this_v
     return 0
 func TouchButtonUpResource__s_getInstance_0
     TouchButtonUpResource__clinit()
-    return TouchButtonUpResource__sget_instance()
+        return TouchButtonUpResource__sget_instance()
     return 0
     return 0
 func TouchButtonUpResource__init_0 this_v
-    TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_0e4c8c0e1f190b27")), jr_str(jr_lit("jls_6e350129c7c7fcef")))
-    if (jexc != 0)
-        return 0
-    ok
-    TouchButtonUpResource__initFields(this_v)
+        TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_0e4c8c0e1f190b27")), jr_str(jr_lit("jls_6e350129c7c7fcef")))
+        if (jexc != 0)
+            return 0
+        ok
+        TouchButtonUpResource__initFields(this_v)
     return 0
     return 0
-func TouchButtonUpResource__new_0
+func TouchButtonUpResource__new_0 
     this_v = 0
     TouchButtonUpResource__clinit()
     this_v = jnew(jcid_TouchButtonUpResource, jsize_TouchButtonUpResource)

@@ -39,13 +39,13 @@ func PaintableForm__initFields this_v
     return 0
 func PaintableForm__s_getNullPaintableForm_0
     PaintableForm__clinit()
-    if ((PaintableForm__sget_NULL_PAINTABLE_FORM() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        PaintableForm__sset_NULL_PAINTABLE_FORM(PaintableForm__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_newArray(0), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
-        if (jexc != 0)
-            return 0
+        if ((PaintableForm__sget_NULL_PAINTABLE_FORM() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            PaintableForm__sset_NULL_PAINTABLE_FORM(PaintableForm__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_newArray(0), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return PaintableForm__sget_NULL_PAINTABLE_FORM()
+        return PaintableForm__sget_NULL_PAINTABLE_FORM()
     return 0
     return 0
 func PaintableForm__init_4 this_v, p_title, p_items, p_backgroundBasicColor, p_foregroundBasicColor
@@ -57,15 +57,15 @@ func PaintableForm__init_4 this_v, p_title, p_items, p_backgroundBasicColor, p_f
     l_items = p_items
     l_backgroundBasicColor = p_backgroundBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-    ABCustomForm__init_4(this_v, l_title, l_items, l_backgroundBasicColor, l_foregroundBasicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    PaintableForm__initFields(this_v)
-    jm_setSelectedIndex_1__hI(this_v, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        ABCustomForm__init_4(this_v, l_title, l_items, l_backgroundBasicColor, l_foregroundBasicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        PaintableForm__initFields(this_v)
+        jm_setSelectedIndex_1__hI(this_v, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PaintableForm__new_4 p_title, p_items, p_backgroundBasicColor, p_foregroundBasicColor
@@ -78,30 +78,30 @@ func PaintableForm__new_4 p_title, p_items, p_backgroundBasicColor, p_foreground
     ok
     return this_v
     return 0
-func PaintableForm__m_init_2__pOO this_v, p_rectangle, p_formType
+func PaintableForm__m_init_2__pOO__xRectangle_FormType this_v, p_rectangle, p_formType
     l_rectangle = 0
     l_formType = 0
     l_point = 0
     l_rectangle = p_rectangle
     l_formType = p_formType
-    PaintableForm__uset_rectangle(this_v, l_rectangle)
-    l_point = jm_getPoint_0(PaintableForm__uget_rectangle(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    PaintableForm__uset_x(this_v, jm_getX_0(l_point))
-    if (jexc != 0)
-        return 0
-    ok
-    PaintableForm__uset_y(this_v, jm_getY_0(l_point))
-    if (jexc != 0)
-        return 0
-    ok
-    PaintableForm__uset_formType(this_v, l_formType)
+        PaintableForm__uset_rectangle(this_v, l_rectangle)
+        l_point = jm_getPoint_0(PaintableForm__uget_rectangle(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        PaintableForm__uset_x(this_v, jm_getX_0(l_point))
+        if (jexc != 0)
+            return 0
+        ok
+        PaintableForm__uset_y(this_v, jm_getY_0(l_point))
+        if (jexc != 0)
+            return 0
+        ok
+        PaintableForm__uset_formType(this_v, l_formType)
     return 0
     return 0
 func PaintableForm__m_getWidth_0 this_v
-    return jm_getWidth_0(PaintableForm__uget_rectangle(this_v))
+        return jm_getWidth_0(PaintableForm__uget_rectangle(this_v))
     return 0
     return 0
 

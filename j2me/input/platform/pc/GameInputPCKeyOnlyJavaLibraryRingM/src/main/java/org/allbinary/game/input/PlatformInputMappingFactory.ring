@@ -54,7 +54,7 @@ func PlatformInputMappingFactory__init_0 this_v
     ok
     return PlatformInputMappingFactory__initFields(this_v)
     return 0
-func PlatformInputMappingFactory__new_0
+func PlatformInputMappingFactory__new_0 
     this_v = 0
     PlatformInputMappingFactory__clinit()
     this_v = jnew(jcid_PlatformInputMappingFactory, jsize_PlatformInputMappingFactory)
@@ -66,37 +66,37 @@ func PlatformInputMappingFactory__new_0
     return 0
 func PlatformInputMappingFactory__s_getInstance_0
     PlatformInputMappingFactory__clinit()
-    return PlatformInputMappingFactory__sget_instance()
+        return PlatformInputMappingFactory__sget_instance()
     return 0
     return 0
 func PlatformInputMappingFactory__m_getPersistentInputMappingInstance_0 this_v
     l_e = 0
     l_commonStrings = 0
-    while 1
-        if ((PlatformInputMappingFactory__uget_inputToGameKeyMapping(this_v) = PersistentInputMapping__s_getNullInstance_0()) != 0)
-            PlatformInputMappingFactory__uset_inputToGameKeyMapping(this_v, LaptopGameInputMapping__new_0())
+        while 1
+            if ((PlatformInputMappingFactory__uget_inputToGameKeyMapping(this_v) = PersistentInputMapping__s_getNullInstance_0()) != 0)
+                PlatformInputMappingFactory__uset_inputToGameKeyMapping(this_v, LaptopGameInputMapping__new_0())
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0)
-                exit
+                return 0
+            ok
+            jm_put_4__hSOSU(PlatformInputMappingFactory__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
             ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(PlatformInputMappingFactory__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_GET_INSTANCE(l_commonStrings), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
-    return PlatformInputMappingFactory__uget_inputToGameKeyMapping(this_v)
+        return PlatformInputMappingFactory__uget_inputToGameKeyMapping(this_v)
     return 0
     return 0
 

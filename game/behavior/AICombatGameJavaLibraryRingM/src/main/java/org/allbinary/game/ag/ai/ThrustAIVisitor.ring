@@ -44,7 +44,7 @@ func ThrustAIVisitor__init_0 this_v
     ThrustAIVisitor__initFields(this_v)
     return 0
     return 0
-func ThrustAIVisitor__new_0
+func ThrustAIVisitor__new_0 
     this_v = 0
     ThrustAIVisitor__clinit()
     this_v = jnew(jcid_ThrustAIVisitor, jsize_ThrustAIVisitor)
@@ -54,36 +54,36 @@ func ThrustAIVisitor__new_0
     ok
     return this_v
     return 0
-func ThrustAIVisitor__m_visit_1__pO this_v, p_anyType
+func ThrustAIVisitor__m_visit_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_basicAI = 0
     l_e = 0
     l_commonStrings = 0
     l_anyType = p_anyType
-    while 1
-        l_basicAI = l_anyType
-        jm_processKeyAI_1__hU(l_basicAI, Canvas__sget_UP())
-        if (jexc != 0)
+        while 1
+            l_basicAI = l_anyType
+            jm_processKeyAI_1__hU(l_basicAI, Canvas__sget_UP())
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(ThrustAIVisitor__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_VISIT(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(ThrustAIVisitor__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_VISIT(l_commonStrings), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
-    return ThrustAIVisitor__uget_TRUE(this_v)
+        return ThrustAIVisitor__uget_TRUE(this_v)
     return 0
     return 0
 

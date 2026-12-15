@@ -71,7 +71,7 @@ func OpenGLESImageProperties__init_0 this_v
     ok
     return OpenGLESImageProperties__initFields(this_v)
     return 0
-func OpenGLESImageProperties__new_0
+func OpenGLESImageProperties__new_0 
     this_v = 0
     OpenGLESImageProperties__clinit()
     this_v = jnew(jcid_OpenGLESImageProperties, jsize_OpenGLESImageProperties)

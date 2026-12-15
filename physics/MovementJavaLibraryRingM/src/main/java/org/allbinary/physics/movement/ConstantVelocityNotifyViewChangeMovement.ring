@@ -38,14 +38,14 @@ func ConstantVelocityNotifyViewChangeMovement__init_0 this_v
         return 0
     ok
     ConstantVelocityNotifyViewChangeMovement__initFields(this_v)
-    ConstantVelocityNotifyViewChangeMovement__uset_speedBasicDecimal(this_v, BasicDecimal__sget_ZERO_BIGDECIMAL())
-    ConstantVelocityNotifyViewChangeMovement__uset_basicVelocityProperties(this_v, BasicVelocityProperties__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        ConstantVelocityNotifyViewChangeMovement__uset_speedBasicDecimal(this_v, BasicDecimal__sget_ZERO_BIGDECIMAL())
+        ConstantVelocityNotifyViewChangeMovement__uset_basicVelocityProperties(this_v, BasicVelocityProperties__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ConstantVelocityNotifyViewChangeMovement__new_0
+func ConstantVelocityNotifyViewChangeMovement__new_0 
     this_v = 0
     ConstantVelocityNotifyViewChangeMovement__clinit()
     this_v = jnew(jcid_ConstantVelocityNotifyViewChangeMovement, jsize_ConstantVelocityNotifyViewChangeMovement)
@@ -55,7 +55,7 @@ func ConstantVelocityNotifyViewChangeMovement__new_0
     ok
     return this_v
     return 0
-func ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII this_v, p_speedBasicDecimal, p_angle, p_otherAngle
+func ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int this_v, p_speedBasicDecimal, p_angle, p_otherAngle
     l_speedBasicDecimal = 0
     l_angle = 0
     l_otherAngle = 0
@@ -63,18 +63,18 @@ func ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII this_v, p_speedBas
     l_speedBasicDecimal = p_speedBasicDecimal
     l_angle = p_angle
     l_otherAngle = p_otherAngle
-    ConstantVelocityNotifyViewChangeMovement__uset_speedBasicDecimal(this_v, l_speedBasicDecimal)
-    l_angleFactory = AngleFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setVelocityWithBigDecimal_3__hOUU(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this_v), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle))
-    if (jexc != 0)
-        return 0
-    ok
+        ConstantVelocityNotifyViewChangeMovement__uset_speedBasicDecimal(this_v, l_speedBasicDecimal)
+        l_angleFactory = AngleFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setVelocityWithBigDecimal_3__hOUU(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this_v), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII this_v, p_layer, p_radius, p_angle, p_otherAngle
+func ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int this_v, p_layer, p_radius, p_angle, p_otherAngle
     l_layer = 0
     l_radius = 0
     l_angle = 0
@@ -87,63 +87,63 @@ func ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII this
     l_radius = p_radius
     l_angle = p_angle
     l_otherAngle = p_otherAngle
-    l_scaleFactorValue = jm_getScaledFactorValue_0(ConstantVelocityNotifyViewChangeMovement__uget_speedBasicDecimal(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_xVector = ji((jldiv(jm_calculateX_2__hLI(ConstantVelocityNotifyViewChangeMovement__uget_axisMathVectorUtil(this_v), l_radius, l_angle), l_scaleFactorValue)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_yVector = ji((jldiv(jm_calculateY_2__hLI(ConstantVelocityNotifyViewChangeMovement__uget_axisMathVectorUtil(this_v), l_radius, l_angle), l_scaleFactorValue)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_zVector = ji((jldiv(jm_calculateZ_2__hLI(ConstantVelocityNotifyViewChangeMovement__uget_axisMathVectorUtil(this_v), l_radius, l_otherAngle), l_scaleFactorValue)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_moveDXYZ_3__hIII(l_layer, l_xVector, l_yVector, l_zVector)
-    if (jexc != 0)
-        return 0
-    ok
+        l_scaleFactorValue = jm_getScaledFactorValue_0(ConstantVelocityNotifyViewChangeMovement__uget_speedBasicDecimal(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_xVector = ji((jldiv(jm_calculateX_2__hLI(ConstantVelocityNotifyViewChangeMovement__uget_axisMathVectorUtil(this_v), l_radius, l_angle), l_scaleFactorValue)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_yVector = ji((jldiv(jm_calculateY_2__hLI(ConstantVelocityNotifyViewChangeMovement__uget_axisMathVectorUtil(this_v), l_radius, l_angle), l_scaleFactorValue)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_zVector = ji((jldiv(jm_calculateZ_2__hLI(ConstantVelocityNotifyViewChangeMovement__uget_axisMathVectorUtil(this_v), l_radius, l_otherAngle), l_scaleFactorValue)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_moveDXYZ_3__hIII(l_layer, l_xVector, l_yVector, l_zVector)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ConstantVelocityNotifyViewChangeMovement__m_process_1__pO this_v, p_layer
+func ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer this_v, p_layer
     l_layer = 0
     l_x = 0
     l_y = 0
     l_z = 0
     l_layer = p_layer
-    l_x = jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_y = jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_z = jm_getScaled_0(jm_getVelocityZBasicDecimalP_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_moveDXYZ_3__hIII(l_layer, l_x, l_y, l_z)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((((((l_x != 0) != 0) or ((l_y != 0) != 0)) != 0) or ((l_z != 0) != 0)) != 0)
-        jm_onViewPositionChangeEvent_0(l_layer)
+        l_x = jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this_v)))
         if (jexc != 0)
             return 0
         ok
-    ok
+        l_y = jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_z = jm_getScaled_0(jm_getVelocityZBasicDecimalP_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_moveDXYZ_3__hIII(l_layer, l_x, l_y, l_z)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((((((l_x != 0) != 0) or ((l_y != 0) != 0)) != 0) or ((l_z != 0) != 0)) != 0)
+            jm_onViewPositionChangeEvent_0(l_layer)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func ConstantVelocityNotifyViewChangeMovement__m_stop_0 this_v
-    jm_zero_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_zero_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

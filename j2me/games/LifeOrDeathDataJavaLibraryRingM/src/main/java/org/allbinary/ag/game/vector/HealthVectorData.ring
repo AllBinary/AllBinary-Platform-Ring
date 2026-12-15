@@ -45,7 +45,7 @@ func HealthVectorData__init_0 this_v
     ok
     return HealthVectorData__initFields(this_v)
     return 0
-func HealthVectorData__new_0
+func HealthVectorData__new_0 
     this_v = 0
     HealthVectorData__clinit()
     this_v = jnew(jcid_HealthVectorData, jsize_HealthVectorData)

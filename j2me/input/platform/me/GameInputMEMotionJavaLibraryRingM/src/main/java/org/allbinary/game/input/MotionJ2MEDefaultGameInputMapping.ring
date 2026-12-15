@@ -31,174 +31,174 @@ func MotionJ2MEDefaultGameInputMapping__init_0 this_v
     l_inputToGameKeyMapping = 0
     l_gameKeyFactory = 0
     l_basicTouchInputFactory = 0
-    PersistentInputMapping__init_1(this_v, jgetf_DEFAULT_INPUT_MAPPING_RECORD_ID(GamePersistanceStrings__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    MotionJ2MEDefaultGameInputMapping__initFields(this_v)
-    l_inputToGameKeyMapping = jm_getInputMapping_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_gameKeyFactory = GameKeyFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_KEY_NUM2(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_KEY_NUM4(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_KEY_NUM6(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_KEY_NUM8(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_GAME_A(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM3(l_gameKeyFactory), jgetf_GAME_B(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM7(l_gameKeyFactory), jgetf_GAME_C(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM9(l_gameKeyFactory), jgetf_GAME_D(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEVEL_DOWN(l_gameKeyFactory), jgetf_LEVEL_DOWN(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEVEL_UP(l_gameKeyFactory), jgetf_LEVEL_UP(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_UP(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DOWN(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_LEFT(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_RIGHT(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_POUND(l_gameKeyFactory), jgetf_KEY_POUND(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_STAR(l_gameKeyFactory), jgetf_KEY_STAR(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_KEY_NUM1(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM3(l_gameKeyFactory), jgetf_KEY_NUM3(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM5(l_gameKeyFactory), jgetf_KEY_NUM5(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM7(l_gameKeyFactory), jgetf_KEY_NUM7(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM9(l_gameKeyFactory), jgetf_KEY_NUM9(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM0(l_gameKeyFactory), jgetf_KEY_NUM0(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_FIRE(l_gameKeyFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_UP(TouchMotionGestureFactory__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DOWN(TouchMotionGestureFactory__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_LEFT(TouchMotionGestureFactory__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_RIGHT(TouchMotionGestureFactory__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    l_basicTouchInputFactory = BasicTouchInputFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_UP(l_basicTouchInputFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_LEFT(l_basicTouchInputFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_RIGHT(l_basicTouchInputFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DOWN(l_basicTouchInputFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM0(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_FIVE(l_basicTouchInputFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM7(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_FOUR(l_basicTouchInputFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM9(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_THREE(l_basicTouchInputFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_TWO(l_basicTouchInputFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM3(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_ONE(l_basicTouchInputFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM2(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_SIX(l_basicTouchInputFactory))
-    if (jexc != 0)
-        return 0
-    ok
+        PersistentInputMapping__init_1(this_v, jgetf_DEFAULT_INPUT_MAPPING_RECORD_ID(GamePersistanceStrings__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        MotionJ2MEDefaultGameInputMapping__initFields(this_v)
+        l_inputToGameKeyMapping = jm_getInputMapping_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        l_gameKeyFactory = GameKeyFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_KEY_NUM2(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_KEY_NUM4(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_KEY_NUM6(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_KEY_NUM8(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_GAME_A(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM3(l_gameKeyFactory), jgetf_GAME_B(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM7(l_gameKeyFactory), jgetf_GAME_C(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM9(l_gameKeyFactory), jgetf_GAME_D(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEVEL_DOWN(l_gameKeyFactory), jgetf_LEVEL_DOWN(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEVEL_UP(l_gameKeyFactory), jgetf_LEVEL_UP(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_UP(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DOWN(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_LEFT(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_RIGHT(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_POUND(l_gameKeyFactory), jgetf_KEY_POUND(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_STAR(l_gameKeyFactory), jgetf_KEY_STAR(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_KEY_NUM1(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM3(l_gameKeyFactory), jgetf_KEY_NUM3(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM5(l_gameKeyFactory), jgetf_KEY_NUM5(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM7(l_gameKeyFactory), jgetf_KEY_NUM7(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM9(l_gameKeyFactory), jgetf_KEY_NUM9(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM0(l_gameKeyFactory), jgetf_KEY_NUM0(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_FIRE(l_gameKeyFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_UP(TouchMotionGestureFactory__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DOWN(TouchMotionGestureFactory__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_LEFT(TouchMotionGestureFactory__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_RIGHT(TouchMotionGestureFactory__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        l_basicTouchInputFactory = BasicTouchInputFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_UP(l_basicTouchInputFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_LEFT(l_basicTouchInputFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_RIGHT(l_basicTouchInputFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DOWN(l_basicTouchInputFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM0(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_FIVE(l_basicTouchInputFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM7(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_FOUR(l_basicTouchInputFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM9(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_THREE(l_basicTouchInputFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_TWO(l_basicTouchInputFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM3(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_ONE(l_basicTouchInputFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM2(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_SIX(l_basicTouchInputFactory))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func MotionJ2MEDefaultGameInputMapping__new_0
+func MotionJ2MEDefaultGameInputMapping__new_0 
     this_v = 0
     MotionJ2MEDefaultGameInputMapping__clinit()
     this_v = jnew(jcid_MotionJ2MEDefaultGameInputMapping, jsize_MotionJ2MEDefaultGameInputMapping)

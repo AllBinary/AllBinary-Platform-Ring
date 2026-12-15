@@ -56,13 +56,13 @@ func AllBinaryGameLayerManager__initFields this_v
     return 0
 func AllBinaryGameLayerManager__s_getNullInstance_0
     AllBinaryGameLayerManager__clinit()
-    if ((AllBinaryGameLayerManager__sget_NULL_ALLBINARY_LAYER_MANAGER() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        AllBinaryGameLayerManager__sset_NULL_ALLBINARY_LAYER_MANAGER(AllBinaryGameLayerManager__new_3(jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()), GameInfo__sget_NONE()))
-        if (jexc != 0)
-            return 0
+        if ((AllBinaryGameLayerManager__sget_NULL_ALLBINARY_LAYER_MANAGER() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            AllBinaryGameLayerManager__sset_NULL_ALLBINARY_LAYER_MANAGER(AllBinaryGameLayerManager__new_3(jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()), GameInfo__sget_NONE()))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return AllBinaryGameLayerManager__sget_NULL_ALLBINARY_LAYER_MANAGER()
+        return AllBinaryGameLayerManager__sget_NULL_ALLBINARY_LAYER_MANAGER()
     return 0
     return 0
 func AllBinaryGameLayerManager__init_3 this_v, p_backgroundBasicColor, p_foregroundBasicColor, p_gameInfo
@@ -78,21 +78,21 @@ func AllBinaryGameLayerManager__init_3 this_v, p_backgroundBasicColor, p_foregro
         return 0
     ok
     AllBinaryGameLayerManager__initFields(this_v)
-    AllBinaryGameLayerManager__uset_backgroundBasicColor(this_v, l_backgroundBasicColor)
-    AllBinaryGameLayerManager__uset_foregroundBasicColor(this_v, l_foregroundBasicColor)
-    l_itemColorFactory = ItemColorFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jsetf_INVERT_PAINT(l_itemColorFactory, jm_intValue_0(AllBinaryGameLayerManager__uget_backgroundBasicColor(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jsetf_PAINT(l_itemColorFactory, jm_intValue_0(AllBinaryGameLayerManager__uget_foregroundBasicColor(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    AllBinaryGameLayerManager__uset_gameInfo(this_v, l_gameInfo)
+        AllBinaryGameLayerManager__uset_backgroundBasicColor(this_v, l_backgroundBasicColor)
+        AllBinaryGameLayerManager__uset_foregroundBasicColor(this_v, l_foregroundBasicColor)
+        l_itemColorFactory = ItemColorFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jsetf_INVERT_PAINT(l_itemColorFactory, jm_intValue_0(AllBinaryGameLayerManager__uget_backgroundBasicColor(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jsetf_PAINT(l_itemColorFactory, jm_intValue_0(AllBinaryGameLayerManager__uget_foregroundBasicColor(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        AllBinaryGameLayerManager__uset_gameInfo(this_v, l_gameInfo)
     return 0
     return 0
 func AllBinaryGameLayerManager__new_3 p_backgroundBasicColor, p_foregroundBasicColor, p_gameInfo
@@ -106,94 +106,94 @@ func AllBinaryGameLayerManager__new_3 p_backgroundBasicColor, p_foregroundBasicC
     return this_v
     return 0
 func AllBinaryGameLayerManager__m_getLayerManager_0 this_v
-    return this_v
+        return this_v
     return 0
     return 0
 func AllBinaryGameLayerManager__m_init_0 this_v
     return 0
     return 0
 func AllBinaryGameLayerManager__m_getBackgroundBasicColor_0 this_v
-    return AllBinaryGameLayerManager__uget_backgroundBasicColor(this_v)
+        return AllBinaryGameLayerManager__uget_backgroundBasicColor(this_v)
     return 0
     return 0
-func AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO this_v, p_backgroundBasicColor
+func AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor this_v, p_backgroundBasicColor
     l_backgroundBasicColor = 0
     l_backgroundBasicColor = p_backgroundBasicColor
-    AllBinaryGameLayerManager__uset_backgroundBasicColor(this_v, l_backgroundBasicColor)
-    jsetf_INVERT_PAINT(ItemColorFactory__s_getInstance_0(), jm_intValue_0(AllBinaryGameLayerManager__uget_backgroundBasicColor(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        AllBinaryGameLayerManager__uset_backgroundBasicColor(this_v, l_backgroundBasicColor)
+        jsetf_INVERT_PAINT(ItemColorFactory__s_getInstance_0(), jm_intValue_0(AllBinaryGameLayerManager__uget_backgroundBasicColor(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func AllBinaryGameLayerManager__m_getForegroundBasicColor_0 this_v
-    return AllBinaryGameLayerManager__uget_foregroundBasicColor(this_v)
+        return AllBinaryGameLayerManager__uget_foregroundBasicColor(this_v)
     return 0
     return 0
-func AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO this_v, p_foregroundBasicColor
+func AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor this_v, p_foregroundBasicColor
     l_foregroundBasicColor = 0
     l_foregroundBasicColor = p_foregroundBasicColor
-    AllBinaryGameLayerManager__uset_foregroundBasicColor(this_v, l_foregroundBasicColor)
-    jsetf_PAINT(ItemColorFactory__s_getInstance_0(), jm_intValue_0(AllBinaryGameLayerManager__uget_foregroundBasicColor(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        AllBinaryGameLayerManager__uset_foregroundBasicColor(this_v, l_foregroundBasicColor)
+        jsetf_PAINT(ItemColorFactory__s_getInstance_0(), jm_intValue_0(AllBinaryGameLayerManager__uget_foregroundBasicColor(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func AllBinaryGameLayerManager__m_getGameInfo_0 this_v
-    return AllBinaryGameLayerManager__uget_gameInfo(this_v)
+        return AllBinaryGameLayerManager__uget_gameInfo(this_v)
     return 0
     return 0
-func AllBinaryGameLayerManager__m_setGameInfo_1__pO this_v, p_gameInfo
+func AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo this_v, p_gameInfo
     l_gameInfo = 0
     l_gameInfo = p_gameInfo
-    AllBinaryGameLayerManager__uset_gameInfo(this_v, l_gameInfo)
+        AllBinaryGameLayerManager__uset_gameInfo(this_v, l_gameInfo)
     return 0
     return 0
-func AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO this_v, p_list
+func AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList this_v, p_list
     l_list = 0
     l_layerProcessorInterfaceArray = 0
     l_size = 0
     l_index = 0
     jfirst_N71323 = 0
     l_list = p_list
-    l_layerProcessorInterfaceArray = jr_newArray(jm_size_0(l_list))
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jr_alen(l_layerProcessorInterfaceArray)
-    l_index = 0
-    jfirst_N71323 = 1
-    while 1
-        if (not (jfirst_N71323 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N71323 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        jr_aset(l_layerProcessorInterfaceArray, l_index, jr_aget(jgetf_objectArray(l_list), l_index))
+        l_layerProcessorInterfaceArray = jr_newArray(jm_size_0(l_list))
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setLayerProcessorArray_1__hA(this_v, l_layerProcessorInterfaceArray)
-    if (jexc != 0)
-        return 0
-    ok
+        l_size = jr_alen(l_layerProcessorInterfaceArray)
+        l_index = 0
+        jfirst_N71323 = 1
+        while 1
+            if (not (jfirst_N71323 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N71323 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            jr_aset(l_layerProcessorInterfaceArray, l_index, jr_aget(jgetf_objectArray(l_list), l_index))
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setLayerProcessorArray_1__hA(this_v, l_layerProcessorInterfaceArray)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO this_v, p_playerGameInputCompositeInterface
+func AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface this_v, p_playerGameInputCompositeInterface
     l_playerGameInputCompositeInterface = 0
     l_playerGameInputCompositeInterface = p_playerGameInputCompositeInterface
-    AllBinaryGameLayerManager__uset_playerGameInputCompositeInterface(this_v, l_playerGameInputCompositeInterface)
+        AllBinaryGameLayerManager__uset_playerGameInputCompositeInterface(this_v, l_playerGameInputCompositeInterface)
     return 0
     return 0
 func AllBinaryGameLayerManager__m_getPlayerGameInputCompositeInterface_0 this_v
-    return AllBinaryGameLayerManager__uget_playerGameInputCompositeInterface(this_v)
+        return AllBinaryGameLayerManager__uget_playerGameInputCompositeInterface(this_v)
     return 0
     return 0
 

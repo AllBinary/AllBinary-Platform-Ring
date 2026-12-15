@@ -40,18 +40,18 @@ func NoMenuInputProcessor__initFields this_v
     return 0
 func NoMenuInputProcessor__s_getInstance_0
     NoMenuInputProcessor__clinit()
-    return NoMenuInputProcessor__sget_SINGLETON()
+        return NoMenuInputProcessor__sget_SINGLETON()
     return 0
     return 0
 func NoMenuInputProcessor__init_0 this_v
-    BasicMenuInputProcessor__init_3(this_v, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), ((-1)), NullCanvas__sget_NULL_CANVAS())
-    if (jexc != 0)
-        return 0
-    ok
-    NoMenuInputProcessor__initFields(this_v)
+        BasicMenuInputProcessor__init_3(this_v, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), ((-1)), NullCanvas__sget_NULL_CANVAS())
+        if (jexc != 0)
+            return 0
+        ok
+        NoMenuInputProcessor__initFields(this_v)
     return 0
     return 0
-func NoMenuInputProcessor__new_0
+func NoMenuInputProcessor__new_0 
     this_v = 0
     NoMenuInputProcessor__clinit()
     this_v = jnew(jcid_NoMenuInputProcessor, jsize_NoMenuInputProcessor)
@@ -61,17 +61,17 @@ func NoMenuInputProcessor__new_0
     ok
     return this_v
     return 0
-func NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO this_v, p_gameKeyEvent
+func NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
-func NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO this_v, p_gameKeyEvent
+func NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
-func NoMenuInputProcessor__m_onMotionGestureEvent_1__pO this_v, p_motionGestureEvent
+func NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent this_v, p_motionGestureEvent
     l_motionGestureEvent = 0
     l_motionGestureEvent = p_motionGestureEvent
     return 0

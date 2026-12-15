@@ -44,7 +44,7 @@ func AccelerometerSensorFactory__init_0 this_v
     ok
     return AccelerometerSensorFactory__initFields(this_v)
     return 0
-func AccelerometerSensorFactory__new_0
+func AccelerometerSensorFactory__new_0 
     this_v = 0
     AccelerometerSensorFactory__clinit()
     this_v = jnew(jcid_AccelerometerSensorFactory, jsize_AccelerometerSensorFactory)
@@ -58,40 +58,40 @@ func AccelerometerSensorFactory__s_init_0
     l_features = 0
     l_sensorFeatureFactory = 0
     AccelerometerSensorFactory__clinit()
-    l_features = Features__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_sensorFeatureFactory = SensorFeatureFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isFeature_1__hU(l_features, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory)) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_f6371d89620501b8"))))
+        l_features = Features__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    but (jm_isFeature_1__hU(l_features, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory)) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_837c287a8dcf8da7"))))
+        l_sensorFeatureFactory = SensorFeatureFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    but (jm_isFeature_1__hU(l_features, jgetf_NO_ORIENTATION(l_sensorFeatureFactory)) != 0)
-        AccelerometerSensorFactory__sset_allBinaryAccelerometerSensor(NoAccelerometerSensor__new_0())
-        if (jexc != 0)
-            return 0
+        if (jm_isFeature_1__hU(l_features, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory)) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_f6371d89620501b8"))))
+            if (jexc != 0)
+                return 0
+            ok
+        but (jm_isFeature_1__hU(l_features, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory)) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_837c287a8dcf8da7"))))
+            if (jexc != 0)
+                return 0
+            ok
+        but (jm_isFeature_1__hU(l_features, jgetf_NO_ORIENTATION(l_sensorFeatureFactory)) != 0)
+            AccelerometerSensorFactory__sset_allBinaryAccelerometerSensor(NoAccelerometerSensor__new_0())
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_3e52c402ee51a76b"))))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    else
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_3e52c402ee51a76b"))))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 func AccelerometerSensorFactory__s_getInstance_0
     AccelerometerSensorFactory__clinit()
-    return AccelerometerSensorFactory__sget_allBinaryAccelerometerSensor()
+        return AccelerometerSensorFactory__sget_allBinaryAccelerometerSensor()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

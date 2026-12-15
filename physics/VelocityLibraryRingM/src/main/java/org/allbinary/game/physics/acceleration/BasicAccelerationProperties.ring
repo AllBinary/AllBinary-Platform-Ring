@@ -38,14 +38,14 @@ func BasicAccelerationProperties__init_2 this_v, p_forward, p_reverse
         return 0
     ok
     BasicAccelerationProperties__initFields(this_v)
-    jm_setForward_1__hI(this_v, l_forward)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setReverse_1__hI(this_v, l_reverse)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setForward_1__hI(this_v, l_forward)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setReverse_1__hI(this_v, l_reverse)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicAccelerationProperties__new_2 p_forward, p_reverse
@@ -61,21 +61,21 @@ func BasicAccelerationProperties__new_2 p_forward, p_reverse
 func BasicAccelerationProperties__m_setReverse_1__pI this_v, p_reverse
     l_reverse = 0
     l_reverse = p_reverse
-    BasicAccelerationProperties__uset_reverse(this_v, l_reverse)
+        BasicAccelerationProperties__uset_reverse(this_v, l_reverse)
     return 0
     return 0
 func BasicAccelerationProperties__m_getReverse_0 this_v
-    return BasicAccelerationProperties__uget_reverse(this_v)
+        return BasicAccelerationProperties__uget_reverse(this_v)
     return 0
     return 0
 func BasicAccelerationProperties__m_setForward_1__pI this_v, p_forward
     l_forward = 0
     l_forward = p_forward
-    BasicAccelerationProperties__uset_forward(this_v, l_forward)
+        BasicAccelerationProperties__uset_forward(this_v, l_forward)
     return 0
     return 0
 func BasicAccelerationProperties__m_getForward_0 this_v
-    return BasicAccelerationProperties__uget_forward(this_v)
+        return BasicAccelerationProperties__uget_forward(this_v)
     return 0
     return 0
 

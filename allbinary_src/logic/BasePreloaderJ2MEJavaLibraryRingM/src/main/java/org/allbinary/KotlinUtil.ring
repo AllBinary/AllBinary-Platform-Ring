@@ -20,7 +20,7 @@ func KotlinUtil__init_0 this_v
     ok
     return KotlinUtil__initFields(this_v)
     return 0
-func KotlinUtil__new_0
+func KotlinUtil__new_0 
     this_v = 0
     KotlinUtil__clinit()
     this_v = jnew(jcid_KotlinUtil, jsize_KotlinUtil)
@@ -32,12 +32,12 @@ func KotlinUtil__new_0
     return 0
 func KotlinUtil__s_isKotlin_0
     KotlinUtil__clinit()
-    return 0
+        return 0
     return 0
     return 0
 func KotlinUtil__s_getShortName_0
     KotlinUtil__clinit()
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 

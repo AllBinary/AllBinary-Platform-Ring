@@ -55,7 +55,7 @@ func GamePerformanceInitUpdatePaintable__init_0 this_v
     ok
     return GamePerformanceInitUpdatePaintable__initFields(this_v)
     return 0
-func GamePerformanceInitUpdatePaintable__new_0
+func GamePerformanceInitUpdatePaintable__new_0 
     this_v = 0
     GamePerformanceInitUpdatePaintable__clinit()
     this_v = jnew(jcid_GamePerformanceInitUpdatePaintable, jsize_GamePerformanceInitUpdatePaintable)
@@ -65,35 +65,35 @@ func GamePerformanceInitUpdatePaintable__new_0
     ok
     return this_v
     return 0
-func GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO this_v, p_graphics
+func GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
-    l_font = jm_getFont_0(l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this_v, MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2))
-    if (jexc != 0)
-        return 0
-    ok
-    GamePerformanceInitUpdatePaintable__uset_myFontProcessor(this_v, MyFontProcessor__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        l_font = jm_getFont_0(l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this_v, MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2))
+        if (jexc != 0)
+            return 0
+        ok
+        GamePerformanceInitUpdatePaintable__uset_myFontProcessor(this_v, MyFontProcessor__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GamePerformanceInitUpdatePaintable__m_init_0 this_v
     return 0
     return 0
 func GamePerformanceInitUpdatePaintable__m_update_0 this_v
-    GamePerformanceInitUpdatePaintable__uset_baseRefreshHelperCharArray(this_v, jm_to2DCharArray_0(GameStatisticsFactory__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
+        GamePerformanceInitUpdatePaintable__uset_baseRefreshHelperCharArray(this_v, jm_to2DCharArray_0(GameStatisticsFactory__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func GamePerformanceInitUpdatePaintable__m_paint_1__pO this_v, p_graphics
+func GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_charArray = 0
     l_charArray2 = 0
@@ -103,51 +103,51 @@ func GamePerformanceInitUpdatePaintable__m_paint_1__pO this_v, p_graphics
     l_index = 0
     jfirst_N71240 = 0
     l_graphics = p_graphics
-    jm_process_1__hO(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setColor_1__hI(l_graphics, GamePerformanceInitUpdatePaintable__uget_RED(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_charArray = 0
-    l_charArray2 = 0
-    l_size2 = 0
-    l_size3 = 0
-    l_size = ji((jr_alen(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this_v)) - 2))
-    l_index = l_size
-    jfirst_N71240 = 1
-    while 1
-        if (not (jfirst_N71240 != 0))
-            l_index = ji((l_index - 2))
-        ok
-        jfirst_N71240 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_charArray = jr_aget(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this_v), l_index)
+        jm_process_1__hO__xGraphics(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this_v), l_graphics)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_charArray2 = jr_aget(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this_v), ji((l_index + 1)))
+        jm_setColor_1__hI(l_graphics, GamePerformanceInitUpdatePaintable__uget_RED(this_v))
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_size2 = jr_alen(l_charArray)
-        l_size3 = jr_alen(l_charArray2)
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_size2, 0, jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this_v), l_index), 0)
+        l_charArray = 0
+        l_charArray2 = 0
+        l_size2 = 0
+        l_size3 = 0
+        l_size = ji((jr_alen(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this_v)) - 2))
+        l_index = l_size
+        jfirst_N71240 = 1
+        while 1
+            if (not (jfirst_N71240 != 0))
+                l_index = ji((l_index - 2))
+            ok
+            jfirst_N71240 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_charArray = jr_aget(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this_v), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            l_charArray2 = jr_aget(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this_v), ji((l_index + 1)))
+            if (jexc != 0)
+                exit
+            ok
+            l_size2 = jr_alen(l_charArray)
+            l_size3 = jr_alen(l_charArray2)
+            jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_size2, 0, jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this_v), l_index), 0)
+            if (jexc != 0)
+                exit
+            ok
+            jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0, l_size3, ji(jr_imul(l_size2, GamePerformanceInitUpdatePaintable__uget_defaultStringWidth(this_v))), jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this_v), ji((l_index + 1))), 0)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0, l_size3, ji(jr_imul(l_size2, GamePerformanceInitUpdatePaintable__uget_defaultStringWidth(this_v))), jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this_v), ji((l_index + 1))), 0)
-        if (jexc != 0)
-            exit
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 

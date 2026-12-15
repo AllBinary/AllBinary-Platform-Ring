@@ -34,7 +34,7 @@ func ClientInformationFactory__init_0 this_v
     ok
     return ClientInformationFactory__initFields(this_v)
     return 0
-func ClientInformationFactory__new_0
+func ClientInformationFactory__new_0 
     this_v = 0
     ClientInformationFactory__clinit()
     this_v = jnew(jcid_ClientInformationFactory, jsize_ClientInformationFactory)
@@ -48,23 +48,23 @@ func ClientInformationFactory__m_getInstance_0 this_v
     l_logUtil = 0
     l_commonStrings = 0
     l_stringUtil = 0
-    l_logUtil = LogUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(l_logUtil, jgetf_NOT_IMPLEMENTED(l_commonStrings), this_v, jgetf_GET_INSTANCE(l_commonStrings))
-    if (jexc != 0)
-        return 0
-    ok
-    l_stringUtil = StringUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    return ClientInformation__new_4(jgetf_NULL_STRING(l_stringUtil), jgetf_NULL_STRING(l_stringUtil), jgetf_NULL_STRING(l_stringUtil), jgetf_NULL_STRING(l_stringUtil))
+        l_logUtil = LogUtil__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(l_logUtil, jgetf_NOT_IMPLEMENTED(l_commonStrings), this_v, jgetf_GET_INSTANCE(l_commonStrings))
+        if (jexc != 0)
+            return 0
+        ok
+        l_stringUtil = StringUtil__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        return ClientInformation__new_4(jgetf_NULL_STRING(l_stringUtil), jgetf_NULL_STRING(l_stringUtil), jgetf_NULL_STRING(l_stringUtil), jgetf_NULL_STRING(l_stringUtil))
     return 0
     return 0
 

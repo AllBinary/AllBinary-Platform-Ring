@@ -51,7 +51,7 @@ func AngleInfo__s_getInstance_1__pI p_angleIncrement
     l_angleIncrement = 0
     AngleInfo__clinit()
     l_angleIncrement = p_angleIncrement
-    return AngleInfo__new_1(jm_getAt_1__hI(AngleIncrementInfoFactory__s_getInstance_0(), l_angleIncrement))
+        return AngleInfo__new_1(jm_getAt_1__hI(AngleIncrementInfoFactory__s_getInstance_0(), l_angleIncrement))
     return 0
     return 0
 func AngleInfo__init_1 this_v, p_angleIncrementInfo
@@ -62,7 +62,7 @@ func AngleInfo__init_1 this_v, p_angleIncrementInfo
         return 0
     ok
     AngleInfo__initFields(this_v)
-    AngleInfo__uset_angleIncrementInfo(this_v, l_angleIncrementInfo)
+        AngleInfo__uset_angleIncrementInfo(this_v, l_angleIncrementInfo)
     return 0
     return 0
 func AngleInfo__new_1 p_angleIncrementInfo
@@ -79,53 +79,53 @@ func AngleInfo__m_adjustAngle_1__pI this_v, p_frame
     l_frame = 0
     l_newAngle = 0
     l_frame = p_frame
-    l_newAngle = ji((ji(jr_imul(jm_getAngleIncrement_0(AngleInfo__uget_angleIncrementInfo(this_v)), l_frame)) - 90))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setAngle_1__hI(this_v, jr_i16(jm_adjustAngleToFrameAngle_1__hI(AngleInfo__uget_frameUtil(this_v), l_newAngle)))
-    if (jexc != 0)
-        return 0
-    ok
+        l_newAngle = ji((ji(jr_imul(jm_getAngleIncrement_0(AngleInfo__uget_angleIncrementInfo(this_v)), l_frame)) - 90))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setAngle_1__hI(this_v, jr_i16(jm_adjustAngleToFrameAngle_1__hI(AngleInfo__uget_frameUtil(this_v), l_newAngle)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func AngleInfo__m_getAngle_0 this_v
-    return AngleInfo__uget_angle(this_v)
+        return AngleInfo__uget_angle(this_v)
     return 0
     return 0
 func AngleInfo__m_setAngle_1__pI this_v, p_angle
     l_angle = 0
     l_angle = p_angle
-    AngleInfo__uset_angle(this_v, l_angle)
+        AngleInfo__uset_angle(this_v, l_angle)
     return 0
     return 0
 func AngleInfo__m_getAngleIncrementInfo_0 this_v
-    return AngleInfo__uget_angleIncrementInfo(this_v)
+        return AngleInfo__uget_angleIncrementInfo(this_v)
     return 0
     return 0
 func AngleInfo__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, AngleInfo__sget_ANGLE())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendshort_1__hI(l_stringBuffer, AngleInfo__uget_angle(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getAngleIncrementInfo_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, AngleInfo__sget_ANGLE())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendshort_1__hI(l_stringBuffer, AngleInfo__uget_angle(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getAngleIncrementInfo_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -34,7 +34,7 @@ func ScreenCapture__init_0 this_v
     ok
     return ScreenCapture__initFields(this_v)
     return 0
-func ScreenCapture__new_0
+func ScreenCapture__new_0 
     this_v = 0
     ScreenCapture__clinit()
     this_v = jnew(jcid_ScreenCapture, jsize_ScreenCapture)

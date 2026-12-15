@@ -34,7 +34,7 @@ func NumberLayersSequenceAIFactory__init_0 this_v
     ok
     return NumberLayersSequenceAIFactory__initFields(this_v)
     return 0
-func NumberLayersSequenceAIFactory__new_0
+func NumberLayersSequenceAIFactory__new_0 
     this_v = 0
     NumberLayersSequenceAIFactory__clinit()
     this_v = jnew(jcid_NumberLayersSequenceAIFactory, jsize_NumberLayersSequenceAIFactory)
@@ -44,7 +44,7 @@ func NumberLayersSequenceAIFactory__new_0
     ok
     return this_v
     return 0
-func NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO this_v, p_numberOfEnemiesLeft, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput
+func NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput this_v, p_numberOfEnemiesLeft, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput
     l_numberOfEnemiesLeft = 0
     l_artificialIntelligenceInterface = 0
     l_ownerLayerInterface = 0
@@ -53,7 +53,7 @@ func NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO this_v, p_numberOfEne
     l_artificialIntelligenceInterface = p_artificialIntelligenceInterface
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    return NumberLayersSequenceAI__new_4(l_numberOfEnemiesLeft, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput)
+        return NumberLayersSequenceAI__new_4(l_numberOfEnemiesLeft, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput)
     return 0
     return 0
 

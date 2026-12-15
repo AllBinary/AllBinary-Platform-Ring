@@ -65,7 +65,7 @@ func StringUtil__initFields this_v
     return 0
 func StringUtil__s_getInstance_0
     StringUtil__clinit()
-    return StringUtil__sget_instance()
+        return StringUtil__sget_instance()
     return 0
     return 0
 func StringUtil__init_0 this_v
@@ -76,7 +76,7 @@ func StringUtil__init_0 this_v
     StringUtil__initFields(this_v)
     return 0
     return 0
-func StringUtil__new_0
+func StringUtil__new_0 
     this_v = 0
     StringUtil__clinit()
     this_v = jnew(jcid_StringUtil, jsize_StringUtil)
@@ -89,11 +89,11 @@ func StringUtil__new_0
 func StringUtil__m_getNonNull_1__pS this_v, p_string
     l_string = 0
     l_string = p_string
-    return l_string
+        return l_string
     return 0
     return 0
 func StringUtil__m_getArrayInstance_0 this_v
-    return StringUtil__uget_stringArray(this_v)
+        return StringUtil__uget_stringArray(this_v)
     return 0
     return 0
 func StringUtil__m_count_2__pSC this_v, p_string, p_aChar
@@ -105,39 +105,39 @@ func StringUtil__m_count_2__pSC this_v, p_string, p_aChar
     jfirst_N66891 = 0
     l_string = p_string
     l_aChar = p_aChar
-    l_count = 0
-    l_size = jm_length_0(l_string)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N66891 = 1
-    while 1
-        if (not (jfirst_N66891 != 0))
-            l_index = ji((l_index + 1))
+        l_count = 0
+        l_size = jm_length_0(l_string)
+        if (jexc != 0)
+            return 0
         ok
-        jfirst_N66891 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
+        l_index = 0
+        jfirst_N66891 = 1
+        while 1
+            if (not (jfirst_N66891 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N66891 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            if ((jm_charAt_1__hI(l_string, l_index) = l_aChar) != 0)
+                l_count = ji((l_count + 1))
+            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-        if ((jm_charAt_1__hI(l_string, l_index) = l_aChar) != 0)
-            l_count = ji((l_count + 1))
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_count
+        return l_count
     return 0
     return 0
-func StringUtil__m_toString_1__pO this_v, p_anyType
+func StringUtil__m_toString_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    if ((l_anyType != 0) != 0)
-        return jm_toString_0(l_anyType)
-    else
-        return StringUtil__uget_NULL_STRING(this_v)
-    ok
+        if ((l_anyType != 0) != 0)
+            return jm_toString_0(l_anyType)
+        else
+            return StringUtil__uget_NULL_STRING(this_v)
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

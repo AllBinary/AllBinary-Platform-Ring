@@ -40,7 +40,7 @@ func ImageCreationUtil__initFields this_v
     return 0
 func ImageCreationUtil__s_getInstance_0
     ImageCreationUtil__clinit()
-    return ImageCreationUtil__sget_instance()
+        return ImageCreationUtil__sget_instance()
     return 0
     return 0
 func ImageCreationUtil__init_0 this_v
@@ -51,7 +51,7 @@ func ImageCreationUtil__init_0 this_v
     ImageCreationUtil__initFields(this_v)
     return 0
     return 0
-func ImageCreationUtil__new_0
+func ImageCreationUtil__new_0 
     this_v = 0
     ImageCreationUtil__clinit()
     this_v = jnew(jcid_ImageCreationUtil, jsize_ImageCreationUtil)
@@ -67,11 +67,11 @@ func ImageCreationUtil__m_createImageWH_2__pII this_v, p_width, p_height
     l_image = 0
     l_width = p_width
     l_height = p_height
-    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this_v), l_width, l_height)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_image
+        l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this_v), l_width, l_height)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_image
     return 0
     return 0
 func ImageCreationUtil__m_createImage_4__pIIDD this_v, p_width, p_height, p_maxScaleX, p_maxScaleY
@@ -84,11 +84,11 @@ func ImageCreationUtil__m_createImage_4__pIIDD this_v, p_width, p_height, p_maxS
     l_height = p_height
     l_maxScaleX = p_maxScaleX
     l_maxScaleY = p_maxScaleY
-    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this_v), ji((jr_d2i((jr_f32((jr_f32(l_width) * l_maxScaleX)))) + 1)), ji((jr_d2i((jr_f32((jr_f32(l_height) * l_maxScaleY)))) + 1)))
-    if (jexc != 0)
-        return 0
-    ok
-    return l_image
+        l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this_v), ji((jr_d2i((jr_f32((jr_f32(l_width) * l_maxScaleX)))) + 1)), ji((jr_d2i((jr_f32((jr_f32(l_height) * l_maxScaleY)))) + 1)))
+        if (jexc != 0)
+            return 0
+        ok
+        return l_image
     return 0
     return 0
 

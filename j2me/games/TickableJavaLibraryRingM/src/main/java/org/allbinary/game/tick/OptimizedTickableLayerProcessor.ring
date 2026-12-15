@@ -28,14 +28,14 @@ func OptimizedTickableLayerProcessor__initFields this_v
     return 0
     return 0
 func OptimizedTickableLayerProcessor__init_0 this_v
-    LayerProcessor__init_1(this_v, OptimizedTickableLayerManager__new_0())
-    if (jexc != 0)
-        return 0
-    ok
-    OptimizedTickableLayerProcessor__initFields(this_v)
+        LayerProcessor__init_1(this_v, OptimizedTickableLayerManager__new_0())
+        if (jexc != 0)
+            return 0
+        ok
+        OptimizedTickableLayerProcessor__initFields(this_v)
     return 0
     return 0
-func OptimizedTickableLayerProcessor__new_0
+func OptimizedTickableLayerProcessor__new_0 
     this_v = 0
     OptimizedTickableLayerProcessor__clinit()
     this_v = jnew(jcid_OptimizedTickableLayerProcessor, jsize_OptimizedTickableLayerProcessor)
@@ -45,7 +45,7 @@ func OptimizedTickableLayerProcessor__new_0
     ok
     return this_v
     return 0
-func OptimizedTickableLayerProcessor__m_processAt_3__pOOI this_v, p_allBinaryLayerManager, p_layerInterface, p_index
+func OptimizedTickableLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int this_v, p_allBinaryLayerManager, p_layerInterface, p_index
     l_allBinaryLayerManager = 0
     l_layerInterface = 0
     l_index = 0
@@ -53,21 +53,21 @@ func OptimizedTickableLayerProcessor__m_processAt_3__pOOI this_v, p_allBinaryLay
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_layerInterface = p_layerInterface
     l_index = p_index
-    l_tickableInterface = l_layerInterface
-    jm_processTick_1__hO(l_tickableInterface, l_allBinaryLayerManager)
-    if (jexc != 0)
-        return 0
-    ok
+        l_tickableInterface = l_layerInterface
+        jm_processTick_1__hO__xAllBinaryLayerManager(l_tickableInterface, l_allBinaryLayerManager)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func OptimizedTickableLayerProcessor__m_isProcessorLayer_1__pO this_v, p_layerInterface
+func OptimizedTickableLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer this_v, p_layerInterface
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    if (jm_implmentsTickableInterface_0(l_layerInterface) != 0)
-        return 1
-    else
-        return 0
-    ok
+        if (jm_implmentsTickableInterface_0(l_layerInterface) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
 

@@ -35,7 +35,7 @@ func StringValidationJSEUtil__init_0 this_v
     StringValidationJSEUtil__initFields(this_v)
     return 0
     return 0
-func StringValidationJSEUtil__new_0
+func StringValidationJSEUtil__new_0 
     this_v = 0
     StringValidationJSEUtil__clinit()
     this_v = jnew(jcid_StringValidationJSEUtil, jsize_StringValidationJSEUtil)
@@ -53,32 +53,32 @@ func StringValidationJSEUtil__s_isBlank_1__pS p_string
     l_c = 0
     StringValidationJSEUtil__clinit()
     l_string = p_string
-    l_len = jm_length_0(l_string)
-    if (jexc != 0)
-        return 0
-    ok
-    l_i = 0
-    jfirst_N66168 = 1
-    while 1
-        if (not (jfirst_N66168 != 0))
-            l_i = ji((l_i + 1))
-        ok
-        jfirst_N66168 = 0
-        if (not ((l_i < l_len) != 0))
-            exit
-        ok
-        l_c = jm_charAt_1__hI(l_string, l_i)
+        l_len = jm_length_0(l_string)
         if (jexc != 0)
-            exit
-        ok
-        if ((Character__s_isWhitespace_1__hC(l_c) = 0) != 0)
             return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return 1
+        l_i = 0
+        jfirst_N66168 = 1
+        while 1
+            if (not (jfirst_N66168 != 0))
+                l_i = ji((l_i + 1))
+            ok
+            jfirst_N66168 = 0
+            if (not ((l_i < l_len) != 0))
+                exit
+            ok
+            l_c = jm_charAt_1__hI(l_string, l_i)
+            if (jexc != 0)
+                exit
+            ok
+            if ((Character__s_isWhitespace_1__hC(l_c) = 0) != 0)
+                return 0
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        return 1
     return 0
     return 0
 

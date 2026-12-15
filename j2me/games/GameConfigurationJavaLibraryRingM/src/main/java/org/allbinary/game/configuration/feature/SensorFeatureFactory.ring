@@ -73,7 +73,7 @@ func SensorFeatureFactory__initFields this_v
     return 0
 func SensorFeatureFactory__s_getInstance_0
     SensorFeatureFactory__clinit()
-    return SensorFeatureFactory__sget_instance()
+        return SensorFeatureFactory__sget_instance()
     return 0
     return 0
 func SensorFeatureFactory__init_0 this_v
@@ -84,7 +84,7 @@ func SensorFeatureFactory__init_0 this_v
     SensorFeatureFactory__initFields(this_v)
     return 0
     return 0
-func SensorFeatureFactory__new_0
+func SensorFeatureFactory__new_0 
     this_v = 0
     SensorFeatureFactory__clinit()
     this_v = jnew(jcid_SensorFeatureFactory, jsize_SensorFeatureFactory)

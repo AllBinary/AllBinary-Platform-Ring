@@ -49,7 +49,7 @@ func OrderedIntArrayPermutationUtil__initFields this_v
     return 0
 func OrderedIntArrayPermutationUtil__s_getInstance_0
     OrderedIntArrayPermutationUtil__clinit()
-    return OrderedIntArrayPermutationUtil__sget_instance()
+        return OrderedIntArrayPermutationUtil__sget_instance()
     return 0
     return 0
 func OrderedIntArrayPermutationUtil__init_0 this_v
@@ -60,7 +60,7 @@ func OrderedIntArrayPermutationUtil__init_0 this_v
     OrderedIntArrayPermutationUtil__initFields(this_v)
     return 0
     return 0
-func OrderedIntArrayPermutationUtil__new_0
+func OrderedIntArrayPermutationUtil__new_0 
     this_v = 0
     OrderedIntArrayPermutationUtil__clinit()
     this_v = jnew(jcid_OrderedIntArrayPermutationUtil, jsize_OrderedIntArrayPermutationUtil)
@@ -70,47 +70,47 @@ func OrderedIntArrayPermutationUtil__new_0
     ok
     return this_v
     return 0
-func OrderedIntArrayPermutationUtil__m_getNext_1__pA this_v, p_data
+func OrderedIntArrayPermutationUtil__m_getNext_1__pA__xintA this_v, p_data
     l_data = 0
     l_length = 0
     l_i = 0
     l_j = 0
     l_data = p_data
-    l_length = jr_alen(l_data)
-    l_i = ji((l_length - 1))
-    while ((jr_aget(l_data, ji((l_i - 1))) >= jr_aget(l_data, l_i)) != 0)
-        l_i = ji((l_i - 1))
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    l_j = l_length
-    while ((jr_aget(l_data, ji((l_j - 1))) <= jr_aget(l_data, ji((l_i - 1)))) != 0)
-        l_j = ji((l_j - 1))
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    jm_swap_3__hAII(this_v, l_data, ji((l_i - 1)), ji((l_j - 1)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_i = ji((l_i + 1))
-    l_j = l_length
-    while ((l_i < l_j) != 0)
+        l_length = jr_alen(l_data)
+        l_i = ji((l_length - 1))
+        while ((jr_aget(l_data, ji((l_i - 1))) >= jr_aget(l_data, l_i)) != 0)
+            l_i = ji((l_i - 1))
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        l_j = l_length
+        while ((jr_aget(l_data, ji((l_j - 1))) <= jr_aget(l_data, ji((l_i - 1)))) != 0)
+            l_j = ji((l_j - 1))
+        end
+        if (jexc != 0)
+            return 0
+        ok
         jm_swap_3__hAII(this_v, l_data, ji((l_i - 1)), ji((l_j - 1)))
         if (jexc != 0)
-            exit
+            return 0
         ok
         l_i = ji((l_i + 1))
-        l_j = ji((l_j - 1))
-    end
-    if (jexc != 0)
-        return 0
-    ok
+        l_j = l_length
+        while ((l_i < l_j) != 0)
+            jm_swap_3__hAII(this_v, l_data, ji((l_i - 1)), ji((l_j - 1)))
+            if (jexc != 0)
+                exit
+            ok
+            l_i = ji((l_i + 1))
+            l_j = ji((l_j - 1))
+        end
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func OrderedIntArrayPermutationUtil__m_swap_3__pAII this_v, p_data, p_a, p_b
+func OrderedIntArrayPermutationUtil__m_swap_3__pAII__xintA_int_int this_v, p_data, p_a, p_b
     l_data = 0
     l_a = 0
     l_b = 0
@@ -118,18 +118,18 @@ func OrderedIntArrayPermutationUtil__m_swap_3__pAII this_v, p_data, p_a, p_b
     l_data = p_data
     l_a = p_a
     l_b = p_b
-    l_temp = jr_aget(l_data, l_a)
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(l_data, l_a, jr_aget(l_data, l_b))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(l_data, l_b, l_temp)
-    if (jexc != 0)
-        return 0
-    ok
+        l_temp = jr_aget(l_data, l_a)
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(l_data, l_a, jr_aget(l_data, l_b))
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(l_data, l_b, l_temp)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func OrderedIntArrayPermutationUtil__m_factorial_1__pI this_v, p_dataLength
@@ -138,25 +138,25 @@ func OrderedIntArrayPermutationUtil__m_factorial_1__pI this_v, p_dataLength
     l_i = 0
     jfirst_N67690 = 0
     l_dataLength = p_dataLength
-    l_temp = 1
-    if ((l_dataLength > 1) != 0)
-        l_i = 1
-        jfirst_N67690 = 1
-        while 1
-            if (not (jfirst_N67690 != 0))
-                l_i = ji((l_i + 1))
-            ok
-            jfirst_N67690 = 0
-            if (not ((l_i <= l_dataLength) != 0))
-                exit
-            ok
-            l_temp = jlmul(l_temp, l_i)
-        end
-    ok
-    return l_temp
+        l_temp = 1
+        if ((l_dataLength > 1) != 0)
+            l_i = 1
+            jfirst_N67690 = 1
+            while 1
+                if (not (jfirst_N67690 != 0))
+                    l_i = ji((l_i + 1))
+                ok
+                jfirst_N67690 = 0
+                if (not ((l_i <= l_dataLength) != 0))
+                    exit
+                ok
+                l_temp = jlmul(l_temp, l_i)
+            end
+        ok
+        return l_temp
     return 0
     return 0
-func OrderedIntArrayPermutationUtil__m_generate_2__pAO this_v, p_data, p_visitor
+func OrderedIntArrayPermutationUtil__m_generate_2__pAO__xintA_Visitor this_v, p_data, p_visitor
     l_data = 0
     l_visitor = 0
     l_iterations = 0
@@ -164,44 +164,44 @@ func OrderedIntArrayPermutationUtil__m_generate_2__pAO this_v, p_data, p_visitor
     jfirst_N67980 = 0
     l_data = p_data
     l_visitor = p_visitor
-    l_iterations = jm_factorial_1__hI(this_v, jr_alen(l_data))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_print(OrderedIntArrayPermutationUtil__uget_TOTAL_ITERATIONS_TABLE(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_println(jr_strOfLong(l_iterations))
-    if (jexc != 0)
-        return 0
-    ok
-    l_count = 0
-    jfirst_N67980 = 1
-    while 1
-        if (not (jfirst_N67980 != 0))
-            l_count = jladd(l_count, 1)
-        ok
-        jfirst_N67980 = 0
-        if (not ((l_count < jlsub(l_iterations, 1)) != 0))
-            exit
-        ok
-        jm_getNext_1__hA(this_v, l_data)
+        l_iterations = jm_factorial_1__hI(this_v, jr_alen(l_data))
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_visit_1__hO(l_visitor, this_v)
+        jr_print(OrderedIntArrayPermutationUtil__uget_TOTAL_ITERATIONS_TABLE(this_v))
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    jr_println(OrderedIntArrayPermutationUtil__uget_FINISHED(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jr_println(jr_strOfLong(l_iterations))
+        if (jexc != 0)
+            return 0
+        ok
+        l_count = 0
+        jfirst_N67980 = 1
+        while 1
+            if (not (jfirst_N67980 != 0))
+                l_count = jladd(l_count, 1)
+            ok
+            jfirst_N67980 = 0
+            if (not ((l_count < jlsub(l_iterations, 1)) != 0))
+                exit
+            ok
+            jm_getNext_1__hA(this_v, l_data)
+            if (jexc != 0)
+                exit
+            ok
+            jm_visit_1__hO(l_visitor, this_v)
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        jr_println(OrderedIntArrayPermutationUtil__uget_FINISHED(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func OrderedIntArrayPermutationUtil__s_main_1__pA p_args
@@ -214,46 +214,46 @@ func OrderedIntArrayPermutationUtil__s_main_1__pA p_args
     l_ORIGINAL_DATA_LABEL = 0
     OrderedIntArrayPermutationUtil__clinit()
     l_args = p_args
-    l_TOTAL = 3
-    l_data = jr_newArray(l_TOTAL)
-    if (jexc != 0)
-        return 0
-    ok
-    l_i = 0
-    jfirst_N68316 = 1
-    while 1
-        if (not (jfirst_N68316 != 0))
-            l_i = ji((l_i + 1))
-        ok
-        jfirst_N68316 = 0
-        if (not ((l_i < l_TOTAL) != 0))
-            exit
-        ok
-        jr_aset(l_data, l_i, l_i)
+        l_TOTAL = 3
+        l_data = jr_newArray(l_TOTAL)
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    l_permutationVisitor = IntPermutationVisitor__new_1(l_data)
-    if (jexc != 0)
-        return 0
-    ok
-    l_ORIGINAL_DATA_LABEL = jr_str(jr_lit("jls_8667d26bcdcffcd1"))
-    jr_print(l_ORIGINAL_DATA_LABEL)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_print_2__hAO(l_permutationVisitor, l_data, StringMaker__new_0())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_generate_2__hAO(OrderedIntArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor)
-    if (jexc != 0)
-        return 0
-    ok
+        l_i = 0
+        jfirst_N68316 = 1
+        while 1
+            if (not (jfirst_N68316 != 0))
+                l_i = ji((l_i + 1))
+            ok
+            jfirst_N68316 = 0
+            if (not ((l_i < l_TOTAL) != 0))
+                exit
+            ok
+            jr_aset(l_data, l_i, l_i)
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        l_permutationVisitor = IntPermutationVisitor__new_1(l_data)
+        if (jexc != 0)
+            return 0
+        ok
+        l_ORIGINAL_DATA_LABEL = jr_str(jr_lit("jls_8667d26bcdcffcd1"))
+        jr_print(l_ORIGINAL_DATA_LABEL)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_print_2__hAO(l_permutationVisitor, l_data, StringMaker__new_0())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_generate_2__hAO(OrderedIntArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

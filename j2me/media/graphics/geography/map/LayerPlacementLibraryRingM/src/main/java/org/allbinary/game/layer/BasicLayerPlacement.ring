@@ -40,9 +40,9 @@ func BasicLayerPlacement__init_3 this_v, p_layerType, p_width, p_height
         return 0
     ok
     BasicLayerPlacement__initFields(this_v)
-    BasicLayerPlacement__uset_layerType(this_v, l_layerType)
-    BasicLayerPlacement__uset_width(this_v, l_width)
-    BasicLayerPlacement__uset_height(this_v, l_height)
+        BasicLayerPlacement__uset_layerType(this_v, l_layerType)
+        BasicLayerPlacement__uset_width(this_v, l_width)
+        BasicLayerPlacement__uset_height(this_v, l_height)
     return 0
     return 0
 func BasicLayerPlacement__new_3 p_layerType, p_width, p_height
@@ -56,21 +56,21 @@ func BasicLayerPlacement__new_3 p_layerType, p_width, p_height
     return this_v
     return 0
 func BasicLayerPlacement__m_getWidth_0 this_v
-    return BasicLayerPlacement__uget_width(this_v)
+        return BasicLayerPlacement__uget_width(this_v)
     return 0
     return 0
 func BasicLayerPlacement__m_getHeight_0 this_v
-    return BasicLayerPlacement__uget_height(this_v)
+        return BasicLayerPlacement__uget_height(this_v)
     return 0
     return 0
 func BasicLayerPlacement__m_getLayerType_0 this_v
-    return BasicLayerPlacement__uget_layerType(this_v)
+        return BasicLayerPlacement__uget_layerType(this_v)
     return 0
     return 0
-func BasicLayerPlacement__m_setLayerType_1__pO this_v, p_layerType
+func BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType this_v, p_layerType
     l_layerType = 0
     l_layerType = p_layerType
-    BasicLayerPlacement__uset_layerType(this_v, l_layerType)
+        BasicLayerPlacement__uset_layerType(this_v, l_layerType)
     return 0
     return 0
 

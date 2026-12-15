@@ -44,11 +44,11 @@ func TouchButtonsPaintable__init_1 this_v, p_basicColor
         return 0
     ok
     TouchButtonsPaintable__initFields(this_v)
-    TouchButtonsPaintable__uset_foregroundBasicColor(this_v, l_basicColor)
-    TouchButtonsPaintable__uset_foregroundColor(this_v, jm_intValue_0(l_basicColor))
-    if (jexc != 0)
-        return 0
-    ok
+        TouchButtonsPaintable__uset_foregroundBasicColor(this_v, l_basicColor)
+        TouchButtonsPaintable__uset_foregroundColor(this_v, jm_intValue_0(l_basicColor))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TouchButtonsPaintable__new_1 p_basicColor
@@ -61,63 +61,63 @@ func TouchButtonsPaintable__new_1 p_basicColor
     ok
     return this_v
     return 0
-func TouchButtonsPaintable__m_paint_1__pO this_v, p_graphics
+func TouchButtonsPaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_list = 0
     l_touchButton = 0
     l_index = 0
-    jfirst_N68955 = 0
-    jfirst_N69114 = 0
+    jfirst_N68982 = 0
+    jfirst_N69141 = 0
     l_graphics = p_graphics
-    l_list = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setBasicColorP3_3__hOOI(TouchButtonsPaintable__uget_basicSetColorUtil(this_v), l_graphics, TouchButtonsPaintable__uget_foregroundBasicColor(this_v), TouchButtonsPaintable__uget_foregroundColor(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_touchButton = 0
-    l_index = jm_size_0(l_list)
-    jfirst_N68955 = 1
-    while 1
-        jfirst_N68955 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)
+        l_list = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this_v))
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_paint_1__hO(l_touchButton, l_graphics)
+        jm_setBasicColorP3_3__hOOI(TouchButtonsPaintable__uget_basicSetColorUtil(this_v), l_graphics, TouchButtonsPaintable__uget_foregroundBasicColor(this_v), TouchButtonsPaintable__uget_foregroundColor(this_v))
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = jm_size_0(l_list)
-    jfirst_N69114 = 1
-    while 1
-        jfirst_N69114 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)
+        l_touchButton = 0
+        l_index = jm_size_0(l_list)
+        jfirst_N68982 = 1
+        while 1
+            jfirst_N68982 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            jm_paint_1__hO__xGraphics(l_touchButton, l_graphics)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_paintHint_1__hO(l_touchButton, l_graphics)
+        l_index = jm_size_0(l_list)
+        jfirst_N69141 = 1
+        while 1
+            jfirst_N69141 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            jm_paintHint_1__hO__xGraphics(l_touchButton, l_graphics)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 

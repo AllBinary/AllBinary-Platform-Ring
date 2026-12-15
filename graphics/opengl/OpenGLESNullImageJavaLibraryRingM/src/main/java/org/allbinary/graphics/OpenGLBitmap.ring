@@ -22,7 +22,7 @@ func OpenGLBitmap__init_1 this_v, p_bitmap
         return 0
     ok
     OpenGLBitmap__initFields(this_v)
-    OpenGLBitmap__uset_bitmap(this_v, l_bitmap)
+        OpenGLBitmap__uset_bitmap(this_v, l_bitmap)
     return 0
     return 0
 func OpenGLBitmap__new_1 p_bitmap
@@ -35,7 +35,7 @@ func OpenGLBitmap__new_1 p_bitmap
     ok
     return this_v
     return 0
-func OpenGLBitmap__m_getPixels_7__pAIIIIII this_v, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height
+func OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int this_v, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height
     l_pixels = 0
     l_offset = 0
     l_stride = 0
@@ -52,7 +52,7 @@ func OpenGLBitmap__m_getPixels_7__pAIIIIII this_v, p_pixels, p_offset, p_stride,
     l_height = p_height
     return 0
     return 0
-func OpenGLBitmap__m_setPixels_7__pAIIIIII this_v, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height
+func OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int this_v, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height
     l_pixels = 0
     l_offset = 0
     l_stride = 0

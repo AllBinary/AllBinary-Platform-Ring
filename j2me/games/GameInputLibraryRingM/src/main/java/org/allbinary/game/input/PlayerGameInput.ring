@@ -39,12 +39,12 @@ func PlayerGameInput__init_3 this_v, p_gameKeyEventList, p_removalGameKeyEventLi
     l_gameKeyEventList = p_gameKeyEventList
     l_removalGameKeyEventList = p_removalGameKeyEventList
     l_playerInputId = p_playerInputId
-    GameInput__init_2(this_v, l_gameKeyEventList, l_removalGameKeyEventList)
-    if (jexc != 0)
-        return 0
-    ok
-    PlayerGameInput__initFields(this_v)
-    PlayerGameInput__uset_playerInputId(this_v, l_playerInputId)
+        GameInput__init_2(this_v, l_gameKeyEventList, l_removalGameKeyEventList)
+        if (jexc != 0)
+            return 0
+        ok
+        PlayerGameInput__initFields(this_v)
+        PlayerGameInput__uset_playerInputId(this_v, l_playerInputId)
     return 0
     return 0
 func PlayerGameInput__new_3 p_gameKeyEventList, p_removalGameKeyEventList, p_playerInputId
@@ -57,75 +57,75 @@ func PlayerGameInput__new_3 p_gameKeyEventList, p_removalGameKeyEventList, p_pla
     ok
     return this_v
     return 0
-func PlayerGameInput__m_onPressGameKeyEvent_1__pO this_v, p_gameKeyEvent
+func PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-    jm_add_1__hO(this_v, l_gameKeyEvent)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addForRemoval_1__hO(this_v, l_gameKeyEvent)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xGameKeyEvent(this_v, l_gameKeyEvent)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addForRemoval_1__hO__xGameKeyEvent(this_v, l_gameKeyEvent)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PlayerGameInput__m_onDownGameKeyEvent_1__pO this_v, p_gameKeyEvent
+func PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-    jm_add_1__hO(this_v, l_gameKeyEvent)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xGameKeyEvent(this_v, l_gameKeyEvent)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PlayerGameInput__m_onDownKeyEvent_1__pO this_v, p_gameKeyEvent
+func PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-    jm_add_1__hO(this_v, l_gameKeyEvent)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addForRemoval_1__hO(this_v, l_gameKeyEvent)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xGameKeyEvent(this_v, l_gameKeyEvent)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addForRemoval_1__hO__xGameKeyEvent(this_v, l_gameKeyEvent)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PlayerGameInput__m_onDownKey_1__pO this_v, p_gameKeyEvent
+func PlayerGameInput__m_onDownKey_1__pO__xInteger this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameKeyEvent))), this_v, jgetf_ON_DOWN_GAME_KEY(PlayerGameInput__uget_gameInputStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameKeyEvent))), this_v, jgetf_ON_DOWN_GAME_KEY(PlayerGameInput__uget_gameInputStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PlayerGameInput__m_onUpGameKeyEvent_1__pO this_v, p_gameKeyEvent
+func PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-    jm_addForRemoval_1__hO(this_v, l_gameKeyEvent)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_addForRemoval_1__hO__xGameKeyEvent(this_v, l_gameKeyEvent)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PlayerGameInput__m_onUpKeyEvent_1__pO this_v, p_gameKeyEvent
+func PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
-func PlayerGameInput__m_onEvent_1__pO this_v, p_eventObject
+func PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
     l_eventObject = 0
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PlayerGameInput__m_getPlayerInputId_0 this_v
-    return PlayerGameInput__uget_playerInputId(this_v)
+        return PlayerGameInput__uget_playerInputId(this_v)
     return 0
     return 0
 

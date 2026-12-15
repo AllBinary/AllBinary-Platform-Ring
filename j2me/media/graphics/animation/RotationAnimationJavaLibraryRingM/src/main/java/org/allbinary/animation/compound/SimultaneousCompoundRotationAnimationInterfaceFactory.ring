@@ -32,17 +32,17 @@ func SimultaneousCompoundRotationAnimationInterfaceFactory__init_2 this_v, p_bas
     l_animationBehaviorFactory = 0
     l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    CompoundAnimationInterfaceFactory__init_2(this_v, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory)
-    if (jexc != 0)
-        return 0
-    ok
-    SimultaneousCompoundRotationAnimationInterfaceFactory__initFields(this_v)
-    if ((l_animationBehaviorFactory = AnimationBehaviorFactory__s_getInstance_0()) != 0)
-        ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit("jls_1fe83860bc76887c")), this_v)
+        CompoundAnimationInterfaceFactory__init_2(this_v, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory)
         if (jexc != 0)
             return 0
         ok
-    ok
+        SimultaneousCompoundRotationAnimationInterfaceFactory__initFields(this_v)
+        if ((l_animationBehaviorFactory = AnimationBehaviorFactory__s_getInstance_0()) != 0)
+            ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit("jls_1fe83860bc76887c")), this_v)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func SimultaneousCompoundRotationAnimationInterfaceFactory__new_2 p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory
@@ -58,13 +58,13 @@ func SimultaneousCompoundRotationAnimationInterfaceFactory__new_2 p_basicAnimati
 func SimultaneousCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI this_v, p_size
     l_size = 0
     l_size = p_size
-    return jr_newArray(l_size)
+        return jr_newArray(l_size)
     return 0
     return 0
-func SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA this_v, p_animationInterfaceArray
+func SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA this_v, p_animationInterfaceArray
     l_animationInterfaceArray = 0
     l_animationInterfaceArray = p_animationInterfaceArray
-    return SimultaneousCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this_v)))
+        return SimultaneousCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this_v)))
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

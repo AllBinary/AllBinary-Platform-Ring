@@ -35,7 +35,7 @@ func PoolInterfaceFactory__init_0 this_v
     PoolInterfaceFactory__initFields(this_v)
     return 0
     return 0
-func PoolInterfaceFactory__new_0
+func PoolInterfaceFactory__new_0 
     this_v = 0
     PoolInterfaceFactory__clinit()
     this_v = jnew(jcid_PoolInterfaceFactory, jsize_PoolInterfaceFactory)
@@ -53,10 +53,10 @@ func PoolInterfaceFactory__s_getInstance_3__pOOO p_cacheableInterfaceFactoryInte
     l_cacheableInterfaceFactoryInterface = p_cacheableInterfaceFactoryInterface
     l_poolType = p_poolType
     l_cachePolicy = p_cachePolicy
-    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_7b3e2764cb63b23d")), jm_toString_0(l_poolType))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_7b3e2764cb63b23d")), jm_toString_0(l_poolType))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

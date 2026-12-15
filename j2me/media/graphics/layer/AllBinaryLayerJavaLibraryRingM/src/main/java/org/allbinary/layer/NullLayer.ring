@@ -40,18 +40,18 @@ func NullLayer__initFields this_v
     return 0
 func NullLayer__s_getInstance_0
     NullLayer__clinit()
-    return NullLayer__sget_instance()
+        return NullLayer__sget_instance()
     return 0
     return 0
 func NullLayer__init_0 this_v
-    Layer__init_2(this_v, 0, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    NullLayer__initFields(this_v)
+        Layer__init_2(this_v, 0, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        NullLayer__initFields(this_v)
     return 0
     return 0
-func NullLayer__new_0
+func NullLayer__new_0 
     this_v = 0
     NullLayer__clinit()
     this_v = jnew(jcid_NullLayer, jsize_NullLayer)
@@ -61,7 +61,7 @@ func NullLayer__new_0
     ok
     return this_v
     return 0
-func NullLayer__m_paint_1__pO this_v, p_graphics
+func NullLayer__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0

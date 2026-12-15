@@ -44,13 +44,13 @@ func BasicGameDemoPaintable__init_3 this_v, p_mainDemoStatePaintable, p_ownershi
         return 0
     ok
     BasicGameDemoPaintable__initFields(this_v)
-    BasicGameDemoPaintable__uset_mainDemoStatePaintable(this_v, l_mainDemoStatePaintable)
-    jm_setCurrentStatePaintable_1__hU(this_v, NullPaintable__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    BasicGameDemoPaintable__uset_ownershipPaintable(this_v, l_ownershipPaintable)
-    BasicGameDemoPaintable__uset_helpPaintableInterface(this_v, l_helpPaintableInterface)
+        BasicGameDemoPaintable__uset_mainDemoStatePaintable(this_v, l_mainDemoStatePaintable)
+        jm_setCurrentStatePaintable_1__hU(this_v, NullPaintable__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        BasicGameDemoPaintable__uset_ownershipPaintable(this_v, l_ownershipPaintable)
+        BasicGameDemoPaintable__uset_helpPaintableInterface(this_v, l_helpPaintableInterface)
     return 0
     return 0
 func BasicGameDemoPaintable__new_3 p_mainDemoStatePaintable, p_ownershipPaintable, p_helpPaintableInterface
@@ -66,49 +66,49 @@ func BasicGameDemoPaintable__new_3 p_mainDemoStatePaintable, p_ownershipPaintabl
 func BasicGameDemoPaintable__m_setState_1__pI this_v, p_state
     l_state = 0
     l_state = p_state
-    if ((l_state = 0) != 0)
-        jm_setCurrentStatePaintable_1__hO(this_v, jm_getMainDemoStatePaintable_0(this_v))
-        if (jexc != 0)
-            return 0
+        if ((l_state = 0) != 0)
+            jm_setCurrentStatePaintable_1__hO(this_v, jm_getMainDemoStatePaintable_0(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        but ((l_state = 1) != 0)
+            jm_setCurrentStatePaintable_1__hO(this_v, BasicGameDemoPaintable__uget_helpPaintableInterface(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_setCurrentStatePaintable_1__hO(this_v, BasicGameDemoPaintable__uget_ownershipPaintable(this_v))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    but ((l_state = 1) != 0)
-        jm_setCurrentStatePaintable_1__hO(this_v, BasicGameDemoPaintable__uget_helpPaintableInterface(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-    else
-        jm_setCurrentStatePaintable_1__hO(this_v, BasicGameDemoPaintable__uget_ownershipPaintable(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
-func BasicGameDemoPaintable__m_paint_1__pO this_v, p_graphics
+func BasicGameDemoPaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paint_1__hO(jm_getCurrentStatePaintable_0(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paint_1__hO__xGraphics(jm_getCurrentStatePaintable_0(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicGameDemoPaintable__m_getHelpPaintableInterface_0 this_v
-    return BasicGameDemoPaintable__uget_helpPaintableInterface(this_v)
+        return BasicGameDemoPaintable__uget_helpPaintableInterface(this_v)
     return 0
     return 0
-func BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO this_v, p_currentStatePaintable
+func BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable this_v, p_currentStatePaintable
     l_currentStatePaintable = 0
     l_currentStatePaintable = p_currentStatePaintable
-    BasicGameDemoPaintable__uset_currentStatePaintable(this_v, l_currentStatePaintable)
+        BasicGameDemoPaintable__uset_currentStatePaintable(this_v, l_currentStatePaintable)
     return 0
     return 0
 func BasicGameDemoPaintable__m_getCurrentStatePaintable_0 this_v
-    return BasicGameDemoPaintable__uget_currentStatePaintable(this_v)
+        return BasicGameDemoPaintable__uget_currentStatePaintable(this_v)
     return 0
     return 0
 func BasicGameDemoPaintable__m_getMainDemoStatePaintable_0 this_v
-    return BasicGameDemoPaintable__uget_mainDemoStatePaintable(this_v)
+        return BasicGameDemoPaintable__uget_mainDemoStatePaintable(this_v)
     return 0
     return 0
 

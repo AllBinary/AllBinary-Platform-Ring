@@ -36,7 +36,7 @@ func SpecialGameInputInterfaceProcessor__init_1 this_v, p_collidableDestroyableD
         return 0
     ok
     SpecialGameInputInterfaceProcessor__initFields(this_v)
-    SpecialGameInputInterfaceProcessor__uset_specialGameInputInterface(this_v, l_collidableDestroyableDamageableLayer)
+        SpecialGameInputInterfaceProcessor__uset_specialGameInputInterface(this_v, l_collidableDestroyableDamageableLayer)
     return 0
     return 0
 func SpecialGameInputInterfaceProcessor__new_1 p_collidableDestroyableDamageableLayer

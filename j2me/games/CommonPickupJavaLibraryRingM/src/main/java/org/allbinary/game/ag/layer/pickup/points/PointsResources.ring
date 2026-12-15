@@ -63,7 +63,7 @@ func PointsResources__init_0 this_v
     PointsResources__initFields(this_v)
     return 0
     return 0
-func PointsResources__new_0
+func PointsResources__new_0 
     this_v = 0
     PointsResources__clinit()
     this_v = jnew(jcid_PointsResources, jsize_PointsResources)
@@ -75,7 +75,7 @@ func PointsResources__new_0
     return 0
 func PointsResources__s_getInstance_0
     PointsResources__clinit()
-    return PointsResources__sget_SINGLETON()
+        return PointsResources__sget_SINGLETON()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

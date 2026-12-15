@@ -34,7 +34,7 @@ func ScrollSelectionFormNoneFactory__init_0 this_v
     ok
     return ScrollSelectionFormNoneFactory__initFields(this_v)
     return 0
-func ScrollSelectionFormNoneFactory__new_0
+func ScrollSelectionFormNoneFactory__new_0 
     this_v = 0
     ScrollSelectionFormNoneFactory__clinit()
     this_v = jnew(jcid_ScrollSelectionFormNoneFactory, jsize_ScrollSelectionFormNoneFactory)
@@ -46,7 +46,7 @@ func ScrollSelectionFormNoneFactory__new_0
     return 0
 func ScrollSelectionFormNoneFactory__s_getInstance_0
     ScrollSelectionFormNoneFactory__clinit()
-    return ScrollSelectionForm__s_getNullScrollSelectionFormHorizontal_0()
+        return ScrollSelectionForm__s_getNullScrollSelectionFormHorizontal_0()
     return 0
     return 0
 

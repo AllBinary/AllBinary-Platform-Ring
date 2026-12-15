@@ -34,7 +34,7 @@ func LicensedDemoSetupFactory__init_0 this_v
     ok
     return LicensedDemoSetupFactory__initFields(this_v)
     return 0
-func LicensedDemoSetupFactory__new_0
+func LicensedDemoSetupFactory__new_0 
     this_v = 0
     LicensedDemoSetupFactory__clinit()
     this_v = jnew(jcid_LicensedDemoSetupFactory, jsize_LicensedDemoSetupFactory)
@@ -45,7 +45,7 @@ func LicensedDemoSetupFactory__new_0
     return this_v
     return 0
 func LicensedDemoSetupFactory__m_getInstance_0 this_v
-    return DemoSetup__new_0()
+        return DemoSetup__new_0()
     return 0
     return 0
 

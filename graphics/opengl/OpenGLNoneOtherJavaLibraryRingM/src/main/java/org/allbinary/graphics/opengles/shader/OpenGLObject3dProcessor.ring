@@ -25,7 +25,7 @@ func OpenGLObject3dProcessor__init_0 this_v
     ok
     return OpenGLObject3dProcessor__initFields(this_v)
     return 0
-func OpenGLObject3dProcessor__new_0
+func OpenGLObject3dProcessor__new_0 
     this_v = 0
     OpenGLObject3dProcessor__clinit()
     this_v = jnew(jcid_OpenGLObject3dProcessor, jsize_OpenGLObject3dProcessor)
@@ -35,14 +35,14 @@ func OpenGLObject3dProcessor__new_0
     ok
     return this_v
     return 0
-func OpenGLObject3dProcessor__m_process_2__pOO this_v, p_gl, p_object3d
+func OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any this_v, p_gl, p_object3d
     l_gl = 0
     l_object3d = 0
     l_gl = p_gl
     l_object3d = p_object3d
     return 0
     return 0
-func OpenGLObject3dProcessor__m_process_3__pOOI this_v, p_gl, p_object3d, p_index
+func OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int this_v, p_gl, p_object3d, p_index
     l_gl = 0
     l_object3d = 0
     l_index = 0

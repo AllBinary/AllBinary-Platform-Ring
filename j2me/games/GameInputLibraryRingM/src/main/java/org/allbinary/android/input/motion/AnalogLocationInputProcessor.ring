@@ -34,7 +34,7 @@ func AnalogLocationInputProcessor__init_0 this_v
     ok
     return AnalogLocationInputProcessor__initFields(this_v)
     return 0
-func AnalogLocationInputProcessor__new_0
+func AnalogLocationInputProcessor__new_0 
     this_v = 0
     AnalogLocationInputProcessor__clinit()
     this_v = jnew(jcid_AnalogLocationInputProcessor, jsize_AnalogLocationInputProcessor)
@@ -44,7 +44,7 @@ func AnalogLocationInputProcessor__new_0
     ok
     return this_v
     return 0
-func AnalogLocationInputProcessor__m_process_2__pOO this_v, p_allbinaryLayerManager, p_analogLocationInput
+func AnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput this_v, p_allbinaryLayerManager, p_analogLocationInput
     l_allbinaryLayerManager = 0
     l_analogLocationInput = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager

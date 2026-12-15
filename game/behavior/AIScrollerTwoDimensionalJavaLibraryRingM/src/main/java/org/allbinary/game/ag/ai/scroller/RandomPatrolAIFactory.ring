@@ -34,7 +34,7 @@ func RandomPatrolAIFactory__init_0 this_v
     ok
     return RandomPatrolAIFactory__initFields(this_v)
     return 0
-func RandomPatrolAIFactory__new_0
+func RandomPatrolAIFactory__new_0 
     this_v = 0
     RandomPatrolAIFactory__clinit()
     this_v = jnew(jcid_RandomPatrolAIFactory, jsize_RandomPatrolAIFactory)
@@ -44,14 +44,14 @@ func RandomPatrolAIFactory__new_0
     ok
     return this_v
     return 0
-func RandomPatrolAIFactory__m_getInstance_3__pOOO this_v, p_hashtable, p_ownerLayerInterface, p_gameInput
+func RandomPatrolAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput this_v, p_hashtable, p_ownerLayerInterface, p_gameInput
     l_hashtable = 0
     l_ownerLayerInterface = 0
     l_gameInput = 0
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    return RandomPatrolAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput)
+        return RandomPatrolAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput)
     return 0
     return 0
 

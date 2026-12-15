@@ -44,12 +44,12 @@ func VectorAnimationInterfaceFactory__init_3 this_v, p_currentPoints, p_basicCol
         return 0
     ok
     VectorAnimationInterfaceFactory__initFields(this_v)
-    VectorAnimationInterfaceFactory__uset_currentPoints(this_v, l_currentPoints)
-    jm_setBasicColorP_1__hO(this_v, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    VectorAnimationInterfaceFactory__uset_animationBehaviorFactory(this_v, l_animationBehaviorFactory)
+        VectorAnimationInterfaceFactory__uset_currentPoints(this_v, l_currentPoints)
+        jm_setBasicColorP_1__hO__xBasicColor(this_v, l_basicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        VectorAnimationInterfaceFactory__uset_animationBehaviorFactory(this_v, l_animationBehaviorFactory)
     return 0
     return 0
 func VectorAnimationInterfaceFactory__new_3 p_currentPoints, p_basicColor, p_animationBehaviorFactory
@@ -65,20 +65,20 @@ func VectorAnimationInterfaceFactory__new_3 p_currentPoints, p_basicColor, p_ani
 func VectorAnimationInterfaceFactory__m_getInstance_1__pI this_v, p_instanceId
     l_instanceId = 0
     l_instanceId = p_instanceId
-    return VectorAnimation__new_3(VectorAnimationInterfaceFactory__uget_currentPoints(this_v), jm_getBasicColorP_0(this_v), jm_getOrCreateInstance_0(VectorAnimationInterfaceFactory__uget_animationBehaviorFactory(this_v)))
+        return VectorAnimation__new_3(VectorAnimationInterfaceFactory__uget_currentPoints(this_v), jm_getBasicColorP_0(this_v), jm_getOrCreateInstance_0(VectorAnimationInterfaceFactory__uget_animationBehaviorFactory(this_v)))
     return 0
     return 0
-func VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO this_v, p_basicColor
+func VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor this_v, p_basicColor
     l_basicColor = 0
     l_basicColor = p_basicColor
-    VectorAnimationInterfaceFactory__uset_basicColor(this_v, l_basicColor)
+        VectorAnimationInterfaceFactory__uset_basicColor(this_v, l_basicColor)
     return 0
     return 0
 func VectorAnimationInterfaceFactory__m_getBasicColorP_0 this_v
-    return VectorAnimationInterfaceFactory__uget_basicColor(this_v)
+        return VectorAnimationInterfaceFactory__uget_basicColor(this_v)
     return 0
     return 0
-func VectorAnimationInterfaceFactory__m_setInitialScale_1__pO this_v, p_scaleProperties
+func VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties this_v, p_scaleProperties
     l_scaleProperties = 0
     l_scaleProperties = p_scaleProperties
     return 0

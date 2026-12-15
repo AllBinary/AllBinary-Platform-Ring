@@ -34,7 +34,7 @@ func KeyPressesAIFactory__init_0 this_v
     ok
     return KeyPressesAIFactory__initFields(this_v)
     return 0
-func KeyPressesAIFactory__new_0
+func KeyPressesAIFactory__new_0 
     this_v = 0
     KeyPressesAIFactory__clinit()
     this_v = jnew(jcid_KeyPressesAIFactory, jsize_KeyPressesAIFactory)
@@ -44,7 +44,7 @@ func KeyPressesAIFactory__new_0
     ok
     return this_v
     return 0
-func KeyPressesAIFactory__m_getInstance_3__pOOO this_v, p_hashtable, p_ownerLayerInterface, p_gameInput
+func KeyPressesAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput this_v, p_hashtable, p_ownerLayerInterface, p_gameInput
     l_hashtable = 0
     l_ownerLayerInterface = 0
     l_gameInput = 0
@@ -52,15 +52,15 @@ func KeyPressesAIFactory__m_getInstance_3__pOOO this_v, p_hashtable, p_ownerLaye
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    l_isSingleKeyProcessing = jm_isSingleKeyProcessing_0(InputFeatureFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    if (l_isSingleKeyProcessing != 0)
-        return KeyPressesAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput)
-    else
-        return MultiKeyPressesAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput)
-    ok
+        l_isSingleKeyProcessing = jm_isSingleKeyProcessing_0(InputFeatureFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        if (l_isSingleKeyProcessing != 0)
+            return KeyPressesAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput)
+        else
+            return MultiKeyPressesAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput)
+        ok
     return 0
     return 0
 

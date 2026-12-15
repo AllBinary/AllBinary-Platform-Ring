@@ -61,13 +61,13 @@ func AllBinarySensorManager__initFields this_v
     return 0
 func AllBinarySensorManager__s_getInstance_0
     AllBinarySensorManager__clinit()
-    if ((AllBinarySensorManager__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        AllBinarySensorManager__sset_instance(AllBinarySensorManager__new_0())
-        if (jexc != 0)
-            return 0
+        if ((AllBinarySensorManager__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            AllBinarySensorManager__sset_instance(AllBinarySensorManager__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return AllBinarySensorManager__sget_instance()
+        return AllBinarySensorManager__sget_instance()
     return 0
     return 0
 func AllBinarySensorManager__init_0 this_v
@@ -77,31 +77,31 @@ func AllBinarySensorManager__init_0 this_v
         return 0
     ok
     AllBinarySensorManager__initFields(this_v)
-    while 1
-        GyroSensorFactory__s_init_0()
-        if (jexc != 0)
+        while 1
+            GyroSensorFactory__s_init_0()
+            if (jexc != 0)
+                exit
+            ok
+            AccelerometerSensorFactory__s_init_0()
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(AllBinarySensorManager__uget_logUtil(this_v), jgetf_EXCEPTION(AllBinarySensorManager__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(AllBinarySensorManager__uget_commonStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        AccelerometerSensorFactory__s_init_0()
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(AllBinarySensorManager__uget_logUtil(this_v), jgetf_EXCEPTION(AllBinarySensorManager__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(AllBinarySensorManager__uget_commonStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func AllBinarySensorManager__new_0
+func AllBinarySensorManager__new_0 
     this_v = 0
     AllBinarySensorManager__clinit()
     this_v = jnew(jcid_AllBinarySensorManager, jsize_AllBinarySensorManager)
@@ -115,7 +115,7 @@ func AllBinarySensorManager__m_init_0 this_v
     return 0
     return 0
 func AllBinarySensorManager__m_getSensorNamesList_0 this_v
-    return AllBinarySensorManager__uget_list(this_v)
+        return AllBinarySensorManager__uget_list(this_v)
     return 0
     return 0
 func AllBinarySensorManager__m_shutdown_0 this_v

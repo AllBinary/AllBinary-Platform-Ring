@@ -90,9 +90,9 @@ func ThreadPool__init_3 this_v, p_poolName, p_numThreads, p_priority
         return 0
     ok
     ThreadPool__initFields(this_v)
-    ThreadPool__uset_poolName(this_v, l_poolName)
-    ThreadPool__uset_priority(this_v, l_priority)
-    ThreadPool__uset_numThreads(this_v, l_numThreads)
+        ThreadPool__uset_poolName(this_v, l_poolName)
+        ThreadPool__uset_priority(this_v, l_priority)
+        ThreadPool__uset_numThreads(this_v, l_numThreads)
     return 0
     return 0
 func ThreadPool__new_3 p_poolName, p_numThreads, p_priority
@@ -109,50 +109,50 @@ func ThreadPool__m_init_0 this_v
     l_pooledThread = 0
     l_i = 0
     jfirst_N70721 = 0
-    if ((not (ThreadPool__uget_isAlive(this_v) != 0)) != 0)
-        ThreadPool__uset_isAlive(this_v, 1)
-        ThreadPool__uset_taskQueue(this_v, BasicArrayListD__new_0())
-        if (jexc != 0)
-            return 0
+        if ((not (ThreadPool__uget_isAlive(this_v) != 0)) != 0)
+            ThreadPool__uset_isAlive(this_v, 1)
+            ThreadPool__uset_taskQueue(this_v, BasicArrayListD__new_0())
+            if (jexc != 0)
+                return 0
+            ok
+            l_pooledThread = 0
+            l_i = 0
+            jfirst_N70721 = 1
+            while 1
+                if (not (jfirst_N70721 != 0))
+                    l_i = ji((l_i + 1))
+                ok
+                jfirst_N70721 = 0
+                if (not ((l_i < ThreadPool__uget_numThreads(this_v)) != 0))
+                    exit
+                ok
+                l_pooledThread = PooledThread__new_1(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_setPriority_1__hI(l_pooledThread, ThreadPool__uget_priority(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_start_0(l_pooledThread)
+                if (jexc != 0)
+                    exit
+                ok
+            end
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        l_pooledThread = 0
-        l_i = 0
-        jfirst_N70721 = 1
-        while 1
-            if (not (jfirst_N70721 != 0))
-                l_i = ji((l_i + 1))
-            ok
-            jfirst_N70721 = 0
-            if (not ((l_i < ThreadPool__uget_numThreads(this_v)) != 0))
-                exit
-            ok
-            l_pooledThread = PooledThread__new_1(this_v)
-            if (jexc != 0)
-                exit
-            ok
-            jm_setPriority_1__hI(l_pooledThread, ThreadPool__uget_priority(this_v))
-            if (jexc != 0)
-                exit
-            ok
-            jm_start_0(l_pooledThread)
-            if (jexc != 0)
-                exit
-            ok
-        end
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 func ThreadPool__m_runAPriorityTask_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ThreadPool__m_runTaskWithPriority_1__pO this_v, p_task
+func ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable this_v, p_task
     l_task = 0
     l_size = 0
     l_runnable = 0
@@ -160,174 +160,180 @@ func ThreadPool__m_runTaskWithPriority_1__pO this_v, p_task
     l_index = 0
     jfirst_N71167 = 0
     l_task = p_task
-    if ((not (ThreadPool__uget_isAlive(this_v) != 0)) != 0)
-        jm_init_0(this_v)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if ((l_task != 0) != 0)
-        l_size = jm_size_0(ThreadPool__uget_taskQueue(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-        l_runnable = 0
-        l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this_v))
-        l_index = 0
-        jfirst_N71167 = 1
-        while 1
-            if (not (jfirst_N71167 != 0))
-                l_index = ji((l_index + 1))
+        
+            if ((not (ThreadPool__uget_isAlive(this_v) != 0)) != 0)
+                jm_init_0(this_v)
+                if (jexc != 0)
+                    return 0
+                ok
             ok
-            jfirst_N71167 = 0
-            if (not ((l_index < l_size) != 0))
-                exit
+            if ((l_task != 0) != 0)
+                l_size = jm_size_0(ThreadPool__uget_taskQueue(this_v))
+                if (jexc != 0)
+                    return 0
+                ok
+                l_runnable = 0
+                l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this_v))
+                l_index = 0
+                jfirst_N71167 = 1
+                while 1
+                    if (not (jfirst_N71167 != 0))
+                        l_index = ji((l_index + 1))
+                    ok
+                    jfirst_N71167 = 0
+                    if (not ((l_index < l_size) != 0))
+                        exit
+                    ok
+                    l_runnable = jm_get_1__hI(ThreadPool__uget_taskQueue(this_v), l_index)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    if ((jm_getPriority_0(l_runnable) > jm_getPriority_0(l_task)) != 0)
+                        l_lowerPriorityRunnable = l_runnable
+                        exit
+                    ok
+                end
+                if (jexc != 0)
+                    return 0
+                ok
+                if ((l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this_v))) != 0)
+                    jm_add_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this_v), l_task)
+                    if (jexc != 0)
+                        return 0
+                    ok
+                else
+                    l_index = jm_indexOf_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this_v), l_lowerPriorityRunnable)
+                    if (jexc != 0)
+                        return 0
+                    ok
+                    jm_addAt_2__hIO__xint_PriorityRunnable(ThreadPool__uget_taskQueue(this_v), l_index, l_task)
+                    if (jexc != 0)
+                        return 0
+                    ok
+                ok
+                jm_notify_0(this_v)
+                if (jexc != 0)
+                    return 0
+                ok
             ok
-            l_runnable = jm_get_1__hI(ThreadPool__uget_taskQueue(this_v), l_index)
-            if (jexc != 0)
-                exit
-            ok
-            if ((jm_getPriority_0(l_runnable) > jm_getPriority_0(l_task)) != 0)
-                l_lowerPriorityRunnable = l_runnable
-                exit
-            ok
-        end
-        if (jexc != 0)
-            return 0
-        ok
-        if ((l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this_v))) != 0)
-            jm_add_1__hO(ThreadPool__uget_taskQueue(this_v), l_task)
-            if (jexc != 0)
-                return 0
-            ok
-        else
-            l_index = jm_indexOf_1__hO(ThreadPool__uget_taskQueue(this_v), l_lowerPriorityRunnable)
-            if (jexc != 0)
-                return 0
-            ok
-            jm_addAt_2__hIO(ThreadPool__uget_taskQueue(this_v), l_index, l_task)
-            if (jexc != 0)
-                return 0
-            ok
-        ok
-        jm_notify_0(this_v)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
-func ThreadPool__m_runTask_1__pO this_v, p_task
+func ThreadPool__m_runTask_1__pO__xRunnable this_v, p_task
     l_task = 0
     l_task = p_task
-    if ((not (ThreadPool__uget_isAlive(this_v) != 0)) != 0)
-        jm_init_0(this_v)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if ((l_task != 0) != 0)
-        jm_add_1__hO(ThreadPool__uget_taskQueue(this_v), l_task)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_notify_0(this_v)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
+        
+            if ((not (ThreadPool__uget_isAlive(this_v) != 0)) != 0)
+                jm_init_0(this_v)
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
+            if ((l_task != 0) != 0)
+                jm_add_1__hO__xRunnable(ThreadPool__uget_taskQueue(this_v), l_task)
+                if (jexc != 0)
+                    return 0
+                ok
+                jm_notify_0(this_v)
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
     return 0
     return 0
 func ThreadPool__m_getTask_0 this_v
     l_runnable = 0
-    while ((jm_size_0(ThreadPool__uget_taskQueue(this_v)) = 0) != 0)
-        if ((not (ThreadPool__uget_isAlive(this_v) != 0)) != 0)
-            return ThreadPool__uget_NULL_RUNNABLE(this_v)
-        ok
-        jm_wait_0(this_v)
-        if (jexc != 0)
-            exit
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    l_runnable = jm_removeAt_1__hI(ThreadPool__uget_taskQueue(this_v), 0)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_runnable
+        
+            while ((jm_size_0(ThreadPool__uget_taskQueue(this_v)) = 0) != 0)
+                if ((not (ThreadPool__uget_isAlive(this_v) != 0)) != 0)
+                    return ThreadPool__uget_NULL_RUNNABLE(this_v)
+                ok
+                jm_wait_0(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+            end
+            if (jexc != 0)
+                return 0
+            ok
+            l_runnable = jm_removeAt_1__hI(ThreadPool__uget_taskQueue(this_v), 0)
+            if (jexc != 0)
+                return 0
+            ok
+            return l_runnable
     return 0
     return 0
 func ThreadPool__m_clear_0 this_v
-    if (ThreadPool__uget_isAlive(this_v) != 0)
-        jm_clear_0(ThreadPool__uget_taskQueue(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
+        
+            if (ThreadPool__uget_isAlive(this_v) != 0)
+                jm_clear_0(ThreadPool__uget_taskQueue(this_v))
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
     return 0
     return 0
 func ThreadPool__m_close_0 this_v
-    if (ThreadPool__uget_isAlive(this_v) != 0)
-        ThreadPool__uset_isAlive(this_v, 0)
-        jm_clear_0(ThreadPool__uget_taskQueue(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
+        
+            if (ThreadPool__uget_isAlive(this_v) != 0)
+                ThreadPool__uset_isAlive(this_v, 0)
+                jm_clear_0(ThreadPool__uget_taskQueue(this_v))
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
     return 0
     return 0
 func ThreadPool__m_join_0 this_v
-    ThreadPool__uset_isAlive(this_v, 0)
-    jm_clear_0(ThreadPool__uget_taskQueue(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_notifyAll_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        
+            ThreadPool__uset_isAlive(this_v, 0)
+            jm_clear_0(ThreadPool__uget_taskQueue(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_notifyAll_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
     return 0
     return 0
 func ThreadPool__m_isBusy_0 this_v
-    if ((not (ThreadPool__uget_isAlive(this_v) != 0)) != 0)
+        if ((not (ThreadPool__uget_isAlive(this_v) != 0)) != 0)
+            return 0
+        ok
+        if ((jm_size_0(ThreadPool__uget_taskQueue(this_v)) > 0) != 0)
+            return 1
+        ok
+        if (ThreadPool__uget_runningTask(this_v) != 0)
+            return 1
+        ok
         return 0
-    ok
-    if ((jm_size_0(ThreadPool__uget_taskQueue(this_v)) > 0) != 0)
-        return 1
-    ok
-    if (ThreadPool__uget_runningTask(this_v) != 0)
-        return 1
-    ok
-    return 0
     return 0
     return 0
 func ThreadPool__m_threadStarted_0 this_v
     return 0
     return 0
 func ThreadPool__m_threadStopped_0 this_v
-    if ((ThreadPool__uget_numThreads(this_v) = 1) != 0)
-        ThreadPool__uset_isAlive(this_v, 0)
-        jm_clear_0(ThreadPool__uget_taskQueue(this_v))
-        if (jexc != 0)
-            return 0
+        if ((ThreadPool__uget_numThreads(this_v) = 1) != 0)
+            ThreadPool__uset_isAlive(this_v, 0)
+            jm_clear_0(ThreadPool__uget_taskQueue(this_v))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
-func ThreadPool__m_startTask_1__pO this_v, p_task
+func ThreadPool__m_startTask_1__pO__xRunnable this_v, p_task
     l_task = 0
     l_task = p_task
     return 0
     return 0
-func ThreadPool__m_completedTask_1__pO this_v, p_task
+func ThreadPool__m_completedTask_1__pO__xRunnable this_v, p_task
     l_task = 0
     l_task = p_task
     return 0
     return 0
 func ThreadPool__m_createName_0 this_v
-    return jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), ThreadPool__uget_poolName(this_v)), ThreadPool__sget_ROOT_NAME()), ji((ThreadPool__uset_threadID(this_v, ji((ThreadPool__uget_threadID(this_v) + 1))) - 1))))
+        return jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), ThreadPool__uget_poolName(this_v)), ThreadPool__sget_ROOT_NAME()), ji((ThreadPool__uset_threadID(this_v, ji((ThreadPool__uget_threadID(this_v) + 1))) - 1))))
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

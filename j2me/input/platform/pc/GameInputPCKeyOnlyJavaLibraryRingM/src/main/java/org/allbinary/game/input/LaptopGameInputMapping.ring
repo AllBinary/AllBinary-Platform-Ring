@@ -34,7 +34,7 @@ func LaptopGameInputMapping__init_0 this_v
     ok
     return LaptopGameInputMapping__initFields(this_v)
     return 0
-func LaptopGameInputMapping__new_0
+func LaptopGameInputMapping__new_0 
     this_v = 0
     LaptopGameInputMapping__clinit()
     this_v = jnew(jcid_LaptopGameInputMapping, jsize_LaptopGameInputMapping)
@@ -45,7 +45,7 @@ func LaptopGameInputMapping__new_0
     return this_v
     return 0
 func LaptopGameInputMapping__m_getDefault_0 this_v
-    return jm_getInputMapping_0(LaptopDefaultGameInputMapping__new_0())
+        return jm_getInputMapping_0(LaptopDefaultGameInputMapping__new_0())
     return 0
     return 0
 

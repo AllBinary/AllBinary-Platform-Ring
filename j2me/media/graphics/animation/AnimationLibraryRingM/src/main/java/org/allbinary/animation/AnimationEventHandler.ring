@@ -46,7 +46,7 @@ func AnimationEventHandler__init_0 this_v
     AnimationEventHandler__initFields(this_v)
     return 0
     return 0
-func AnimationEventHandler__new_0
+func AnimationEventHandler__new_0 
     this_v = 0
     AnimationEventHandler__clinit()
     this_v = jnew(jcid_AnimationEventHandler, jsize_AnimationEventHandler)
@@ -58,7 +58,7 @@ func AnimationEventHandler__new_0
     return 0
 func AnimationEventHandler__s_getInstance_0
     AnimationEventHandler__clinit()
-    return AnimationEventHandler__sget_eventHandler()
+        return AnimationEventHandler__sget_eventHandler()
     return 0
     return 0
 

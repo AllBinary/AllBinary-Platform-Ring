@@ -47,10 +47,10 @@ func AllBinaryOrientationSensor__initFields this_v
     ok
     return 0
     return 0
-func AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO this_v, p_completeMotionGestureInputEventListenerInterface
+func AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO__xCompleteMotionGestureInputEventListenerInterface this_v, p_completeMotionGestureInputEventListenerInterface
     l_completeMotionGestureInputEventListenerInterface = 0
     l_completeMotionGestureInputEventListenerInterface = p_completeMotionGestureInputEventListenerInterface
-    AllBinaryOrientationSensor__uset_listener(this_v, l_completeMotionGestureInputEventListenerInterface)
+        AllBinaryOrientationSensor__uset_listener(this_v, l_completeMotionGestureInputEventListenerInterface)
     return 0
     return 0
 func AllBinaryOrientationSensor__init_0 this_v
@@ -61,7 +61,7 @@ func AllBinaryOrientationSensor__init_0 this_v
     AllBinaryOrientationSensor__initFields(this_v)
     return 0
     return 0
-func AllBinaryOrientationSensor__new_0
+func AllBinaryOrientationSensor__new_0 
     this_v = 0
     AllBinaryOrientationSensor__clinit()
     this_v = jnew(jcid_AllBinaryOrientationSensor, jsize_AllBinaryOrientationSensor)
@@ -72,10 +72,10 @@ func AllBinaryOrientationSensor__new_0
     return this_v
     return 0
 func AllBinaryOrientationSensor__m_getOrientation_0 this_v
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryOrientationSensor__uget_commonStrings(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryOrientationSensor__uget_commonStrings(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

@@ -50,7 +50,7 @@ func DemoGameBehavior__init_0 this_v
     ok
     return DemoGameBehavior__initFields(this_v)
     return 0
-func DemoGameBehavior__new_0
+func DemoGameBehavior__new_0 
     this_v = 0
     DemoGameBehavior__clinit()
     this_v = jnew(jcid_DemoGameBehavior, jsize_DemoGameBehavior)
@@ -62,71 +62,71 @@ func DemoGameBehavior__new_0
     return 0
 func DemoGameBehavior__s_getInstance_0
     DemoGameBehavior__clinit()
-    return DemoGameBehavior__sget_instance()
+        return DemoGameBehavior__sget_instance()
     return 0
     return 0
 func DemoGameBehavior__m_init_0 this_v
     return 0
     return 0
-func DemoGameBehavior__m_pause_1__pO this_v, p_allBinaryGameCanvas
+func DemoGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas this_v, p_allBinaryGameCanvas
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
-func DemoGameBehavior__m_unPause_1__pO this_v, p_allBinaryGameCanvas
+func DemoGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas this_v, p_allBinaryGameCanvas
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
-func DemoGameBehavior__m_updateTouch_1__pO this_v, p_allBinaryGameCanvas
+func DemoGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas this_v, p_allBinaryGameCanvas
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
-func DemoGameBehavior__m_updateScreenButtonPaintable_1__pO this_v, p_allBinaryGameCanvas
+func DemoGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas this_v, p_allBinaryGameCanvas
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
-    jm_setTouchPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setTouchPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func DemoGameBehavior__m_setGameState_1__pO this_v, p_allBinaryGameCanvas
-    l_allBinaryGameCanvas = 0
-    l_allBinaryGameCanvas = p_allBinaryGameCanvas
-    return 0
-    return 0
-func DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO this_v, p_allBinaryGameCanvas
+func DemoGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas this_v, p_allBinaryGameCanvas
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
-func DemoGameBehavior__m_updateEndGameProcessor_1__pO this_v, p_allBinaryGameCanvas
+func DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas this_v, p_allBinaryGameCanvas
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
-func DemoGameBehavior__m_buildGame_1__pO this_v, p_allBinaryGameCanvas
+func DemoGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas this_v, p_allBinaryGameCanvas
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
-func DemoGameBehavior__m_run_1__pO this_v, p_allBinaryGameCanvas
+func DemoGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas this_v, p_allBinaryGameCanvas
+    l_allBinaryGameCanvas = 0
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas
+    return 0
+    return 0
+func DemoGameBehavior__m_run_1__pO__xAllBinaryGameCanvas this_v, p_allBinaryGameCanvas
     l_allBinaryGameCanvas = 0
     l_commonStrings = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(DemoGameBehavior__uget_logUtil(this_v), jm_toString_0(jgetf_BOT(GameTypeFactory__s_getInstance_0())), this_v, jgetf_RUN(l_commonStrings))
-    if (jexc != 0)
-        return 0
-    ok
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(DemoGameBehavior__uget_logUtil(this_v), jm_toString_0(jgetf_BOT(GameTypeFactory__s_getInstance_0())), this_v, jgetf_RUN(l_commonStrings))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func DemoGameBehavior__m_setHighScore_6__pOOSLZZ this_v, p_abeClientInformation, p_allBinaryGameCanvas, p_name, p_score, p_autoSubmit, p_isLast
+func DemoGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean this_v, p_abeClientInformation, p_allBinaryGameCanvas, p_name, p_score, p_autoSubmit, p_isLast
     l_abeClientInformation = 0
     l_allBinaryGameCanvas = 0
     l_name = 0

@@ -94,7 +94,7 @@ func CommonStateStrings__init_0 this_v
     ok
     return CommonStateStrings__initFields(this_v)
     return 0
-func CommonStateStrings__new_0
+func CommonStateStrings__new_0 
     this_v = 0
     CommonStateStrings__clinit()
     this_v = jnew(jcid_CommonStateStrings, jsize_CommonStateStrings)
@@ -106,7 +106,7 @@ func CommonStateStrings__new_0
     return 0
 func CommonStateStrings__s_getInstance_0
     CommonStateStrings__clinit()
-    return CommonStateStrings__sget_instance()
+        return CommonStateStrings__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

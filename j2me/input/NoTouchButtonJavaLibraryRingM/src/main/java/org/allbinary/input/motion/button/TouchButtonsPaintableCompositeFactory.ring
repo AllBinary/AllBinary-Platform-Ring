@@ -34,7 +34,7 @@ func TouchButtonsPaintableCompositeFactory__init_0 this_v
     ok
     return TouchButtonsPaintableCompositeFactory__initFields(this_v)
     return 0
-func TouchButtonsPaintableCompositeFactory__new_0
+func TouchButtonsPaintableCompositeFactory__new_0 
     this_v = 0
     TouchButtonsPaintableCompositeFactory__clinit()
     this_v = jnew(jcid_TouchButtonsPaintableCompositeFactory, jsize_TouchButtonsPaintableCompositeFactory)
@@ -50,7 +50,7 @@ func TouchButtonsPaintableCompositeFactory__s_getInstance_2__pOO p_inputMappingI
     TouchButtonsPaintableCompositeFactory__clinit()
     l_inputMappingInterface = p_inputMappingInterface
     l_basicColor = p_basicColor
-    return ProcessPaintable__new_0()
+        return ProcessPaintable__new_0()
     return 0
     return 0
 

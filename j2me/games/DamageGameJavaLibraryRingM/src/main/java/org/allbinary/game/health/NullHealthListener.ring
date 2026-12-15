@@ -45,7 +45,7 @@ func NullHealthListener__init_0 this_v
     ok
     return NullHealthListener__initFields(this_v)
     return 0
-func NullHealthListener__new_0
+func NullHealthListener__new_0 
     this_v = 0
     NullHealthListener__clinit()
     this_v = jnew(jcid_NullHealthListener, jsize_NullHealthListener)

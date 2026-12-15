@@ -34,7 +34,7 @@ func ShakeAnimationListener__init_0 this_v
     ok
     return ShakeAnimationListener__initFields(this_v)
     return 0
-func ShakeAnimationListener__new_0
+func ShakeAnimationListener__new_0 
     this_v = 0
     ShakeAnimationListener__clinit()
     this_v = jnew(jcid_ShakeAnimationListener, jsize_ShakeAnimationListener)
@@ -53,13 +53,13 @@ func ShakeAnimationListener__m_onMediumShakeEvent_0 this_v
 func ShakeAnimationListener__m_onLargeShakeEvent_0 this_v
     return 0
     return 0
-func ShakeAnimationListener__m_onShakeEvent_1__pO this_v, p_shakeEvent
+func ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent this_v, p_shakeEvent
     l_shakeEvent = 0
     l_shakeEvent = p_shakeEvent
     return 0
     return 0
 func ShakeAnimationListener__m_getType_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 

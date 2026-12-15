@@ -45,7 +45,7 @@ func NullCloseable__init_0 this_v
     ok
     return NullCloseable__initFields(this_v)
     return 0
-func NullCloseable__new_0
+func NullCloseable__new_0 
     this_v = 0
     NullCloseable__clinit()
     this_v = jnew(jcid_NullCloseable, jsize_NullCloseable)

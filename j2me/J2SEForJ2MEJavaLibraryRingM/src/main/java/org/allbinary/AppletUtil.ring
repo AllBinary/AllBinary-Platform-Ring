@@ -46,7 +46,7 @@ func AppletUtil__init_0 this_v
     AppletUtil__initFields(this_v)
     return 0
     return 0
-func AppletUtil__new_0
+func AppletUtil__new_0 
     this_v = 0
     AppletUtil__clinit()
     this_v = jnew(jcid_AppletUtil, jsize_AppletUtil)
@@ -58,14 +58,14 @@ func AppletUtil__new_0
     return 0
 func AppletUtil__s_setApplet_0
     AppletUtil__clinit()
-    AppletUtil__sset_applet(1)
+        AppletUtil__sset_applet(1)
     return 0
     return 0
 func AppletUtil__s_isAppletLoader_1__pO p_anyType
     l_anyType = 0
     AppletUtil__clinit()
     l_anyType = p_anyType
-    return AppletUtil__sget_applet()
+        return AppletUtil__sget_applet()
     return 0
     return 0
 

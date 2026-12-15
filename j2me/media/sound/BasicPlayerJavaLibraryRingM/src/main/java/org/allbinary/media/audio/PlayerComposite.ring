@@ -54,8 +54,8 @@ func PlayerComposite__init_2 this_v, p_player, p_repeatTime
         return 0
     ok
     PlayerComposite__initFields(this_v)
-    PlayerComposite__uset_player(this_v, l_player)
-    jsetf_delay(PlayerComposite__uget_timeElapsedHelper(this_v), l_repeatTime)
+        PlayerComposite__uset_player(this_v, l_player)
+        jsetf_delay(PlayerComposite__uget_timeElapsedHelper(this_v), l_repeatTime)
     return 0
     return 0
 func PlayerComposite__new_2 p_player, p_repeatTime
@@ -68,186 +68,186 @@ func PlayerComposite__new_2 p_player, p_repeatTime
     ok
     return this_v
     return 0
-func PlayerComposite__m_addPlayerListener_1__pO this_v, p_playerListener
+func PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener this_v, p_playerListener
     l_playerListener = 0
     l_playerListener = p_playerListener
-    jm_addPlayerListener_1__hO(PlayerComposite__uget_player(this_v), l_playerListener)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this_v), l_playerListener)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PlayerComposite__m_removePlayerListener_1__pO this_v, p_playerListener
+func PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener this_v, p_playerListener
     l_playerListener = 0
     l_playerListener = p_playerListener
-    jm_removePlayerListener_1__hO(PlayerComposite__uget_player(this_v), l_playerListener)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this_v), l_playerListener)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PlayerComposite__m_close_0 this_v
-    jm_close_0(PlayerComposite__uget_player(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_close_0(PlayerComposite__uget_player(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PlayerComposite__m_deallocate_0 this_v
-    jm_deallocate_0(PlayerComposite__uget_player(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_deallocate_0(PlayerComposite__uget_player(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PlayerComposite__m_getContentType_0 this_v
-    return jm_getContentType_0(PlayerComposite__uget_player(this_v))
+        return jm_getContentType_0(PlayerComposite__uget_player(this_v))
     return 0
     return 0
 func PlayerComposite__m_getDuration_0 this_v
-    return jm_getDuration_0(PlayerComposite__uget_player(this_v))
+        return jm_getDuration_0(PlayerComposite__uget_player(this_v))
     return 0
     return 0
 func PlayerComposite__m_getMediaTime_0 this_v
-    return jm_getMediaTime_0(PlayerComposite__uget_player(this_v))
+        return jm_getMediaTime_0(PlayerComposite__uget_player(this_v))
     return 0
     return 0
 func PlayerComposite__m_prefetch_0 this_v
     l_e = 0
-    while 1
-        jm_prefetch_0(PlayerComposite__uget_player(this_v))
-        if (jexc != 0)
+        while 1
+            jm_prefetch_0(PlayerComposite__uget_player(this_v))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this_v), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_75a73dbeccb6cb97")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this_v), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_75a73dbeccb6cb97")), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func PlayerComposite__m_realize_0 this_v
     l_e = 0
-    while 1
-        jm_realize_0(PlayerComposite__uget_player(this_v))
-        if (jexc != 0)
+        while 1
+            jm_realize_0(PlayerComposite__uget_player(this_v))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this_v), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_27b24142d80f9e6f")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this_v), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_27b24142d80f9e6f")), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func PlayerComposite__m_getState_0 this_v
-    return jm_getState_0(PlayerComposite__uget_player(this_v))
+        return jm_getState_0(PlayerComposite__uget_player(this_v))
     return 0
     return 0
 func PlayerComposite__m_setLoopCount_1__pI this_v, p_count
     l_count = 0
     l_count = p_count
-    jm_setLoopCount_1__hI(PlayerComposite__uget_player(this_v), l_count)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setLoopCount_1__hI(PlayerComposite__uget_player(this_v), l_count)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PlayerComposite__m_setMediaTime_1__pL this_v, p_now
     l_now = 0
     l_e = 0
     l_now = p_now
-    while 1
-        return jm_setMediaTime_1__hL(PlayerComposite__uget_player(this_v), l_now)
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this_v), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_b3087d441e8445fc")), l_e)
+        while 1
+            return jm_setMediaTime_1__hL(PlayerComposite__uget_player(this_v), l_now)
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this_v), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_b3087d441e8445fc")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            return ((-1))
+        ok
         if (jexc != 0)
             return 0
         ok
-        return ((-1))
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func PlayerComposite__m_start_0 this_v
     l_e = 0
-    while 1
-        if (jm_isTime_1__hL(PlayerComposite__uget_timeElapsedHelper(this_v), jgetf_startTime(PlayerComposite__uget_gameTickTimeDelayHelper(this_v))) != 0)
-            jm_start_0(PlayerComposite__uget_player(this_v))
+        while 1
+            if (jm_isTime_1__hL(PlayerComposite__uget_timeElapsedHelper(this_v), jgetf_startTime(PlayerComposite__uget_gameTickTimeDelayHelper(this_v))) != 0)
+                jm_start_0(PlayerComposite__uget_player(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this_v), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this_v)), this_v, jgetf_START_METHOD_NAME(PlayerComposite__uget_commonStrings(this_v)), l_e)
             if (jexc != 0)
-                exit
+                return 0
             ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this_v), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this_v)), this_v, jgetf_START_METHOD_NAME(PlayerComposite__uget_commonStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func PlayerComposite__m_stop_0 this_v
     l_e = 0
-    while 1
-        jm_stop_0(PlayerComposite__uget_player(this_v))
-        if (jexc != 0)
+        while 1
+            jm_stop_0(PlayerComposite__uget_player(this_v))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this_v), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_b907083bd5ad1fd2")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this_v), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_b907083bd5ad1fd2")), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func PlayerComposite__m_getControl_1__pS this_v, p_controlType
     l_controlType = 0
     l_controlType = p_controlType
-    return jm_getControl_1__hS(PlayerComposite__uget_player(this_v), l_controlType)
+        return jm_getControl_1__hS(PlayerComposite__uget_player(this_v), l_controlType)
     return 0
     return 0
 func PlayerComposite__m_getControls_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PlayerComposite__m_setVolume_2__pII this_v, p_leftVolume, p_rightVolume
@@ -256,15 +256,15 @@ func PlayerComposite__m_setVolume_2__pII this_v, p_leftVolume, p_rightVolume
     l_controllable2 = 0
     l_leftVolume = p_leftVolume
     l_rightVolume = p_rightVolume
-    l_controllable2 = (PlayerComposite__uget_player(this_v))
-    jm_setVolume_2__hII(l_controllable2, l_leftVolume, l_rightVolume)
-    if (jexc != 0)
-        return 0
-    ok
+        l_controllable2 = (PlayerComposite__uget_player(this_v))
+        jm_setVolume_2__hII(l_controllable2, l_leftVolume, l_rightVolume)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PlayerComposite__m_getPlayerP_0 this_v
-    return PlayerComposite__uget_player(this_v)
+        return PlayerComposite__uget_player(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

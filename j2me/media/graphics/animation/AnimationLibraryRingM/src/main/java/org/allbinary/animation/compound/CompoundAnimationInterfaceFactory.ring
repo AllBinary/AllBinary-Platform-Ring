@@ -38,8 +38,8 @@ func CompoundAnimationInterfaceFactory__init_2 this_v, p_basicAnimationInterface
         return 0
     ok
     CompoundAnimationInterfaceFactory__initFields(this_v)
-    CompoundAnimationInterfaceFactory__uset_basicAnimationInterfaceFactoryInterfaceArrayP(this_v, l_basicAnimationInterfaceFactoryInterfaceArray)
-    CompoundAnimationInterfaceFactory__uset_animationBehaviorFactory(this_v, l_animationBehaviorFactory)
+        CompoundAnimationInterfaceFactory__uset_basicAnimationInterfaceFactoryInterfaceArrayP(this_v, l_basicAnimationInterfaceFactoryInterfaceArray)
+        CompoundAnimationInterfaceFactory__uset_animationBehaviorFactory(this_v, l_animationBehaviorFactory)
     return 0
     return 0
 func CompoundAnimationInterfaceFactory__new_2 p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory
@@ -59,73 +59,73 @@ func CompoundAnimationInterfaceFactory__m_getInstance_1__pI this_v, p_instanceId
     l_index = 0
     jfirst_N67160 = 0
     l_instanceId = p_instanceId
-    l_size = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this_v))
-    l_animationInterfaceArray = jm_createArray_1__hI(this_v, l_size)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N67160 = 1
-    while 1
-        if (not (jfirst_N67160 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N67160 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        jr_aset(l_animationInterfaceArray, l_index, jm_getInstance_1__hI(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this_v), l_index), l_instanceId))
+        l_size = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this_v))
+        l_animationInterfaceArray = jm_createArray_1__hI(this_v, l_size)
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_createAnimation_1__hA(this_v, l_animationInterfaceArray)
+        l_index = 0
+        jfirst_N67160 = 1
+        while 1
+            if (not (jfirst_N67160 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N67160 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            jr_aset(l_animationInterfaceArray, l_index, jm_getInstance_1__hI(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this_v), l_index), l_instanceId))
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_createAnimation_1__hA(this_v, l_animationInterfaceArray)
     return 0
     return 0
 func CompoundAnimationInterfaceFactory__m_createArray_1__pI this_v, p_size
     l_size = 0
     l_size = p_size
-    return jgetf_EMPTY_ARRAY(NullAnimationFactory__s_getFactoryInstance_0())
+        return jgetf_EMPTY_ARRAY(NullAnimationFactory__s_getFactoryInstance_0())
     return 0
     return 0
-func CompoundAnimationInterfaceFactory__m_createAnimation_1__pA this_v, p_animationInterfaceArray
+func CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA this_v, p_animationInterfaceArray
     l_animationInterfaceArray = 0
     l_animationInterfaceArray = p_animationInterfaceArray
-    return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
+        return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
     return 0
     return 0
 func CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfaceArray_0 this_v
-    return CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this_v)
+        return CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this_v)
     return 0
     return 0
-func CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO this_v, p_scaleProperties
+func CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties this_v, p_scaleProperties
     l_scaleProperties = 0
     l_size = 0
     l_index = 0
     jfirst_N67688 = 0
     l_scaleProperties = p_scaleProperties
-    l_size = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this_v))
-    l_index = 0
-    jfirst_N67688 = 1
-    while 1
-        if (not (jfirst_N67688 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N67688 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        jm_setInitialScale_1__hO(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this_v), l_index), l_scaleProperties)
+        l_size = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this_v))
+        l_index = 0
+        jfirst_N67688 = 1
+        while 1
+            if (not (jfirst_N67688 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N67688 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            jm_setInitialScale_1__hO__xScaleProperties(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this_v), l_index), l_scaleProperties)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 

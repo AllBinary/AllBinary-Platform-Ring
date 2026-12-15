@@ -66,7 +66,7 @@ func GameTypeFactory__init_0 this_v
     ok
     return GameTypeFactory__initFields(this_v)
     return 0
-func GameTypeFactory__new_0
+func GameTypeFactory__new_0 
     this_v = 0
     GameTypeFactory__clinit()
     this_v = jnew(jcid_GameTypeFactory, jsize_GameTypeFactory)
@@ -78,7 +78,7 @@ func GameTypeFactory__new_0
     return 0
 func GameTypeFactory__s_getInstance_0
     GameTypeFactory__clinit()
-    return GameTypeFactory__sget_instance()
+        return GameTypeFactory__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

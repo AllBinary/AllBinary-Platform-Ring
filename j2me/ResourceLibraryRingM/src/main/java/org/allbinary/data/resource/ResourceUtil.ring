@@ -56,7 +56,7 @@ func ResourceUtil__initFields this_v
     return 0
 func ResourceUtil__s_getInstance_0
     ResourceUtil__clinit()
-    return ResourceUtil__sget_instance()
+        return ResourceUtil__sget_instance()
     return 0
     return 0
 func ResourceUtil__init_0 this_v
@@ -67,7 +67,7 @@ func ResourceUtil__init_0 this_v
     ResourceUtil__initFields(this_v)
     return 0
     return 0
-func ResourceUtil__new_0
+func ResourceUtil__new_0 
     this_v = 0
     ResourceUtil__clinit()
     this_v = jnew(jcid_ResourceUtil, jsize_ResourceUtil)
@@ -82,43 +82,43 @@ func ResourceUtil__m_setLoadingPaths_2__pSS this_v, p_path, p_ext
     l_ext = 0
     l_path = p_path
     l_ext = p_ext
-    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this_v), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this_v, jr_str(jr_lit("jls_482edfa5d397afc1")))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this_v), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this_v, jr_str(jr_lit("jls_482edfa5d397afc1")))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ResourceUtil__m_setClassLoader_1__pO this_v, p_classLoader
+func ResourceUtil__m_setClassLoader_1__pO__xClassLoader this_v, p_classLoader
     l_classLoader = 0
     l_classLoader = p_classLoader
-    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_02a9d31d4de8db95"))), jr_classNameOf(l_classLoader))), this_v, jr_str(jr_lit("jls_205946cd36297f78")))
-    if (jexc != 0)
-        return 0
-    ok
-    ResourceUtil__sset_classLoader(l_classLoader)
+        jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_02a9d31d4de8db95"))), jr_classNameOf(l_classLoader))), this_v, jr_str(jr_lit("jls_205946cd36297f78")))
+        if (jexc != 0)
+            return 0
+        ok
+        ResourceUtil__sset_classLoader(l_classLoader)
     return 0
     return 0
 func ResourceUtil__m_getResourceAsStream_1__pS this_v, p_resource
     l_resource = 0
     l_inputStream = 0
     l_resource = p_resource
-    l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this_v, l_resource, 2)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_inputStream = 0) != 0)
-        l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this_v, l_resource, 1)
+        l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this_v, l_resource, 2)
         if (jexc != 0)
             return 0
         ok
         if ((l_inputStream = 0) != 0)
-            jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_b667dc9f8bec306d"))), l_resource))))
+            l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this_v, l_resource, 1)
             if (jexc != 0)
                 return 0
             ok
+            if ((l_inputStream = 0) != 0)
+                jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_b667dc9f8bec306d"))), l_resource))))
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
         ok
-    ok
-    return l_inputStream
+        return l_inputStream
     return 0
     return 0
 func ResourceUtil__m_getResourceAsStreamAtStart_2__pSI this_v, p_resource, p_startIndex
@@ -131,44 +131,44 @@ func ResourceUtil__m_getResourceAsStreamAtStart_2__pSI this_v, p_resource, p_sta
     l_classLoader = 0
     l_resource = p_resource
     l_startIndex = p_startIndex
-    l_commonSeps = CommonSeps__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = jm_indexOf_1__hS(l_resource, jgetf_COLON(l_commonSeps))
-    if (jexc != 0)
-        return 0
-    ok
-    l_resourcePath = jm_substring_1__hI(l_resource, ji((l_index + l_startIndex)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_inputStream != 0) != 0)
+        l_commonSeps = CommonSeps__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_index = jm_indexOf_1__hS(l_resource, jgetf_COLON(l_commonSeps))
+        if (jexc != 0)
+            return 0
+        ok
+        l_resourcePath = jm_substring_1__hI(l_resource, ji((l_index + l_startIndex)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_inputStream != 0) != 0)
+            return l_inputStream
+        ok
+        l_classLoader = ResourceUtil__sget_classLoader()
+        l_inputStream = jm_getResourceAsStream_1__hS(l_classLoader, l_resourcePath)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_inputStream != 0) != 0)
+            return l_inputStream
+        ok
+        l_inputStream = jm_getResourceAsStream_1__hS(jm_getContextClassLoader_0(Thread__s_currentThread_0()), l_resourcePath)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_inputStream != 0) != 0)
+            return l_inputStream
+        ok
         return l_inputStream
-    ok
-    l_classLoader = ResourceUtil__sget_classLoader()
-    l_inputStream = jm_getResourceAsStream_1__hS(l_classLoader, l_resourcePath)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_inputStream != 0) != 0)
-        return l_inputStream
-    ok
-    l_inputStream = jm_getResourceAsStream_1__hS(jm_getContextClassLoader_0(Thread__s_currentThread_0()), l_resourcePath)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_inputStream != 0) != 0)
-        return l_inputStream
-    ok
-    return l_inputStream
     return 0
     return 0
-func ResourceUtil__m_addResource_2__pSO this_v, p_resource, p_value
+func ResourceUtil__m_addResource_2__pSO__xString_Integer this_v, p_resource, p_value
     l_resource = 0
     l_value = 0
     l_resource = p_resource

@@ -34,7 +34,7 @@ func AllBinaryVibrationME__init_0 this_v
     ok
     return AllBinaryVibrationME__initFields(this_v)
     return 0
-func AllBinaryVibrationME__new_0
+func AllBinaryVibrationME__new_0 
     this_v = 0
     AllBinaryVibrationME__clinit()
     this_v = jnew(jcid_AllBinaryVibrationME, jsize_AllBinaryVibrationME)

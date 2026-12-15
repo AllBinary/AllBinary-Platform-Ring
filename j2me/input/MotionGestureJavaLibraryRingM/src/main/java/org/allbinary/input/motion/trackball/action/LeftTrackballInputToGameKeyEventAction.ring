@@ -40,24 +40,24 @@ func LeftTrackballInputToGameKeyEventAction__initFields this_v
     return 0
 func LeftTrackballInputToGameKeyEventAction__s_getInstance_0
     LeftTrackballInputToGameKeyEventAction__clinit()
-    if ((LeftTrackballInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        LeftTrackballInputToGameKeyEventAction__sset_instance(LeftTrackballInputToGameKeyEventAction__new_0())
-        if (jexc != 0)
-            return 0
+        if ((LeftTrackballInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            LeftTrackballInputToGameKeyEventAction__sset_instance(LeftTrackballInputToGameKeyEventAction__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return LeftTrackballInputToGameKeyEventAction__sget_instance()
+        return LeftTrackballInputToGameKeyEventAction__sget_instance()
     return 0
     return 0
 func LeftTrackballInputToGameKeyEventAction__init_0 this_v
-    GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_706799798a4fb40b")), jgetf_LEFT(TrackballMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    LeftTrackballInputToGameKeyEventAction__initFields(this_v)
+        GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_706799798a4fb40b")), jgetf_LEFT(TrackballMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        LeftTrackballInputToGameKeyEventAction__initFields(this_v)
     return 0
     return 0
-func LeftTrackballInputToGameKeyEventAction__new_0
+func LeftTrackballInputToGameKeyEventAction__new_0 
     this_v = 0
     LeftTrackballInputToGameKeyEventAction__clinit()
     this_v = jnew(jcid_LeftTrackballInputToGameKeyEventAction, jsize_LeftTrackballInputToGameKeyEventAction)

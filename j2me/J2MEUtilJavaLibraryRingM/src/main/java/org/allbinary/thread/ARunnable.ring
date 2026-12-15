@@ -34,7 +34,7 @@ func ARunnable__init_0 this_v
     ok
     return ARunnable__initFields(this_v)
     return 0
-func ARunnable__new_0
+func ARunnable__new_0 
     this_v = 0
     ARunnable__clinit()
     this_v = jnew(jcid_ARunnable, jsize_ARunnable)

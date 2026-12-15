@@ -57,7 +57,7 @@ func LicenseInitInfoUtil__initFields this_v
     return 0
 func LicenseInitInfoUtil__s_getInstance_0
     LicenseInitInfoUtil__clinit()
-    return LicenseInitInfoUtil__sget_instance()
+        return LicenseInitInfoUtil__sget_instance()
     return 0
     return 0
 func LicenseInitInfoUtil__m_setFilePath_1__pS this_v, p_filePath
@@ -73,7 +73,7 @@ func LicenseInitInfoUtil__init_0 this_v
     LicenseInitInfoUtil__initFields(this_v)
     return 0
     return 0
-func LicenseInitInfoUtil__new_0
+func LicenseInitInfoUtil__new_0 
     this_v = 0
     LicenseInitInfoUtil__clinit()
     this_v = jnew(jcid_LicenseInitInfoUtil, jsize_LicenseInitInfoUtil)
@@ -83,32 +83,32 @@ func LicenseInitInfoUtil__new_0
     ok
     return this_v
     return 0
-func LicenseInitInfoUtil__m_write_1__pO this_v, p_initData
+func LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo this_v, p_initData
     l_initData = 0
     l_initData = p_initData
     return 0
     return 0
 func LicenseInitInfoUtil__m_read_0 this_v
-    return jm_readAgain_1__hI(this_v, 0)
+        return jm_readAgain_1__hI(this_v, 0)
     return 0
     return 0
 func LicenseInitInfoUtil__m_readAgain_1__pI this_v, p_initializeCounter
     l_initializeCounter = 0
     l_licenseInitInfo = 0
     l_initializeCounter = p_initializeCounter
-    l_licenseInitInfo = LicenseInitInfo__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_clearServers_0(l_licenseInitInfo)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addServer_1__hS(l_licenseInitInfo, LicenseInitInfoUtil__uget_OFFICIAL_ALLBINARY_SERVICES_SERVER(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return l_licenseInitInfo
+        l_licenseInitInfo = LicenseInitInfo__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_clearServers_0(l_licenseInitInfo)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addServer_1__hS(l_licenseInitInfo, LicenseInitInfoUtil__uget_OFFICIAL_ALLBINARY_SERVICES_SERVER(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        return l_licenseInitInfo
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

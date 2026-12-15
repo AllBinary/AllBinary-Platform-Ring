@@ -40,7 +40,7 @@ func SystemProperties__initFields this_v
     return 0
 func SystemProperties__s_getInstance_0
     SystemProperties__clinit()
-    return SystemProperties__sget_instance()
+        return SystemProperties__sget_instance()
     return 0
     return 0
 func SystemProperties__init_0 this_v
@@ -51,7 +51,7 @@ func SystemProperties__init_0 this_v
     SystemProperties__initFields(this_v)
     return 0
     return 0
-func SystemProperties__new_0
+func SystemProperties__new_0 
     this_v = 0
     SystemProperties__clinit()
     this_v = jnew(jcid_SystemProperties, jsize_SystemProperties)
@@ -62,31 +62,31 @@ func SystemProperties__new_0
     return this_v
     return 0
 func SystemProperties__m_getName_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func SystemProperties__m_getArch_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func SystemProperties__m_getVersion_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func SystemProperties__m_getUserHomePath_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

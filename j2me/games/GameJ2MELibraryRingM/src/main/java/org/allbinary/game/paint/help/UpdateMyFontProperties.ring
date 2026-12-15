@@ -59,7 +59,7 @@ func UpdateMyFontProperties__init_0 this_v
     ok
     return UpdateMyFontProperties__initFields(this_v)
     return 0
-func UpdateMyFontProperties__new_0
+func UpdateMyFontProperties__new_0 
     this_v = 0
     UpdateMyFontProperties__clinit()
     this_v = jnew(jcid_UpdateMyFontProperties, jsize_UpdateMyFontProperties)

@@ -66,7 +66,7 @@ func GameTickDisplayInfoSingleton__init_0 this_v
     ok
     return GameTickDisplayInfoSingleton__initFields(this_v)
     return 0
-func GameTickDisplayInfoSingleton__new_0
+func GameTickDisplayInfoSingleton__new_0 
     this_v = 0
     GameTickDisplayInfoSingleton__clinit()
     this_v = jnew(jcid_GameTickDisplayInfoSingleton, jsize_GameTickDisplayInfoSingleton)
@@ -78,42 +78,42 @@ func GameTickDisplayInfoSingleton__new_0
     return 0
 func GameTickDisplayInfoSingleton__s_getInstance_0
     GameTickDisplayInfoSingleton__clinit()
-    return GameTickDisplayInfoSingleton__sget_instance()
+        return GameTickDisplayInfoSingleton__sget_instance()
     return 0
     return 0
 func GameTickDisplayInfoSingleton__m_update_0 this_v
-    GameTickDisplayInfoSingleton__uset_lastWidth(this_v, jm_getLastWidth_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    GameTickDisplayInfoSingleton__uset_lastHeight(this_v, jm_getLastHeight_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    GameTickDisplayInfoSingleton__uset_lastHalfWidth(this_v, jm_getLastHalfWidth_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    GameTickDisplayInfoSingleton__uset_lastHalfHeight(this_v, jm_getLastHalfHeight_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        GameTickDisplayInfoSingleton__uset_lastWidth(this_v, jm_getLastWidth_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        GameTickDisplayInfoSingleton__uset_lastHeight(this_v, jm_getLastHeight_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        GameTickDisplayInfoSingleton__uset_lastHalfWidth(this_v, jm_getLastHalfWidth_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        GameTickDisplayInfoSingleton__uset_lastHalfHeight(this_v, jm_getLastHalfHeight_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameTickDisplayInfoSingleton__m_getLastWidth_0 this_v
-    return GameTickDisplayInfoSingleton__uget_lastWidth(this_v)
+        return GameTickDisplayInfoSingleton__uget_lastWidth(this_v)
     return 0
     return 0
 func GameTickDisplayInfoSingleton__m_getLastHeight_0 this_v
-    return GameTickDisplayInfoSingleton__uget_lastHeight(this_v)
+        return GameTickDisplayInfoSingleton__uget_lastHeight(this_v)
     return 0
     return 0
 func GameTickDisplayInfoSingleton__m_getLastHalfWidth_0 this_v
-    return GameTickDisplayInfoSingleton__uget_lastHalfWidth(this_v)
+        return GameTickDisplayInfoSingleton__uget_lastHalfWidth(this_v)
     return 0
     return 0
 func GameTickDisplayInfoSingleton__m_getLastHalfHeight_0 this_v
-    return GameTickDisplayInfoSingleton__uget_lastHalfHeight(this_v)
+        return GameTickDisplayInfoSingleton__uget_lastHalfHeight(this_v)
     return 0
     return 0
 

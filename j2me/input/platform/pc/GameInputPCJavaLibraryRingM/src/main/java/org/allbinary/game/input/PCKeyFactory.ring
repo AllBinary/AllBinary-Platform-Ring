@@ -370,7 +370,7 @@ func PCKeyFactory__init_0 this_v
     ok
     return PCKeyFactory__initFields(this_v)
     return 0
-func PCKeyFactory__new_0
+func PCKeyFactory__new_0 
     this_v = 0
     PCKeyFactory__clinit()
     this_v = jnew(jcid_PCKeyFactory, jsize_PCKeyFactory)
@@ -382,79 +382,79 @@ func PCKeyFactory__new_0
     return 0
 func PCKeyFactory__s_getInstance_0
     PCKeyFactory__clinit()
-    return PCKeyFactory__sget_SINGLETON()
+        return PCKeyFactory__sget_SINGLETON()
     return 0
     return 0
-func PCKeyFactory__m_isSubmission_1__pO this_v, p_input
+func PCKeyFactory__m_isSubmission_1__pO__xInput this_v, p_input
     l_input = 0
     l_input = p_input
-    if ((l_input = PCKeyFactory__uget_ENTER(this_v)) != 0)
-        return 1
-    ok
+        if ((l_input = PCKeyFactory__uget_ENTER(this_v)) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
-    return 0
-func PCKeyFactory__m_isDelete_1__pO this_v, p_input
+func PCKeyFactory__m_isDelete_1__pO__xInput this_v, p_input
     l_input = 0
     l_input = p_input
-    if ((l_input = PCKeyFactory__uget_DEL(this_v)) != 0)
-        return 1
-    ok
+        if ((l_input = PCKeyFactory__uget_DEL(this_v)) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
-    return 0
-func PCKeyFactory__m_isBackSpace_1__pO this_v, p_input
+func PCKeyFactory__m_isBackSpace_1__pO__xInput this_v, p_input
     l_input = 0
     l_input = p_input
-    if ((l_input = PCKeyFactory__uget_BACK_SPACE(this_v)) != 0)
-        return 1
-    ok
+        if ((l_input = PCKeyFactory__uget_BACK_SPACE(this_v)) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
-    return 0
-func PCKeyFactory__m_isUp_1__pO this_v, p_input
+func PCKeyFactory__m_isUp_1__pO__xInput this_v, p_input
     l_input = 0
     l_input = p_input
-    if ((((l_input = PCKeyFactory__uget_DPAD_UP(this_v)) != 0) or ((l_input = PCKeyFactory__uget_DPAD_UP2(this_v)) != 0)) != 0)
-        return 1
-    ok
+        if ((((l_input = PCKeyFactory__uget_DPAD_UP(this_v)) != 0) or ((l_input = PCKeyFactory__uget_DPAD_UP2(this_v)) != 0)) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
-    return 0
-func PCKeyFactory__m_isDown_1__pO this_v, p_input
+func PCKeyFactory__m_isDown_1__pO__xInput this_v, p_input
     l_input = 0
     l_input = p_input
-    if ((((l_input = PCKeyFactory__uget_DPAD_DOWN(this_v)) != 0) or ((l_input = PCKeyFactory__uget_DPAD_DOWN2(this_v)) != 0)) != 0)
-        return 1
-    ok
+        if ((((l_input = PCKeyFactory__uget_DPAD_DOWN(this_v)) != 0) or ((l_input = PCKeyFactory__uget_DPAD_DOWN2(this_v)) != 0)) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
-    return 0
-func PCKeyFactory__m_isLeft_1__pO this_v, p_input
+func PCKeyFactory__m_isLeft_1__pO__xInput this_v, p_input
     l_input = 0
     l_input = p_input
-    if ((((l_input = PCKeyFactory__uget_DPAD_LEFT(this_v)) != 0) or ((l_input = PCKeyFactory__uget_DPAD_LEFT2(this_v)) != 0)) != 0)
-        return 1
-    ok
+        if ((((l_input = PCKeyFactory__uget_DPAD_LEFT(this_v)) != 0) or ((l_input = PCKeyFactory__uget_DPAD_LEFT2(this_v)) != 0)) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
-    return 0
-func PCKeyFactory__m_isRight_1__pO this_v, p_input
+func PCKeyFactory__m_isRight_1__pO__xInput this_v, p_input
     l_input = 0
     l_input = p_input
-    if ((((l_input = PCKeyFactory__uget_DPAD_RIGHT(this_v)) != 0) or ((l_input = PCKeyFactory__uget_DPAD_RIGHT2(this_v)) != 0)) != 0)
-        return 1
-    ok
+        if ((((l_input = PCKeyFactory__uget_DPAD_RIGHT(this_v)) != 0) or ((l_input = PCKeyFactory__uget_DPAD_RIGHT2(this_v)) != 0)) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
-    return 0
-func PCKeyFactory__m_isEnter_1__pO this_v, p_input
+func PCKeyFactory__m_isEnter_1__pO__xInput this_v, p_input
     l_input = 0
     l_input = p_input
-    if ((l_input = PCKeyFactory__uget_ENTER(this_v)) != 0)
-        return 1
-    ok
-    return 0
+        if ((l_input = PCKeyFactory__uget_ENTER(this_v)) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

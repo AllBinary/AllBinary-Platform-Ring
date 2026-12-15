@@ -57,7 +57,7 @@ func SystemProperties__initFields this_v
     return 0
 func SystemProperties__s_getInstance_0
     SystemProperties__clinit()
-    return SystemProperties__sget_instance()
+        return SystemProperties__sget_instance()
     return 0
     return 0
 func SystemProperties__init_0 this_v
@@ -68,7 +68,7 @@ func SystemProperties__init_0 this_v
     SystemProperties__initFields(this_v)
     return 0
     return 0
-func SystemProperties__new_0
+func SystemProperties__new_0 
     this_v = 0
     SystemProperties__clinit()
     this_v = jnew(jcid_SystemProperties, jsize_SystemProperties)
@@ -79,19 +79,19 @@ func SystemProperties__new_0
     return this_v
     return 0
 func SystemProperties__m_getName_0 this_v
-    return System__s_getProperty_1__hS(SystemProperties__uget_OS_NAME(this_v))
+        return System__s_getProperty_1__hS(SystemProperties__uget_OS_NAME(this_v))
     return 0
     return 0
 func SystemProperties__m_getArch_0 this_v
-    return System__s_getProperty_1__hS(SystemProperties__uget_OS_ARCH(this_v))
+        return System__s_getProperty_1__hS(SystemProperties__uget_OS_ARCH(this_v))
     return 0
     return 0
 func SystemProperties__m_getVersion_0 this_v
-    return System__s_getProperty_1__hS(SystemProperties__uget_OS_VERSION(this_v))
+        return System__s_getProperty_1__hS(SystemProperties__uget_OS_VERSION(this_v))
     return 0
     return 0
 func SystemProperties__m_getUserHomePath_0 this_v
-    return System__s_getProperty_1__hS(SystemProperties__uget_USER_HOME(this_v))
+        return System__s_getProperty_1__hS(SystemProperties__uget_USER_HOME(this_v))
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

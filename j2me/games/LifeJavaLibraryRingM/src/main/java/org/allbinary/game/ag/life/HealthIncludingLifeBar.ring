@@ -40,7 +40,7 @@ func HealthIncludingLifeBar__s_createHealthIncludingLifeBar_5__pOOOII p_layerInt
     l_healthInterface = p_healthInterface
     l_location = p_location
     l_direction = p_direction
-    return HealthIncludingLifeBar__new_5(l_layerInterface, l_life, l_healthInterface, HealthBarTwodAnimation__new_2(l_layerInterface, l_location), l_direction)
+        return HealthIncludingLifeBar__new_5(l_layerInterface, l_life, l_healthInterface, HealthBarTwodAnimation__new_2(l_layerInterface, l_location), l_direction)
     return 0
     return 0
 func HealthIncludingLifeBar__init_5 this_v, p_layerInterface, p_life, p_healthInterface, p_animationInterface, p_direction
@@ -59,18 +59,18 @@ func HealthIncludingLifeBar__init_5 this_v, p_layerInterface, p_life, p_healthIn
         return 0
     ok
     HealthIncludingLifeBar__initFields(this_v)
-    HealthIncludingLifeBar__uset_allbinaryLayer(this_v, l_layerInterface)
-    HealthIncludingLifeBar__uset_animationInterface(this_v, l_animationInterface)
-    HealthIncludingLifeBar__uset_life(this_v, l_life)
-    HealthIncludingLifeBar__uset_healthInterface(this_v, l_healthInterface)
-    jm_addListener_1__hO(HealthIncludingLifeBar__uget_healthInterface(this_v), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_onHealthChange_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        HealthIncludingLifeBar__uset_allbinaryLayer(this_v, l_layerInterface)
+        HealthIncludingLifeBar__uset_animationInterface(this_v, l_animationInterface)
+        HealthIncludingLifeBar__uset_life(this_v, l_life)
+        HealthIncludingLifeBar__uset_healthInterface(this_v, l_healthInterface)
+        jm_addListener_1__hO(HealthIncludingLifeBar__uget_healthInterface(this_v), this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_onHealthChange_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func HealthIncludingLifeBar__new_5 p_layerInterface, p_life, p_healthInterface, p_animationInterface, p_direction
@@ -84,28 +84,28 @@ func HealthIncludingLifeBar__new_5 p_layerInterface, p_life, p_healthInterface, 
     return this_v
     return 0
 func HealthIncludingLifeBar__m_onHealthChange_0 this_v
-    jm_onHealthChange_1__hI(HealthIncludingLifeBar__uget_animationInterface(this_v), jidiv((ji(jr_imul((ji((jm_getHealth_0(HealthIncludingLifeBar__uget_healthInterface(this_v)) + (ji(jr_imul(jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this_v)), jm_get_0(HealthIncludingLifeBar__uget_life(this_v)))))))), jm_getWidth_0(HealthIncludingLifeBar__uget_allbinaryLayer(this_v))))), (ji((jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this_v)) + (ji(jr_imul(jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this_v)), jm_getStartLives_0(HealthIncludingLifeBar__uget_life(this_v))))))))))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_onHealthChange_1__hI(HealthIncludingLifeBar__uget_animationInterface(this_v), jidiv((ji(jr_imul((ji((jm_getHealth_0(HealthIncludingLifeBar__uget_healthInterface(this_v)) + (ji(jr_imul(jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this_v)), jm_get_0(HealthIncludingLifeBar__uget_life(this_v)))))))), jm_getWidth_0(HealthIncludingLifeBar__uget_allbinaryLayer(this_v))))), (ji((jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this_v)) + (ji(jr_imul(jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this_v)), jm_getStartLives_0(HealthIncludingLifeBar__uget_life(this_v))))))))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func HealthIncludingLifeBar__m_paint_1__pO this_v, p_graphics
+func HealthIncludingLifeBar__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paintXY_3__hOII(HealthIncludingLifeBar__uget_animationInterface(this_v), l_graphics, 0, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paintXY_3__hOII__xGraphics_int_int(HealthIncludingLifeBar__uget_animationInterface(this_v), l_graphics, 0, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func HealthIncludingLifeBar__m_paintThreed_1__pO this_v, p_graphics
+func HealthIncludingLifeBar__m_paintThreed_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paintThreedXYZ_4__hOIII(HealthIncludingLifeBar__uget_animationInterface(this_v), l_graphics, 0, 0, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(HealthIncludingLifeBar__uget_animationInterface(this_v), l_graphics, 0, 0, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

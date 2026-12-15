@@ -47,7 +47,7 @@ func BasicTerrainInfo__init_1 this_v, p_angle
         return 0
     ok
     BasicTerrainInfo__initFields(this_v)
-    BasicTerrainInfo__uset_angle(this_v, l_angle)
+        BasicTerrainInfo__uset_angle(this_v, l_angle)
     return 0
     return 0
 func BasicTerrainInfo__new_1 p_angle
@@ -61,13 +61,13 @@ func BasicTerrainInfo__new_1 p_angle
     return this_v
     return 0
 func BasicTerrainInfo__m_getAngle_0 this_v
-    return BasicTerrainInfo__uget_angle(this_v)
+        return BasicTerrainInfo__uget_angle(this_v)
     return 0
     return 0
-func BasicTerrainInfo__m_setAngle_1__pO this_v, p_angle
+func BasicTerrainInfo__m_setAngle_1__pO__xAngle this_v, p_angle
     l_angle = 0
     l_angle = p_angle
-    BasicTerrainInfo__uset_angle(this_v, l_angle)
+        BasicTerrainInfo__uset_angle(this_v, l_angle)
     return 0
     return 0
 

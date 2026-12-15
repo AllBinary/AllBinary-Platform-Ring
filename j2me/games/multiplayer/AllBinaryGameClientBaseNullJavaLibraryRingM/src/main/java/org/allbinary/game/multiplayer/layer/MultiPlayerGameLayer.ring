@@ -38,11 +38,11 @@ func MultiPlayerGameLayer__init_5 this_v, p_remoteInfo, p_groupInterface, p_name
     l_name = p_name
     l_layerInfo = p_layerInfo
     l_viewPosition = p_viewPosition
-    CollidableDestroyableDamageableLayer__init_4(this_v, l_groupInterface, l_name, l_layerInfo, l_viewPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    MultiPlayerGameLayer__initFields(this_v)
+        CollidableDestroyableDamageableLayer__init_4(this_v, l_groupInterface, l_name, l_layerInfo, l_viewPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        MultiPlayerGameLayer__initFields(this_v)
     return 0
     return 0
 func MultiPlayerGameLayer__new_5 p_remoteInfo, p_groupInterface, p_name, p_layerInfo, p_viewPosition
@@ -56,7 +56,7 @@ func MultiPlayerGameLayer__new_5 p_remoteInfo, p_groupInterface, p_name, p_layer
     return this_v
     return 0
 func MultiPlayerGameLayer__m_getMultiplayerBehavior_0 this_v
-    return MultiplayerBehavior__sget_NULL_MULTIPLAYER_BEHAVIOR()
+        return MultiplayerBehavior__sget_NULL_MULTIPLAYER_BEHAVIOR()
     return 0
     return 0
 func MultiPlayerGameLayer__m_setPingInfo_1__pZ this_v, p_show
@@ -70,7 +70,7 @@ func MultiPlayerGameLayer__m_setFiring_1__pI this_v, p_firing
     return 0
     return 0
 func MultiPlayerGameLayer__m_getFiring_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 

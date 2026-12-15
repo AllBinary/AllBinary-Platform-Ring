@@ -45,7 +45,7 @@ func Processor__init_0 this_v
     ok
     return Processor__initFields(this_v)
     return 0
-func Processor__new_0
+func Processor__new_0 
     this_v = 0
     Processor__clinit()
     this_v = jnew(jcid_Processor, jsize_Processor)
@@ -57,7 +57,7 @@ func Processor__new_0
     return 0
 func Processor__s_getInstance_0
     Processor__clinit()
-    return Processor__sget_SINGLETON()
+        return Processor__sget_SINGLETON()
     return 0
     return 0
 func Processor__m_process_0 this_v

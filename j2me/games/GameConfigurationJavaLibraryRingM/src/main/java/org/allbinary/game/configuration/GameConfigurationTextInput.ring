@@ -79,18 +79,18 @@ func GameConfigurationTextInput__init_2 this_v, p_label, p_text
         return 0
     ok
     GameConfigurationTextInput__initFields(this_v)
-    jm_setText_1__hS(this_v, l_text)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setLabel_1__hS(this_v, l_label)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_put_2__hOO(GameConfigurationTextInput__sget_hashtable(), jm_getLabel_0(this_v), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setText_1__hS(this_v, l_text)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setLabel_1__hS(this_v, l_label)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_put_2__hOO(GameConfigurationTextInput__sget_hashtable(), jm_getLabel_0(this_v), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameConfigurationTextInput__new_2 p_label, p_text
@@ -109,43 +109,43 @@ func GameConfigurationTextInput__s_update_1__pO p_textField
     l_gameConfigurationTextInput = 0
     GameConfigurationTextInput__clinit()
     l_textField = p_textField
-    l_anyType = jm_getLabel_0(l_textField)
-    if (jexc != 0)
-        return 0
-    ok
-    l_gameConfigurationTextInput = jm_get_1__hO(GameConfigurationTextInput__sget_hashtable(), l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setText_1__hS(l_gameConfigurationTextInput, jm_getString_0(l_textField))
-    if (jexc != 0)
-        return 0
-    ok
+        l_anyType = jm_getLabel_0(l_textField)
+        if (jexc != 0)
+            return 0
+        ok
+        l_gameConfigurationTextInput = jm_get_1__hO__xAny(GameConfigurationTextInput__sget_hashtable(), l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setText_1__hS(l_gameConfigurationTextInput, jm_getString_0(l_textField))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameConfigurationTextInput__m_setText_1__pS this_v, p_text
     l_text = 0
     l_text = p_text
-    GameConfigurationTextInput__uset_text(this_v, l_text)
+        GameConfigurationTextInput__uset_text(this_v, l_text)
     return 0
     return 0
 func GameConfigurationTextInput__m_getText_0 this_v
-    return GameConfigurationTextInput__uget_text(this_v)
+        return GameConfigurationTextInput__uget_text(this_v)
     return 0
     return 0
 func GameConfigurationTextInput__m_setLabel_1__pS this_v, p_label
     l_label = 0
     l_label = p_label
-    GameConfigurationTextInput__uset_label(this_v, l_label)
+        GameConfigurationTextInput__uset_label(this_v, l_label)
     return 0
     return 0
 func GameConfigurationTextInput__m_getLabel_0 this_v
-    return GameConfigurationTextInput__uget_label(this_v)
+        return GameConfigurationTextInput__uget_label(this_v)
     return 0
     return 0
 func GameConfigurationTextInput__s_getHashtable_0
     GameConfigurationTextInput__clinit()
-    return GameConfigurationTextInput__sget_hashtable()
+        return GameConfigurationTextInput__sget_hashtable()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

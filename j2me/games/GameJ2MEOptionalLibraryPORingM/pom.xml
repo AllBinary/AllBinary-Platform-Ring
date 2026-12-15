@@ -63,7 +63,7 @@
         <module>../../../../workring/j2me/media/graphics/FormJSEJavaLibraryRingM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryRingM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryRingM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryRingM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryRingM</module>-->
 

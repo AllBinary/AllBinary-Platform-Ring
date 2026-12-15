@@ -45,7 +45,7 @@ func ProgressCanvasFactory__init_0 this_v
     ok
     return ProgressCanvasFactory__initFields(this_v)
     return 0
-func ProgressCanvasFactory__new_0
+func ProgressCanvasFactory__new_0 
     this_v = 0
     ProgressCanvasFactory__clinit()
     this_v = jnew(jcid_ProgressCanvasFactory, jsize_ProgressCanvasFactory)
@@ -57,18 +57,18 @@ func ProgressCanvasFactory__new_0
     return 0
 func ProgressCanvasFactory__s_getInstance_0
     ProgressCanvasFactory__clinit()
-    if ((ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        ProgressCanvasFactory__sset_PROGRESS_FORM_SCREEN(ProgressCanvas__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
-        if (jexc != 0)
-            return 0
+        if ((ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            ProgressCanvasFactory__sset_PROGRESS_FORM_SCREEN(ProgressCanvas__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN()
+        return ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN()
     return 0
     return 0
 func ProgressCanvasFactory__s_getLazyInstance_0
     ProgressCanvasFactory__clinit()
-    return NullPaintable__s_getInstance_0()
+        return NullPaintable__s_getInstance_0()
     return 0
     return 0
 

@@ -50,7 +50,7 @@ func GameLimitedCommandTextItemArrayFactory__init_0 this_v
     ok
     return GameLimitedCommandTextItemArrayFactory__initFields(this_v)
     return 0
-func GameLimitedCommandTextItemArrayFactory__new_0
+func GameLimitedCommandTextItemArrayFactory__new_0 
     this_v = 0
     GameLimitedCommandTextItemArrayFactory__clinit()
     this_v = jnew(jcid_GameLimitedCommandTextItemArrayFactory, jsize_GameLimitedCommandTextItemArrayFactory)
@@ -62,11 +62,11 @@ func GameLimitedCommandTextItemArrayFactory__new_0
     return 0
 func GameLimitedCommandTextItemArrayFactory__s_getInstance_0
     GameLimitedCommandTextItemArrayFactory__clinit()
-    return GameLimitedCommandTextItemArrayFactory__sget_instance()
+        return GameLimitedCommandTextItemArrayFactory__sget_instance()
     return 0
     return 0
 func GameLimitedCommandTextItemArrayFactory__m_getCommandTextItemArrayFactory_0 this_v
-    return GameLimitedCommandTextItemArrayFactory__uget_commandTextItemArrayFactory(this_v)
+        return GameLimitedCommandTextItemArrayFactory__uget_commandTextItemArrayFactory(this_v)
     return 0
     return 0
 

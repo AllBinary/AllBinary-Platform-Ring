@@ -45,13 +45,13 @@ func CountedPickedUpLayerInterfaceFactoryPool__init_0 this_v
         return 0
     ok
     CountedPickedUpLayerInterfaceFactoryPool__initFields(this_v)
-    CountedPickedUpLayerInterfaceFactoryPool__uset_list(this_v, BasicArrayListD__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        CountedPickedUpLayerInterfaceFactoryPool__uset_list(this_v, BasicArrayListD__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func CountedPickedUpLayerInterfaceFactoryPool__new_0
+func CountedPickedUpLayerInterfaceFactoryPool__new_0 
     this_v = 0
     CountedPickedUpLayerInterfaceFactoryPool__clinit()
     this_v = jnew(jcid_CountedPickedUpLayerInterfaceFactoryPool, jsize_CountedPickedUpLayerInterfaceFactoryPool)
@@ -62,20 +62,20 @@ func CountedPickedUpLayerInterfaceFactoryPool__new_0
     return this_v
     return 0
 func CountedPickedUpLayerInterfaceFactoryPool__m_getList_0 this_v
-    return CountedPickedUpLayerInterfaceFactoryPool__uget_list(this_v)
+        return CountedPickedUpLayerInterfaceFactoryPool__uget_list(this_v)
     return 0
     return 0
 func CountedPickedUpLayerInterfaceFactoryPool__s_getInstance_0
     CountedPickedUpLayerInterfaceFactoryPool__clinit()
-    return CountedPickedUpLayerInterfaceFactoryPool__sget_SINGLETON()
+        return CountedPickedUpLayerInterfaceFactoryPool__sget_SINGLETON()
     return 0
     return 0
 func CountedPickedUpLayerInterfaceFactoryPool__s_init_0
     CountedPickedUpLayerInterfaceFactoryPool__clinit()
-    CountedPickedUpLayerInterfaceFactoryPool__sset_SINGLETON(CountedPickedUpLayerInterfaceFactoryPool__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        CountedPickedUpLayerInterfaceFactoryPool__sset_SINGLETON(CountedPickedUpLayerInterfaceFactoryPool__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

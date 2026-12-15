@@ -45,7 +45,7 @@ func ImageCacheFactory__init_0 this_v
     ok
     return ImageCacheFactory__initFields(this_v)
     return 0
-func ImageCacheFactory__new_0
+func ImageCacheFactory__new_0 
     this_v = 0
     ImageCacheFactory__clinit()
     this_v = jnew(jcid_ImageCacheFactory, jsize_ImageCacheFactory)
@@ -57,7 +57,7 @@ func ImageCacheFactory__new_0
     return 0
 func ImageCacheFactory__s_getInstance_0
     ImageCacheFactory__clinit()
-    return ImageCacheFactory__sget_IMAGE_CACHE()
+        return ImageCacheFactory__sget_IMAGE_CACHE()
     return 0
     return 0
 func ImageCacheFactory__s_init_0

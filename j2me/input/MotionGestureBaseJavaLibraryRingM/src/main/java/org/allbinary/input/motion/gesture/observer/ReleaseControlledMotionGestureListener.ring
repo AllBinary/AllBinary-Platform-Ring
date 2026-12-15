@@ -56,11 +56,11 @@ func ReleaseControlledMotionGestureListener__init_1 this_v, p_signed
         return 0
     ok
     ReleaseControlledMotionGestureListener__initFields(this_v)
-    jm_putF_3__hSOS(ReleaseControlledMotionGestureListener__uget_logUtil(this_v), jgetf_START(ReleaseControlledMotionGestureListener__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(ReleaseControlledMotionGestureListener__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    ReleaseControlledMotionGestureListener__uset_signed(this_v, l_signed)
+        jm_putF_3__hSOS(ReleaseControlledMotionGestureListener__uget_logUtil(this_v), jgetf_START(ReleaseControlledMotionGestureListener__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(ReleaseControlledMotionGestureListener__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        ReleaseControlledMotionGestureListener__uset_signed(this_v, l_signed)
     return 0
     return 0
 func ReleaseControlledMotionGestureListener__new_1 p_signed
@@ -73,168 +73,168 @@ func ReleaseControlledMotionGestureListener__new_1 p_signed
     ok
     return this_v
     return 0
-func ReleaseControlledMotionGestureListener__m_onEvent_1__pO this_v, p_eventObject
+func ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
     l_eventObject = 0
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(ReleaseControlledMotionGestureListener__uget_commonStrings(this_v)), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(ReleaseControlledMotionGestureListener__uget_commonStrings(this_v)), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO this_v, p_ev
+func ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent this_v, p_ev
     l_ev = 0
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this_v, l_ev)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_v, l_ev)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO this_v, p_ev
+func ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent this_v, p_ev
     l_ev = 0
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this_v, l_ev)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_v, l_ev)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO this_v, p_ev
+func ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent this_v, p_ev
     l_ev = 0
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this_v, l_ev)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_v, l_ev)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO this_v, p_ev
+func ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent this_v, p_ev
     l_ev = 0
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this_v, l_ev)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_v, l_ev)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO this_v, p_ev
+func ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent this_v, p_ev
     l_ev = 0
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this_v, l_ev)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_v, l_ev)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO this_v, p_ev
+func ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent this_v, p_ev
     l_ev = 0
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this_v, l_ev)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_v, l_ev)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO this_v, p_ev
+func ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent this_v, p_ev
     l_ev = 0
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this_v, l_ev)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_v, l_ev)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO this_v, p_ev
+func ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent this_v, p_ev
     l_ev = 0
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this_v, l_ev)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_v, l_ev)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO this_v, p_ev
+func ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent this_v, p_ev
     l_ev = 0
     l_ev = p_ev
-    ReleaseControlledMotionGestureListener__uset_isMouseGestureOccurring(this_v, 1)
-    ReleaseControlledMotionGestureListener__uset_currentMotionGesture(this_v, jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_onMotionGestureEvent_1__hO(this_v, l_ev)
-    if (jexc != 0)
-        return 0
-    ok
+        ReleaseControlledMotionGestureListener__uset_isMouseGestureOccurring(this_v, 1)
+        ReleaseControlledMotionGestureListener__uset_currentMotionGesture(this_v, jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_v, l_ev)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO this_v, p_motionGestureEvent
+func ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent this_v, p_motionGestureEvent
     l_motionGestureEvent = 0
     l_motionGestureEvent = p_motionGestureEvent
     return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_released_1__pO this_v, p_ev
+func ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent this_v, p_ev
     l_ev = 0
     l_e = 0
     l_ev = p_ev
-    while 1
-        if ((ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring(this_v) = 0) != 0)
-            return 0
-        ok
-        ReleaseControlledMotionGestureListener__uset_isMouseGestureOccurring(this_v, 0)
-        jm_onMotionGestureCompleted_1__hO(ReleaseControlledMotionGestureListener__uget_signed(this_v), ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this_v))
-        if (jexc != 0)
+        while 1
+            if ((ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring(this_v) = 0) != 0)
+                return 0
+            ok
+            ReleaseControlledMotionGestureListener__uset_isMouseGestureOccurring(this_v, 0)
+            jm_onMotionGestureCompleted_1__hO(ReleaseControlledMotionGestureListener__uget_signed(this_v), ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            jm_clear_0(ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this_v))
+            if (jexc != 0)
+                exit
+            ok
             exit
-        ok
-        jm_clear_0(ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(ReleaseControlledMotionGestureListener__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(ReleaseControlledMotionGestureListener__uget_commonStrings(this_v))), jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))), this_v, jr_str(jr_lit("jls_07f0f8afd997460f")), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO this_v, p_ev
-    l_ev = 0
-    l_motionGestureInput = 0
-    l_ev = p_ev
-    if ((ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring(this_v) = 0) != 0)
-        return 0
-    ok
-    l_motionGestureInput = jm_getMotionGesture_0(l_ev)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_motionGestureInput = jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())) != 0)
-        jm_onPressedMotionGestureEvent_1__hO(this_v, l_ev)
-        if (jexc != 0)
-            return 0
-        ok
-    but ((l_motionGestureInput = jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())) != 0)
-        jm_released_1__hO(this_v, l_ev)
-        if (jexc != 0)
-            return 0
-        ok
-    else
-        if ((ReleaseControlledMotionGestureListener__uget_currentMotionGesture(this_v) != l_motionGestureInput) != 0)
-            ReleaseControlledMotionGestureListener__uset_currentMotionGesture(this_v, l_motionGestureInput)
-            jm_add_1__hU(ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this_v), jm_getMotionGesture_0(l_ev))
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(ReleaseControlledMotionGestureListener__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(ReleaseControlledMotionGestureListener__uget_commonStrings(this_v))), jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))), this_v, jr_str(jr_lit("jls_07f0f8afd997460f")), l_e)
             if (jexc != 0)
                 return 0
             ok
         ok
-    ok
+        if (jexc != 0)
+            return 0
+        ok
+    return 0
+    return 0
+func ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent this_v, p_ev
+    l_ev = 0
+    l_motionGestureInput = 0
+    l_ev = p_ev
+        if ((ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring(this_v) = 0) != 0)
+            return 0
+        ok
+        l_motionGestureInput = jm_getMotionGesture_0(l_ev)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_motionGestureInput = jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())) != 0)
+            jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this_v, l_ev)
+            if (jexc != 0)
+                return 0
+            ok
+        but ((l_motionGestureInput = jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())) != 0)
+            jm_released_1__hO__xMotionGestureEvent(this_v, l_ev)
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            if ((ReleaseControlledMotionGestureListener__uget_currentMotionGesture(this_v) != l_motionGestureInput) != 0)
+                ReleaseControlledMotionGestureListener__uset_currentMotionGesture(this_v, l_motionGestureInput)
+                jm_add_1__hU(ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this_v), jm_getMotionGesture_0(l_ev))
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

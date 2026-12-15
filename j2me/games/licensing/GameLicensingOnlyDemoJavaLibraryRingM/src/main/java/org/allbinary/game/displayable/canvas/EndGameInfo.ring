@@ -55,7 +55,7 @@ func EndGameInfo__init_0 this_v
     ok
     return EndGameInfo__initFields(this_v)
     return 0
-func EndGameInfo__new_0
+func EndGameInfo__new_0 
     this_v = 0
     EndGameInfo__clinit()
     this_v = jnew(jcid_EndGameInfo, jsize_EndGameInfo)
@@ -65,50 +65,50 @@ func EndGameInfo__new_0
     ok
     return this_v
     return 0
-func EndGameInfo__m_update_2__pOO this_v, p_gameInfo, p_myCanvas
+func EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas this_v, p_gameInfo, p_myCanvas
     l_gameInfo = 0
     l_myCanvas = 0
     l_gameInfo = p_gameInfo
     l_myCanvas = p_myCanvas
-    if (jm_isLastLevel_0(l_gameInfo) != 0)
-        jm_setWinStr_1__hS(this_v, EndGameInfo__uget_TEASER_DEMO_GAME_END_LAST_LEVEL(this_v))
-        if (jexc != 0)
-            return 0
+        if (jm_isLastLevel_0(l_gameInfo) != 0)
+            jm_setWinStr_1__hS(this_v, EndGameInfo__uget_TEASER_DEMO_GAME_END_LAST_LEVEL(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_setGameOverStr_1__hS(this_v, EndGameInfo__uget_TEASER_DEMO_GAME_END_LAST_LEVEL(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_setWinStr_1__hS(this_v, EndGameInfo__uget_NORMAL_GAME_OVER_WIN(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_setGameOverStr_1__hS(this_v, EndGameInfo__uget_TEASER_DEMO_GAME_END(this_v))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_setGameOverStr_1__hS(this_v, EndGameInfo__uget_TEASER_DEMO_GAME_END_LAST_LEVEL(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-    else
-        jm_setWinStr_1__hS(this_v, EndGameInfo__uget_NORMAL_GAME_OVER_WIN(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_setGameOverStr_1__hS(this_v, EndGameInfo__uget_TEASER_DEMO_GAME_END(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 func EndGameInfo__m_getGameOverStr_0 this_v
-    return EndGameInfo__uget_gameOverStr(this_v)
+        return EndGameInfo__uget_gameOverStr(this_v)
     return 0
     return 0
 func EndGameInfo__m_setGameOverStr_1__pS this_v, p_gameOverStr
     l_gameOverStr = 0
     l_gameOverStr = p_gameOverStr
-    EndGameInfo__uset_gameOverStr(this_v, l_gameOverStr)
+        EndGameInfo__uset_gameOverStr(this_v, l_gameOverStr)
     return 0
     return 0
 func EndGameInfo__m_getWinStr_0 this_v
-    return EndGameInfo__uget_winStr(this_v)
+        return EndGameInfo__uget_winStr(this_v)
     return 0
     return 0
 func EndGameInfo__m_setWinStr_1__pS this_v, p_winStr
     l_winStr = 0
     l_winStr = p_winStr
-    EndGameInfo__uset_winStr(this_v, l_winStr)
+        EndGameInfo__uset_winStr(this_v, l_winStr)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

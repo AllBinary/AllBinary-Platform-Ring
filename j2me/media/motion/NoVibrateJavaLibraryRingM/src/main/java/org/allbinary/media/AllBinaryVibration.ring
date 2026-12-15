@@ -46,7 +46,7 @@ func AllBinaryVibration__init_0 this_v
     AllBinaryVibration__initFields(this_v)
     return 0
     return 0
-func AllBinaryVibration__new_0
+func AllBinaryVibration__new_0 
     this_v = 0
     AllBinaryVibration__clinit()
     this_v = jnew(jcid_AllBinaryVibration, jsize_AllBinaryVibration)
@@ -58,19 +58,19 @@ func AllBinaryVibration__new_0
     return 0
 func AllBinaryVibration__s_getInstance_0
     AllBinaryVibration__clinit()
-    return AllBinaryVibration__sget_VIBRATION()
+        return AllBinaryVibration__sget_VIBRATION()
     return 0
     return 0
 func AllBinaryVibration__s_init_0
     AllBinaryVibration__clinit()
-    if ((jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))) = 0) != 0)
-        AllBinaryVibration__sset_VIBRATION(AllBinaryNoVibration__sget_NO_VIBRATION())
-    else
-        AllBinaryVibration__sset_VIBRATION(AllBinaryVibration__new_0())
-        if (jexc != 0)
-            return 0
+        if ((jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))) = 0) != 0)
+            AllBinaryVibration__sset_VIBRATION(AllBinaryNoVibration__sget_NO_VIBRATION())
+        else
+            AllBinaryVibration__sset_VIBRATION(AllBinaryVibration__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 func AllBinaryVibration__m_vibrate_3__pIII this_v, p_duration, p_type, p_volume

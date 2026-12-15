@@ -40,7 +40,7 @@ func VectorAnimationUtil__initFields this_v
     return 0
 func VectorAnimationUtil__s_getInstance_0
     VectorAnimationUtil__clinit()
-    return VectorAnimationUtil__sget_instance()
+        return VectorAnimationUtil__sget_instance()
     return 0
     return 0
 func VectorAnimationUtil__init_0 this_v
@@ -51,7 +51,7 @@ func VectorAnimationUtil__init_0 this_v
     VectorAnimationUtil__initFields(this_v)
     return 0
     return 0
-func VectorAnimationUtil__new_0
+func VectorAnimationUtil__new_0 
     this_v = 0
     VectorAnimationUtil__clinit()
     this_v = jnew(jcid_VectorAnimationUtil, jsize_VectorAnimationUtil)
@@ -61,7 +61,7 @@ func VectorAnimationUtil__new_0
     ok
     return this_v
     return 0
-func VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI this_v, p_vector, p_pointsPerFrame
+func VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int this_v, p_vector, p_pointsPerFrame
     l_vector = 0
     l_pointsPerFrame = 0
     l_size = 0
@@ -74,64 +74,64 @@ func VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFram
     jfirst_N66784 = 0
     l_vector = p_vector
     l_pointsPerFrame = p_pointsPerFrame
-    l_size = jm_size_0(l_vector)
-    if (jexc != 0)
-        return 0
-    ok
-    l_points = jr_newArray3(l_size, l_pointsPerFrame, 2)
-    if (jexc != 0)
-        return 0
-    ok
-    l_nextBasicArrayList = 0
-    l_framePoints = 0
-    l_index = 0
-    jfirst_N66680 = 1
-    while 1
-        if (not (jfirst_N66680 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N66680 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_nextBasicArrayList = jr_aget(jgetf_objectArray(l_vector), l_index)
+        l_size = jm_size_0(l_vector)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this_v, l_nextBasicArrayList)
+        l_points = jr_newArray3(l_size, l_pointsPerFrame, 2)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_pointIndex = 0
-        jfirst_N66784 = 1
+        l_nextBasicArrayList = 0
+        l_framePoints = 0
+        l_index = 0
+        jfirst_N66680 = 1
         while 1
-            if (not (jfirst_N66784 != 0))
-                l_pointIndex = ji((l_pointIndex + 1))
+            if (not (jfirst_N66680 != 0))
+                l_index = ji((l_index + 1))
             ok
-            jfirst_N66784 = 0
-            if (not ((l_pointIndex < jr_alen(l_framePoints)) != 0))
+            jfirst_N66680 = 0
+            if (not ((l_index < l_size) != 0))
                 exit
             ok
-            jr_aset(jr_aget(jr_aget(l_points, l_index), l_pointIndex), 0, jr_aget(jr_aget(l_framePoints, l_pointIndex), 0))
+            l_nextBasicArrayList = jr_aget(jgetf_objectArray(l_vector), l_index)
             if (jexc != 0)
                 exit
             ok
-            jr_aset(jr_aget(jr_aget(l_points, l_index), l_pointIndex), 1, jr_aget(jr_aget(l_framePoints, l_pointIndex), 1))
+            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this_v, l_nextBasicArrayList)
+            if (jexc != 0)
+                exit
+            ok
+            l_pointIndex = 0
+            jfirst_N66784 = 1
+            while 1
+                if (not (jfirst_N66784 != 0))
+                    l_pointIndex = ji((l_pointIndex + 1))
+                ok
+                jfirst_N66784 = 0
+                if (not ((l_pointIndex < jr_alen(l_framePoints)) != 0))
+                    exit
+                ok
+                jr_aset(jr_aget(jr_aget(l_points, l_index), l_pointIndex), 0, jr_aget(jr_aget(l_framePoints, l_pointIndex), 0))
+                if (jexc != 0)
+                    exit
+                ok
+                jr_aset(jr_aget(jr_aget(l_points, l_index), l_pointIndex), 1, jr_aget(jr_aget(l_framePoints, l_pointIndex), 1))
+                if (jexc != 0)
+                    exit
+                ok
+            end
             if (jexc != 0)
                 exit
             ok
         end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_points
+        return l_points
     return 0
     return 0
-func VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO this_v, p_vector
+func VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList this_v, p_vector
     l_vector = 0
     l_size = 0
     l_points = 0
@@ -142,68 +142,68 @@ func VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO this_v, p_
     l_pointIndex = 0
     jfirst_N67548 = 0
     l_vector = p_vector
-    l_size = jm_size_0(l_vector)
-    if (jexc != 0)
-        return 0
-    ok
-    l_points = jr_newArray3(l_size, 0, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    l_nextBasicArrayList = 0
-    l_framePoints = 0
-    l_index = 0
-    jfirst_N67376 = 1
-    while 1
-        if (not (jfirst_N67376 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N67376 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_nextBasicArrayList = jr_aget(jgetf_objectArray(l_vector), l_index)
+        l_size = jm_size_0(l_vector)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this_v, l_nextBasicArrayList)
+        l_points = jr_newArray3(l_size, 0, 0)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jr_aset(l_points, l_index, jr_newArray2(jr_alen(l_framePoints), 2))
-        if (jexc != 0)
-            exit
-        ok
-        l_pointIndex = 0
-        jfirst_N67548 = 1
+        l_nextBasicArrayList = 0
+        l_framePoints = 0
+        l_index = 0
+        jfirst_N67376 = 1
         while 1
-            if (not (jfirst_N67548 != 0))
-                l_pointIndex = ji((l_pointIndex + 1))
+            if (not (jfirst_N67376 != 0))
+                l_index = ji((l_index + 1))
             ok
-            jfirst_N67548 = 0
-            if (not ((l_pointIndex < jr_alen(l_framePoints)) != 0))
+            jfirst_N67376 = 0
+            if (not ((l_index < l_size) != 0))
                 exit
             ok
-            jr_aset(jr_aget(jr_aget(l_points, l_index), l_pointIndex), 0, jr_aget(jr_aget(l_framePoints, l_pointIndex), 0))
+            l_nextBasicArrayList = jr_aget(jgetf_objectArray(l_vector), l_index)
             if (jexc != 0)
                 exit
             ok
-            jr_aset(jr_aget(jr_aget(l_points, l_index), l_pointIndex), 1, jr_aget(jr_aget(l_framePoints, l_pointIndex), 1))
+            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this_v, l_nextBasicArrayList)
+            if (jexc != 0)
+                exit
+            ok
+            jr_aset(l_points, l_index, jr_newArray2(jr_alen(l_framePoints), 2))
+            if (jexc != 0)
+                exit
+            ok
+            l_pointIndex = 0
+            jfirst_N67548 = 1
+            while 1
+                if (not (jfirst_N67548 != 0))
+                    l_pointIndex = ji((l_pointIndex + 1))
+                ok
+                jfirst_N67548 = 0
+                if (not ((l_pointIndex < jr_alen(l_framePoints)) != 0))
+                    exit
+                ok
+                jr_aset(jr_aget(jr_aget(l_points, l_index), l_pointIndex), 0, jr_aget(jr_aget(l_framePoints, l_pointIndex), 0))
+                if (jexc != 0)
+                    exit
+                ok
+                jr_aset(jr_aget(jr_aget(l_points, l_index), l_pointIndex), 1, jr_aget(jr_aget(l_framePoints, l_pointIndex), 1))
+                if (jexc != 0)
+                    exit
+                ok
+            end
             if (jexc != 0)
                 exit
             ok
         end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_points
+        return l_points
     return 0
     return 0
-func VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO this_v, p_list
+func VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList this_v, p_list
     l_list = 0
     l_points = 0
     l_size = 0
@@ -211,41 +211,41 @@ func VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO this_v, p_
     jfirst_N68045 = 0
     l_nextPoint = 0
     l_list = p_list
-    l_points = jr_newArray2(jm_size_0(l_list), 2)
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jm_size_0(l_list)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N68045 = 1
-    while 1
-        if (not (jfirst_N68045 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N68045 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_nextPoint = jr_aget(jgetf_objectArray(l_list), l_index)
+        l_points = jr_newArray2(jm_size_0(l_list), 2)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jr_aset(jr_aget(l_points, l_index), 0, jm_getX_0(l_nextPoint))
+        l_size = jm_size_0(l_list)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jr_aset(jr_aget(l_points, l_index), 1, jm_getY_0(l_nextPoint))
+        l_index = 0
+        jfirst_N68045 = 1
+        while 1
+            if (not (jfirst_N68045 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N68045 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_nextPoint = jr_aget(jgetf_objectArray(l_list), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            jr_aset(jr_aget(l_points, l_index), 0, jm_getX_0(l_nextPoint))
+            if (jexc != 0)
+                exit
+            ok
+            jr_aset(jr_aget(l_points, l_index), 1, jm_getY_0(l_nextPoint))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_points
+        return l_points
     return 0
     return 0
 

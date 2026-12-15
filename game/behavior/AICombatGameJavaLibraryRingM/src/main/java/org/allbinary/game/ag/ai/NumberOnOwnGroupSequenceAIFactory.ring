@@ -39,7 +39,7 @@ func NumberOnOwnGroupSequenceAIFactory__init_0 this_v
     ok
     return NumberOnOwnGroupSequenceAIFactory__initFields(this_v)
     return 0
-func NumberOnOwnGroupSequenceAIFactory__new_0
+func NumberOnOwnGroupSequenceAIFactory__new_0 
     this_v = 0
     NumberOnOwnGroupSequenceAIFactory__clinit()
     this_v = jnew(jcid_NumberOnOwnGroupSequenceAIFactory, jsize_NumberOnOwnGroupSequenceAIFactory)
@@ -49,7 +49,7 @@ func NumberOnOwnGroupSequenceAIFactory__new_0
     ok
     return this_v
     return 0
-func NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO this_v, p_hashtable, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput
+func NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput this_v, p_hashtable, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput
     l_hashtable = 0
     l_artificialIntelligenceInterface = 0
     l_ownerLayerInterface = 0
@@ -57,116 +57,116 @@ func NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO this_v, p_hashtab
     l_integerArray = 0
     l_list = 0
     l_index = 0
-    jfirst_N71220 = 0
+    jfirst_N71278 = 0
     l_integerCanBeNull = 0
     l_stringBuffer = 0
     l_commonStrings = 0
     l_numberOnSameTeam = 0
-    jfirst_N71984 = 0
+    jfirst_N72042 = 0
     l_hashtable = p_hashtable
     l_artificialIntelligenceInterface = p_artificialIntelligenceInterface
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    l_integerArray = jgetf_NUMBER_ON_SAME_TEAM_SEQUENCE(NumberInSameGroupSequence__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_list = BasicArrayListD__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N71220 = 1
-    while 1
-        if (not (jfirst_N71220 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N71220 = 0
-        if (not ((l_index < jr_alen(l_integerArray)) != 0))
-            exit
-        ok
-        l_integerCanBeNull = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index))
-        if (jexc != 0)
-            exit
-        ok
-        if ((l_integerCanBeNull = 0) != 0)
-            exit
-        ok
-        jm_add_1__hO(l_list, l_integerCanBeNull)
-        if (jexc != 0)
-            exit
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5a2ea375b48c6453")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_list))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4e64019b47b84a16")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jr_alen(l_artificialIntelligenceInterface))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c0aa03f5a9c76c7f")))
-    if (jexc != 0)
-        return 0
-    ok
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(NumberOnOwnGroupSequenceAIFactory__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jgetf_GET_INSTANCE(l_commonStrings))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((ji((jr_alen(l_artificialIntelligenceInterface) - 1)) > jm_size_0(l_list)) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_4949687ebd46562f"))))
+        l_integerArray = jgetf_NUMBER_ON_SAME_TEAM_SEQUENCE(NumberInSameGroupSequence__s_getInstance_0())
         if (jexc != 0)
             return 0
         ok
-    ok
-    if ((ji((jr_alen(l_artificialIntelligenceInterface) - 1)) < jm_size_0(l_list)) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_ee4fb2284d233a54"))))
+        l_list = BasicArrayListD__new_0()
         if (jexc != 0)
             return 0
         ok
-    ok
-    l_numberOnSameTeam = jr_newArray(jm_size_0(l_list))
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N71984 = 1
-    while 1
-        if (not (jfirst_N71984 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N71984 = 0
-        if (not ((l_index < jr_alen(l_numberOnSameTeam)) != 0))
-            exit
-        ok
-        jr_aset(l_numberOnSameTeam, l_index, jr_aget(jgetf_objectArray(l_list), l_index))
+        l_index = 0
+        jfirst_N71278 = 1
+        while 1
+            if (not (jfirst_N71278 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N71278 = 0
+            if (not ((l_index < jr_alen(l_integerArray)) != 0))
+                exit
+            ok
+            l_integerCanBeNull = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index))
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_integerCanBeNull = 0) != 0)
+                exit
+            ok
+            jm_add_1__hO__xAny(l_list, l_integerCanBeNull)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return NumberOnOwnGroupSequenceAI__new_4(l_numberOnSameTeam, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5a2ea375b48c6453")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_list))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4e64019b47b84a16")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jr_alen(l_artificialIntelligenceInterface))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c0aa03f5a9c76c7f")))
+        if (jexc != 0)
+            return 0
+        ok
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(NumberOnOwnGroupSequenceAIFactory__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jgetf_GET_INSTANCE(l_commonStrings))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((ji((jr_alen(l_artificialIntelligenceInterface) - 1)) > jm_size_0(l_list)) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_4949687ebd46562f"))))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if ((ji((jr_alen(l_artificialIntelligenceInterface) - 1)) < jm_size_0(l_list)) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_ee4fb2284d233a54"))))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        l_numberOnSameTeam = jr_newArray(jm_size_0(l_list))
+        if (jexc != 0)
+            return 0
+        ok
+        l_index = 0
+        jfirst_N72042 = 1
+        while 1
+            if (not (jfirst_N72042 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N72042 = 0
+            if (not ((l_index < jr_alen(l_numberOnSameTeam)) != 0))
+                exit
+            ok
+            jr_aset(l_numberOnSameTeam, l_index, jr_aget(jgetf_objectArray(l_list), l_index))
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        return NumberOnOwnGroupSequenceAI__new_4(l_numberOnSameTeam, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

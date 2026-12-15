@@ -36,7 +36,7 @@ func GameType__init_1 this_v, p_name
         return 0
     ok
     GameType__initFields(this_v)
-    GameType__uset_name(this_v, l_name)
+        GameType__uset_name(this_v, l_name)
     return 0
     return 0
 func GameType__new_1 p_name
@@ -50,7 +50,7 @@ func GameType__new_1 p_name
     return this_v
     return 0
 func GameType__m_toString_0 this_v
-    return GameType__uget_name(this_v)
+        return GameType__uget_name(this_v)
     return 0
     return 0
 

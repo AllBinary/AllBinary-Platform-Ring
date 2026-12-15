@@ -46,34 +46,34 @@ func BasicColor__init_3 this_v, p_alphaValue, p_value, p_name
         return 0
     ok
     BasicColor__initFields(this_v)
-    BasicColor__uset_name(this_v, l_name)
-    l_tempValue = 0
-    l_basicColorUtil = BasicColorUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (jgetf_isAlpha(l_basicColorUtil) != 0)
-        if (jgetf_ffOpaque(l_basicColorUtil) != 0)
-            l_tempValue = (jr_or(l_alphaValue, l_value))
-        else
-            l_tempValue = (jr_or(0, l_value))
+        BasicColor__uset_name(this_v, l_name)
+        l_tempValue = 0
+        l_basicColorUtil = BasicColorUtil__s_getInstance_0()
+        if (jexc != 0)
+            return 0
         ok
-    else
-        l_tempValue = l_value
-    ok
-    l_alphaInt = ((jr_and((jishr(l_tempValue, 24)), 255)))
-    BasicColor__uset_alpha(this_v, jr_i16(l_alphaInt))
-    BasicColor__uset_alphaComponent(this_v, jr_f32(jr_ddiv((jr_f32(l_alphaInt)), 255.0)))
-    l_redInt = ((jr_and((jishr(l_tempValue, 16)), 255)))
-    BasicColor__uset_red(this_v, jr_i16(l_redInt))
-    BasicColor__uset_redComponent(this_v, jr_f32(jr_ddiv((jr_f32(l_redInt)), 255.0)))
-    l_greenInt = ((jr_and((jishr(l_tempValue, 8)), 255)))
-    BasicColor__uset_green(this_v, jr_i16(l_greenInt))
-    BasicColor__uset_greenComponent(this_v, jr_f32(jr_ddiv((jr_f32(l_greenInt)), 255.0)))
-    l_blueInt = ((jr_and((l_tempValue), 255)))
-    BasicColor__uset_blue(this_v, jr_i16(l_blueInt))
-    BasicColor__uset_blueComponent(this_v, jr_f32(jr_ddiv((jr_f32(l_blueInt)), 255.0)))
-    BasicColor__uset_value(this_v, l_tempValue)
+        if (jgetf_isAlpha(l_basicColorUtil) != 0)
+            if (jgetf_ffOpaque(l_basicColorUtil) != 0)
+                l_tempValue = (jr_or(l_alphaValue, l_value))
+            else
+                l_tempValue = (jr_or(0, l_value))
+            ok
+        else
+            l_tempValue = l_value
+        ok
+        l_alphaInt = ((jr_and((jishr(l_tempValue, 24)), 255)))
+        BasicColor__uset_alpha(this_v, jr_i16(l_alphaInt))
+        BasicColor__uset_alphaComponent(this_v, jr_f32(jr_ddiv((jr_f32(l_alphaInt)), 255.0)))
+        l_redInt = ((jr_and((jishr(l_tempValue, 16)), 255)))
+        BasicColor__uset_red(this_v, jr_i16(l_redInt))
+        BasicColor__uset_redComponent(this_v, jr_f32(jr_ddiv((jr_f32(l_redInt)), 255.0)))
+        l_greenInt = ((jr_and((jishr(l_tempValue, 8)), 255)))
+        BasicColor__uset_green(this_v, jr_i16(l_greenInt))
+        BasicColor__uset_greenComponent(this_v, jr_f32(jr_ddiv((jr_f32(l_greenInt)), 255.0)))
+        l_blueInt = ((jr_and((l_tempValue), 255)))
+        BasicColor__uset_blue(this_v, jr_i16(l_blueInt))
+        BasicColor__uset_blueComponent(this_v, jr_f32(jr_ddiv((jr_f32(l_blueInt)), 255.0)))
+        BasicColor__uset_value(this_v, l_tempValue)
     return 0
     return 0
 func BasicColor__new_3 p_alphaValue, p_value, p_name
@@ -87,84 +87,84 @@ func BasicColor__new_3 p_alphaValue, p_value, p_name
     return this_v
     return 0
 func BasicColor__m_intValue_0 this_v
-    return BasicColor__uget_value(this_v)
+        return BasicColor__uget_value(this_v)
     return 0
     return 0
 func BasicColor__m_toInt_0 this_v
-    return BasicColor__uget_value(this_v)
+        return BasicColor__uget_value(this_v)
     return 0
     return 0
 func BasicColor__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_2441986de2a7f24a")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_10813e7bfcdc4a1a")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_alpha(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4dc4b86a2524570d")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_red(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1227361bde46455d")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_green(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_ade6b8c4c26da0bd")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_blue(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_06241f176de8f913")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, BasicColor__uget_value(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_2441986de2a7f24a")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_10813e7bfcdc4a1a")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_alpha(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4dc4b86a2524570d")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_red(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1227361bde46455d")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_green(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_ade6b8c4c26da0bd")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_blue(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_06241f176de8f913")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, BasicColor__uget_value(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 func BasicColor__m_getName_0 this_v
-    return BasicColor__uget_name(this_v)
+        return BasicColor__uget_name(this_v)
     return 0
     return 0
 func BasicColor__m_getRedComponent_0 this_v
-    return BasicColor__uget_redComponent(this_v)
+        return BasicColor__uget_redComponent(this_v)
     return 0
     return 0
 func BasicColor__m_getGreenComponent_0 this_v
-    return BasicColor__uget_greenComponent(this_v)
+        return BasicColor__uget_greenComponent(this_v)
     return 0
     return 0
 func BasicColor__m_getBlueComponent_0 this_v
-    return BasicColor__uget_blueComponent(this_v)
+        return BasicColor__uget_blueComponent(this_v)
     return 0
     return 0
 func BasicColor__m_getAlphaComponent_0 this_v
-    return BasicColor__uget_alphaComponent(this_v)
+        return BasicColor__uget_alphaComponent(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

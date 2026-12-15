@@ -50,7 +50,7 @@ func ScreenListenerHandler__init_0 this_v
     ok
     return ScreenListenerHandler__initFields(this_v)
     return 0
-func ScreenListenerHandler__new_0
+func ScreenListenerHandler__new_0 
     this_v = 0
     ScreenListenerHandler__clinit()
     this_v = jnew(jcid_ScreenListenerHandler, jsize_ScreenListenerHandler)
@@ -62,29 +62,29 @@ func ScreenListenerHandler__new_0
     return 0
 func ScreenListenerHandler__s_getInstance_0
     ScreenListenerHandler__clinit()
-    return ScreenListenerHandler__sget_instance()
+        return ScreenListenerHandler__sget_instance()
     return 0
     return 0
-func ScreenListenerHandler__m_setListener_1__pO this_v, p_screenListenerInterface
+func ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface this_v, p_screenListenerInterface
     l_screenListenerInterface = 0
     l_screenListenerInterface = p_screenListenerInterface
-    ScreenListenerHandler__uset_screenListenerInterface(this_v, l_screenListenerInterface)
+        ScreenListenerHandler__uset_screenListenerInterface(this_v, l_screenListenerInterface)
     return 0
     return 0
 func ScreenListenerHandler__m_fireWithState_1__pZ this_v, p_isFullScreen
     l_isFullScreen = 0
     l_isFullScreen = p_isFullScreen
-    jm_onFullScreen_1__hZ(ScreenListenerHandler__uget_screenListenerInterface(this_v), l_isFullScreen)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_onFullScreen_1__hZ(ScreenListenerHandler__uget_screenListenerInterface(this_v), l_isFullScreen)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func ScreenListenerHandler__m_fire_0 this_v
-    jm_onFullScreenDisplay_0(ScreenListenerHandler__uget_screenListenerInterface(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_onFullScreenDisplay_0(ScreenListenerHandler__uget_screenListenerInterface(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

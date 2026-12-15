@@ -46,12 +46,12 @@ func GameInput__init_2 this_v, p_gameKeyEventList, p_removalGameKeyEventList
         return 0
     ok
     GameInput__initFields(this_v)
-    GameInput__uset_gameKeyEventList(this_v, l_gameKeyEventList)
-    GameInput__uset_removalGameKeyEventList(this_v, l_removalGameKeyEventList)
-    GameInput__uset_isRemoveDuplicateKeyPresses(this_v, jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_REMOVE_DUPLICATE_KEY_PRESSES(InputFeatureFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
+        GameInput__uset_gameKeyEventList(this_v, l_gameKeyEventList)
+        GameInput__uset_removalGameKeyEventList(this_v, l_removalGameKeyEventList)
+        GameInput__uset_isRemoveDuplicateKeyPresses(this_v, jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_REMOVE_DUPLICATE_KEY_PRESSES(InputFeatureFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameInput__new_2 p_gameKeyEventList, p_removalGameKeyEventList
@@ -64,45 +64,45 @@ func GameInput__new_2 p_gameKeyEventList, p_removalGameKeyEventList
     ok
     return this_v
     return 0
-func GameInput__m_add_1__pO this_v, p_gameKeyEvent
+func GameInput__m_add_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-    if (((GameInput__uget_isRemoveDuplicateKeyPresses(this_v) != 0) and (jm_contains_1__hO(GameInput__uget_gameKeyEventList(this_v), l_gameKeyEvent) != 0)) != 0)
-        return 0
-    ok
-    if ((l_gameKeyEvent != 0) != 0)
-        jm_add_1__hO(GameInput__uget_gameKeyEventList(this_v), l_gameKeyEvent)
+        if (((GameInput__uget_isRemoveDuplicateKeyPresses(this_v) != 0) and (jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this_v), l_gameKeyEvent) != 0)) != 0)
+            return 0
+        ok
+        if ((l_gameKeyEvent != 0) != 0)
+            jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this_v), l_gameKeyEvent)
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_putF_3__hSOS(GameInput__uget_logUtil(this_v), jr_str(jr_lit("jls_ee8277e1d312862f")), this_v, jgetf_ADD(GameInput__uget_commonStrings(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+    return 0
+    return 0
+func GameInput__m_addForRemoval_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
+    l_gameKeyEvent = 0
+    l_gameKeyEvent = p_gameKeyEvent
+        jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this_v), l_gameKeyEvent)
         if (jexc != 0)
             return 0
         ok
-    else
-        jm_putF_3__hSOS(GameInput__uget_logUtil(this_v), jr_str(jr_lit("jls_ee8277e1d312862f")), this_v, jgetf_ADD(GameInput__uget_commonStrings(this_v)))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
-func GameInput__m_addForRemoval_1__pO this_v, p_gameKeyEvent
+func GameInput__m_isForRemoval_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-    jm_add_1__hO(GameInput__uget_removalGameKeyEventList(this_v), l_gameKeyEvent)
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func GameInput__m_isForRemoval_1__pO this_v, p_gameKeyEvent
-    l_gameKeyEvent = 0
-    l_gameKeyEvent = p_gameKeyEvent
-    return jm_contains_1__hO(GameInput__uget_removalGameKeyEventList(this_v), l_gameKeyEvent)
+        return jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this_v), l_gameKeyEvent)
     return 0
     return 0
 func GameInput__m_clear_0 this_v
-    jm_clear_0(GameInput__uget_gameKeyEventList(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_clear_0(GameInput__uget_gameKeyEventList(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameInput__m_removeNonAIInputGameKeyEvents_0 this_v
@@ -110,30 +110,30 @@ func GameInput__m_removeNonAIInputGameKeyEvents_0 this_v
     l_gameKeyEvent = 0
     l_index = 0
     jfirst_N69046 = 0
-    l_list = GameInput__uget_gameKeyEventList(this_v)
-    l_gameKeyEvent = 0
-    l_index = jm_size_0(l_list)
-    jfirst_N69046 = 1
-    while 1
-        jfirst_N69046 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
-        if (jexc != 0)
-            exit
-        ok
-        if ((jm_getSourceId_0(l_gameKeyEvent) != 1) != 0)
-            jm_removeAt_1__hI(l_list, l_index)
+        l_list = GameInput__uget_gameKeyEventList(this_v)
+        l_gameKeyEvent = 0
+        l_index = jm_size_0(l_list)
+        jfirst_N69046 = 1
+        while 1
+            jfirst_N69046 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
             if (jexc != 0)
                 exit
             ok
+            if ((jm_getSourceId_0(l_gameKeyEvent) != 1) != 0)
+                jm_removeAt_1__hI(l_list, l_index)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func GameInput__m_update_0 this_v
@@ -145,60 +145,60 @@ func GameInput__m_update_0 this_v
     l_anyType = 0
     l_index2 = 0
     jfirst_N69452 = 0
-    l_removeList = GameInput__uget_removalGameKeyEventList(this_v)
-    l_list = GameInput__uget_gameKeyEventList(this_v)
-    l_size = jm_size_0(l_removeList)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N69389 = 1
-    while 1
-        if (not (jfirst_N69389 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N69389 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_anyType = jr_aget(jgetf_objectArray(l_removeList), l_index)
+        l_removeList = GameInput__uget_removalGameKeyEventList(this_v)
+        l_list = GameInput__uget_gameKeyEventList(this_v)
+        l_size = jm_size_0(l_removeList)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_index2 = jm_size_0(l_list)
-        jfirst_N69452 = 1
+        l_index = 0
+        jfirst_N69389 = 1
         while 1
-            jfirst_N69452 = 0
-            l_index2 = ji(l_index2 - 1)
-            if (not ((l_index2 >= 0) != 0))
+            if (not (jfirst_N69389 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N69389 = 0
+            if (not ((l_index < l_size) != 0))
                 exit
             ok
-            if ((jr_aget(jgetf_objectArray(l_list), l_index2) = l_anyType) != 0)
-                jm_removeAt_1__hI(l_list, l_index2)
-                if (jexc != 0)
+            l_anyType = jr_aget(jgetf_objectArray(l_removeList), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            l_index2 = jm_size_0(l_list)
+            jfirst_N69452 = 1
+            while 1
+                jfirst_N69452 = 0
+                l_index2 = ji(l_index2 - 1)
+                if (not ((l_index2 >= 0) != 0))
                     exit
                 ok
+                if ((jr_aget(jgetf_objectArray(l_list), l_index2) = l_anyType) != 0)
+                    jm_removeAt_1__hI(l_list, l_index2)
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+            end
+            if (jexc != 0)
+                exit
             ok
         end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    jm_clear_0(l_removeList)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_clear_0(l_removeList)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameInput__m_getRemovalGameKeyEventList_0 this_v
-    return GameInput__uget_removalGameKeyEventList(this_v)
+        return GameInput__uget_removalGameKeyEventList(this_v)
     return 0
     return 0
 func GameInput__m_getGameKeyEventList_0 this_v
-    return GameInput__uget_gameKeyEventList(this_v)
+        return GameInput__uget_gameKeyEventList(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

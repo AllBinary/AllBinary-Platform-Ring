@@ -45,7 +45,7 @@ func ImageModifierUtil__init_0 this_v
     ok
     return ImageModifierUtil__initFields(this_v)
     return 0
-func ImageModifierUtil__new_0
+func ImageModifierUtil__new_0 
     this_v = 0
     ImageModifierUtil__clinit()
     this_v = jnew(jcid_ImageModifierUtil, jsize_ImageModifierUtil)
@@ -57,10 +57,10 @@ func ImageModifierUtil__new_0
     return 0
 func ImageModifierUtil__s_getInstanceOrCreate_0
     ImageModifierUtil__clinit()
-    return ImageModifierUtil__sget_instance()
+        return ImageModifierUtil__sget_instance()
     return 0
     return 0
-func ImageModifierUtil__m_setColor_4__pOOIO this_v, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor
+func ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor this_v, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor
     l_unusedOriginalImage = 0
     l_image = 0
     l_imageIndex = 0
@@ -71,7 +71,7 @@ func ImageModifierUtil__m_setColor_4__pOOIO this_v, p_unusedOriginalImage, p_ima
     l_basicColor = p_basicColor
     return 0
     return 0
-func ImageModifierUtil__m_changeColor_4__pOOIO this_v, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor
+func ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor this_v, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor
     l_unusedOriginalImage = 0
     l_image = 0
     l_imageIndex = 0
@@ -82,7 +82,7 @@ func ImageModifierUtil__m_changeColor_4__pOOIO this_v, p_unusedOriginalImage, p_
     l_basicColor = p_basicColor
     return 0
     return 0
-func ImageModifierUtil__m_setAlpha_4__pOOII this_v, p_originalImage, p_image, p_imageIndex, p_alphaInt
+func ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int this_v, p_originalImage, p_image, p_imageIndex, p_alphaInt
     l_originalImage = 0
     l_image = 0
     l_imageIndex = 0
@@ -93,13 +93,13 @@ func ImageModifierUtil__m_setAlpha_4__pOOII this_v, p_originalImage, p_image, p_
     l_alphaInt = p_alphaInt
     return 0
     return 0
-func ImageModifierUtil__m_getImageArray_1__pA this_v, p_originalImageArray
+func ImageModifierUtil__m_getImageArray_1__pA__xImageA this_v, p_originalImageArray
     l_originalImageArray = 0
     l_originalImageArray = p_originalImageArray
-    return l_originalImageArray
+        return l_originalImageArray
     return 0
     return 0
-func ImageModifierUtil__m_handleImage_3__pAIO this_v, p_imageArray, p_index, p_image
+func ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image this_v, p_imageArray, p_index, p_image
     l_imageArray = 0
     l_index = 0
     l_image = 0

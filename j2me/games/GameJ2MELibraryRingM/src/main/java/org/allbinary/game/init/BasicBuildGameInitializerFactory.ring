@@ -45,7 +45,7 @@ func BasicBuildGameInitializerFactory__init_0 this_v
     ok
     return BasicBuildGameInitializerFactory__initFields(this_v)
     return 0
-func BasicBuildGameInitializerFactory__new_0
+func BasicBuildGameInitializerFactory__new_0 
     this_v = 0
     BasicBuildGameInitializerFactory__clinit()
     this_v = jnew(jcid_BasicBuildGameInitializerFactory, jsize_BasicBuildGameInitializerFactory)
@@ -56,7 +56,7 @@ func BasicBuildGameInitializerFactory__new_0
     return this_v
     return 0
 func BasicBuildGameInitializerFactory__m_getInstance_0 this_v
-    return BaseGameInitialization__sget_NULL_BASE_GAME_INITIALIZATION()
+        return BaseGameInitialization__sget_NULL_BASE_GAME_INITIALIZATION()
     return 0
     return 0
 

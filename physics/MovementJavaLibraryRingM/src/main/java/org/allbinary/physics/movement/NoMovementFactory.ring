@@ -50,7 +50,7 @@ func NoMovementFactory__init_0 this_v
     ok
     return NoMovementFactory__initFields(this_v)
     return 0
-func NoMovementFactory__new_0
+func NoMovementFactory__new_0 
     this_v = 0
     NoMovementFactory__clinit()
     this_v = jnew(jcid_NoMovementFactory, jsize_NoMovementFactory)
@@ -62,11 +62,11 @@ func NoMovementFactory__new_0
     return 0
 func NoMovementFactory__s_getInstance_0
     NoMovementFactory__clinit()
-    return NoMovementFactory__sget_instance()
+        return NoMovementFactory__sget_instance()
     return 0
     return 0
 func NoMovementFactory__m_getMovmentInstance_0 this_v
-    return NoMovementFactory__uget_movement(this_v)
+        return NoMovementFactory__uget_movement(this_v)
     return 0
     return 0
 

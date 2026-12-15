@@ -35,7 +35,7 @@ func SimpleWeaponProperties__init_0 this_v
     ok
     return SimpleWeaponProperties__initFields(this_v)
     return 0
-func SimpleWeaponProperties__new_0
+func SimpleWeaponProperties__new_0 
     this_v = 0
     SimpleWeaponProperties__clinit()
     this_v = jnew(jcid_SimpleWeaponProperties, jsize_SimpleWeaponProperties)
@@ -45,51 +45,51 @@ func SimpleWeaponProperties__new_0
     ok
     return this_v
     return 0
-func SimpleWeaponProperties__m_set_1__pO this_v, p_simpleWeaponProperties
+func SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties this_v, p_simpleWeaponProperties
     l_simpleWeaponProperties = 0
     l_simpleWeaponProperties = p_simpleWeaponProperties
-    jm_setDamage_1__hI(this_v, jm_getDamage_0(l_simpleWeaponProperties))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setDissipation_1__hI(this_v, jm_getDissipation_0(l_simpleWeaponProperties))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setRange_1__hI(this_v, jm_getRange_0(l_simpleWeaponProperties))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setDamage_1__hI(this_v, jm_getDamage_0(l_simpleWeaponProperties))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setDissipation_1__hI(this_v, jm_getDissipation_0(l_simpleWeaponProperties))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setRange_1__hI(this_v, jm_getRange_0(l_simpleWeaponProperties))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func SimpleWeaponProperties__m_setDamage_1__pI this_v, p_damage
     l_damage = 0
     l_damage = p_damage
-    SimpleWeaponProperties__uset_damage(this_v, l_damage)
+        SimpleWeaponProperties__uset_damage(this_v, l_damage)
     return 0
     return 0
 func SimpleWeaponProperties__m_getDamage_0 this_v
-    return SimpleWeaponProperties__uget_damage(this_v)
+        return SimpleWeaponProperties__uget_damage(this_v)
     return 0
     return 0
 func SimpleWeaponProperties__m_setDissipation_1__pI this_v, p_dissipation
     l_dissipation = 0
     l_dissipation = p_dissipation
-    SimpleWeaponProperties__uset_dissipation(this_v, l_dissipation)
+        SimpleWeaponProperties__uset_dissipation(this_v, l_dissipation)
     return 0
     return 0
 func SimpleWeaponProperties__m_getDissipation_0 this_v
-    return SimpleWeaponProperties__uget_dissipation(this_v)
+        return SimpleWeaponProperties__uget_dissipation(this_v)
     return 0
     return 0
 func SimpleWeaponProperties__m_getRange_0 this_v
-    return SimpleWeaponProperties__uget_range(this_v)
+        return SimpleWeaponProperties__uget_range(this_v)
     return 0
     return 0
 func SimpleWeaponProperties__m_setRange_1__pI this_v, p_range
     l_range = 0
     l_range = p_range
-    SimpleWeaponProperties__uset_range(this_v, l_range)
+        SimpleWeaponProperties__uset_range(this_v, l_range)
     return 0
     return 0
 

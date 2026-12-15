@@ -54,7 +54,7 @@ func TimeHudWidget__s_getInstance_4__pIIOO p_location, p_direction, p_basicColor
     l_direction = p_direction
     l_basicColor = p_basicColor
     l_timer = p_timer
-    return TimeHudWidget__new_5(l_location, l_direction, 2, l_basicColor, l_timer)
+        return TimeHudWidget__new_5(l_location, l_direction, 2, l_basicColor, l_timer)
     return 0
     return 0
 func TimeHudWidget__init_5 this_v, p_location, p_direction, p_bufferZone, p_basicColor, p_timer
@@ -68,17 +68,17 @@ func TimeHudWidget__init_5 this_v, p_location, p_direction, p_bufferZone, p_basi
     l_bufferZone = p_bufferZone
     l_basicColor = p_basicColor
     l_timer = p_timer
-    BasicHud__init_4(this_v, l_location, l_direction, l_bufferZone, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    TimeHudWidget__initFields(this_v)
-    TimeHudWidget__uset_timer(this_v, l_timer)
-    jm_set_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    TimeHudWidget__uset_updateMaxHeight(this_v, 14)
+        BasicHud__init_4(this_v, l_location, l_direction, l_bufferZone, l_basicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        TimeHudWidget__initFields(this_v)
+        TimeHudWidget__uset_timer(this_v, l_timer)
+        jm_set_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        TimeHudWidget__uset_updateMaxHeight(this_v, 14)
     return 0
     return 0
 func TimeHudWidget__new_5 p_location, p_direction, p_bufferZone, p_basicColor, p_timer
@@ -91,61 +91,61 @@ func TimeHudWidget__new_5 p_location, p_direction, p_bufferZone, p_basicColor, p
     ok
     return this_v
     return 0
-func TimeHudWidget__m_updateMeasurement_1__pO this_v, p_graphics
+func TimeHudWidget__m_updateMeasurement_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
-    l_font = jm_getFont_0(l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    TimeHudWidget__uset_updateMaxWidth(this_v, ji(jr_imul(jm_getSize_0(l_font), 5)))
-    if (jexc != 0)
-        return 0
-    ok
-    TimeHudWidget__uset_offset(this_v, ji((jm_stringWidth_1__hS(l_font, TimeHudWidget__uget_TIME_STRING(this_v)) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 3))))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicHud__m_updateMeasurement_1__hO(this_v, l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
+        l_font = jm_getFont_0(l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        TimeHudWidget__uset_updateMaxWidth(this_v, ji(jr_imul(jm_getSize_0(l_font), 5)))
+        if (jexc != 0)
+            return 0
+        ok
+        TimeHudWidget__uset_offset(this_v, ji((jm_stringWidth_1__hS(l_font, TimeHudWidget__uget_TIME_STRING(this_v)) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 3))))
+        if (jexc != 0)
+            return 0
+        ok
+        BasicHud__m_updateMeasurement_1__hO__xGraphics(this_v, l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TimeHudWidget__m_update_0 this_v
-    jm_update_0(TimeHudWidget__uget_timer(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_set_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_update_0(TimeHudWidget__uget_timer(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_set_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TimeHudWidget__m_set_0 this_v
-    TimeHudWidget__uset_string(this_v, jm_getTimeChars_0(TimeHudWidget__uget_timer(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    TimeHudWidget__uset_totalDigits(this_v, jm_getCurrentTotalDigits_0(TimeHudWidget__uget_timer(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        TimeHudWidget__uset_string(this_v, jm_getTimeChars_0(TimeHudWidget__uget_timer(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        TimeHudWidget__uset_totalDigits(this_v, jm_getCurrentTotalDigits_0(TimeHudWidget__uget_timer(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TimeHudWidget__m_getTimer_0 this_v
-    return TimeHudWidget__uget_timer(this_v)
+        return TimeHudWidget__uget_timer(this_v)
     return 0
     return 0
-func TimeHudWidget__m_paint_1__pO this_v, p_graphics
+func TimeHudWidget__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    BasicHud__m_paintDX_8__hOAIIAIII(this_v, l_graphics, TimeHudWidget__uget_TIME_CHAR_ARRAY(this_v), 0, jr_alen(TimeHudWidget__uget_TIME_CHAR_ARRAY(this_v)), TimeHudWidget__uget_string(this_v), 0, TimeHudWidget__uget_totalDigits(this_v), TimeHudWidget__uget_offset(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        BasicHud__m_paintDX_8__hOAIIAIII(this_v, l_graphics, TimeHudWidget__uget_TIME_CHAR_ARRAY(this_v), 0, jr_alen(TimeHudWidget__uget_TIME_CHAR_ARRAY(this_v)), TimeHudWidget__uget_string(this_v), 0, TimeHudWidget__uget_totalDigits(this_v), TimeHudWidget__uget_offset(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

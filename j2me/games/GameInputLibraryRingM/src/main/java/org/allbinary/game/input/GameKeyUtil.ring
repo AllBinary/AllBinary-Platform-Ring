@@ -45,7 +45,7 @@ func GameKeyUtil__init_0 this_v
     ok
     return GameKeyUtil__initFields(this_v)
     return 0
-func GameKeyUtil__new_0
+func GameKeyUtil__new_0 
     this_v = 0
     GameKeyUtil__clinit()
     this_v = jnew(jcid_GameKeyUtil, jsize_GameKeyUtil)
@@ -58,16 +58,16 @@ func GameKeyUtil__new_0
 func GameKeyUtil__m_isDirectionKey_1__pI this_v, p_key
     l_key = 0
     l_key = p_key
-    if ((((((((l_key = Canvas__sget_UP()) != 0) or ((l_key = Canvas__sget_DOWN()) != 0)) != 0) or ((l_key = Canvas__sget_LEFT()) != 0)) != 0) or ((l_key = Canvas__sget_RIGHT()) != 0)) != 0)
-        return 1
-    else
-        return 0
-    ok
+        if ((((((((l_key = Canvas__sget_UP()) != 0) or ((l_key = Canvas__sget_DOWN()) != 0)) != 0) or ((l_key = Canvas__sget_LEFT()) != 0)) != 0) or ((l_key = Canvas__sget_RIGHT()) != 0)) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
 func GameKeyUtil__s_getInstance_0
     GameKeyUtil__clinit()
-    return GameKeyUtil__sget_instance()
+        return GameKeyUtil__sget_instance()
     return 0
     return 0
 

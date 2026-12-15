@@ -45,7 +45,7 @@ func NotificationUtil__init_0 this_v
     ok
     return NotificationUtil__initFields(this_v)
     return 0
-func NotificationUtil__new_0
+func NotificationUtil__new_0 
     this_v = 0
     NotificationUtil__clinit()
     this_v = jnew(jcid_NotificationUtil, jsize_NotificationUtil)
@@ -57,10 +57,10 @@ func NotificationUtil__new_0
     return 0
 func NotificationUtil__s_getInstance_0
     NotificationUtil__clinit()
-    return NotificationUtil__sget_SINGLETON()
+        return NotificationUtil__sget_SINGLETON()
     return 0
     return 0
-func NotificationUtil__m_notify_3__pOSS this_v, p_command, p_resource, p_message
+func NotificationUtil__m_notify_3__pOSS__xCommand_String_String this_v, p_command, p_resource, p_message
     l_command = 0
     l_resource = 0
     l_message = 0

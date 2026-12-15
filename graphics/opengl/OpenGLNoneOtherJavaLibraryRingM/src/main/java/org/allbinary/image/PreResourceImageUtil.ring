@@ -45,7 +45,7 @@ func PreResourceImageUtil__init_0 this_v
     ok
     return PreResourceImageUtil__initFields(this_v)
     return 0
-func PreResourceImageUtil__new_0
+func PreResourceImageUtil__new_0 
     this_v = 0
     PreResourceImageUtil__clinit()
     this_v = jnew(jcid_PreResourceImageUtil, jsize_PreResourceImageUtil)
@@ -57,23 +57,23 @@ func PreResourceImageUtil__new_0
     return 0
 func PreResourceImageUtil__s_getInstance_0
     PreResourceImageUtil__clinit()
-    return PreResourceImageUtil__sget_instance()
+        return PreResourceImageUtil__sget_instance()
     return 0
     return 0
-func PreResourceImageUtil__m_encapsulate_1__pO this_v, p_image
+func PreResourceImageUtil__m_encapsulate_1__pO__xImage this_v, p_image
     l_image = 0
     l_image = p_image
-    return l_image
+        return l_image
     return 0
     return 0
-func PreResourceImageUtil__m_updateGL_2__pOO this_v, p_gl, p_image
+func PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image this_v, p_gl, p_image
     l_gl = 0
     l_image = 0
     l_gl = p_gl
     l_image = p_image
     return 0
     return 0
-func PreResourceImageUtil__m_update_2__pOO this_v, p_graphics, p_image
+func PreResourceImageUtil__m_update_2__pOO__xGraphics_Image this_v, p_graphics, p_image
     l_graphics = 0
     l_image = 0
     l_graphics = p_graphics

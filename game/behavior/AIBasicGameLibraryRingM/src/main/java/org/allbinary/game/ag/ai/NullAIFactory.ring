@@ -45,7 +45,7 @@ func NullAIFactory__init_0 this_v
     ok
     return NullAIFactory__initFields(this_v)
     return 0
-func NullAIFactory__new_0
+func NullAIFactory__new_0 
     this_v = 0
     NullAIFactory__clinit()
     this_v = jnew(jcid_NullAIFactory, jsize_NullAIFactory)
@@ -55,19 +55,19 @@ func NullAIFactory__new_0
     ok
     return this_v
     return 0
-func NullAIFactory__m_getInstance_3__pOOO this_v, p_hashtable, p_ownerLayerInterface, p_gameInput
+func NullAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput this_v, p_hashtable, p_ownerLayerInterface, p_gameInput
     l_hashtable = 0
     l_ownerLayerInterface = 0
     l_gameInput = 0
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    return NullAIFactory__sget_NULL_AI()
+        return NullAIFactory__sget_NULL_AI()
     return 0
     return 0
 func NullAIFactory__s_getInstance_0
     NullAIFactory__clinit()
-    return NullAIFactory__sget_NULL_AI()
+        return NullAIFactory__sget_NULL_AI()
     return 0
     return 0
 

@@ -50,7 +50,7 @@ func TrackingEventCircularStaticPool__init_0 this_v
     ok
     return TrackingEventCircularStaticPool__initFields(this_v)
     return 0
-func TrackingEventCircularStaticPool__new_0
+func TrackingEventCircularStaticPool__new_0 
     this_v = 0
     TrackingEventCircularStaticPool__clinit()
     this_v = jnew(jcid_TrackingEventCircularStaticPool, jsize_TrackingEventCircularStaticPool)
@@ -62,29 +62,29 @@ func TrackingEventCircularStaticPool__new_0
     return 0
 func TrackingEventCircularStaticPool__s_getInstance_0
     TrackingEventCircularStaticPool__clinit()
-    return TrackingEventCircularStaticPool__sget_instance()
+        return TrackingEventCircularStaticPool__sget_instance()
     return 0
     return 0
 func TrackingEventCircularStaticPool__m_init_0 this_v
-    jm_initAllBinaryEventCircularPool_1__hO(TrackingEventCircularStaticPool__uget_EVENT_POOL(this_v), TrackingEventFactory__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory(TrackingEventCircularStaticPool__uget_EVENT_POOL(this_v), TrackingEventFactory__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func TrackingEventCircularStaticPool__m_getNextInstance_1__pO this_v, p_layerInterface
+func TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer this_v, p_layerInterface
     l_layerInterface = 0
     l_trackingEvent = 0
     l_layerInterface = p_layerInterface
-    l_trackingEvent = jm_getNextInstance_0(TrackingEventCircularStaticPool__uget_EVENT_POOL(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setLayerInterfaceForCircularStaticPool_1__hO(l_trackingEvent, l_layerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_trackingEvent
+        l_trackingEvent = jm_getNextInstance_0(TrackingEventCircularStaticPool__uget_EVENT_POOL(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(l_trackingEvent, l_layerInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_trackingEvent
     return 0
     return 0
 

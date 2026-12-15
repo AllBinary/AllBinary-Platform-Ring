@@ -41,12 +41,12 @@ func ImmediateCommandFormInputProcessor__init_4 this_v, p_gameKeyEventList, p_pl
     l_playerInputId = p_playerInputId
     l_gameCommandCanvas = p_gameCommandCanvas
     l_form = p_form
-    CommandFormInputProcessor__init_4(this_v, l_gameKeyEventList, l_playerInputId, l_gameCommandCanvas, l_form)
-    if (jexc != 0)
-        return 0
-    ok
-    ImmediateCommandFormInputProcessor__initFields(this_v)
-    ImmediateCommandFormInputProcessor__uset_gameCommandCanvas(this_v, l_gameCommandCanvas)
+        CommandFormInputProcessor__init_4(this_v, l_gameKeyEventList, l_playerInputId, l_gameCommandCanvas, l_form)
+        if (jexc != 0)
+            return 0
+        ok
+        ImmediateCommandFormInputProcessor__initFields(this_v)
+        ImmediateCommandFormInputProcessor__uset_gameCommandCanvas(this_v, l_gameCommandCanvas)
     return 0
     return 0
 func ImmediateCommandFormInputProcessor__new_4 p_gameKeyEventList, p_playerInputId, p_gameCommandCanvas, p_form
@@ -59,140 +59,140 @@ func ImmediateCommandFormInputProcessor__new_4 p_gameKeyEventList, p_playerInput
     ok
     return this_v
     return 0
-func ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO this_v, p_gameKeyEvent
+func ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_e = 0
     l_gameKeyEvent = p_gameKeyEvent
-    while 1
-        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this_v, l_gameKeyEvent)
-        if (jexc != 0)
+        while 1
+            CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this_v, l_gameKeyEvent)
+            if (jexc != 0)
+                exit
+            ok
+            if (jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this_v)) != 0)
+                jm_processInputList_0(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this_v)), jm_getCanvas_0(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
             exit
-        ok
-        if (jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this_v)) != 0)
-            jm_processInputList_0(this_v)
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this_v), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this_v)), this_v, jgetf_ON_PRESS_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this_v)), l_e)
             if (jexc != 0)
-                exit
-            ok
-            jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this_v)), jm_getCanvas_0(this_v))
-            if (jexc != 0)
-                exit
+                return 0
             ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this_v), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this_v)), this_v, jgetf_ON_PRESS_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO this_v, p_gameKeyEvent
+func ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_e = 0
     l_gameKeyEvent = p_gameKeyEvent
-    while 1
-        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this_v, l_gameKeyEvent)
-        if (jexc != 0)
+        while 1
+            CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this_v, l_gameKeyEvent)
+            if (jexc != 0)
+                exit
+            ok
+            if (jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this_v)) != 0)
+                jm_processInputList_0(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this_v)), jm_getCanvas_0(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
             exit
-        ok
-        if (jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this_v)) != 0)
-            jm_processInputList_0(this_v)
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this_v), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this_v)), this_v, jgetf_ON_DOWN_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this_v)), l_e)
             if (jexc != 0)
-                exit
-            ok
-            jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this_v)), jm_getCanvas_0(this_v))
-            if (jexc != 0)
-                exit
+                return 0
             ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this_v), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this_v)), this_v, jgetf_ON_DOWN_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO this_v, p_gameKeyEvent
+func ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_e = 0
     l_gameKeyEvent = p_gameKeyEvent
-    while 1
-        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this_v, l_gameKeyEvent)
-        if (jexc != 0)
+        while 1
+            CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this_v, l_gameKeyEvent)
+            if (jexc != 0)
+                exit
+            ok
+            if (jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this_v)) != 0)
+                jm_processInputList_0(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this_v)), jm_getCanvas_0(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
             exit
-        ok
-        if (jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this_v)) != 0)
-            jm_processInputList_0(this_v)
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this_v), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this_v)), this_v, jgetf_ON_UP_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this_v)), l_e)
             if (jexc != 0)
-                exit
-            ok
-            jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this_v)), jm_getCanvas_0(this_v))
-            if (jexc != 0)
-                exit
+                return 0
             ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this_v), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this_v)), this_v, jgetf_ON_UP_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO this_v, p_motionGestureEvent
+func ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent this_v, p_motionGestureEvent
     l_motionGestureEvent = 0
     l_e = 0
     l_motionGestureEvent = p_motionGestureEvent
-    while 1
-        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this_v, l_motionGestureEvent)
-        if (jexc != 0)
+        while 1
+            CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_v, l_motionGestureEvent)
+            if (jexc != 0)
+                exit
+            ok
+            if (jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this_v)) != 0)
+                jm_processInputList_0(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this_v)), jm_getCanvas_0(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
             exit
-        ok
-        if (jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this_v)) != 0)
-            jm_processInputList_0(this_v)
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this_v), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_954246a088ceb8b6")), l_e)
             if (jexc != 0)
-                exit
-            ok
-            jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this_v)), jm_getCanvas_0(this_v))
-            if (jexc != 0)
-                exit
+                return 0
             ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this_v), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_954246a088ceb8b6")), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

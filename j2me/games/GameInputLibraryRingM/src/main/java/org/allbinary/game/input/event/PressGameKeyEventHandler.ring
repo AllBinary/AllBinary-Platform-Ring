@@ -45,7 +45,7 @@ func PressGameKeyEventHandler__initFields this_v
     return 0
 func PressGameKeyEventHandler__s_getInstance_0
     PressGameKeyEventHandler__clinit()
-    return PressGameKeyEventHandler__sget_instance()
+        return PressGameKeyEventHandler__sget_instance()
     return 0
     return 0
 func PressGameKeyEventHandler__init_0 this_v
@@ -56,7 +56,7 @@ func PressGameKeyEventHandler__init_0 this_v
     PressGameKeyEventHandler__initFields(this_v)
     return 0
     return 0
-func PressGameKeyEventHandler__new_0
+func PressGameKeyEventHandler__new_0 
     this_v = 0
     PressGameKeyEventHandler__clinit()
     this_v = jnew(jcid_PressGameKeyEventHandler, jsize_PressGameKeyEventHandler)
@@ -66,99 +66,99 @@ func PressGameKeyEventHandler__new_0
     ok
     return this_v
     return 0
-func PressGameKeyEventHandler__m_addListener_1__pO this_v, p_playerGameInput
+func PressGameKeyEventHandler__m_addListener_1__pO__xPlayerGameInput this_v, p_playerGameInput
     l_playerGameInput = 0
     l_playerGameInput = p_playerGameInput
-    if ((not (jm_contains_1__hO(PressGameKeyEventHandler__uget_list(this_v), l_playerGameInput) != 0)) != 0)
-        jm_add_1__hO(PressGameKeyEventHandler__uget_list(this_v), l_playerGameInput)
-        if (jexc != 0)
-            return 0
+        if ((not (jm_contains_1__hO__xPlayerGameInput(PressGameKeyEventHandler__uget_list(this_v), l_playerGameInput) != 0)) != 0)
+            jm_add_1__hO__xPlayerGameInput(PressGameKeyEventHandler__uget_list(this_v), l_playerGameInput)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 func PressGameKeyEventHandler__m_removeAllListeners_0 this_v
-    jm_clear_0(PressGameKeyEventHandler__uget_list(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicEventHandler__m_removeAllListeners_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_clear_0(PressGameKeyEventHandler__uget_list(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        BasicEventHandler__m_removeAllListeners_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PressGameKeyEventHandler__m_removeListener_1__pO this_v, p_eventListenerInterface
+func PressGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface this_v, p_eventListenerInterface
     l_eventListenerInterface = 0
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(PressGameKeyEventHandler__uget_list(this_v), l_eventListenerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    BasicEventHandler__m_removeListener_1__hO(this_v, l_eventListenerInterface)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_remove_1__hO__xEventListenerInterface(PressGameKeyEventHandler__uget_list(this_v), l_eventListenerInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this_v, l_eventListenerInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PressGameKeyEventHandler__m_fireEvent_1__pO this_v, p_eventObject
+func PressGameKeyEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
     l_eventObject = 0
     l_index = 0
     jfirst_N68945 = 0
     l_playerGameInput = 0
     l_e = 0
     l_eventObject = p_eventObject
-    l_index = jm_size_0(PressGameKeyEventHandler__uget_list(this_v))
-    jfirst_N68945 = 1
-    while 1
-        jfirst_N68945 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
+        l_index = jm_size_0(PressGameKeyEventHandler__uget_list(this_v))
+        jfirst_N68945 = 1
         while 1
-            l_playerGameInput = jr_aget(jgetf_objectArray(PressGameKeyEventHandler__uget_list(this_v)), l_index)
+            jfirst_N68945 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            while 1
+                l_playerGameInput = jr_aget(jgetf_objectArray(PressGameKeyEventHandler__uget_list(this_v)), l_index)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_onPressGameKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject)
+                if (jexc != 0)
+                    exit
+                ok
+                exit
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+                l_e = jexc
+                jexc = 0
+                jm_put_4__hSOSU(PressGameKeyEventHandler__uget_logUtil(this_v), jgetf_EXCEPTION(PressGameKeyEventHandler__uget_commonStrings(this_v)), this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
             if (jexc != 0)
                 exit
             ok
-            jm_onPressGameKeyEvent_1__hO(l_playerGameInput, l_eventObject)
-            if (jexc != 0)
-                exit
-            ok
-            exit
         end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-            l_e = jexc
-            jexc = 0
-            jm_put_4__hSOSU(PressGameKeyEventHandler__uget_logUtil(this_v), jgetf_EXCEPTION(PressGameKeyEventHandler__uget_commonStrings(this_v)), this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
-            if (jexc != 0)
-                exit
-            ok
-        ok
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    BasicEventHandler__m_fireEvent_1__hO(this_v, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this_v, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PressGameKeyEventHandler__m_process_2__pOO this_v, p_eventObject, p_eventListenerInterface
+func PressGameKeyEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface this_v, p_eventObject, p_eventListenerInterface
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_pressGameKeyEventListenerInterface = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    l_pressGameKeyEventListenerInterface = (l_eventListenerInterface)
-    jm_onPressGameKeyEvent_1__hO(l_pressGameKeyEventListenerInterface, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        l_pressGameKeyEventListenerInterface = (l_eventListenerInterface)
+        jm_onPressGameKeyEvent_1__hO__xGameKeyEvent(l_pressGameKeyEventListenerInterface, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

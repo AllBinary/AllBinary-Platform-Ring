@@ -69,13 +69,13 @@ func InputFactory__initFields this_v
     return 0
 func InputFactory__s_getInstance_0
     InputFactory__clinit()
-    if ((InputFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        InputFactory__sset_instance(InputFactory__new_0())
-        if (jexc != 0)
-            return 0
+        if ((InputFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            InputFactory__sset_instance(InputFactory__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return InputFactory__sget_instance()
+        return InputFactory__sget_instance()
     return 0
     return 0
 func InputFactory__init_0 this_v
@@ -87,28 +87,28 @@ func InputFactory__init_0 this_v
         return 0
     ok
     InputFactory__initFields(this_v)
-    l_size = jr_alen(InputFactory__uget_inputIntegerArray(this_v))
-    l_index = 0
-    jfirst_N68488 = 1
-    while 1
-        if (not (jfirst_N68488 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N68488 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        jr_aset(InputFactory__uget_inputIntegerArray(this_v), l_index, InputFactory__uget_NO_INPUT(this_v))
+        l_size = jr_alen(InputFactory__uget_inputIntegerArray(this_v))
+        l_index = 0
+        jfirst_N68488 = 1
+        while 1
+            if (not (jfirst_N68488 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N68488 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            jr_aset(InputFactory__uget_inputIntegerArray(this_v), l_index, InputFactory__uget_NO_INPUT(this_v))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func InputFactory__new_0
+func InputFactory__new_0 
     this_v = 0
     InputFactory__clinit()
     this_v = jnew(jcid_InputFactory, jsize_InputFactory)
@@ -118,31 +118,31 @@ func InputFactory__new_0
     ok
     return this_v
     return 0
-func InputFactory__m_add_2__pIO this_v, p_id, p_input
+func InputFactory__m_add_2__pIO__xint_Input this_v, p_id, p_input
     l_id = 0
     l_input = 0
     l_id = p_id
     l_input = p_input
-    jr_aset(InputFactory__uget_inputIntegerArray(this_v), l_id, l_input)
-    if (jexc != 0)
-        return 0
-    ok
+        jr_aset(InputFactory__uget_inputIntegerArray(this_v), l_id, l_input)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func InputFactory__m_getInstanceById_1__pI this_v, p_id
     l_id = 0
     l_id = p_id
-    if ((l_id < 0) != 0)
-        l_id = ji((0 - l_id))
-    ok
-    if ((l_id > jr_alen(InputFactory__uget_inputIntegerArray(this_v))) != 0)
-        jm_putF_3__hSOS(InputFactory__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_40bf372778d346e5"))), l_id)), this_v, jgetf_GET_INSTANCE(InputFactory__uget_commonStrings(this_v)))
-        if (jexc != 0)
-            return 0
+        if ((l_id < 0) != 0)
+            l_id = ji((0 - l_id))
         ok
-        return InputFactory__uget_NO_INPUT(this_v)
-    ok
-    return jr_aget(InputFactory__uget_inputIntegerArray(this_v), l_id)
+        if ((l_id > jr_alen(InputFactory__uget_inputIntegerArray(this_v))) != 0)
+            jm_putF_3__hSOS(InputFactory__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_40bf372778d346e5"))), l_id)), this_v, jgetf_GET_INSTANCE(InputFactory__uget_commonStrings(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+            return InputFactory__uget_NO_INPUT(this_v)
+        ok
+        return jr_aget(InputFactory__uget_inputIntegerArray(this_v), l_id)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -36,7 +36,7 @@ func Angle__init_1 this_v, p_angle
         return 0
     ok
     Angle__initFields(this_v)
-    Angle__uset_value(this_v, l_angle)
+        Angle__uset_value(this_v, l_angle)
     return 0
     return 0
 func Angle__new_1 p_angle
@@ -50,7 +50,7 @@ func Angle__new_1 p_angle
     return this_v
     return 0
 func Angle__m_getValue_0 this_v
-    return Angle__uget_value(this_v)
+        return Angle__uget_value(this_v)
     return 0
     return 0
 

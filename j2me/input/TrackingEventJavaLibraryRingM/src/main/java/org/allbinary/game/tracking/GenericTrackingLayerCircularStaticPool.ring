@@ -46,7 +46,7 @@ func GenericTrackingLayerCircularStaticPool__init_0 this_v
     GenericTrackingLayerCircularStaticPool__initFields(this_v)
     return 0
     return 0
-func GenericTrackingLayerCircularStaticPool__new_0
+func GenericTrackingLayerCircularStaticPool__new_0 
     this_v = 0
     GenericTrackingLayerCircularStaticPool__clinit()
     this_v = jnew(jcid_GenericTrackingLayerCircularStaticPool, jsize_GenericTrackingLayerCircularStaticPool)
@@ -58,7 +58,7 @@ func GenericTrackingLayerCircularStaticPool__new_0
     return 0
 func GenericTrackingLayerCircularStaticPool__s_getInstance_0
     GenericTrackingLayerCircularStaticPool__clinit()
-    return GenericTrackingLayerCircularStaticPool__sget_SINGLETON()
+        return GenericTrackingLayerCircularStaticPool__sget_SINGLETON()
     return 0
     return 0
 

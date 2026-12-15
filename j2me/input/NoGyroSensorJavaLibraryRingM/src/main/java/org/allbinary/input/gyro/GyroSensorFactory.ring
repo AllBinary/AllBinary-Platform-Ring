@@ -45,7 +45,7 @@ func GyroSensorFactory__init_0 this_v
     ok
     return GyroSensorFactory__initFields(this_v)
     return 0
-func GyroSensorFactory__new_0
+func GyroSensorFactory__new_0 
     this_v = 0
     GyroSensorFactory__clinit()
     this_v = jnew(jcid_GyroSensorFactory, jsize_GyroSensorFactory)
@@ -57,15 +57,15 @@ func GyroSensorFactory__new_0
     return 0
 func GyroSensorFactory__s_init_0
     GyroSensorFactory__clinit()
-    GyroSensorFactory__sset_allBinaryGyroSensor(NoGyroSensor__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        GyroSensorFactory__sset_allBinaryGyroSensor(NoGyroSensor__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GyroSensorFactory__s_getInstance_0
     GyroSensorFactory__clinit()
-    return GyroSensorFactory__sget_allBinaryGyroSensor()
+        return GyroSensorFactory__sget_allBinaryGyroSensor()
     return 0
     return 0
 

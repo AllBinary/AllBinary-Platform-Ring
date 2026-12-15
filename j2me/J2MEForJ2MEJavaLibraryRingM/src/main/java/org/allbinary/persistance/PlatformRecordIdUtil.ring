@@ -50,7 +50,7 @@ func PlatformRecordIdUtil__init_0 this_v
     ok
     return PlatformRecordIdUtil__initFields(this_v)
     return 0
-func PlatformRecordIdUtil__new_0
+func PlatformRecordIdUtil__new_0 
     this_v = 0
     PlatformRecordIdUtil__clinit()
     this_v = jnew(jcid_PlatformRecordIdUtil, jsize_PlatformRecordIdUtil)
@@ -62,15 +62,15 @@ func PlatformRecordIdUtil__new_0
     return 0
 func PlatformRecordIdUtil__s_getInstance_0
     PlatformRecordIdUtil__clinit()
-    return PlatformRecordIdUtil__sget_instance()
+        return PlatformRecordIdUtil__sget_instance()
     return 0
     return 0
-func PlatformRecordIdUtil__m_getRecordId_2__pOS this_v, p_abeClientInformation, p_baseRecordId
+func PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String this_v, p_abeClientInformation, p_baseRecordId
     l_abeClientInformation = 0
     l_baseRecordId = 0
     l_abeClientInformation = p_abeClientInformation
     l_baseRecordId = p_baseRecordId
-    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toShortString_0(l_abeClientInformation)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), PlatformRecordIdUtil__uget_PLATFORM_SHORT_NAME(this_v)), l_baseRecordId))
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toShortString_0(l_abeClientInformation)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), PlatformRecordIdUtil__uget_PLATFORM_SHORT_NAME(this_v)), l_baseRecordId))
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

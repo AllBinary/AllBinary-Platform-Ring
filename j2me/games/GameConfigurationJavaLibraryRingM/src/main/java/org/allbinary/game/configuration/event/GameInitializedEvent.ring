@@ -35,11 +35,11 @@ func GameInitializedEvent__initFields this_v
 func GameInitializedEvent__init_1 this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    AllBinaryEventObject__init_1(this_v, l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
-    GameInitializedEvent__initFields(this_v)
+        AllBinaryEventObject__init_1(this_v, l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
+        GameInitializedEvent__initFields(this_v)
     return 0
     return 0
 func GameInitializedEvent__new_1 p_anyType
@@ -55,29 +55,29 @@ func GameInitializedEvent__new_1 p_anyType
 func GameInitializedEvent__m_setLevel_1__pI this_v, p_level
     l_level = 0
     l_level = p_level
-    GameInitializedEvent__uset_level(this_v, l_level)
-    GameInitializedEvent__uset_resourceLoadingLevel(this_v, jgetf_LEVEL(ResourceLoadingLevelFactory__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
+        GameInitializedEvent__uset_level(this_v, l_level)
+        GameInitializedEvent__uset_resourceLoadingLevel(this_v, jgetf_LEVEL(ResourceLoadingLevelFactory__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameInitializedEvent__m_getLevel_0 this_v
-    return GameInitializedEvent__uget_level(this_v)
+        return GameInitializedEvent__uget_level(this_v)
     return 0
     return 0
-func GameInitializedEvent__m_setResourceLoadingLevel_1__pO this_v, p_resourceLoadingLevel
+func GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel this_v, p_resourceLoadingLevel
     l_resourceLoadingLevel = 0
     l_resourceLoadingLevel = p_resourceLoadingLevel
-    GameInitializedEvent__uset_resourceLoadingLevel(this_v, l_resourceLoadingLevel)
-    GameInitializedEvent__uset_level(this_v, jm_getLevel_0(GameInitializedEvent__uget_resourceLoadingLevel(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        GameInitializedEvent__uset_resourceLoadingLevel(this_v, l_resourceLoadingLevel)
+        GameInitializedEvent__uset_level(this_v, jm_getLevel_0(GameInitializedEvent__uget_resourceLoadingLevel(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameInitializedEvent__m_getResourceLoadingLevel_0 this_v
-    return GameInitializedEvent__uget_resourceLoadingLevel(this_v)
+        return GameInitializedEvent__uget_resourceLoadingLevel(this_v)
     return 0
     return 0
 

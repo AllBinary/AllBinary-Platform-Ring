@@ -37,10 +37,10 @@ func PointsLayerCircularStaticPool__init_2 this_v, p_allbinaryLayerFactoryInterf
         return 0
     ok
     PointsLayerCircularStaticPool__initFields(this_v)
-    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this_v, l_allbinaryLayerFactoryInterface, l_total)
-    if (jexc != 0)
-        return 0
-    ok
+        AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this_v, l_allbinaryLayerFactoryInterface, l_total)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PointsLayerCircularStaticPool__new_2 p_allbinaryLayerFactoryInterface, p_total
@@ -53,20 +53,20 @@ func PointsLayerCircularStaticPool__new_2 p_allbinaryLayerFactoryInterface, p_to
     ok
     return this_v
     return 0
-func PointsLayerCircularStaticPool__m_visit_1__pO this_v, p_sourceLayerInterface
+func PointsLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer this_v, p_sourceLayerInterface
     l_sourceLayerInterface = 0
     l_pointsLayer = 0
     l_scoreableInterface = 0
     l_sourceLayerInterface = p_sourceLayerInterface
-    l_pointsLayer = jm_getNextInstance_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_scoreableInterface = l_sourceLayerInterface
-    jm_visit_1__hO(l_pointsLayer, l_scoreableInterface)
-    if (jexc != 0)
-        return 0
-    ok
+        l_pointsLayer = jm_getNextInstance_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        l_scoreableInterface = l_sourceLayerInterface
+        jm_visit_1__hO__xScoreableInterface(l_pointsLayer, l_scoreableInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

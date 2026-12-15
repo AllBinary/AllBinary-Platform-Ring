@@ -45,7 +45,7 @@ func NoHardware__init_0 this_v
     ok
     return NoHardware__initFields(this_v)
     return 0
-func NoHardware__new_0
+func NoHardware__new_0 
     this_v = 0
     NoHardware__clinit()
     this_v = jnew(jcid_NoHardware, jsize_NoHardware)
@@ -57,29 +57,29 @@ func NoHardware__new_0
     return 0
 func NoHardware__s_getInstance_0
     NoHardware__clinit()
-    return NoHardware__sget_instance()
+        return NoHardware__sget_instance()
     return 0
     return 0
 func NoHardware__m_getComponent_1__pI this_v, p_index
     l_index = 0
     l_index = p_index
-    return NoHardwareComponent__s_getInstance_0()
+        return NoHardwareComponent__s_getInstance_0()
     return 0
     return 0
 func NoHardware__m_toString_0 this_v
-    return jr_str(jr_lit("jls_fec765d995532428"))
+        return jr_str(jr_lit("jls_fec765d995532428"))
     return 0
     return 0
-func NoHardware__m_compareTo_1__pO this_v, p_hardwareInterface
+func NoHardware__m_compareTo_1__pO__xHardwareInterface this_v, p_hardwareInterface
     l_hardwareInterface = 0
     l_hardwareInterface = p_hardwareInterface
-    return 1
+        return 1
     return 0
     return 0
-func NoHardware__m_difference_1__pO this_v, p_hardwareInterface
+func NoHardware__m_difference_1__pO__xHardwareInterface this_v, p_hardwareInterface
     l_hardwareInterface = 0
     l_hardwareInterface = p_hardwareInterface
-    return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
+        return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

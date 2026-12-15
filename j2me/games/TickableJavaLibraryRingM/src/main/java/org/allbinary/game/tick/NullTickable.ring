@@ -50,7 +50,7 @@ func NullTickable__init_0 this_v
     ok
     return NullTickable__initFields(this_v)
     return 0
-func NullTickable__new_0
+func NullTickable__new_0 
     this_v = 0
     NullTickable__clinit()
     this_v = jnew(jcid_NullTickable, jsize_NullTickable)
@@ -62,16 +62,16 @@ func NullTickable__new_0
     return 0
 func NullTickable__s_getInstance_0
     NullTickable__clinit()
-    return NullTickable__sget_SINGLETON()
+        return NullTickable__sget_SINGLETON()
     return 0
     return 0
-func NullTickable__m_processTick_1__pO this_v, p_allBinaryLayerManager
+func NullTickable__m_processTick_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     return 0
     return 0
 func NullTickable__m_getName_0 this_v
-    return NullTickable__uget_NAME(this_v)
+        return NullTickable__uget_NAME(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

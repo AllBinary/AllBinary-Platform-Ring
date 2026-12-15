@@ -45,7 +45,7 @@ func NullRecordStore__init_0 this_v
     ok
     return NullRecordStore__initFields(this_v)
     return 0
-func NullRecordStore__new_0
+func NullRecordStore__new_0 
     this_v = 0
     NullRecordStore__clinit()
     this_v = jnew(jcid_NullRecordStore, jsize_NullRecordStore)

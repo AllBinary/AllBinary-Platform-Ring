@@ -20,7 +20,7 @@ func ImageItem__init_0 this_v
     ok
     return ImageItem__initFields(this_v)
     return 0
-func ImageItem__new_0
+func ImageItem__new_0 
     this_v = 0
     ImageItem__clinit()
     this_v = jnew(jcid_ImageItem, jsize_ImageItem)

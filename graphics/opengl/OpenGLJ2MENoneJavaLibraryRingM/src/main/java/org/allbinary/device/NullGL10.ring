@@ -45,7 +45,7 @@ func NullGL10__init_0 this_v
     ok
     return NullGL10__initFields(this_v)
     return 0
-func NullGL10__new_0
+func NullGL10__new_0 
     this_v = 0
     NullGL10__clinit()
     this_v = jnew(jcid_NullGL10, jsize_NullGL10)

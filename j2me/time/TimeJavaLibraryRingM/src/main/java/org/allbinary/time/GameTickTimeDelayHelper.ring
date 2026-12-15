@@ -36,8 +36,8 @@ func GameTickTimeDelayHelper__init_1 this_v, p_startTime
         return 0
     ok
     GameTickTimeDelayHelper__initFields(this_v)
-    GameTickTimeDelayHelper__uset_startTime(this_v, l_startTime)
-    GameTickTimeDelayHelper__uset_lastStartTime(this_v, 0)
+        GameTickTimeDelayHelper__uset_startTime(this_v, l_startTime)
+        GameTickTimeDelayHelper__uset_lastStartTime(this_v, 0)
     return 0
     return 0
 func GameTickTimeDelayHelper__new_1 p_startTime
@@ -51,26 +51,26 @@ func GameTickTimeDelayHelper__new_1 p_startTime
     return this_v
     return 0
 func GameTickTimeDelayHelper__m_setStartTime_0 this_v
-    GameTickTimeDelayHelper__uset_startTime(this_v, System__s_currentTimeMillis_0())
-    if (jexc != 0)
-        return 0
-    ok
-    return GameTickTimeDelayHelper__uget_startTime(this_v)
-    return 0
-    return 0
-func GameTickTimeDelayHelper__m_loop_0 this_v
-    if ((GameTickTimeDelayHelper__uget_lastStartTime(this_v) = Long__sget_MIN_VALUE()) != 0)
-        GameTickTimeDelayHelper__uset_timeDelta(this_v, 0)
-    else
-        GameTickTimeDelayHelper__uset_timeDelta(this_v, jlsub(System__s_currentTimeMillis_0(), GameTickTimeDelayHelper__uget_lastStartTime(this_v)))
+        GameTickTimeDelayHelper__uset_startTime(this_v, System__s_currentTimeMillis_0())
         if (jexc != 0)
             return 0
         ok
-    ok
+        return GameTickTimeDelayHelper__uget_startTime(this_v)
+    return 0
+    return 0
+func GameTickTimeDelayHelper__m_loop_0 this_v
+        if ((GameTickTimeDelayHelper__uget_lastStartTime(this_v) = Long__sget_MIN_VALUE()) != 0)
+            GameTickTimeDelayHelper__uset_timeDelta(this_v, 0)
+        else
+            GameTickTimeDelayHelper__uset_timeDelta(this_v, jlsub(System__s_currentTimeMillis_0(), GameTickTimeDelayHelper__uget_lastStartTime(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func GameTickTimeDelayHelper__m_getTimeFromStart_0 this_v
-    return jlsub(GameTickTimeDelayHelper__uget_startTime(this_v), GameTickTimeDelayHelper__uget_lastStartTime(this_v))
+        return jlsub(GameTickTimeDelayHelper__uget_startTime(this_v), GameTickTimeDelayHelper__uget_lastStartTime(this_v))
     return 0
     return 0
 

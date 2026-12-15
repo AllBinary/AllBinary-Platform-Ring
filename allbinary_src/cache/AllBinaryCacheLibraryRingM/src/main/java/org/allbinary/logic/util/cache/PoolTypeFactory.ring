@@ -36,7 +36,7 @@ func PoolTypeFactory__init_0 this_v
     ok
     return PoolTypeFactory__initFields(this_v)
     return 0
-func PoolTypeFactory__new_0
+func PoolTypeFactory__new_0 
     this_v = 0
     PoolTypeFactory__clinit()
     this_v = jnew(jcid_PoolTypeFactory, jsize_PoolTypeFactory)
@@ -48,7 +48,7 @@ func PoolTypeFactory__new_0
     return 0
 func PoolTypeFactory__s_getInstance_0
     PoolTypeFactory__clinit()
-    return PoolTypeFactory__sget_instance()
+        return PoolTypeFactory__sget_instance()
     return 0
     return 0
 

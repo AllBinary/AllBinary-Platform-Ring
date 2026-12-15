@@ -45,13 +45,13 @@ func CollidableCompositeLayer__initFields this_v
     return 0
 func CollidableCompositeLayer__s_getNullInstance_0
     CollidableCompositeLayer__clinit()
-    if ((CollidableCompositeLayer__sget_NULL_COLLIDABLE_COMPOSITE_LAYER() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        CollidableCompositeLayer__sset_NULL_COLLIDABLE_COMPOSITE_LAYER(CollidableCompositeLayer__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RectangleFactory__sget_SINGLETON(), ViewPositionBase__sget_NULL_VIEW_POSITION(), CollidableNeverCollideBehaviorFactory__s_getInstance_0()))
-        if (jexc != 0)
-            return 0
+        if ((CollidableCompositeLayer__sget_NULL_COLLIDABLE_COMPOSITE_LAYER() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            CollidableCompositeLayer__sset_NULL_COLLIDABLE_COMPOSITE_LAYER(CollidableCompositeLayer__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RectangleFactory__sget_SINGLETON(), ViewPositionBase__sget_NULL_VIEW_POSITION(), CollidableNeverCollideBehaviorFactory__s_getInstance_0()))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return CollidableCompositeLayer__sget_NULL_COLLIDABLE_COMPOSITE_LAYER()
+        return CollidableCompositeLayer__sget_NULL_COLLIDABLE_COMPOSITE_LAYER()
     return 0
     return 0
 func CollidableCompositeLayer__init_4 this_v, p_name, p_layerInfo, p_viewPosition, p_collidableBaseBehaviorFactory
@@ -63,17 +63,17 @@ func CollidableCompositeLayer__init_4 this_v, p_name, p_layerInfo, p_viewPositio
     l_layerInfo = p_layerInfo
     l_viewPosition = p_viewPosition
     l_collidableBaseBehaviorFactory = p_collidableBaseBehaviorFactory
-    AllBinaryGameLayer__init_3(this_v, l_name, l_layerInfo, l_viewPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    CollidableCompositeLayer__initFields(this_v)
-    if ((l_collidableBaseBehaviorFactory != CollidableNeverCollideBehaviorFactory__s_getInstance_0()) != 0)
-        jm_setCollidableInferface_1__hU(this_v, jm_createBehavior_0(l_collidableBaseBehaviorFactory))
+        AllBinaryGameLayer__init_3(this_v, l_name, l_layerInfo, l_viewPosition)
         if (jexc != 0)
             return 0
         ok
-    ok
+        CollidableCompositeLayer__initFields(this_v)
+        if ((l_collidableBaseBehaviorFactory != CollidableNeverCollideBehaviorFactory__s_getInstance_0()) != 0)
+            jm_setCollidableInferface_1__hU(this_v, jm_createBehavior_0(l_collidableBaseBehaviorFactory))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func CollidableCompositeLayer__new_4 p_name, p_layerInfo, p_viewPosition, p_collidableBaseBehaviorFactory
@@ -87,60 +87,60 @@ func CollidableCompositeLayer__new_4 p_name, p_layerInfo, p_viewPosition, p_coll
     return this_v
     return 0
 func CollidableCompositeLayer__m_getArtificialIntelligenceInterface_0 this_v
-    ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CollidableCompositeLayer__uget_commonStrings(this_v)), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    return ArtificialIntelligence__s_getInstance_0()
+        ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CollidableCompositeLayer__uget_commonStrings(this_v)), this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        return ArtificialIntelligence__s_getInstance_0()
     return 0
     return 0
 func CollidableCompositeLayer__m_getCollidableInferface_0 this_v
-    return CollidableCompositeLayer__uget_collidableInferface(this_v)
+        return CollidableCompositeLayer__uget_collidableInferface(this_v)
     return 0
     return 0
-func CollidableCompositeLayer__m_setCollidableInferface_1__pO this_v, p_collidableInferface
+func CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior this_v, p_collidableInferface
     l_collidableInferface = 0
     l_collidableInferface = p_collidableInferface
-    CollidableCompositeLayer__uset_collidableInferface(this_v, l_collidableInferface)
+        CollidableCompositeLayer__uset_collidableInferface(this_v, l_collidableInferface)
     return 0
     return 0
 func CollidableCompositeLayer__m_implmentsCollidableInterface_0 this_v
-    return 1
+        return 1
     return 0
     return 0
-func CollidableCompositeLayer__m_toStringAppend_1__pO this_v, p_stringBuffer
+func CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker this_v, p_stringBuffer
     l_stringBuffer = 0
     l_commonSeps = 0
     l_stringBuffer = p_stringBuffer
-    l_commonSeps = CommonSeps__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    AllBinaryGameLayer__m_toStringAppend_1__hO(this_v, l_stringBuffer)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getCollidableInferface_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        l_commonSeps = CommonSeps__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(this_v, l_stringBuffer)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getCollidableInferface_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func CollidableCompositeLayer__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_toStringAppend_1__hO(this_v, l_stringBuffer)
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_toStringAppend_1__hO__xStringMaker(this_v, l_stringBuffer)
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 

@@ -34,7 +34,7 @@ func LayerManagerEventListener__init_0 this_v
     ok
     return LayerManagerEventListener__initFields(this_v)
     return 0
-func LayerManagerEventListener__new_0
+func LayerManagerEventListener__new_0 
     this_v = 0
     LayerManagerEventListener__clinit()
     this_v = jnew(jcid_LayerManagerEventListener, jsize_LayerManagerEventListener)
@@ -44,17 +44,17 @@ func LayerManagerEventListener__new_0
     ok
     return this_v
     return 0
-func LayerManagerEventListener__m_onEvent_1__pO this_v, p_eventObject
+func LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
     l_eventObject = 0
     l_eventObject = p_eventObject
     return 0
     return 0
-func LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO this_v, p_layerManagerEvent
+func LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent this_v, p_layerManagerEvent
     l_layerManagerEvent = 0
     l_layerManagerEvent = p_layerManagerEvent
     return 0
     return 0
-func LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO this_v, p_layerManagerEvent
+func LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent this_v, p_layerManagerEvent
     l_layerManagerEvent = 0
     l_layerManagerEvent = p_layerManagerEvent
     return 0

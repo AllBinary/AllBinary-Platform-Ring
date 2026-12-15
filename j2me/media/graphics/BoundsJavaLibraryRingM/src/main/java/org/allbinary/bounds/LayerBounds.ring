@@ -40,7 +40,7 @@ func LayerBounds__init_1 this_v, p_rectangle
         return 0
     ok
     LayerBounds__initFields(this_v)
-    LayerBounds__uset_rectangle(this_v, l_rectangle)
+        LayerBounds__uset_rectangle(this_v, l_rectangle)
     return 0
     return 0
 func LayerBounds__new_1 p_rectangle
@@ -54,30 +54,30 @@ func LayerBounds__new_1 p_rectangle
     return this_v
     return 0
 func LayerBounds__m_getRectangleP_0 this_v
-    return LayerBounds__uget_rectangle(this_v)
+        return LayerBounds__uget_rectangle(this_v)
     return 0
     return 0
-func LayerBounds__m_visit_1__pO this_v, p_boundsVisitorInterface
+func LayerBounds__m_visit_1__pO__xBoundsVisitorInterface this_v, p_boundsVisitorInterface
     l_boundsVisitorInterface = 0
     l_boundsVisitorInterface = p_boundsVisitorInterface
     return 0
     return 0
-func LayerBounds__m_onEvent_1__pO this_v, p_eventObject
+func LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
     l_eventObject = 0
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func LayerBounds__m_onBoundsChangeEvent_1__pO this_v, p_boundsChangeEvent
+func LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent this_v, p_boundsChangeEvent
     l_boundsChangeEvent = 0
     l_boundsChangeEvent = p_boundsChangeEvent
-    LayerBounds__uset_rectangle(this_v, jm_getRectangle_0(l_boundsChangeEvent))
-    if (jexc != 0)
-        return 0
-    ok
+        LayerBounds__uset_rectangle(this_v, jm_getRectangle_0(l_boundsChangeEvent))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

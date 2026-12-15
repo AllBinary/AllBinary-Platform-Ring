@@ -50,7 +50,7 @@ func LicenseStrings__init_0 this_v
     ok
     return LicenseStrings__initFields(this_v)
     return 0
-func LicenseStrings__new_0
+func LicenseStrings__new_0 
     this_v = 0
     LicenseStrings__clinit()
     this_v = jnew(jcid_LicenseStrings, jsize_LicenseStrings)
@@ -62,7 +62,7 @@ func LicenseStrings__new_0
     return 0
 func LicenseStrings__s_getInstance_0
     LicenseStrings__clinit()
-    return LicenseStrings__sget_instance()
+        return LicenseStrings__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

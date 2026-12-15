@@ -34,7 +34,7 @@ func LicenseServerInitFileUtil__init_0 this_v
     ok
     return LicenseServerInitFileUtil__initFields(this_v)
     return 0
-func LicenseServerInitFileUtil__new_0
+func LicenseServerInitFileUtil__new_0 
     this_v = 0
     LicenseServerInitFileUtil__clinit()
     this_v = jnew(jcid_LicenseServerInitFileUtil, jsize_LicenseServerInitFileUtil)

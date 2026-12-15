@@ -30,11 +30,11 @@ func SpecialAnalogUpGameInputProcessor__initFields this_v
 func SpecialAnalogUpGameInputProcessor__init_1 this_v, p_collidableDestroyableDamageableLayer
     l_collidableDestroyableDamageableLayer = 0
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
-    SpecialGameInputProcessor__init_1(this_v, l_collidableDestroyableDamageableLayer)
-    if (jexc != 0)
-        return 0
-    ok
-    SpecialAnalogUpGameInputProcessor__initFields(this_v)
+        SpecialGameInputProcessor__init_1(this_v, l_collidableDestroyableDamageableLayer)
+        if (jexc != 0)
+            return 0
+        ok
+        SpecialAnalogUpGameInputProcessor__initFields(this_v)
     return 0
     return 0
 func SpecialAnalogUpGameInputProcessor__new_1 p_collidableDestroyableDamageableLayer
@@ -47,17 +47,17 @@ func SpecialAnalogUpGameInputProcessor__new_1 p_collidableDestroyableDamageableL
     ok
     return this_v
     return 0
-func SpecialAnalogUpGameInputProcessor__m_processAnalog_3__pOOI this_v, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue
+func SpecialAnalogUpGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int this_v, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue
     l_allbinaryLayerManager = 0
     l_gameKeyEvent = 0
     l_yAnalogValue = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     l_yAnalogValue = p_yAnalogValue
-    jm_upAnalog_1__hI(SpecialAnalogUpGameInputProcessor__uget_collidableDestroyableDamageableLayer(this_v), l_yAnalogValue)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_upAnalog_1__hI(SpecialAnalogUpGameInputProcessor__uget_collidableDestroyableDamageableLayer(this_v), l_yAnalogValue)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

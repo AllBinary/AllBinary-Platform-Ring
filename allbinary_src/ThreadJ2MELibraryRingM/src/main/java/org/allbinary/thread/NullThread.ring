@@ -45,7 +45,7 @@ func NullThread__init_0 this_v
     ok
     return NullThread__initFields(this_v)
     return 0
-func NullThread__new_0
+func NullThread__new_0 
     this_v = 0
     NullThread__clinit()
     this_v = jnew(jcid_NullThread, jsize_NullThread)

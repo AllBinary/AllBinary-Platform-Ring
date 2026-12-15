@@ -49,7 +49,7 @@ func HudResources__initFields this_v
     return 0
 func HudResources__s_getInstance_0
     HudResources__clinit()
-    return HudResources__sget_instance()
+        return HudResources__sget_instance()
     return 0
     return 0
 func HudResources__init_0 this_v
@@ -60,7 +60,7 @@ func HudResources__init_0 this_v
     HudResources__initFields(this_v)
     return 0
     return 0
-func HudResources__new_0
+func HudResources__new_0 
     this_v = 0
     HudResources__clinit()
     this_v = jnew(jcid_HudResources, jsize_HudResources)

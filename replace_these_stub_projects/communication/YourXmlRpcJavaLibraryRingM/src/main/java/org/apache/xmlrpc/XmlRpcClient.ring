@@ -22,10 +22,10 @@ func XmlRpcClient__init_1 this_v, p_url
         return 0
     ok
     XmlRpcClient__initFields(this_v)
-    XmlRpcClient__uset_url(this_v, URL__new_1(l_url))
-    if (jexc != 0)
-        return 0
-    ok
+        XmlRpcClient__uset_url(this_v, URL__new_1(l_url))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func XmlRpcClient__new_1 p_url
@@ -39,7 +39,7 @@ func XmlRpcClient__new_1 p_url
     return this_v
     return 0
 func XmlRpcClient__m_getURL_0 this_v
-    return XmlRpcClient__uget_url(this_v)
+        return XmlRpcClient__uget_url(this_v)
     return 0
     return 0
 func XmlRpcClient__m_setBasicAuthentication_2__pSS this_v, p_user, p_password
@@ -49,22 +49,22 @@ func XmlRpcClient__m_setBasicAuthentication_2__pSS this_v, p_user, p_password
     l_password = p_password
     return 0
     return 0
-func XmlRpcClient__m_execute_2__pSO this_v, p_method, p_params
+func XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList this_v, p_method, p_params
     l_method = 0
     l_params = 0
     l_method = p_method
     l_params = p_params
-    return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+        return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
     return 0
     return 0
-func XmlRpcClient__m_executeWithCrypt_3__pSOO this_v, p_method, p_params, p_cryptInterface
+func XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface this_v, p_method, p_params, p_cryptInterface
     l_method = 0
     l_params = 0
     l_cryptInterface = 0
     l_method = p_method
     l_params = p_params
     l_cryptInterface = p_cryptInterface
-    return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+        return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
     return 0
     return 0
 

@@ -35,7 +35,7 @@ func GameKeyEventUtil__init_0 this_v
     GameKeyEventUtil__initFields(this_v)
     return 0
     return 0
-func GameKeyEventUtil__new_0
+func GameKeyEventUtil__new_0 
     this_v = 0
     GameKeyEventUtil__clinit()
     this_v = jnew(jcid_GameKeyEventUtil, jsize_GameKeyEventUtil)
@@ -50,8 +50,8 @@ func GameKeyEventUtil__s_getKey_1__pO p_anyType
     l_gameKeyEvent = 0
     GameKeyEventUtil__clinit()
     l_anyType = p_anyType
-    l_gameKeyEvent = l_anyType
-    return jm_getKey_0(l_gameKeyEvent)
+        l_gameKeyEvent = l_anyType
+        return jm_getKey_0(l_gameKeyEvent)
     return 0
     return 0
 

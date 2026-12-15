@@ -45,7 +45,7 @@ func J2SEMath__init_0 this_v
     ok
     return J2SEMath__initFields(this_v)
     return 0
-func J2SEMath__new_0
+func J2SEMath__new_0 
     this_v = 0
     J2SEMath__clinit()
     this_v = jnew(jcid_J2SEMath, jsize_J2SEMath)
@@ -57,37 +57,37 @@ func J2SEMath__new_0
     return 0
 func J2SEMath__s_getInstance_0
     J2SEMath__clinit()
-    return J2SEMath__sget_instance()
+        return J2SEMath__sget_instance()
     return 0
     return 0
 func J2SEMath__m_round_1__pD this_v, p_value
     l_value = 0
     l_value = p_value
-    return jr_d2i(l_value)
+        return jr_d2i(l_value)
     return 0
     return 0
 func J2SEMath__m_abs_1__pD this_v, p_value
     l_value = 0
-    jtmp_1 = 0
+    jtmp_N65803 = 0
     l_value = p_value
-    if (((l_value < 0.0)) != 0)
-        jtmp_1 = (0.0 - l_value)
-    else
-        jtmp_1 = l_value
-    ok
-    return jtmp_1
+        if (((l_value < 0.0)) != 0)
+            jtmp_N65803 = (0.0 - l_value)
+        else
+            jtmp_N65803 = l_value
+        ok
+        return jtmp_N65803
     return 0
     return 0
 func J2SEMath__m_absdouble_1__pD this_v, p_value
     l_value = 0
-    jtmp_1 = 0
+    jtmp_N65895 = 0
     l_value = p_value
-    if (((l_value < 0.0)) != 0)
-        jtmp_1 = (0.0 - l_value)
-    else
-        jtmp_1 = l_value
-    ok
-    return jtmp_1
+        if (((l_value < 0.0)) != 0)
+            jtmp_N65895 = (0.0 - l_value)
+        else
+            jtmp_N65895 = l_value
+        ok
+        return jtmp_N65895
     return 0
     return 0
 

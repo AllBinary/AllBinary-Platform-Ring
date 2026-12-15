@@ -57,7 +57,7 @@ func TouchButtonFactory__initFields this_v
     return 0
 func TouchButtonFactory__s_getInstance_0
     TouchButtonFactory__clinit()
-    return TouchButtonFactory__sget_SINGLETON()
+        return TouchButtonFactory__sget_SINGLETON()
     return 0
     return 0
 func TouchButtonFactory__init_0 this_v
@@ -68,7 +68,7 @@ func TouchButtonFactory__init_0 this_v
     TouchButtonFactory__initFields(this_v)
     return 0
     return 0
-func TouchButtonFactory__new_0
+func TouchButtonFactory__new_0 
     this_v = 0
     TouchButtonFactory__clinit()
     this_v = jnew(jcid_TouchButtonFactory, jsize_TouchButtonFactory)
@@ -79,52 +79,52 @@ func TouchButtonFactory__new_0
     return this_v
     return 0
 func TouchButtonFactory__m_defaultList_0 this_v
-    TouchButtonFactory__uset_list(this_v, TouchButtonFactory__uget_LIST(this_v))
-    jm_toggle_2__hZO(this_v, 0, TouchButtonFactory__uget_LIST(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        TouchButtonFactory__uset_list(this_v, TouchButtonFactory__uget_LIST(this_v))
+        jm_toggle_2__hZO(this_v, 0, TouchButtonFactory__uget_LIST(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func TouchButtonFactory__m_toggle_2__pZO this_v, p_save, p_list
+func TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList this_v, p_save, p_list
     l_save = 0
     l_list = 0
     l_save = p_save
     l_list = p_list
-    if ((l_list != jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())) != 0)
-        TouchButtonFactory__uset_savedList(this_v, l_list)
-        if ((not (TouchButtonFactory__uget_saved(this_v) != 0)) != 0)
-            TouchButtonFactory__uset_list(this_v, TouchButtonFactory__uget_savedList(this_v))
-        ok
-    else
-        if (l_save != 0)
+        if ((l_list != jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())) != 0)
+            TouchButtonFactory__uset_savedList(this_v, l_list)
             if ((not (TouchButtonFactory__uget_saved(this_v) != 0)) != 0)
-                TouchButtonFactory__uset_saved(this_v, 1)
-                TouchButtonFactory__uset_savedList(this_v, TouchButtonFactory__uget_list(this_v))
-                TouchButtonFactory__uset_list(this_v, TouchButtonFactory__uget_LIST(this_v))
-            else
+                TouchButtonFactory__uset_list(this_v, TouchButtonFactory__uget_savedList(this_v))
             ok
         else
-            TouchButtonFactory__uset_list(this_v, TouchButtonFactory__uget_savedList(this_v))
-            TouchButtonFactory__uset_saved(this_v, 0)
+            if (l_save != 0)
+                if ((not (TouchButtonFactory__uget_saved(this_v) != 0)) != 0)
+                    TouchButtonFactory__uset_saved(this_v, 1)
+                    TouchButtonFactory__uset_savedList(this_v, TouchButtonFactory__uget_list(this_v))
+                    TouchButtonFactory__uset_list(this_v, TouchButtonFactory__uget_LIST(this_v))
+                else
+                ok
+            else
+                TouchButtonFactory__uset_list(this_v, TouchButtonFactory__uget_savedList(this_v))
+                TouchButtonFactory__uset_saved(this_v, 0)
+            ok
         ok
-    ok
     return 0
     return 0
-func TouchButtonFactory__m_setList_1__pO this_v, p_list
+func TouchButtonFactory__m_setList_1__pO__xBasicArrayList this_v, p_list
     l_list = 0
     l_list = p_list
-    if ((l_list = 0) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_122d466c6edd16de"))))
-        if (jexc != 0)
-            return 0
+        if ((l_list = 0) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_122d466c6edd16de"))))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    TouchButtonFactory__uset_list(this_v, l_list)
+        TouchButtonFactory__uset_list(this_v, l_list)
     return 0
     return 0
 func TouchButtonFactory__m_getList_0 this_v
-    return TouchButtonFactory__uget_list(this_v)
+        return TouchButtonFactory__uget_list(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

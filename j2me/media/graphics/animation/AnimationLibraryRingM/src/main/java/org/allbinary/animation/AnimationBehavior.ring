@@ -45,7 +45,7 @@ func AnimationBehavior__init_0 this_v
     ok
     return AnimationBehavior__initFields(this_v)
     return 0
-func AnimationBehavior__new_0
+func AnimationBehavior__new_0 
     this_v = 0
     AnimationBehavior__clinit()
     this_v = jnew(jcid_AnimationBehavior, jsize_AnimationBehavior)
@@ -57,7 +57,7 @@ func AnimationBehavior__new_0
     return 0
 func AnimationBehavior__s_getInstance_0
     AnimationBehavior__clinit()
-    return AnimationBehavior__sget_instance()
+        return AnimationBehavior__sget_instance()
     return 0
     return 0
 func AnimationBehavior__m_reset_0 this_v

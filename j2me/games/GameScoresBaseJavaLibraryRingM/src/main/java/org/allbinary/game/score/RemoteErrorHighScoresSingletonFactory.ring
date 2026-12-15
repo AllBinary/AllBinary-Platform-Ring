@@ -45,7 +45,7 @@ func RemoteErrorHighScoresSingletonFactory__init_0 this_v
     ok
     return RemoteErrorHighScoresSingletonFactory__initFields(this_v)
     return 0
-func RemoteErrorHighScoresSingletonFactory__new_0
+func RemoteErrorHighScoresSingletonFactory__new_0 
     this_v = 0
     RemoteErrorHighScoresSingletonFactory__clinit()
     this_v = jnew(jcid_RemoteErrorHighScoresSingletonFactory, jsize_RemoteErrorHighScoresSingletonFactory)
@@ -57,7 +57,7 @@ func RemoteErrorHighScoresSingletonFactory__new_0
     return 0
 func RemoteErrorHighScoresSingletonFactory__s_getInstance_0
     RemoteErrorHighScoresSingletonFactory__clinit()
-    return RemoteErrorHighScoresSingletonFactory__sget_SINGLETON()
+        return RemoteErrorHighScoresSingletonFactory__sget_SINGLETON()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

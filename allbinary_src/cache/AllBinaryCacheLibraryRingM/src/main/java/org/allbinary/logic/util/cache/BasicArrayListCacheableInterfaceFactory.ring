@@ -34,7 +34,7 @@ func BasicArrayListCacheableInterfaceFactory__init_0 this_v
     ok
     return BasicArrayListCacheableInterfaceFactory__initFields(this_v)
     return 0
-func BasicArrayListCacheableInterfaceFactory__new_0
+func BasicArrayListCacheableInterfaceFactory__new_0 
     this_v = 0
     BasicArrayListCacheableInterfaceFactory__clinit()
     this_v = jnew(jcid_BasicArrayListCacheableInterfaceFactory, jsize_BasicArrayListCacheableInterfaceFactory)
@@ -44,10 +44,10 @@ func BasicArrayListCacheableInterfaceFactory__new_0
     ok
     return this_v
     return 0
-func BasicArrayListCacheableInterfaceFactory__m_getInstance_1__pO this_v, p_key
+func BasicArrayListCacheableInterfaceFactory__m_getInstance_1__pO__xAny this_v, p_key
     l_key = 0
     l_key = p_key
-    return BasicArrayListCacheable__new_0()
+        return BasicArrayListCacheable__new_0()
     return 0
     return 0
 

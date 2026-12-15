@@ -47,21 +47,21 @@ func GameNotificationEvent__init_5 this_v, p_anyType, p_string, p_seconds, p_bas
     l_seconds = p_seconds
     l_basicColor = p_basicColor
     l_permanent = p_permanent
-    AllBinaryEventObject__init_1(this_v, l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
-    GameNotificationEvent__initFields(this_v)
-    jm_setString_1__hS(this_v, l_string)
-    if (jexc != 0)
-        return 0
-    ok
-    GameNotificationEvent__uset_seconds(this_v, l_seconds)
-    jm_setBasicColorP_1__hO(this_v, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    GameNotificationEvent__uset_removeable(this_v, l_permanent)
+        AllBinaryEventObject__init_1(this_v, l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
+        GameNotificationEvent__initFields(this_v)
+        jm_setString_1__hS(this_v, l_string)
+        if (jexc != 0)
+            return 0
+        ok
+        GameNotificationEvent__uset_seconds(this_v, l_seconds)
+        jm_setBasicColorP_1__hO__xBasicColor(this_v, l_basicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        GameNotificationEvent__uset_removeable(this_v, l_permanent)
     return 0
     return 0
 func GameNotificationEvent__new_5 p_anyType, p_string, p_seconds, p_basicColor, p_permanent
@@ -75,31 +75,31 @@ func GameNotificationEvent__new_5 p_anyType, p_string, p_seconds, p_basicColor, 
     return this_v
     return 0
 func GameNotificationEvent__m_getString_0 this_v
-    return GameNotificationEvent__uget_string(this_v)
+        return GameNotificationEvent__uget_string(this_v)
     return 0
     return 0
 func GameNotificationEvent__m_getSeconds_0 this_v
-    return GameNotificationEvent__uget_seconds(this_v)
+        return GameNotificationEvent__uget_seconds(this_v)
     return 0
     return 0
 func GameNotificationEvent__m_getBasicColorP_0 this_v
-    return GameNotificationEvent__uget_basicColor(this_v)
+        return GameNotificationEvent__uget_basicColor(this_v)
     return 0
     return 0
 func GameNotificationEvent__m_getPermanent_0 this_v
-    return GameNotificationEvent__uget_removeable(this_v)
+        return GameNotificationEvent__uget_removeable(this_v)
     return 0
     return 0
 func GameNotificationEvent__m_setString_1__pS this_v, p_string
     l_string = 0
     l_string = p_string
-    GameNotificationEvent__uset_string(this_v, l_string)
+        GameNotificationEvent__uset_string(this_v, l_string)
     return 0
     return 0
-func GameNotificationEvent__m_setBasicColorP_1__pO this_v, p_basicColor
+func GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor this_v, p_basicColor
     l_basicColor = 0
     l_basicColor = p_basicColor
-    GameNotificationEvent__uset_basicColor(this_v, l_basicColor)
+        GameNotificationEvent__uset_basicColor(this_v, l_basicColor)
     return 0
     return 0
 

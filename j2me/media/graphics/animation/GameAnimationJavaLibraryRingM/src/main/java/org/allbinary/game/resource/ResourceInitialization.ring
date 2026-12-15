@@ -34,7 +34,7 @@ func ResourceInitialization__init_0 this_v
     ok
     return ResourceInitialization__initFields(this_v)
     return 0
-func ResourceInitialization__new_0
+func ResourceInitialization__new_0 
     this_v = 0
     ResourceInitialization__clinit()
     this_v = jnew(jcid_ResourceInitialization, jsize_ResourceInitialization)

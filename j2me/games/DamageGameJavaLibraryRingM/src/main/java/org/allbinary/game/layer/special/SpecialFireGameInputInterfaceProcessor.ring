@@ -30,11 +30,11 @@ func SpecialFireGameInputInterfaceProcessor__initFields this_v
 func SpecialFireGameInputInterfaceProcessor__init_1 this_v, p_collidableDestroyableDamageableLayer
     l_collidableDestroyableDamageableLayer = 0
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
-    SpecialGameInputInterfaceProcessor__init_1(this_v, l_collidableDestroyableDamageableLayer)
-    if (jexc != 0)
-        return 0
-    ok
-    SpecialFireGameInputInterfaceProcessor__initFields(this_v)
+        SpecialGameInputInterfaceProcessor__init_1(this_v, l_collidableDestroyableDamageableLayer)
+        if (jexc != 0)
+            return 0
+        ok
+        SpecialFireGameInputInterfaceProcessor__initFields(this_v)
     return 0
     return 0
 func SpecialFireGameInputInterfaceProcessor__new_1 p_collidableDestroyableDamageableLayer
@@ -47,15 +47,15 @@ func SpecialFireGameInputInterfaceProcessor__new_1 p_collidableDestroyableDamage
     ok
     return this_v
     return 0
-func SpecialFireGameInputInterfaceProcessor__m_processEvent_2__pOO this_v, p_allbinaryLayerManager, p_gameKeyEvent
+func SpecialFireGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent this_v, p_allbinaryLayerManager, p_gameKeyEvent
     l_allbinaryLayerManager = 0
     l_gameKeyEvent = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
-    jm_fire_2__hOO(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(this_v), l_allbinaryLayerManager, l_gameKeyEvent)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_fire_2__hOO__xAllBinaryLayerManager_GameKeyEvent(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(this_v), l_allbinaryLayerManager, l_gameKeyEvent)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

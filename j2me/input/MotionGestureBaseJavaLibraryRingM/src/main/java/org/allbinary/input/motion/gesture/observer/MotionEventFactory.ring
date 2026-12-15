@@ -49,12 +49,12 @@ func MotionEventFactory__init_2 this_v, p_source, p_id
         return 0
     ok
     MotionEventFactory__initFields(this_v)
-    MotionEventFactory__uset_source(this_v, l_source)
-    MotionEventFactory__uset_id(this_v, l_id)
-    MotionEventFactory__sset_index(jm_getId_0(jgetf_LAST_MOTION(TouchMotionGestureFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
+        MotionEventFactory__uset_source(this_v, l_source)
+        MotionEventFactory__uset_id(this_v, l_id)
+        MotionEventFactory__sset_index(jm_getId_0(jgetf_LAST_MOTION(TouchMotionGestureFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func MotionEventFactory__new_2 p_source, p_id
@@ -70,19 +70,19 @@ func MotionEventFactory__new_2 p_source, p_id
 func MotionEventFactory__m_getInstance_0 this_v
     l_inputFactory = 0
     l_input = 0
-    l_inputFactory = InputFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_input = jm_getInstanceById_1__hI(l_inputFactory, ji((MotionEventFactory__sset_index(ji((MotionEventFactory__sget_index() + 1))) - 1)))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_input = jgetf_NO_INPUT(l_inputFactory)) != 0)
-        return MotionGestureEvent__new_3(MotionEventFactory__uget_source(this_v), MotionEventFactory__uget_id(this_v), jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()))
-    else
-        return MotionGestureEvent__new_3(MotionEventFactory__uget_source(this_v), MotionEventFactory__uget_id(this_v), l_input)
-    ok
+        l_inputFactory = InputFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_input = jm_getInstanceById_1__hI(l_inputFactory, ji((MotionEventFactory__sset_index(ji((MotionEventFactory__sget_index() + 1))) - 1)))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_input = jgetf_NO_INPUT(l_inputFactory)) != 0)
+            return MotionGestureEvent__new_3(MotionEventFactory__uget_source(this_v), MotionEventFactory__uget_id(this_v), jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()))
+        else
+            return MotionGestureEvent__new_3(MotionEventFactory__uget_source(this_v), MotionEventFactory__uget_id(this_v), l_input)
+        ok
     return 0
     return 0
 

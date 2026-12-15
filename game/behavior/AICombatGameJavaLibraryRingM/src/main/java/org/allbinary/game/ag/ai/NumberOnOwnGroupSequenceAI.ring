@@ -37,12 +37,12 @@ func NumberOnOwnGroupSequenceAI__init_4 this_v, p_numberOnSameTeam, p_artificial
     l_artificialIntelligenceInterface = p_artificialIntelligenceInterface
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    SequenceAI__init_3(this_v, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput)
-    if (jexc != 0)
-        return 0
-    ok
-    NumberOnOwnGroupSequenceAI__initFields(this_v)
-    NumberOnOwnGroupSequenceAI__uset_numberOnSameTeam(this_v, l_numberOnSameTeam)
+        SequenceAI__init_3(this_v, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput)
+        if (jexc != 0)
+            return 0
+        ok
+        NumberOnOwnGroupSequenceAI__initFields(this_v)
+        NumberOnOwnGroupSequenceAI__uset_numberOnSameTeam(this_v, l_numberOnSameTeam)
     return 0
     return 0
 func NumberOnOwnGroupSequenceAI__new_4 p_numberOnSameTeam, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput
@@ -55,36 +55,36 @@ func NumberOnOwnGroupSequenceAI__new_4 p_numberOnSameTeam, p_artificialIntellige
     ok
     return this_v
     return 0
-func NumberOnOwnGroupSequenceAI__m_processAI_1__pO this_v, p_allBinaryLayerManager
+func NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_layerInterface = 0
     l_index = 0
     l_size = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    l_layerInterface = jm_getOwnerLayerInterface_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = jm_getIndex_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this_v)) > l_index) != 0)
-        l_size = jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface)
+        l_layerInterface = jm_getOwnerLayerInterface_0(this_v)
         if (jexc != 0)
             return 0
         ok
-        if ((jm_intValue_0(jr_aget(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this_v), l_index)) > l_size) != 0)
-            jm_next_0(this_v)
+        l_index = jm_getIndex_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this_v)) > l_index) != 0)
+            l_size = jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface)
             if (jexc != 0)
                 return 0
             ok
+            if ((jm_intValue_0(jr_aget(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this_v), l_index)) > l_size) != 0)
+                jm_next_0(this_v)
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
         ok
-    ok
-    SequenceAI__m_processAI_1__hO(this_v, l_allBinaryLayerManager)
-    if (jexc != 0)
-        return 0
-    ok
+        SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this_v, l_allBinaryLayerManager)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

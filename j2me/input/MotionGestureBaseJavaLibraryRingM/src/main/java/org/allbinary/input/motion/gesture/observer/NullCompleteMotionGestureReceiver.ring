@@ -39,17 +39,17 @@ func NullCompleteMotionGestureReceiver__init_0 this_v
         return 0
     ok
     NullCompleteMotionGestureReceiver__initFields(this_v)
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(NullCompleteMotionGestureReceiver__uget_logUtil(this_v), jr_str(jr_lit("jls_ff0a0ac99013775c")), this_v, jgetf_CONSTRUCTOR(l_commonStrings))
-    if (jexc != 0)
-        return 0
-    ok
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(NullCompleteMotionGestureReceiver__uget_logUtil(this_v), jr_str(jr_lit("jls_ff0a0ac99013775c")), this_v, jgetf_CONSTRUCTOR(l_commonStrings))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func NullCompleteMotionGestureReceiver__new_0
+func NullCompleteMotionGestureReceiver__new_0 
     this_v = 0
     NullCompleteMotionGestureReceiver__clinit()
     this_v = jnew(jcid_NullCompleteMotionGestureReceiver, jsize_NullCompleteMotionGestureReceiver)
@@ -59,7 +59,7 @@ func NullCompleteMotionGestureReceiver__new_0
     ok
     return this_v
     return 0
-func NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO this_v, p_list
+func NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList this_v, p_list
     l_list = 0
     l_list = p_list
     return 0

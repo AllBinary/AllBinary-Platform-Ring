@@ -45,7 +45,7 @@ func MidletIcon__init_0 this_v
     ok
     return MidletIcon__initFields(this_v)
     return 0
-func MidletIcon__new_0
+func MidletIcon__new_0 
     this_v = 0
     MidletIcon__clinit()
     this_v = jnew(jcid_MidletIcon, jsize_MidletIcon)

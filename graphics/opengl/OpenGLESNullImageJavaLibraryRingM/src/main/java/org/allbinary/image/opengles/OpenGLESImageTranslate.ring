@@ -45,7 +45,7 @@ func OpenGLESImageTranslate__init_0 this_v
     ok
     return OpenGLESImageTranslate__initFields(this_v)
     return 0
-func OpenGLESImageTranslate__new_0
+func OpenGLESImageTranslate__new_0 
     this_v = 0
     OpenGLESImageTranslate__clinit()
     this_v = jnew(jcid_OpenGLESImageTranslate, jsize_OpenGLESImageTranslate)
@@ -57,10 +57,10 @@ func OpenGLESImageTranslate__new_0
     return 0
 func OpenGLESImageTranslate__s_getInstance_0
     OpenGLESImageTranslate__clinit()
-    return OpenGLESImageTranslate__sget_instance()
+        return OpenGLESImageTranslate__sget_instance()
     return 0
     return 0
-func OpenGLESImageTranslate__m_translate_4__pOODD this_v, p_gl, p_openGLESImage, p_x, p_y
+func OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float this_v, p_gl, p_openGLESImage, p_x, p_y
     l_gl = 0
     l_openGLESImage = 0
     l_x = 0
@@ -69,13 +69,13 @@ func OpenGLESImageTranslate__m_translate_4__pOODD this_v, p_gl, p_openGLESImage,
     l_openGLESImage = p_openGLESImage
     l_x = p_x
     l_y = p_y
-    jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func OpenGLESImageTranslate__m_translate2_2__pOO this_v, p_gl, p_openGLESImage
+func OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage this_v, p_gl, p_openGLESImage
     l_gl = 0
     l_openGLESImage = 0
     l_gl = p_gl

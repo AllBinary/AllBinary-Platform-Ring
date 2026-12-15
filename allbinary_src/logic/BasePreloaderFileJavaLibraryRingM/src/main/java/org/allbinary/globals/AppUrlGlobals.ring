@@ -50,7 +50,7 @@ func AppUrlGlobals__init_0 this_v
     ok
     return AppUrlGlobals__initFields(this_v)
     return 0
-func AppUrlGlobals__new_0
+func AppUrlGlobals__new_0 
     this_v = 0
     AppUrlGlobals__clinit()
     this_v = jnew(jcid_AppUrlGlobals, jsize_AppUrlGlobals)
@@ -61,28 +61,28 @@ func AppUrlGlobals__new_0
     return this_v
     return 0
 func AppUrlGlobals__m_isTestingMode_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func AppUrlGlobals__m_getWebappPath_0 this_v
-    return AppUrlGlobals__uget_path(this_v)
+        return AppUrlGlobals__uget_path(this_v)
     return 0
     return 0
 func AppUrlGlobals__m_setWebappPath_1__pS this_v, p_path
     l_path = 0
     l_path = p_path
-    AppUrlGlobals__uset_path(this_v, l_path)
-    if ((not ((((jm_endsWith_1__hS(AppUrlGlobals__uget_path(this_v), jr_str(jr_lit("jls_d646a899ef00959c"))) != 0) or (jm_endsWith_1__hS(AppUrlGlobals__uget_path(this_v), jr_str(jr_lit("jls_885bf69dc0168f36"))) != 0))) != 0)) != 0)
-        AppUrlGlobals__uset_path(this_v, jr_concat(AppUrlGlobals__uget_path(this_v), jr_str(jr_lit("jls_d646a899ef00959c"))))
-    ok
+        AppUrlGlobals__uset_path(this_v, l_path)
+        if ((not ((((jm_endsWith_1__hS(AppUrlGlobals__uget_path(this_v), jr_str(jr_lit("jls_d646a899ef00959c"))) != 0) or (jm_endsWith_1__hS(AppUrlGlobals__uget_path(this_v), jr_str(jr_lit("jls_885bf69dc0168f36"))) != 0))) != 0)) != 0)
+            AppUrlGlobals__uset_path(this_v, jr_concat(AppUrlGlobals__uget_path(this_v), jr_str(jr_lit("jls_d646a899ef00959c"))))
+        ok
     return 0
     return 0
 func AppUrlGlobals__m_getTestHtmlPath_0 this_v
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 func AppUrlGlobals__m_getMainPath_0 this_v
-    return AppUrlGlobals__uget_path(this_v)
+        return AppUrlGlobals__uget_path(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

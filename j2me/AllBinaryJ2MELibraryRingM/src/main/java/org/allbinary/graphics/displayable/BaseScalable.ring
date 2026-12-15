@@ -34,7 +34,7 @@ func BaseScalable__init_0 this_v
     ok
     return BaseScalable__initFields(this_v)
     return 0
-func BaseScalable__new_0
+func BaseScalable__new_0 
     this_v = 0
     BaseScalable__clinit()
     this_v = jnew(jcid_BaseScalable, jsize_BaseScalable)
@@ -47,19 +47,19 @@ func BaseScalable__new_0
 func BaseScalable__m_getRatio_1__pD this_v, p_ratio
     l_ratio = 0
     l_ratio = p_ratio
-    return 1.0
+        return 1.0
     return 0
     return 0
 func BaseScalable__m_getLeft_1__pI this_v, p_xOffset
     l_xOffset = 0
     l_xOffset = p_xOffset
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 func BaseScalable__m_getTop_1__pI this_v, p_yOffset
     l_yOffset = 0
     l_yOffset = p_yOffset
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 func BaseScalable__m_scale_1__pD this_v, p_ratio

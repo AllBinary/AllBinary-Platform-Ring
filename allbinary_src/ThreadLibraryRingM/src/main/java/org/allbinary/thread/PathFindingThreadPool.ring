@@ -40,7 +40,7 @@ func PathFindingThreadPool__initFields this_v
     return 0
 func PathFindingThreadPool__s_getInstance_0
     PathFindingThreadPool__clinit()
-    return PathFindingThreadPool__sget_instance()
+        return PathFindingThreadPool__sget_instance()
     return 0
     return 0
 func PathFindingThreadPool__init_3 this_v, p_poolName, p_numThreads, p_priority
@@ -50,11 +50,11 @@ func PathFindingThreadPool__init_3 this_v, p_poolName, p_numThreads, p_priority
     l_poolName = p_poolName
     l_numThreads = p_numThreads
     l_priority = p_priority
-    ThreadPool__init_3(this_v, l_poolName, l_numThreads, ThreadPool__sget_NORMAL_PRIORITY())
-    if (jexc != 0)
-        return 0
-    ok
-    PathFindingThreadPool__initFields(this_v)
+        ThreadPool__init_3(this_v, l_poolName, l_numThreads, ThreadPool__sget_NORMAL_PRIORITY())
+        if (jexc != 0)
+            return 0
+        ok
+        PathFindingThreadPool__initFields(this_v)
     return 0
     return 0
 func PathFindingThreadPool__new_3 p_poolName, p_numThreads, p_priority
@@ -67,30 +67,30 @@ func PathFindingThreadPool__new_3 p_poolName, p_numThreads, p_priority
     ok
     return this_v
     return 0
-func PathFindingThreadPool__m_runTaskWithPriority_1__pO this_v, p_task
+func PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable this_v, p_task
     l_task = 0
     l_task = p_task
-    ThreadPool__m_runTaskWithPriority_1__hO(this_v, l_task)
-    if (jexc != 0)
-        return 0
-    ok
+        ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this_v, l_task)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PathFindingThreadPool__m_runTask_1__pO this_v, p_task
+func PathFindingThreadPool__m_runTask_1__pO__xRunnable this_v, p_task
     l_task = 0
     l_task = p_task
-    ThreadPool__m_runTask_1__hO(this_v, l_task)
-    if (jexc != 0)
-        return 0
-    ok
+        ThreadPool__m_runTask_1__hO__xRunnable(this_v, l_task)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PathFindingThreadPool__m_startTask_1__pO this_v, p_task
+func PathFindingThreadPool__m_startTask_1__pO__xRunnable this_v, p_task
     l_task = 0
     l_task = p_task
     return 0
     return 0
-func PathFindingThreadPool__m_completedTask_1__pO this_v, p_task
+func PathFindingThreadPool__m_completedTask_1__pO__xRunnable this_v, p_task
     l_task = 0
     l_task = p_task
     return 0

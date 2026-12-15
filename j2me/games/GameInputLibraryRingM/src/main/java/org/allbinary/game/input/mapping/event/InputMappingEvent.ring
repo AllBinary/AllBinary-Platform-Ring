@@ -35,11 +35,11 @@ func InputMappingEvent__initFields this_v
 func InputMappingEvent__init_1 this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    AllBinaryEventObject__init_1(this_v, l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
-    InputMappingEvent__initFields(this_v)
+        AllBinaryEventObject__init_1(this_v, l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
+        InputMappingEvent__initFields(this_v)
     return 0
     return 0
 func InputMappingEvent__new_1 p_anyType
@@ -52,14 +52,14 @@ func InputMappingEvent__new_1 p_anyType
     ok
     return this_v
     return 0
-func InputMappingEvent__m_setInputToGameKeyMapping_1__pO this_v, p_inputToGameKeyMapping
+func InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping this_v, p_inputToGameKeyMapping
     l_inputToGameKeyMapping = 0
     l_inputToGameKeyMapping = p_inputToGameKeyMapping
-    InputMappingEvent__uset_inputToGameKeyMapping(this_v, l_inputToGameKeyMapping)
+        InputMappingEvent__uset_inputToGameKeyMapping(this_v, l_inputToGameKeyMapping)
     return 0
     return 0
 func InputMappingEvent__m_getInputToGameKeyMapping_0 this_v
-    return InputMappingEvent__uget_inputToGameKeyMapping(this_v)
+        return InputMappingEvent__uget_inputToGameKeyMapping(this_v)
     return 0
     return 0
 

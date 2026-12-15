@@ -61,21 +61,21 @@ func ImageTypeUtil__init_0 this_v
         return 0
     ok
     ImageTypeUtil__initFields(this_v)
-    jm_add_1__hS(ImageTypeUtil__uget_list(this_v), ImageTypeUtil__uget_JPG(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_1__hS(ImageTypeUtil__uget_list(this_v), ImageTypeUtil__uget_GIF(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_1__hS(ImageTypeUtil__uget_list(this_v), ImageTypeUtil__uget_PNG(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hS(ImageTypeUtil__uget_list(this_v), ImageTypeUtil__uget_JPG(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_1__hS(ImageTypeUtil__uget_list(this_v), ImageTypeUtil__uget_GIF(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_1__hS(ImageTypeUtil__uget_list(this_v), ImageTypeUtil__uget_PNG(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ImageTypeUtil__new_0
+func ImageTypeUtil__new_0 
     this_v = 0
     ImageTypeUtil__clinit()
     this_v = jnew(jcid_ImageTypeUtil, jsize_ImageTypeUtil)
@@ -91,37 +91,37 @@ func ImageTypeUtil__m_isSupported_1__pS this_v, p_mediaFileType
     jfirst_N66672 = 0
     l_name = 0
     l_mediaFileType = p_mediaFileType
-    l_mediaFileType = jm_toLowerCase_0(l_mediaFileType)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = ji((jm_size_0(ImageTypeUtil__uget_list(this_v)) - 1))
-    jfirst_N66672 = 1
-    while 1
-        if (not (jfirst_N66672 != 0))
-            l_index = ji((l_index - 1))
-        ok
-        jfirst_N66672 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_name = jm_get_1__hI(ImageTypeUtil__uget_list(this_v), l_index)
+        l_mediaFileType = jm_toLowerCase_0(l_mediaFileType)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if ((jm_compareTo_1__hS(l_mediaFileType, l_name) = 0) != 0)
-            return 1
+        l_index = ji((jm_size_0(ImageTypeUtil__uget_list(this_v)) - 1))
+        jfirst_N66672 = 1
+        while 1
+            if (not (jfirst_N66672 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N66672 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_name = jm_get_1__hI(ImageTypeUtil__uget_list(this_v), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            if ((jm_compareTo_1__hS(l_mediaFileType, l_name) = 0) != 0)
+                return 1
+            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
         return 0
-    ok
-    return 0
     return 0
     return 0
 func ImageTypeUtil__s_getInstance_0
     ImageTypeUtil__clinit()
-    return ImageTypeUtil__sget_SINGLETON()
+        return ImageTypeUtil__sget_SINGLETON()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

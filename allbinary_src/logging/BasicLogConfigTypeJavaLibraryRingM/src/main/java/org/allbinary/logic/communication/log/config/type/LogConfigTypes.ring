@@ -46,7 +46,7 @@ func LogConfigTypes__init_0 this_v
     LogConfigTypes__initFields(this_v)
     return 0
     return 0
-func LogConfigTypes__new_0
+func LogConfigTypes__new_0 
     this_v = 0
     LogConfigTypes__clinit()
     this_v = jnew(jcid_LogConfigTypes, jsize_LogConfigTypes)

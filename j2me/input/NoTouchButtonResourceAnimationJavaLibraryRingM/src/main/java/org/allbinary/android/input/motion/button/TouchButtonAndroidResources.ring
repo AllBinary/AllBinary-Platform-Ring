@@ -34,7 +34,7 @@ func TouchButtonAndroidResources__init_0 this_v
     ok
     return TouchButtonAndroidResources__initFields(this_v)
     return 0
-func TouchButtonAndroidResources__new_0
+func TouchButtonAndroidResources__new_0 
     this_v = 0
     TouchButtonAndroidResources__clinit()
     this_v = jnew(jcid_TouchButtonAndroidResources, jsize_TouchButtonAndroidResources)

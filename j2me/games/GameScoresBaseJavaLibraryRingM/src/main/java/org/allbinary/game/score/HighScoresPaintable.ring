@@ -56,7 +56,7 @@ func HighScoresPaintable__init_0 this_v
     HighScoresPaintable__initFields(this_v)
     return 0
     return 0
-func HighScoresPaintable__new_0
+func HighScoresPaintable__new_0 
     this_v = 0
     HighScoresPaintable__clinit()
     this_v = jnew(jcid_HighScoresPaintable, jsize_HighScoresPaintable)
@@ -66,36 +66,36 @@ func HighScoresPaintable__new_0
     ok
     return this_v
     return 0
-func HighScoresPaintable__m_updateMeasurement_1__pO this_v, p_graphics
+func HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
-    l_font = jm_getFont_0(l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    HighScoresPaintable__uset_charHeight(this_v, jm_getHeight_0(l_font))
-    if (jexc != 0)
-        return 0
-    ok
-    HighScoresPaintable__uset_myFontProcessor(this_v, MyFontProcessor__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        l_font = jm_getFont_0(l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        HighScoresPaintable__uset_charHeight(this_v, jm_getHeight_0(l_font))
+        if (jexc != 0)
+            return 0
+        ok
+        HighScoresPaintable__uset_myFontProcessor(this_v, MyFontProcessor__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func HighScoresPaintable__m_onEvent_1__pO this_v, p_eventObject
+func HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
     l_eventObject = 0
     l_colorChangeEvent = 0
     l_eventObject = p_eventObject
-    l_colorChangeEvent = l_eventObject
-    HighScoresPaintable__uset_basicColor(this_v, jm_getBasicColorP_0(l_colorChangeEvent))
-    if (jexc != 0)
-        return 0
-    ok
+        l_colorChangeEvent = l_eventObject
+        HighScoresPaintable__uset_basicColor(this_v, jm_getBasicColorP_0(l_colorChangeEvent))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func HighScoresPaintable__m_paint_1__pO this_v, p_graphics
+func HighScoresPaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_width = 0
     l_height = 0
@@ -112,116 +112,116 @@ func HighScoresPaintable__m_paint_1__pO this_v, p_graphics
     l_highScore = 0
     l_nextScoreWidth = 0
     l_graphics = p_graphics
-    jm_process_1__hO(HighScoresPaintable__uget_myFontProcessor(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    l_width = jm_getLastWidth_0(HighScoresPaintable__uget_displayInfoSingleton(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_height = jm_getLastHeight_0(HighScoresPaintable__uget_displayInfoSingleton(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setColor_1__hI(l_graphics, jm_intValue_0(jm_getBasicColorP_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_heading = jm_getHeading_0(HighScoresPaintable__uget_highScores(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_topScoresWidth = (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), l_heading), 1))
-    if (jexc != 0)
-        return 0
-    ok
-    l_charHeight = HighScoresPaintable__uget_charHeight(this_v)
-    jm_drawString_4__hSIII(l_graphics, l_heading, ji(((jishr(l_width, 1)) - l_topScoresWidth)), l_charHeight, HighScoresPaintable__uget_anchor(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawString_4__hSIII(l_graphics, jm_getColumnOneHeading_0(HighScoresPaintable__uget_highScores(this_v)), 10, ji(jr_imul(l_charHeight, 3)), HighScoresPaintable__uget_anchor(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_columnTwoHeading = jm_getColumnTwoHeading_0(HighScoresPaintable__uget_highScores(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_columnTwoHeadingWidth = jm_stringWidth_1__hS(jm_getFont_0(l_graphics), l_columnTwoHeading)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawString_4__hSIII(l_graphics, l_columnTwoHeading, ji((ji((l_width - 10)) - l_columnTwoHeadingWidth)), ji(jr_imul(l_charHeight, 3)), HighScoresPaintable__uget_anchor(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 4
-    l_largestSecondColumnWidth = l_columnTwoHeadingWidth
-    l_list = jm_getList_0(HighScoresPaintable__uget_highScores(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jm_size_0(l_list)
-    if (jexc != 0)
-        return 0
-    ok
-    l_vectorIndex = 0
-    l_highScore = 0
-    while ((((l_vectorIndex < l_size) != 0) and ((ji(jr_imul(l_charHeight, l_index)) < ji((l_height - (ji(jr_imul(l_charHeight, 2)))))) != 0)) != 0)
-        l_highScore = jr_aget(jgetf_objectArray(l_list), l_vectorIndex)
+        jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(this_v), l_graphics)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_nextScoreWidth = jm_stringWidth_1__hS(jm_getFont_0(l_graphics), jm_getScoreString_0(l_highScore))
+        l_width = jm_getLastWidth_0(HighScoresPaintable__uget_displayInfoSingleton(this_v))
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if ((l_nextScoreWidth > l_largestSecondColumnWidth) != 0)
-            l_largestSecondColumnWidth = l_nextScoreWidth
-        ok
-        l_vectorIndex = ji((l_vectorIndex + 1))
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    l_vectorIndex = 0
-    while ((((l_vectorIndex < l_size) != 0) and ((ji(jr_imul(l_charHeight, l_index)) < ji((l_height - (ji(jr_imul(l_charHeight, 2)))))) != 0)) != 0)
-        l_highScore = jr_aget(jgetf_objectArray(l_list), l_vectorIndex)
+        l_height = jm_getLastHeight_0(HighScoresPaintable__uget_displayInfoSingleton(this_v))
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_drawString_4__hSIII(l_graphics, jm_getName_0(l_highScore), 10, ji(jr_imul(l_charHeight, l_index)), HighScoresPaintable__uget_anchor(this_v))
+        jm_setColor_1__hI(l_graphics, jm_intValue_0(jm_getBasicColorP_0(this_v)))
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_drawString_4__hSIII(l_graphics, jm_getScoreString_0(l_highScore), ji((ji((l_width - 10)) - l_largestSecondColumnWidth)), ji(jr_imul(l_charHeight, l_index)), HighScoresPaintable__uget_anchor(this_v))
+        l_heading = jm_getHeading_0(HighScoresPaintable__uget_highScores(this_v))
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_index = ji((l_index + 1))
-        l_vectorIndex = ji((l_vectorIndex + 1))
-    end
-    if (jexc != 0)
-        return 0
-    ok
+        l_topScoresWidth = (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), l_heading), 1))
+        if (jexc != 0)
+            return 0
+        ok
+        l_charHeight = HighScoresPaintable__uget_charHeight(this_v)
+        jm_drawString_4__hSIII(l_graphics, l_heading, ji(((jishr(l_width, 1)) - l_topScoresWidth)), l_charHeight, HighScoresPaintable__uget_anchor(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawString_4__hSIII(l_graphics, jm_getColumnOneHeading_0(HighScoresPaintable__uget_highScores(this_v)), 10, ji(jr_imul(l_charHeight, 3)), HighScoresPaintable__uget_anchor(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_columnTwoHeading = jm_getColumnTwoHeading_0(HighScoresPaintable__uget_highScores(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_columnTwoHeadingWidth = jm_stringWidth_1__hS(jm_getFont_0(l_graphics), l_columnTwoHeading)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawString_4__hSIII(l_graphics, l_columnTwoHeading, ji((ji((l_width - 10)) - l_columnTwoHeadingWidth)), ji(jr_imul(l_charHeight, 3)), HighScoresPaintable__uget_anchor(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_index = 4
+        l_largestSecondColumnWidth = l_columnTwoHeadingWidth
+        l_list = jm_getList_0(HighScoresPaintable__uget_highScores(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_size = jm_size_0(l_list)
+        if (jexc != 0)
+            return 0
+        ok
+        l_vectorIndex = 0
+        l_highScore = 0
+        while ((((l_vectorIndex < l_size) != 0) and ((ji(jr_imul(l_charHeight, l_index)) < ji((l_height - (ji(jr_imul(l_charHeight, 2)))))) != 0)) != 0)
+            l_highScore = jr_aget(jgetf_objectArray(l_list), l_vectorIndex)
+            if (jexc != 0)
+                exit
+            ok
+            l_nextScoreWidth = jm_stringWidth_1__hS(jm_getFont_0(l_graphics), jm_getScoreString_0(l_highScore))
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_nextScoreWidth > l_largestSecondColumnWidth) != 0)
+                l_largestSecondColumnWidth = l_nextScoreWidth
+            ok
+            l_vectorIndex = ji((l_vectorIndex + 1))
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        l_vectorIndex = 0
+        while ((((l_vectorIndex < l_size) != 0) and ((ji(jr_imul(l_charHeight, l_index)) < ji((l_height - (ji(jr_imul(l_charHeight, 2)))))) != 0)) != 0)
+            l_highScore = jr_aget(jgetf_objectArray(l_list), l_vectorIndex)
+            if (jexc != 0)
+                exit
+            ok
+            jm_drawString_4__hSIII(l_graphics, jm_getName_0(l_highScore), 10, ji(jr_imul(l_charHeight, l_index)), HighScoresPaintable__uget_anchor(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            jm_drawString_4__hSIII(l_graphics, jm_getScoreString_0(l_highScore), ji((ji((l_width - 10)) - l_largestSecondColumnWidth)), ji(jr_imul(l_charHeight, l_index)), HighScoresPaintable__uget_anchor(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            l_index = ji((l_index + 1))
+            l_vectorIndex = ji((l_vectorIndex + 1))
+        end
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func HighScoresPaintable__m_setBasicColorP_1__pO this_v, p_basicColor
+func HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor this_v, p_basicColor
     l_basicColor = 0
     l_basicColor = p_basicColor
-    HighScoresPaintable__uset_basicColor(this_v, l_basicColor)
+        HighScoresPaintable__uset_basicColor(this_v, l_basicColor)
     return 0
     return 0
 func HighScoresPaintable__m_getBasicColorP_0 this_v
-    return HighScoresPaintable__uget_basicColor(this_v)
+        return HighScoresPaintable__uget_basicColor(this_v)
     return 0
     return 0
-func HighScoresPaintable__m_setHighScores_1__pO this_v, p_highScores
+func HighScoresPaintable__m_setHighScores_1__pO__xHighScores this_v, p_highScores
     l_highScores = 0
     l_highScores = p_highScores
-    HighScoresPaintable__uset_highScores(this_v, l_highScores)
+        HighScoresPaintable__uset_highScores(this_v, l_highScores)
     return 0
     return 0
 

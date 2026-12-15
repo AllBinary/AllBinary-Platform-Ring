@@ -40,24 +40,24 @@ func UpTrackballInputToGameKeyEventAction__initFields this_v
     return 0
 func UpTrackballInputToGameKeyEventAction__s_getInstance_0
     UpTrackballInputToGameKeyEventAction__clinit()
-    if ((UpTrackballInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        UpTrackballInputToGameKeyEventAction__sset_instance(UpTrackballInputToGameKeyEventAction__new_0())
-        if (jexc != 0)
-            return 0
+        if ((UpTrackballInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            UpTrackballInputToGameKeyEventAction__sset_instance(UpTrackballInputToGameKeyEventAction__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return UpTrackballInputToGameKeyEventAction__sget_instance()
+        return UpTrackballInputToGameKeyEventAction__sget_instance()
     return 0
     return 0
 func UpTrackballInputToGameKeyEventAction__init_0 this_v
-    GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_dc52097b99d8314e")), jgetf_UP(TrackballMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    UpTrackballInputToGameKeyEventAction__initFields(this_v)
+        GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_dc52097b99d8314e")), jgetf_UP(TrackballMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        UpTrackballInputToGameKeyEventAction__initFields(this_v)
     return 0
     return 0
-func UpTrackballInputToGameKeyEventAction__new_0
+func UpTrackballInputToGameKeyEventAction__new_0 
     this_v = 0
     UpTrackballInputToGameKeyEventAction__clinit()
     this_v = jnew(jcid_UpTrackballInputToGameKeyEventAction, jsize_UpTrackballInputToGameKeyEventAction)

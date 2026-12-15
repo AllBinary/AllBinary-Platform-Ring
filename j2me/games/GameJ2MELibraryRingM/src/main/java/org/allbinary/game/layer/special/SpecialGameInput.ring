@@ -34,7 +34,7 @@ func SpecialGameInput__init_0 this_v
     ok
     return SpecialGameInput__initFields(this_v)
     return 0
-func SpecialGameInput__new_0
+func SpecialGameInput__new_0 
     this_v = 0
     SpecialGameInput__clinit()
     this_v = jnew(jcid_SpecialGameInput, jsize_SpecialGameInput)
@@ -62,54 +62,54 @@ func SpecialGameInput__m_strafeLeft_0 this_v
 func SpecialGameInput__m_strafeRight_0 this_v
     return 0
     return 0
-func SpecialGameInput__m_fire_2__pOO this_v, p_layerManager, p_gameKeyEvent
+func SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent this_v, p_layerManager, p_gameKeyEvent
     l_layerManager = 0
     l_gameKeyEvent = 0
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
-func SpecialGameInput__m_special1_2__pOO this_v, p_layerManager, p_gameKeyEvent
+func SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent this_v, p_layerManager, p_gameKeyEvent
     l_layerManager = 0
     l_gameKeyEvent = 0
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
-func SpecialGameInput__m_special2_2__pOO this_v, p_layerManager, p_gameKeyEvent
+func SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent this_v, p_layerManager, p_gameKeyEvent
     l_layerManager = 0
     l_gameKeyEvent = 0
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
-func SpecialGameInput__m_special3_2__pOO this_v, p_layerManager, p_gameKeyEvent
+func SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent this_v, p_layerManager, p_gameKeyEvent
     l_layerManager = 0
     l_gameKeyEvent = 0
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
-func SpecialGameInput__m_special4_2__pOO this_v, p_layerManager, p_gameKeyEvent
+func SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent this_v, p_layerManager, p_gameKeyEvent
     l_layerManager = 0
     l_gameKeyEvent = 0
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
-func SpecialGameInput__m_special5_2__pOO this_v, p_layerManager, p_gameKeyEvent
+func SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent this_v, p_layerManager, p_gameKeyEvent
     l_layerManager = 0
     l_gameKeyEvent = 0
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
-func SpecialGameInput__m_paint_1__pO this_v, p_graphics
+func SpecialGameInput__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0
     return 0
-func SpecialGameInput__m_paintThreed_1__pO this_v, p_graphics
+func SpecialGameInput__m_paintThreed_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0

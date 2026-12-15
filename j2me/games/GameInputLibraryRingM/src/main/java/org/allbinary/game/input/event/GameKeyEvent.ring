@@ -47,7 +47,7 @@ func GameKeyEvent__s_createEvent_3__pOII p_anyType, p_sourceId, p_key
     l_anyType = p_anyType
     l_sourceId = p_sourceId
     l_key = p_key
-    return GameKeyEvent__new_6(l_anyType, l_sourceId, 0, 0, l_key, 0)
+        return GameKeyEvent__new_6(l_anyType, l_sourceId, 0, 0, l_key, 0)
     return 0
     return 0
 func GameKeyEvent__init_6 this_v, p_anyType, p_sourceId, p_originalKey, p_gameActionKey, p_key, p_repeated
@@ -63,25 +63,25 @@ func GameKeyEvent__init_6 this_v, p_anyType, p_sourceId, p_originalKey, p_gameAc
     l_gameActionKey = p_gameActionKey
     l_key = p_key
     l_repeated = p_repeated
-    AllBinaryEventObject__init_1(this_v, l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
-    GameKeyEvent__initFields(this_v)
-    GameKeyEvent__uset_sourceId(this_v, l_sourceId)
-    jm_setOriginalKey_1__hI(this_v, l_originalKey)
-    if (jexc != 0)
-        return 0
-    ok
-    GameKeyEvent__uset_key(this_v, l_key)
-    jm_setGameActionKey_1__hI(this_v, l_gameActionKey)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setRepeatEvents_1__hZ(this_v, l_repeated)
-    if (jexc != 0)
-        return 0
-    ok
+        AllBinaryEventObject__init_1(this_v, l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
+        GameKeyEvent__initFields(this_v)
+        GameKeyEvent__uset_sourceId(this_v, l_sourceId)
+        jm_setOriginalKey_1__hI(this_v, l_originalKey)
+        if (jexc != 0)
+            return 0
+        ok
+        GameKeyEvent__uset_key(this_v, l_key)
+        jm_setGameActionKey_1__hI(this_v, l_gameActionKey)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setRepeatEvents_1__hZ(this_v, l_repeated)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameKeyEvent__new_6 p_anyType, p_sourceId, p_originalKey, p_gameActionKey, p_key, p_repeated
@@ -94,68 +94,68 @@ func GameKeyEvent__new_6 p_anyType, p_sourceId, p_originalKey, p_gameActionKey, 
     ok
     return this_v
     return 0
-func GameKeyEvent__m_init_1__pO this_v, p_anyType
+func GameKeyEvent__m_init_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    jm_setSource_1__hO(this_v, l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setSource_1__hO__xAny(this_v, l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameKeyEvent__m_setRepeatEvents_1__pZ this_v, p_repeated
     l_repeated = 0
     l_repeated = p_repeated
-    GameKeyEvent__uset_repeated(this_v, l_repeated)
+        GameKeyEvent__uset_repeated(this_v, l_repeated)
     return 0
     return 0
 func GameKeyEvent__m_hasRepeatEvents_0 this_v
-    return GameKeyEvent__uget_repeated(this_v)
+        return GameKeyEvent__uget_repeated(this_v)
     return 0
     return 0
 func GameKeyEvent__m_getKey_0 this_v
-    return GameKeyEvent__uget_key(this_v)
+        return GameKeyEvent__uget_key(this_v)
     return 0
     return 0
 func GameKeyEvent__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_d5ae3986e4529aec")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jm_getKey_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_d5ae3986e4529aec")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jm_getKey_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 func GameKeyEvent__m_getOriginalKey_0 this_v
-    return GameKeyEvent__uget_originalKey(this_v)
+        return GameKeyEvent__uget_originalKey(this_v)
     return 0
     return 0
 func GameKeyEvent__m_setOriginalKey_1__pI this_v, p_originalKey
     l_originalKey = 0
     l_originalKey = p_originalKey
-    GameKeyEvent__uset_originalKey(this_v, l_originalKey)
+        GameKeyEvent__uset_originalKey(this_v, l_originalKey)
     return 0
     return 0
 func GameKeyEvent__m_getGameActionKey_0 this_v
-    return GameKeyEvent__uget_gameActionKey(this_v)
+        return GameKeyEvent__uget_gameActionKey(this_v)
     return 0
     return 0
 func GameKeyEvent__m_setGameActionKey_1__pI this_v, p_gameActionKey
     l_gameActionKey = 0
     l_gameActionKey = p_gameActionKey
-    GameKeyEvent__uset_gameActionKey(this_v, l_gameActionKey)
+        GameKeyEvent__uset_gameActionKey(this_v, l_gameActionKey)
     return 0
     return 0
 func GameKeyEvent__m_getSourceId_0 this_v
-    return GameKeyEvent__uget_sourceId(this_v)
+        return GameKeyEvent__uget_sourceId(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

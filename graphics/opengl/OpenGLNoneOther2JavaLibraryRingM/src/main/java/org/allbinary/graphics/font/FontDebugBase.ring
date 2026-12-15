@@ -36,7 +36,7 @@ func FontDebugBase__init_0 this_v
     ok
     return FontDebugBase__initFields(this_v)
     return 0
-func FontDebugBase__new_0
+func FontDebugBase__new_0 
     this_v = 0
     FontDebugBase__clinit()
     this_v = jnew(jcid_FontDebugBase, jsize_FontDebugBase)
@@ -48,10 +48,10 @@ func FontDebugBase__new_0
     return 0
 func FontDebugBase__s_getInstance_0
     FontDebugBase__clinit()
-    return FontDebugBase__sget_instanceBase()
+        return FontDebugBase__sget_instanceBase()
     return 0
     return 0
-func FontDebugBase__m_debugMetrics_4__pODOO this_v, p_currentFont, p_convertedTextSize, p_displayMetrics, p_stringBuffer
+func FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker this_v, p_currentFont, p_convertedTextSize, p_displayMetrics, p_stringBuffer
     l_currentFont = 0
     l_convertedTextSize = 0
     l_displayMetrics = 0
@@ -62,14 +62,14 @@ func FontDebugBase__m_debugMetrics_4__pODOO this_v, p_currentFont, p_convertedTe
     l_stringBuffer = p_stringBuffer
     return 0
     return 0
-func FontDebugBase__m_debugDpi_2__pIO this_v, p_densityDpi, p_stringBuffer
+func FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker this_v, p_densityDpi, p_stringBuffer
     l_densityDpi = 0
     l_stringBuffer = 0
     l_densityDpi = p_densityDpi
     l_stringBuffer = p_stringBuffer
     return 0
     return 0
-func FontDebugBase__m_debugDimension_4__pODIO this_v, p_currentFont, p_convertedTextSize, p_longestDimensionTotalPixels, p_stringBuffer
+func FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker this_v, p_currentFont, p_convertedTextSize, p_longestDimensionTotalPixels, p_stringBuffer
     l_currentFont = 0
     l_convertedTextSize = 0
     l_longestDimensionTotalPixels = 0

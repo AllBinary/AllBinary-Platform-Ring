@@ -68,11 +68,11 @@ func GameCanvasInputProcessor__init_1 this_v, p_allBinaryGameCanvas
         return 0
     ok
     GameCanvasInputProcessor__initFields(this_v)
-    GameCanvasInputProcessor__uset_allBinaryGameCanvas(this_v, l_allBinaryGameCanvas)
-    jm_init_1__hO(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this_v), GameCanvasInputProcessor__uget_allBinaryGameCanvas(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        GameCanvasInputProcessor__uset_allBinaryGameCanvas(this_v, l_allBinaryGameCanvas)
+        jm_init_1__hO(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this_v), GameCanvasInputProcessor__uget_allBinaryGameCanvas(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameCanvasInputProcessor__new_1 p_allBinaryGameCanvas
@@ -94,71 +94,71 @@ func GameCanvasInputProcessor__m_keyPressedByDevice_2__pII this_v, p_keyCode, p_
     l_e = 0
     l_keyCode = p_keyCode
     l_deviceId = p_deviceId
-    while 1
-        l_gameKey = jm_getInstanceForCanvas_2__hOI(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this_v), GameCanvasInputProcessor__uget_allBinaryGameCanvas(this_v), l_keyCode)
-        if (jexc != 0)
-            exit
-        ok
-        if ((l_gameKey != GameCanvasInputProcessor__uget_NONE(this_v)) != 0)
-            l_gameKeyEvent = jm_getInstanceForInput_2__hOO(GameCanvasInputProcessor__uget_gameKeyEventFactory(this_v), GameCanvasInputProcessor__uget_allBinaryGameCanvas(this_v), l_gameKey)
+        while 1
+            l_gameKey = jm_getInstanceForCanvas_2__hOI(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this_v), GameCanvasInputProcessor__uget_allBinaryGameCanvas(this_v), l_keyCode)
             if (jexc != 0)
                 exit
             ok
-            jm_fireEvent_1__hO(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this_v), l_gameKeyEvent)
+            if ((l_gameKey != GameCanvasInputProcessor__uget_NONE(this_v)) != 0)
+                l_gameKeyEvent = jm_getInstanceForInput_2__hOO(GameCanvasInputProcessor__uget_gameKeyEventFactory(this_v), GameCanvasInputProcessor__uget_allBinaryGameCanvas(this_v), l_gameKey)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_fireEvent_1__hO__xGameKeyEvent(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this_v), l_gameKeyEvent)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this_v), l_deviceId), l_gameKeyEvent)
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                jm_putF_3__hSOS(GameCanvasInputProcessor__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(GameCanvasInputProcessor__uget_gameInputStrings(this_v))), l_keyCode)), this_v, jgetf_ADD_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this_v)))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            l_keyCodeAsInteger = jm_getAtNoThrow_1__hI(GameCanvasInputProcessor__uget_smallIntegerSingletonFactory(this_v), l_keyCode)
             if (jexc != 0)
                 exit
             ok
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this_v), l_deviceId), l_gameKeyEvent)
+            jm_fireEventI_1__hO__xInteger(GameCanvasInputProcessor__uget_downKeyEventHandler(this_v), l_keyCodeAsInteger)
             if (jexc != 0)
                 exit
             ok
-        else
-            jm_putF_3__hSOS(GameCanvasInputProcessor__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(GameCanvasInputProcessor__uget_gameInputStrings(this_v))), l_keyCode)), this_v, jgetf_ADD_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this_v)))
+            jm_fireEventI_1__hO__xInteger(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downKeyEventHandler(this_v), l_deviceId), l_keyCodeAsInteger)
             if (jexc != 0)
                 exit
             ok
-        ok
-        l_keyCodeAsInteger = jm_getAtNoThrow_1__hI(GameCanvasInputProcessor__uget_smallIntegerSingletonFactory(this_v), l_keyCode)
-        if (jexc != 0)
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(GameCanvasInputProcessor__uget_logUtil(this_v), jr_str(jr_lit("jls_4b5a67fa7649aa92")), this_v, jgetf_ADD_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_fireEventI_1__hO(GameCanvasInputProcessor__uget_downKeyEventHandler(this_v), l_keyCodeAsInteger)
-        if (jexc != 0)
-            exit
-        ok
-        jm_fireEventI_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downKeyEventHandler(this_v), l_deviceId), l_keyCodeAsInteger)
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(GameCanvasInputProcessor__uget_logUtil(this_v), jr_str(jr_lit("jls_4b5a67fa7649aa92")), this_v, jgetf_ADD_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII this_v, p_canvas, p_keyCode, p_deviceId
+func GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int this_v, p_canvas, p_keyCode, p_deviceId
     l_canvas = 0
     l_keyCode = 0
     l_deviceId = 0
     l_canvas = p_canvas
     l_keyCode = p_keyCode
     l_deviceId = p_deviceId
-    jm_removeGameKeyEvent_4__hOIIZ(this_v, l_canvas, l_keyCode, l_deviceId, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_removeGameKeyEvent_4__hOIIZ__xCanvas_int_int_boolean(this_v, l_canvas, l_keyCode, l_deviceId, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ this_v, p_canvas, p_keyCode, p_deviceId, p_repeated
+func GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean this_v, p_canvas, p_keyCode, p_deviceId, p_repeated
     l_canvas = 0
     l_keyCode = 0
     l_deviceId = 0
@@ -171,44 +171,44 @@ func GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ this_v, p_canvas, p
     l_keyCode = p_keyCode
     l_deviceId = p_deviceId
     l_repeated = p_repeated
-    while 1
-        l_gameKey = jm_getInstanceForCanvas_2__hOI(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this_v), l_canvas, l_keyCode)
-        if (jexc != 0)
+        while 1
+            l_gameKey = jm_getInstanceForCanvas_2__hOI__xCanvas_int(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this_v), l_canvas, l_keyCode)
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_gameKey != GameCanvasInputProcessor__uget_NONE(this_v)) != 0)
+                l_gameKeyEventSourceInterface = l_canvas
+                l_gameKeyEvent = jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey(GameCanvasInputProcessor__uget_gameKeyEventFactory(this_v), l_gameKeyEventSourceInterface, l_gameKey)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_fireEvent_1__hO__xGameKeyEvent(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this_v), l_gameKeyEvent)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this_v), l_deviceId), l_gameKeyEvent)
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                jm_putF_3__hSOS(GameCanvasInputProcessor__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(GameCanvasInputProcessor__uget_gameInputStrings(this_v))), l_keyCode)), this_v, jgetf_REMOVE_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this_v)))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
             exit
-        ok
-        if ((l_gameKey != GameCanvasInputProcessor__uget_NONE(this_v)) != 0)
-            l_gameKeyEventSourceInterface = l_canvas
-            l_gameKeyEvent = jm_getInstanceForInput_2__hOO(GameCanvasInputProcessor__uget_gameKeyEventFactory(this_v), l_gameKeyEventSourceInterface, l_gameKey)
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(GameCanvasInputProcessor__uget_logUtil(this_v), jr_str(jr_lit("jls_4b5a67fa7649aa92")), this_v, jgetf_REMOVE_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this_v)), l_e)
             if (jexc != 0)
-                exit
-            ok
-            jm_fireEvent_1__hO(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this_v), l_gameKeyEvent)
-            if (jexc != 0)
-                exit
-            ok
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this_v), l_deviceId), l_gameKeyEvent)
-            if (jexc != 0)
-                exit
-            ok
-        else
-            jm_putF_3__hSOS(GameCanvasInputProcessor__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(GameCanvasInputProcessor__uget_gameInputStrings(this_v))), l_keyCode)), this_v, jgetf_REMOVE_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this_v)))
-            if (jexc != 0)
-                exit
+                return 0
             ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(GameCanvasInputProcessor__uget_logUtil(this_v), jr_str(jr_lit("jls_4b5a67fa7649aa92")), this_v, jgetf_REMOVE_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

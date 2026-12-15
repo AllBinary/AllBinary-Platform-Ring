@@ -36,7 +36,7 @@ func MultipleScrollSelectionFormRectPaintable__init_1 this_v, p_multipleScrollSe
         return 0
     ok
     MultipleScrollSelectionFormRectPaintable__initFields(this_v)
-    MultipleScrollSelectionFormRectPaintable__uset_multipleScrollSelectionForm(this_v, l_multipleScrollSelectionForm)
+        MultipleScrollSelectionFormRectPaintable__uset_multipleScrollSelectionForm(this_v, l_multipleScrollSelectionForm)
     return 0
     return 0
 func MultipleScrollSelectionFormRectPaintable__new_1 p_multipleScrollSelectionForm
@@ -49,13 +49,13 @@ func MultipleScrollSelectionFormRectPaintable__new_1 p_multipleScrollSelectionFo
     ok
     return this_v
     return 0
-func MultipleScrollSelectionFormRectPaintable__m_paint_1__pO this_v, p_graphics
+func MultipleScrollSelectionFormRectPaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_fillRect_1__hO(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_fillRect_1__hO__xGraphics(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

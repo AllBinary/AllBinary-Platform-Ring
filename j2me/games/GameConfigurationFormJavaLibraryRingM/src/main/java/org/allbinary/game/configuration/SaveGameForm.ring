@@ -53,16 +53,16 @@ func SaveGameForm__s_createForm_4__pOSOO p_commandListener, p_title, p_backgroun
     l_title = p_title
     l_backgrounBasicColor = p_backgrounBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-    SaveGameForm__sset_FORM(SaveGameForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor))
-    if (jexc != 0)
-        return 0
-    ok
-    return SaveGameForm__sget_FORM()
+        SaveGameForm__sset_FORM(SaveGameForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor))
+        if (jexc != 0)
+            return 0
+        ok
+        return SaveGameForm__sget_FORM()
     return 0
     return 0
 func SaveGameForm__s_getInstance_0
     SaveGameForm__clinit()
-    return SaveGameForm__sget_FORM()
+        return SaveGameForm__sget_FORM()
     return 0
     return 0
 func SaveGameForm__init_4 this_v, p_commandListener, p_title, p_backgrounBasicColor, p_foregroundBasicColor
@@ -75,27 +75,27 @@ func SaveGameForm__init_4 this_v, p_commandListener, p_title, p_backgrounBasicCo
     l_title = p_title
     l_backgrounBasicColor = p_backgrounBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-    CommandForm__init_4(this_v, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    SaveGameForm__initFields(this_v)
-    jm_putF_3__hSOS(SaveGameForm__uget_logUtil(this_v), jgetf_START(SaveGameForm__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(SaveGameForm__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_timeString = jr_strOfLong(jm_currentTimeMillis_0(ABSystemWrapper__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendItem_2__hOO(SaveGameForm__uget_meUtil(this_v), this_v, TextField__new_4(jr_str(jr_lit("jls_5e76f9640107b2bb")), l_timeString, 30, TextField__sget_ANY()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_initCommands_1__hO(this_v, l_commandListener)
-    if (jexc != 0)
-        return 0
-    ok
+        CommandForm__init_4(this_v, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        SaveGameForm__initFields(this_v)
+        jm_putF_3__hSOS(SaveGameForm__uget_logUtil(this_v), jgetf_START(SaveGameForm__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(SaveGameForm__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_timeString = jr_strOfLong(jm_currentTimeMillis_0(ABSystemWrapper__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendItem_2__hOO(SaveGameForm__uget_meUtil(this_v), this_v, TextField__new_4(jr_str(jr_lit("jls_5e76f9640107b2bb")), l_timeString, 30, TextField__sget_ANY()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_initCommands_1__hO__xCommandListener(this_v, l_commandListener)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func SaveGameForm__new_4 p_commandListener, p_title, p_backgrounBasicColor, p_foregroundBasicColor
@@ -108,30 +108,30 @@ func SaveGameForm__new_4 p_commandListener, p_title, p_backgrounBasicColor, p_fo
     ok
     return this_v
     return 0
-func SaveGameForm__m_initCommands_1__pO this_v, p_cmdListener
+func SaveGameForm__m_initCommands_1__pO__xCommandListener this_v, p_cmdListener
     l_cmdListener = 0
     l_gameCommandsFactory = 0
     l_cmdListener = p_cmdListener
-    l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_removeAllCommands_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addCommand_1__hU(this_v, jgetf_SAVE(l_gameCommandsFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addCommand_1__hU(this_v, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setCommandListener_1__hO(this_v, l_cmdListener)
-    if (jexc != 0)
-        return 0
-    ok
+        l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_removeAllCommands_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addCommand_1__hU(this_v, jgetf_SAVE(l_gameCommandsFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addCommand_1__hU(this_v, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setCommandListener_1__hO__xCommandListener(this_v, l_cmdListener)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

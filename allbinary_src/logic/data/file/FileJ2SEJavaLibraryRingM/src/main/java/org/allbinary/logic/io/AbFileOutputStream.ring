@@ -31,7 +31,7 @@ func AbFileOutputStream__s_createFromAbFile_1__pO p_file
     l_file = 0
     AbFileOutputStream__clinit()
     l_file = p_file
-    return AbFileOutputStream__new_2(jm_getPath_0(l_file), 0)
+        return AbFileOutputStream__new_2(jm_getPath_0(l_file), 0)
     return 0
     return 0
 func AbFileOutputStream__s_createFromAbFileAppend_2__pOZ p_file, p_append
@@ -40,14 +40,14 @@ func AbFileOutputStream__s_createFromAbFileAppend_2__pOZ p_file, p_append
     AbFileOutputStream__clinit()
     l_file = p_file
     l_append = p_append
-    return AbFileOutputStream__new_2(jm_getPath_0(l_file), l_append)
+        return AbFileOutputStream__new_2(jm_getPath_0(l_file), l_append)
     return 0
     return 0
 func AbFileOutputStream__s_createFromFilePath_1__pS p_name
     l_name = 0
     AbFileOutputStream__clinit()
     l_name = p_name
-    return AbFileOutputStream__new_2(l_name, 0)
+        return AbFileOutputStream__new_2(l_name, 0)
     return 0
     return 0
 func AbFileOutputStream__s_createFromFilePathAppend_2__pSZ p_name, p_append
@@ -56,7 +56,7 @@ func AbFileOutputStream__s_createFromFilePathAppend_2__pSZ p_name, p_append
     AbFileOutputStream__clinit()
     l_name = p_name
     l_append = p_append
-    return AbFileOutputStream__new_2(l_name, l_append)
+        return AbFileOutputStream__new_2(l_name, l_append)
     return 0
     return 0
 func AbFileOutputStream__init_2 this_v, p_name, p_append
@@ -64,11 +64,11 @@ func AbFileOutputStream__init_2 this_v, p_name, p_append
     l_append = 0
     l_name = p_name
     l_append = p_append
-    FileOutputStream__init_2(this_v, l_name, l_append)
-    if (jexc != 0)
-        return 0
-    ok
-    AbFileOutputStream__initFields(this_v)
+        FileOutputStream__init_2(this_v, l_name, l_append)
+        if (jexc != 0)
+            return 0
+        ok
+        AbFileOutputStream__initFields(this_v)
     return 0
     return 0
 func AbFileOutputStream__new_2 p_name, p_append

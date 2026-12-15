@@ -45,7 +45,7 @@ func ImageFactory__init_0 this_v
     ok
     return ImageFactory__initFields(this_v)
     return 0
-func ImageFactory__new_0
+func ImageFactory__new_0 
     this_v = 0
     ImageFactory__clinit()
     this_v = jnew(jcid_ImageFactory, jsize_ImageFactory)
@@ -57,13 +57,13 @@ func ImageFactory__new_0
     return 0
 func ImageFactory__s_getInstance_0
     ImageFactory__clinit()
-    return ImageFactory__sget_instance()
+        return ImageFactory__sget_instance()
     return 0
     return 0
 func ImageFactory__m_createImageUrl_1__pS this_v, p_url
     l_url = 0
     l_url = p_url
-    return Image__s_createImage_1(l_url)
+        return Image__s_createImage_1(l_url)
     return 0
     return 0
 func ImageFactory__m_createImage_3__pSII this_v, p_caller, p_width, p_height
@@ -73,26 +73,26 @@ func ImageFactory__m_createImage_3__pSII this_v, p_caller, p_width, p_height
     l_caller = p_caller
     l_width = p_width
     l_height = p_height
-    return jm_createImageWH_2__hII(MIDPUtil__s_getInstance_0(), l_width, l_height)
+        return jm_createImageWH_2__hII(MIDPUtil__s_getInstance_0(), l_width, l_height)
     return 0
     return 0
-func ImageFactory__m_createImageFromInputStream_2__pOO this_v, p_key, p_inputStream
+func ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream this_v, p_key, p_inputStream
     l_key = 0
     l_inputStream = 0
     l_image = 0
     l_key = p_key
     l_inputStream = p_inputStream
-    l_image = jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_image
+        l_image = jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_image
     return 0
     return 0
-func ImageFactory__m_createImageFromInputStream_1__pO this_v, p_inputStream
+func ImageFactory__m_createImageFromInputStream_1__pO__xInputStream this_v, p_inputStream
     l_inputStream = 0
     l_inputStream = p_inputStream
-    return jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream)
+        return jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream)
     return 0
     return 0
 

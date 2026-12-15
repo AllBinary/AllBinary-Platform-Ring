@@ -45,45 +45,45 @@ func GenericOperatingSystem__init_0 this_v
         return 0
     ok
     GenericOperatingSystem__initFields(this_v)
-    l_systemProperties = SystemProperties__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_stringValidationUtil = StringValidationUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_EMPTY_STRING = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isEmpty_1__hS(l_stringValidationUtil, jm_getName_0(l_systemProperties)) != 0)
-        GenericOperatingSystem__uset_osName(this_v, l_EMPTY_STRING)
-    else
-        GenericOperatingSystem__uset_osName(this_v, jm_getName_0(l_systemProperties))
+        l_systemProperties = SystemProperties__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getArch_0(l_systemProperties)) != 0)
-        GenericOperatingSystem__uset_osArch(this_v, l_EMPTY_STRING)
-    else
-        GenericOperatingSystem__uset_osArch(this_v, jm_getArch_0(l_systemProperties))
+        l_stringValidationUtil = StringValidationUtil__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getVersion_0(l_systemProperties)) != 0)
-        GenericOperatingSystem__uset_osVersion(this_v, l_EMPTY_STRING)
-    else
-        GenericOperatingSystem__uset_osVersion(this_v, jm_getVersion_0(l_systemProperties))
+        l_EMPTY_STRING = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
         if (jexc != 0)
             return 0
         ok
-    ok
+        if (jm_isEmpty_1__hS(l_stringValidationUtil, jm_getName_0(l_systemProperties)) != 0)
+            GenericOperatingSystem__uset_osName(this_v, l_EMPTY_STRING)
+        else
+            GenericOperatingSystem__uset_osName(this_v, jm_getName_0(l_systemProperties))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getArch_0(l_systemProperties)) != 0)
+            GenericOperatingSystem__uset_osArch(this_v, l_EMPTY_STRING)
+        else
+            GenericOperatingSystem__uset_osArch(this_v, jm_getArch_0(l_systemProperties))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getVersion_0(l_systemProperties)) != 0)
+            GenericOperatingSystem__uset_osVersion(this_v, l_EMPTY_STRING)
+        else
+            GenericOperatingSystem__uset_osVersion(this_v, jm_getVersion_0(l_systemProperties))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
-func GenericOperatingSystem__new_0
+func GenericOperatingSystem__new_0 
     this_v = 0
     GenericOperatingSystem__clinit()
     this_v = jnew(jcid_GenericOperatingSystem, jsize_GenericOperatingSystem)
@@ -94,89 +94,89 @@ func GenericOperatingSystem__new_0
     return this_v
     return 0
 func GenericOperatingSystem__m_getName_0 this_v
-    return GenericOperatingSystem__uget_osName(this_v)
+        return GenericOperatingSystem__uget_osName(this_v)
     return 0
     return 0
 func GenericOperatingSystem__m_getVersion_0 this_v
-    return GenericOperatingSystem__uget_osVersion(this_v)
+        return GenericOperatingSystem__uget_osVersion(this_v)
     return 0
     return 0
 func GenericOperatingSystem__m_getArch_0 this_v
-    return GenericOperatingSystem__uget_osArch(this_v)
+        return GenericOperatingSystem__uget_osArch(this_v)
     return 0
     return 0
 func GenericOperatingSystem__m_getCharacterSet_0 this_v
-    return GenericOperatingSystem__uget_characterSet(this_v)
+        return GenericOperatingSystem__uget_characterSet(this_v)
     return 0
     return 0
 func GenericOperatingSystem__m_isOverScan_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func GenericOperatingSystem__m_getOverScanXPercent_0 this_v
-    return 100
+        return 100
     return 0
     return 0
 func GenericOperatingSystem__m_getOverScanYPercent_0 this_v
-    return 100
+        return 100
     return 0
     return 0
 func GenericOperatingSystem__m_isScalable_0 this_v
-    return GenericOperatingSystem__uget_scalable(this_v)
+        return GenericOperatingSystem__uget_scalable(this_v)
     return 0
     return 0
 func GenericOperatingSystem__m_isAutoHide_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func GenericOperatingSystem__m_toString_0 this_v
     l_NEW_LINE = 0
     l_osBuffer = 0
-    l_NEW_LINE = jgetf_NEW_LINE(CommonSeps__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_osBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_osBuffer, jr_str(jr_lit("jls_2c59ebf6311acac3")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_osBuffer, jm_getName_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_osBuffer, l_NEW_LINE)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1(l_osBuffer, jr_strOf(jm_getArch_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_osBuffer, l_NEW_LINE)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1(l_osBuffer, jr_strOf(jm_getVersion_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_osBuffer, l_NEW_LINE)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_osBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getCharacterSet_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_osBuffer, l_NEW_LINE)
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_osBuffer)
+        l_NEW_LINE = jgetf_NEW_LINE(CommonSeps__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        l_osBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_osBuffer, jr_str(jr_lit("jls_2c59ebf6311acac3")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_osBuffer, jm_getName_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_osBuffer, l_NEW_LINE)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1(l_osBuffer, jr_strOf(jm_getArch_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_osBuffer, l_NEW_LINE)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1(l_osBuffer, jr_strOf(jm_getVersion_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_osBuffer, l_NEW_LINE)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_osBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getCharacterSet_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_osBuffer, l_NEW_LINE)
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_osBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

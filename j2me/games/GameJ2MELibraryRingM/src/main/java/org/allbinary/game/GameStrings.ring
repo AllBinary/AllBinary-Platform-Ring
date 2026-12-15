@@ -86,7 +86,7 @@ func GameStrings__init_0 this_v
     ok
     return GameStrings__initFields(this_v)
     return 0
-func GameStrings__new_0
+func GameStrings__new_0 
     this_v = 0
     GameStrings__clinit()
     this_v = jnew(jcid_GameStrings, jsize_GameStrings)
@@ -98,7 +98,7 @@ func GameStrings__new_0
     return 0
 func GameStrings__s_getInstance_0
     GameStrings__clinit()
-    return GameStrings__sget_instance()
+        return GameStrings__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

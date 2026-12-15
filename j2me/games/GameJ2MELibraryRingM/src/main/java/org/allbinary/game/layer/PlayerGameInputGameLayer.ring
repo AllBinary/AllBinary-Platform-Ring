@@ -32,23 +32,23 @@ func PlayerGameInputGameLayer__init_1 this_v, p_playerInputId
     l_playerInputId = 0
     l_canvasStrings = 0
     l_playerInputId = p_playerInputId
-    AllBinaryGameLayer__init_3(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), StaticViewPosition__new_3(0, 0, 0))
-    if (jexc != 0)
-        return 0
-    ok
-    PlayerGameInputGameLayer__initFields(this_v)
-    PlayerGameInputGameLayer__uset_playerGameInput(this_v, PlayerGameInput__new_3(jm_getGameKeyEventList_0(this_v), BasicArrayListD__new_0(), l_playerInputId))
-    if (jexc != 0)
-        return 0
-    ok
-    l_canvasStrings = CanvasStrings__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(PlayerGameInputGameLayer__uget_logUtil(this_v), jr_str(jr_lit("jls_f7d2dad15b76dd0b")), this_v, jgetf_PAINT(l_canvasStrings))
-    if (jexc != 0)
-        return 0
-    ok
+        AllBinaryGameLayer__init_3(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), StaticViewPosition__new_3(0, 0, 0))
+        if (jexc != 0)
+            return 0
+        ok
+        PlayerGameInputGameLayer__initFields(this_v)
+        PlayerGameInputGameLayer__uset_playerGameInput(this_v, PlayerGameInput__new_3(jm_getGameKeyEventList_0(this_v), BasicArrayListD__new_0(), l_playerInputId))
+        if (jexc != 0)
+            return 0
+        ok
+        l_canvasStrings = CanvasStrings__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(PlayerGameInputGameLayer__uget_logUtil(this_v), jr_str(jr_lit("jls_f7d2dad15b76dd0b")), this_v, jgetf_PAINT(l_canvasStrings))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PlayerGameInputGameLayer__new_1 p_playerInputId
@@ -62,18 +62,18 @@ func PlayerGameInputGameLayer__new_1 p_playerInputId
     return this_v
     return 0
 func PlayerGameInputGameLayer__m_getPlayerGameInput_0 this_v
-    return PlayerGameInputGameLayer__uget_playerGameInput(this_v)
+        return PlayerGameInputGameLayer__uget_playerGameInput(this_v)
     return 0
     return 0
 func PlayerGameInputGameLayer__m_initInputProcessors_0 this_v
     return 0
     return 0
-func PlayerGameInputGameLayer__m_processInput_1__pO this_v, p_myManager
+func PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager this_v, p_myManager
     l_myManager = 0
     l_myManager = p_myManager
     return 0
     return 0
-func PlayerGameInputGameLayer__m_paint_1__pO this_v, p_graphics
+func PlayerGameInputGameLayer__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0

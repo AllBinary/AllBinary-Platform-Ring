@@ -36,7 +36,7 @@ func Component__init_1 this_v, p_componentName
         return 0
     ok
     Component__initFields(this_v)
-    Component__uset_name(this_v, l_componentName)
+        Component__uset_name(this_v, l_componentName)
     return 0
     return 0
 func Component__new_1 p_componentName
@@ -50,7 +50,7 @@ func Component__new_1 p_componentName
     return this_v
     return 0
 func Component__m_toString_0 this_v
-    return Component__uget_name(this_v)
+        return Component__uget_name(this_v)
     return 0
     return 0
 

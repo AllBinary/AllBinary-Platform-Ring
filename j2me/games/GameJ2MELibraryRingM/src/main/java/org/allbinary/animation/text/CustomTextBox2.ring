@@ -44,15 +44,15 @@ func CustomTextBox2__init_8 this_v, p_cmdListener, p_label, p_text, p_maxSize, p
     l_font = p_font
     l_backgroundBasicColor = p_backgroundBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-    CustomTextBox__init_8(this_v, l_cmdListener, l_label, l_text, l_maxSize, l_constraints, l_font, l_backgroundBasicColor, l_foregroundBasicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    CustomTextBox2__initFields(this_v)
-    jm_setFocus_1__hZ(jm_getTextFieldItem_0(this_v), 1)
-    if (jexc != 0)
-        return 0
-    ok
+        CustomTextBox__init_8(this_v, l_cmdListener, l_label, l_text, l_maxSize, l_constraints, l_font, l_backgroundBasicColor, l_foregroundBasicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        CustomTextBox2__initFields(this_v)
+        jm_setFocus_1__hZ(jm_getTextFieldItem_0(this_v), 1)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func CustomTextBox2__new_8 p_cmdListener, p_label, p_text, p_maxSize, p_constraints, p_font, p_backgroundBasicColor, p_foregroundBasicColor

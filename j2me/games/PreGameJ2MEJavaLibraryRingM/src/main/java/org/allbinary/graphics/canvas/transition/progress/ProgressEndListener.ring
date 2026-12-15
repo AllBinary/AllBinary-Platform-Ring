@@ -45,7 +45,7 @@ func ProgressEndListener__init_0 this_v
     ok
     return ProgressEndListener__initFields(this_v)
     return 0
-func ProgressEndListener__new_0
+func ProgressEndListener__new_0 
     this_v = 0
     ProgressEndListener__clinit()
     this_v = jnew(jcid_ProgressEndListener, jsize_ProgressEndListener)

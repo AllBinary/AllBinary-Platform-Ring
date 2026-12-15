@@ -45,7 +45,7 @@ func J2SEUtil__init_0 this_v
     ok
     return J2SEUtil__initFields(this_v)
     return 0
-func J2SEUtil__new_0
+func J2SEUtil__new_0 
     this_v = 0
     J2SEUtil__clinit()
     this_v = jnew(jcid_J2SEUtil, jsize_J2SEUtil)
@@ -57,40 +57,40 @@ func J2SEUtil__new_0
     return 0
 func J2SEUtil__s_getInstance_0
     J2SEUtil__clinit()
-    return J2SEUtil__sget_instance()
+        return J2SEUtil__sget_instance()
     return 0
     return 0
-func J2SEUtil__m_getHashMapAsArray_1__pO this_v, p_hashMap
+func J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap this_v, p_hashMap
     l_hashMap = 0
     l_objectArray = 0
     l_hashMap = p_hashMap
-    l_objectArray = jm_toArray_0(jm_keySet_0(l_hashMap))
-    if (jexc != 0)
-        return 0
-    ok
-    return l_objectArray
+        l_objectArray = jm_toArray_0(jm_keySet_0(l_hashMap))
+        if (jexc != 0)
+            return 0
+        ok
+        return l_objectArray
     return 0
     return 0
-func J2SEUtil__m_getMapAsArray_1__pO this_v, p_map
+func J2SEUtil__m_getMapAsArray_1__pO__xMap this_v, p_map
     l_map = 0
     l_objectArray = 0
     l_map = p_map
-    l_objectArray = jm_toArray_0(jm_keySet_0(l_map))
-    if (jexc != 0)
-        return 0
-    ok
-    return l_objectArray
+        l_objectArray = jm_toArray_0(jm_keySet_0(l_map))
+        if (jexc != 0)
+            return 0
+        ok
+        return l_objectArray
     return 0
     return 0
-func J2SEUtil__m_getSetAsArray_1__pO this_v, p_set
+func J2SEUtil__m_getSetAsArray_1__pO__xSet this_v, p_set
     l_set = 0
     l_objectArray = 0
     l_set = p_set
-    l_objectArray = jm_toArray_0(l_set)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_objectArray
+        l_objectArray = jm_toArray_0(l_set)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_objectArray
     return 0
     return 0
 

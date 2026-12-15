@@ -21,7 +21,7 @@ func ShaderOpenGLProcessor__init_0 this_v
     ShaderOpenGLProcessor__initFields(this_v)
     return 0
     return 0
-func ShaderOpenGLProcessor__new_0
+func ShaderOpenGLProcessor__new_0 
     this_v = 0
     ShaderOpenGLProcessor__clinit()
     this_v = jnew(jcid_ShaderOpenGLProcessor, jsize_ShaderOpenGLProcessor)
@@ -31,27 +31,27 @@ func ShaderOpenGLProcessor__new_0
     ok
     return this_v
     return 0
-func ShaderOpenGLProcessor__m_process0_1__pO this_v, p_gl
+func ShaderOpenGLProcessor__m_process0_1__pO__xGL10 this_v, p_gl
     l_gl = 0
     l_gl = p_gl
     return 0
     return 0
-func ShaderOpenGLProcessor__m_process1_1__pO this_v, p_gl
+func ShaderOpenGLProcessor__m_process1_1__pO__xGL10 this_v, p_gl
     l_gl = 0
     l_gl = p_gl
     return 0
     return 0
-func ShaderOpenGLProcessor__m_process_1__pO this_v, p_gl
+func ShaderOpenGLProcessor__m_process_1__pO__xGL10 this_v, p_gl
     l_gl = 0
     l_gl = p_gl
     return 0
     return 0
-func ShaderOpenGLProcessor__m_process2_1__pO this_v, p_gl
+func ShaderOpenGLProcessor__m_process2_1__pO__xGL10 this_v, p_gl
     l_gl = 0
     l_gl = p_gl
     return 0
     return 0
-func ShaderOpenGLProcessor__m_process3_1__pO this_v, p_gl
+func ShaderOpenGLProcessor__m_process3_1__pO__xGL10 this_v, p_gl
     l_gl = 0
     l_gl = p_gl
     return 0

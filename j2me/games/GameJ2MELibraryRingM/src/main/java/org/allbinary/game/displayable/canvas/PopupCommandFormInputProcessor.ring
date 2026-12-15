@@ -38,11 +38,11 @@ func PopupCommandFormInputProcessor__init_5 this_v, p_gameKeyEventList, p_player
     l_gameCanvas = p_gameCanvas
     l_form = p_form
     l_popupMenuInputProcessor = p_popupMenuInputProcessor
-    CommandFormInputProcessor__init_4(this_v, l_gameKeyEventList, l_playerInputId, l_gameCanvas, l_form)
-    if (jexc != 0)
-        return 0
-    ok
-    PopupCommandFormInputProcessor__initFields(this_v)
+        CommandFormInputProcessor__init_4(this_v, l_gameKeyEventList, l_playerInputId, l_gameCanvas, l_form)
+        if (jexc != 0)
+            return 0
+        ok
+        PopupCommandFormInputProcessor__initFields(this_v)
     return 0
     return 0
 func PopupCommandFormInputProcessor__new_5 p_gameKeyEventList, p_playerInputId, p_gameCanvas, p_form, p_popupMenuInputProcessor
@@ -58,16 +58,16 @@ func PopupCommandFormInputProcessor__new_5 p_gameKeyEventList, p_playerInputId, 
 func PopupCommandFormInputProcessor__m_processInput_1__pI this_v, p_key
     l_key = 0
     l_key = p_key
-    return CommandFormInputProcessor__m_processInput_1__hI(this_v, l_key)
+        return CommandFormInputProcessor__m_processInput_1__hI(this_v, l_key)
     return 0
     return 0
-func PopupCommandFormInputProcessor__m_processMotionInput_1__pO this_v, p_motionGestureEvent
+func PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent this_v, p_motionGestureEvent
     l_motionGestureEvent = 0
     l_motionGestureEvent = p_motionGestureEvent
-    CommandFormInputProcessor__m_processMotionInput_1__hO(this_v, l_motionGestureEvent)
-    if (jexc != 0)
-        return 0
-    ok
+        CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this_v, l_motionGestureEvent)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

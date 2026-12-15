@@ -45,7 +45,7 @@ func PrimaryPlayerQueueFactory__init_0 this_v
     ok
     return PrimaryPlayerQueueFactory__initFields(this_v)
     return 0
-func PrimaryPlayerQueueFactory__new_0
+func PrimaryPlayerQueueFactory__new_0 
     this_v = 0
     PrimaryPlayerQueueFactory__clinit()
     this_v = jnew(jcid_PrimaryPlayerQueueFactory, jsize_PrimaryPlayerQueueFactory)
@@ -57,7 +57,7 @@ func PrimaryPlayerQueueFactory__new_0
     return 0
 func PrimaryPlayerQueueFactory__s_getInstance_0
     PrimaryPlayerQueueFactory__clinit()
-    return PrimaryPlayerQueueFactory__sget_SINGLETON()
+        return PrimaryPlayerQueueFactory__sget_SINGLETON()
     return 0
     return 0
 

@@ -48,7 +48,7 @@ func GameRunnable__init_0 this_v
     GameRunnable__initFields(this_v)
     return 0
     return 0
-func GameRunnable__new_0
+func GameRunnable__new_0 
     this_v = 0
     GameRunnable__clinit()
     this_v = jnew(jcid_GameRunnable, jsize_GameRunnable)
@@ -59,17 +59,17 @@ func GameRunnable__new_0
     return this_v
     return 0
 func GameRunnable__m_run_0 this_v
-    jm_process_0(DisplayInfoSingleton__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jm_process_0(DisplayInfoSingleton__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameRunnable__m_processLoopSleep_0 this_v
-    Thread__s_sleep_1__hL(GameRunnable__uget_waitInMillis(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        Thread__s_sleep_1__hL(GameRunnable__uget_waitInMillis(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

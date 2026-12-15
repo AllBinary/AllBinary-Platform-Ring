@@ -40,7 +40,7 @@ func ScreenRepaintProcessorFactory__initFields this_v
     return 0
 func ScreenRepaintProcessorFactory__s_getInstance_0
     ScreenRepaintProcessorFactory__clinit()
-    return ScreenRepaintProcessorFactory__sget_instance()
+        return ScreenRepaintProcessorFactory__sget_instance()
     return 0
     return 0
 func ScreenRepaintProcessorFactory__init_0 this_v
@@ -51,7 +51,7 @@ func ScreenRepaintProcessorFactory__init_0 this_v
     ScreenRepaintProcessorFactory__initFields(this_v)
     return 0
     return 0
-func ScreenRepaintProcessorFactory__new_0
+func ScreenRepaintProcessorFactory__new_0 
     this_v = 0
     ScreenRepaintProcessorFactory__clinit()
     this_v = jnew(jcid_ScreenRepaintProcessorFactory, jsize_ScreenRepaintProcessorFactory)
@@ -61,14 +61,14 @@ func ScreenRepaintProcessorFactory__new_0
     ok
     return this_v
     return 0
-func ScreenRepaintProcessorFactory__m_create_1__pO this_v, p_displayable
+func ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable this_v, p_displayable
     l_displayable = 0
     l_displayable = p_displayable
-    if ((not (J2MEUtil__s_isJ2ME_0() != 0)) != 0)
-        return ScreenRepaintProcessor__new_1(l_displayable)
-    else
-        return Processor__s_getInstance_0()
-    ok
+        if ((not (J2MEUtil__s_isJ2ME_0() != 0)) != 0)
+            return ScreenRepaintProcessor__new_1(l_displayable)
+        else
+            return Processor__s_getInstance_0()
+        ok
     return 0
     return 0
 

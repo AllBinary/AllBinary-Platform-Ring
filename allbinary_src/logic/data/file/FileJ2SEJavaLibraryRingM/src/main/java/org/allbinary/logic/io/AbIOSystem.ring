@@ -50,7 +50,7 @@ func AbIOSystem__init_0 this_v
     ok
     return AbIOSystem__initFields(this_v)
     return 0
-func AbIOSystem__new_0
+func AbIOSystem__new_0 
     this_v = 0
     AbIOSystem__clinit()
     this_v = jnew(jcid_AbIOSystem, jsize_AbIOSystem)
@@ -62,21 +62,21 @@ func AbIOSystem__new_0
     return 0
 func AbIOSystem__s_getInstance_0
     AbIOSystem__clinit()
-    return AbIOSystem__sget_instance()
+        return AbIOSystem__sget_instance()
     return 0
     return 0
 func AbIOSystem__m_getType_0 this_v
-    return AbIOSystem__uget_type(this_v)
+        return AbIOSystem__uget_type(this_v)
     return 0
     return 0
 func AbIOSystem__m_isType_1__pS this_v, p_type
     l_type = 0
     l_type = p_type
-    if ((jm_compareTo_1__hS(AbIOSystem__uget_type(this_v), l_type) = 0) != 0)
-        return 1
-    else
-        return 0
-    ok
+        if ((jm_compareTo_1__hS(AbIOSystem__uget_type(this_v), l_type) = 0) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -35,7 +35,7 @@ func Tracking__init_0 this_v
     Tracking__initFields(this_v)
     return 0
     return 0
-func Tracking__new_0
+func Tracking__new_0 
     this_v = 0
     Tracking__clinit()
     this_v = jnew(jcid_Tracking, jsize_Tracking)
@@ -45,7 +45,7 @@ func Tracking__new_0
     ok
     return this_v
     return 0
-func Tracking__m_paint_1__pO this_v, p_graphics
+func Tracking__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0

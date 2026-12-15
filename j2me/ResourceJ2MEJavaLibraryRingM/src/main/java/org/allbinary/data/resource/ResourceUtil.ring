@@ -45,7 +45,7 @@ func ResourceUtil__initFields this_v
     return 0
 func ResourceUtil__s_getInstance_0
     ResourceUtil__clinit()
-    return ResourceUtil__sget_instance()
+        return ResourceUtil__sget_instance()
     return 0
     return 0
 func ResourceUtil__init_0 this_v
@@ -56,7 +56,7 @@ func ResourceUtil__init_0 this_v
     ResourceUtil__initFields(this_v)
     return 0
     return 0
-func ResourceUtil__new_0
+func ResourceUtil__new_0 
     this_v = 0
     ResourceUtil__clinit()
     this_v = jnew(jcid_ResourceUtil, jsize_ResourceUtil)
@@ -71,10 +71,10 @@ func ResourceUtil__m_setLoadingPaths_2__pSS this_v, p_path, p_ext
     l_ext = 0
     l_path = p_path
     l_ext = p_ext
-    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this_v), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this_v, jr_str(jr_lit("jls_482edfa5d397afc1")))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this_v), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this_v, jr_str(jr_lit("jls_482edfa5d397afc1")))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func ResourceUtil__m_getResourceAsStream_1__pS this_v, p_resource
@@ -87,39 +87,30 @@ func ResourceUtil__m_getResourceAsStream_1__pS this_v, p_resource
     l_COLON = 0
     l_RESOURCE_STRING = 0
     l_resource = p_resource
-    l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resource)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_inputStream = 0) != 0)
-        l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this_v, l_resource, 2)
+        l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resource)
         if (jexc != 0)
             return 0
         ok
         if ((l_inputStream = 0) != 0)
-            l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this_v, l_resource, 1)
+            l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this_v, l_resource, 2)
             if (jexc != 0)
                 return 0
             ok
             if ((l_inputStream = 0) != 0)
-                l_stringMaker = StringMaker__new_0()
-                if (jexc != 0)
-                    return 0
-                ok
-                l_index = String__m_lastIndexOfChar_1(l_resource, 47)
-                if (jexc != 0)
-                    return 0
-                ok
-                l_resourcePath = jm_substring_1__hI(l_resource, ji((l_index + 1)))
-                if (jexc != 0)
-                    return 0
-                ok
-                l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+                l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this_v, l_resource, 1)
                 if (jexc != 0)
                     return 0
                 ok
                 if ((l_inputStream = 0) != 0)
-                    l_resourcePath = jm_substring_1__hI(l_resource, l_index)
+                    l_stringMaker = StringMaker__new_0()
+                    if (jexc != 0)
+                        return 0
+                    ok
+                    l_index = String__m_lastIndexOfChar_1(l_resource, 47)
+                    if (jexc != 0)
+                        return 0
+                    ok
+                    l_resourcePath = jm_substring_1__hI(l_resource, ji((l_index + 1)))
                     if (jexc != 0)
                         return 0
                     ok
@@ -128,8 +119,7 @@ func ResourceUtil__m_getResourceAsStream_1__pS this_v, p_resource
                         return 0
                     ok
                     if ((l_inputStream = 0) != 0)
-                        l_RES = jr_str(jr_lit("jls_f78beafff34e52fb"))
-                        l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), jm_substring_1__hI(l_resource, l_index)))
+                        l_resourcePath = jm_substring_1__hI(l_resource, l_index)
                         if (jexc != 0)
                             return 0
                         ok
@@ -138,19 +128,12 @@ func ResourceUtil__m_getResourceAsStream_1__pS this_v, p_resource
                             return 0
                         ok
                         if ((l_inputStream = 0) != 0)
-                            jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
-                            if (jexc != 0)
-                                return 0
-                            ok
-                            l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jr_lit("jls_885bf69dc0168f36"))), l_RES), jm_substring_1__hI(l_resource, l_index)))
+                            l_RES = jr_str(jr_lit("jls_f78beafff34e52fb"))
+                            l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), jm_substring_1__hI(l_resource, l_index)))
                             if (jexc != 0)
                                 return 0
                             ok
                             l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
-                            if (jexc != 0)
-                                return 0
-                            ok
-                            l_COLON = jgetf_COLON(CommonSeps__s_getInstance_0())
                             if (jexc != 0)
                                 return 0
                             ok
@@ -159,11 +142,15 @@ func ResourceUtil__m_getResourceAsStream_1__pS this_v, p_resource
                                 if (jexc != 0)
                                     return 0
                                 ok
-                                l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), l_COLON), jm_substring_1__hI(l_resource, l_index)))
+                                l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jr_lit("jls_885bf69dc0168f36"))), l_RES), jm_substring_1__hI(l_resource, l_index)))
                                 if (jexc != 0)
                                     return 0
                                 ok
                                 l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+                                if (jexc != 0)
+                                    return 0
+                                ok
+                                l_COLON = jgetf_COLON(CommonSeps__s_getInstance_0())
                                 if (jexc != 0)
                                     return 0
                                 ok
@@ -172,7 +159,7 @@ func ResourceUtil__m_getResourceAsStream_1__pS this_v, p_resource
                                     if (jexc != 0)
                                         return 0
                                     ok
-                                    l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), l_COLON), jm_substring_1__hI(l_resource, ji((l_index + 1)))))
+                                    l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), l_COLON), jm_substring_1__hI(l_resource, l_index)))
                                     if (jexc != 0)
                                         return 0
                                     ok
@@ -181,12 +168,11 @@ func ResourceUtil__m_getResourceAsStream_1__pS this_v, p_resource
                                         return 0
                                     ok
                                     if ((l_inputStream = 0) != 0)
-                                        l_RESOURCE_STRING = jr_str(jr_lit("jls_87a0ffe02a8d89f9"))
                                         jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
                                         if (jexc != 0)
                                             return 0
                                         ok
-                                        l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RESOURCE_STRING), l_COLON), jm_substring_1__hI(l_resource, l_index)))
+                                        l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), l_COLON), jm_substring_1__hI(l_resource, ji((l_index + 1)))))
                                         if (jexc != 0)
                                             return 0
                                         ok
@@ -195,11 +181,12 @@ func ResourceUtil__m_getResourceAsStream_1__pS this_v, p_resource
                                             return 0
                                         ok
                                         if ((l_inputStream = 0) != 0)
+                                            l_RESOURCE_STRING = jr_str(jr_lit("jls_87a0ffe02a8d89f9"))
                                             jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
                                             if (jexc != 0)
                                                 return 0
                                             ok
-                                            l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RESOURCE_STRING), l_COLON), jm_substring_1__hI(l_resource, ji((l_index + 1)))))
+                                            l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RESOURCE_STRING), l_COLON), jm_substring_1__hI(l_resource, l_index)))
                                             if (jexc != 0)
                                                 return 0
                                             ok
@@ -212,9 +199,23 @@ func ResourceUtil__m_getResourceAsStream_1__pS this_v, p_resource
                                                 if (jexc != 0)
                                                     return 0
                                                 ok
-                                                jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jr_lit("jls_b667dc9f8bec306d"))), l_resource))))
+                                                l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RESOURCE_STRING), l_COLON), jm_substring_1__hI(l_resource, ji((l_index + 1)))))
                                                 if (jexc != 0)
                                                     return 0
+                                                ok
+                                                l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+                                                if (jexc != 0)
+                                                    return 0
+                                                ok
+                                                if ((l_inputStream = 0) != 0)
+                                                    jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
+                                                    if (jexc != 0)
+                                                        return 0
+                                                    ok
+                                                    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jr_lit("jls_b667dc9f8bec306d"))), l_resource))))
+                                                    if (jexc != 0)
+                                                        return 0
+                                                    ok
                                                 ok
                                             ok
                                         ok
@@ -226,8 +227,7 @@ func ResourceUtil__m_getResourceAsStream_1__pS this_v, p_resource
                 ok
             ok
         ok
-    ok
-    return l_inputStream
+        return l_inputStream
     return 0
     return 0
 func ResourceUtil__m_getResourceAsStreamAtStart_2__pSI this_v, p_resource, p_startIndex
@@ -239,29 +239,29 @@ func ResourceUtil__m_getResourceAsStreamAtStart_2__pSI this_v, p_resource, p_sta
     l_inputStream = 0
     l_resource = p_resource
     l_startIndex = p_startIndex
-    l_stringMaker = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = jm_indexOf_1__hS(l_resource, jgetf_COLON(CommonSeps__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    l_resourcePath = jm_substring_1__hI(l_resource, ji((l_index + l_startIndex)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_inputStream != 0) != 0)
+        l_stringMaker = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_index = jm_indexOf_1__hS(l_resource, jgetf_COLON(CommonSeps__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        l_resourcePath = jm_substring_1__hI(l_resource, ji((l_index + l_startIndex)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_inputStream != 0) != 0)
+            return l_inputStream
+        ok
         return l_inputStream
-    ok
-    return l_inputStream
     return 0
     return 0
-func ResourceUtil__m_addResource_2__pSO this_v, p_resource, p_value
+func ResourceUtil__m_addResource_2__pSO__xString_Integer this_v, p_resource, p_value
     l_resource = 0
     l_value = 0
     l_resource = p_resource

@@ -54,7 +54,7 @@ func PlatformFormInputMappingFactory__init_0 this_v
     ok
     return PlatformFormInputMappingFactory__initFields(this_v)
     return 0
-func PlatformFormInputMappingFactory__new_0
+func PlatformFormInputMappingFactory__new_0 
     this_v = 0
     PlatformFormInputMappingFactory__clinit()
     this_v = jnew(jcid_PlatformFormInputMappingFactory, jsize_PlatformFormInputMappingFactory)
@@ -66,13 +66,13 @@ func PlatformFormInputMappingFactory__new_0
     return 0
 func PlatformFormInputMappingFactory__s_getInstance_0
     PlatformFormInputMappingFactory__clinit()
-    if ((PlatformFormInputMappingFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        PlatformFormInputMappingFactory__sset_instance(PlatformFormInputMappingFactory__new_0())
-        if (jexc != 0)
-            return 0
+        if ((PlatformFormInputMappingFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            PlatformFormInputMappingFactory__sset_instance(PlatformFormInputMappingFactory__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return PlatformFormInputMappingFactory__sget_instance()
+        return PlatformFormInputMappingFactory__sget_instance()
     return 0
     return 0
 func PlatformFormInputMappingFactory__m_getOrCreate_0 this_v
@@ -81,60 +81,60 @@ func PlatformFormInputMappingFactory__m_getOrCreate_0 this_v
     l_gameKeyFactory = 0
     l_e = 0
     l_commonStrings = 0
-    while 1
-        if ((PlatformFormInputMappingFactory__uget_inputToGameKeyMapping(this_v) = InputToGameKeyMapping__s_getNullInstance_0()) != 0)
-            l_pcKeyFactory = PCKeyFactory__s_getInstance_0()
-            if (jexc != 0)
-                exit
+        while 1
+            if ((PlatformFormInputMappingFactory__uget_inputToGameKeyMapping(this_v) = InputToGameKeyMapping__s_getNullInstance_0()) != 0)
+                l_pcKeyFactory = PCKeyFactory__s_getInstance_0()
+                if (jexc != 0)
+                    exit
+                ok
+                l_inputToGameKeyMapping = InputToGameKeyMapping__new_0()
+                if (jexc != 0)
+                    exit
+                ok
+                l_gameKeyFactory = GameKeyFactory__s_getInstance_0()
+                if (jexc != 0)
+                    exit
+                ok
+                jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_DPAD_UP(l_pcKeyFactory))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DPAD_DOWN(l_pcKeyFactory))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_DPAD_LEFT(l_pcKeyFactory))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_DPAD_RIGHT(l_pcKeyFactory))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_ENTER(l_pcKeyFactory))
+                if (jexc != 0)
+                    exit
+                ok
+                PlatformFormInputMappingFactory__uset_inputToGameKeyMapping(this_v, l_inputToGameKeyMapping)
             ok
-            l_inputToGameKeyMapping = InputToGameKeyMapping__new_0()
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0)
-                exit
+                return 0
             ok
-            l_gameKeyFactory = GameKeyFactory__s_getInstance_0()
+            jm_put_4__hSOSU(PlatformFormInputMappingFactory__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_GET_INSTANCE(l_commonStrings), l_e)
             if (jexc != 0)
-                exit
+                return 0
             ok
-            jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_DPAD_UP(l_pcKeyFactory))
-            if (jexc != 0)
-                exit
-            ok
-            jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DPAD_DOWN(l_pcKeyFactory))
-            if (jexc != 0)
-                exit
-            ok
-            jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_DPAD_LEFT(l_pcKeyFactory))
-            if (jexc != 0)
-                exit
-            ok
-            jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_DPAD_RIGHT(l_pcKeyFactory))
-            if (jexc != 0)
-                exit
-            ok
-            jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_ENTER(l_pcKeyFactory))
-            if (jexc != 0)
-                exit
-            ok
-            PlatformFormInputMappingFactory__uset_inputToGameKeyMapping(this_v, l_inputToGameKeyMapping)
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(PlatformFormInputMappingFactory__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_GET_INSTANCE(l_commonStrings), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
-    return PlatformFormInputMappingFactory__uget_inputToGameKeyMapping(this_v)
+        return PlatformFormInputMappingFactory__uget_inputToGameKeyMapping(this_v)
     return 0
     return 0
 

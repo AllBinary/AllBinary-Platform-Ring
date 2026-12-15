@@ -66,7 +66,7 @@ func GroupCommonFactory__init_0 this_v
     ok
     return GroupCommonFactory__initFields(this_v)
     return 0
-func GroupCommonFactory__new_0
+func GroupCommonFactory__new_0 
     this_v = 0
     GroupCommonFactory__clinit()
     this_v = jnew(jcid_GroupCommonFactory, jsize_GroupCommonFactory)
@@ -78,13 +78,13 @@ func GroupCommonFactory__new_0
     return 0
 func GroupCommonFactory__s_getInstance_0
     GroupCommonFactory__clinit()
-    if ((GroupCommonFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        GroupCommonFactory__sset_instance(GroupCommonFactory__new_0())
-        if (jexc != 0)
-            return 0
+        if ((GroupCommonFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            GroupCommonFactory__sset_instance(GroupCommonFactory__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return GroupCommonFactory__sget_instance()
+        return GroupCommonFactory__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

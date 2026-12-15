@@ -54,7 +54,7 @@ func ABToGBUtil__init_0 this_v
     ok
     return ABToGBUtil__initFields(this_v)
     return 0
-func ABToGBUtil__new_0
+func ABToGBUtil__new_0 
     this_v = 0
     ABToGBUtil__clinit()
     this_v = jnew(jcid_ABToGBUtil, jsize_ABToGBUtil)
@@ -66,7 +66,7 @@ func ABToGBUtil__new_0
     return 0
 func ABToGBUtil__s_getInstance_0
     ABToGBUtil__clinit()
-    return ABToGBUtil__sget_instance()
+        return ABToGBUtil__sget_instance()
     return 0
     return 0
 

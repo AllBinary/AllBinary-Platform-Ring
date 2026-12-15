@@ -44,129 +44,129 @@ func BasicTouchButtonCellPositionFactory__init_0 this_v
         return 0
     ok
     BasicTouchButtonCellPositionFactory__initFields(this_v)
-    jm_putF_3__hSOS(BasicTouchButtonCellPositionFactory__uget_logUtil(this_v), jgetf_START(BasicTouchButtonCellPositionFactory__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(BasicTouchButtonCellPositionFactory__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_touchButtonLocationHelper = TouchButtonLocationHelper__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_cellPositionFactory = CellPositionFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_2__hII(l_cellPositionFactory, jm_getTotalColumns_0(l_touchButtonLocationHelper), jm_getTotalRows_0(l_touchButtonLocationHelper))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicTouchButtonCellPositionFactory__uset_TOP_LEFT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 0, 0))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicTouchButtonCellPositionFactory__uset_TOP_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1)), 0))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicTouchButtonCellPositionFactory__uset_BOTTOM_LEFT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 0, ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 1))))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicTouchButtonCellPositionFactory__uset_BOTTOM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 1))))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicTouchButtonCellPositionFactory__uset_BOTTOM_SECOND_FROM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 2)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 1))))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 2))))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_SECOND_FROM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 2)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 2))))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicTouchButtonCellPositionFactory__uset_BOTTOM_SECOND_FROM_LEFT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 1, ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 1))))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_LEFT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 0, ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 2))))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_SECOND_FROM_LEFT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 1, ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 2))))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_getTotalRows_0(l_touchButtonLocationHelper) > 2) != 0)
-        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_TOP_LEFT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 0, 1))
+        jm_putF_3__hSOS(BasicTouchButtonCellPositionFactory__uget_logUtil(this_v), jgetf_START(BasicTouchButtonCellPositionFactory__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(BasicTouchButtonCellPositionFactory__uget_commonStrings(this_v)))
         if (jexc != 0)
             return 0
         ok
-        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_TOP_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1)), 1))
+        l_touchButtonLocationHelper = TouchButtonLocationHelper__new_0()
         if (jexc != 0)
             return 0
         ok
-    else
-        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_TOP_LEFT(this_v, jgetf_NONE(l_cellPositionFactory))
-        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_TOP_RIGHT(this_v, jgetf_NONE(l_cellPositionFactory))
-    ok
-    if ((jm_getTotalRows_0(l_touchButtonLocationHelper) >= 4) != 0)
-        BasicTouchButtonCellPositionFactory__uset_THIRD_FROM_BOTTOM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 3))))
+        l_cellPositionFactory = CellPositionFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        BasicTouchButtonCellPositionFactory__uset_FOURTH_FROM_BOTTOM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 4))))
+        jm_init_2__hII(l_cellPositionFactory, jm_getTotalColumns_0(l_touchButtonLocationHelper), jm_getTotalRows_0(l_touchButtonLocationHelper))
         if (jexc != 0)
             return 0
         ok
-        BasicTouchButtonCellPositionFactory__uset_THIRD_FROM_BOTTOM_LEFT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 0, ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 3))))
+        BasicTouchButtonCellPositionFactory__uset_TOP_LEFT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 0, 0))
         if (jexc != 0)
             return 0
         ok
-    else
-        BasicTouchButtonCellPositionFactory__uset_THIRD_FROM_BOTTOM_RIGHT(this_v, jgetf_NONE(l_cellPositionFactory))
-        BasicTouchButtonCellPositionFactory__uset_FOURTH_FROM_BOTTOM_RIGHT(this_v, jgetf_NONE(l_cellPositionFactory))
-        BasicTouchButtonCellPositionFactory__uset_THIRD_FROM_BOTTOM_LEFT(this_v, jgetf_NONE(l_cellPositionFactory))
-    ok
-    if ((jm_getTotalColumns_0(l_touchButtonLocationHelper) >= 4) != 0)
-        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_THIRD_FROM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 3)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 2))))
+        BasicTouchButtonCellPositionFactory__uset_TOP_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1)), 0))
         if (jexc != 0)
             return 0
         ok
-        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_FOURTH_FROM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 4)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 2))))
+        BasicTouchButtonCellPositionFactory__uset_BOTTOM_LEFT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 0, ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 1))))
         if (jexc != 0)
             return 0
         ok
-        BasicTouchButtonCellPositionFactory__uset_BOTTOM_THIRD_FROM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 3)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 1))))
+        BasicTouchButtonCellPositionFactory__uset_BOTTOM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 1))))
         if (jexc != 0)
             return 0
         ok
-        BasicTouchButtonCellPositionFactory__uset_BOTTOM_FOURTH_FROM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 4)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 1))))
+        BasicTouchButtonCellPositionFactory__uset_BOTTOM_SECOND_FROM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 2)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 1))))
         if (jexc != 0)
             return 0
         ok
-        BasicTouchButtonCellPositionFactory__uset_TOP_SECOND_FROM_LEFT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 1, 0))
+        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 2))))
         if (jexc != 0)
             return 0
         ok
-        BasicTouchButtonCellPositionFactory__uset_TOP_SECOND_FROM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 2)), 0))
+        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_SECOND_FROM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 2)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 2))))
         if (jexc != 0)
             return 0
         ok
-    else
-        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_THIRD_FROM_RIGHT(this_v, jgetf_NONE(l_cellPositionFactory))
-        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_FOURTH_FROM_RIGHT(this_v, jgetf_NONE(l_cellPositionFactory))
-        BasicTouchButtonCellPositionFactory__uset_BOTTOM_THIRD_FROM_RIGHT(this_v, jgetf_NONE(l_cellPositionFactory))
-        BasicTouchButtonCellPositionFactory__uset_BOTTOM_FOURTH_FROM_RIGHT(this_v, jgetf_NONE(l_cellPositionFactory))
-        BasicTouchButtonCellPositionFactory__uset_TOP_SECOND_FROM_LEFT(this_v, jgetf_NONE(l_cellPositionFactory))
-        BasicTouchButtonCellPositionFactory__uset_TOP_SECOND_FROM_RIGHT(this_v, jgetf_NONE(l_cellPositionFactory))
-    ok
+        BasicTouchButtonCellPositionFactory__uset_BOTTOM_SECOND_FROM_LEFT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 1, ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 1))))
+        if (jexc != 0)
+            return 0
+        ok
+        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_LEFT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 0, ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 2))))
+        if (jexc != 0)
+            return 0
+        ok
+        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_SECOND_FROM_LEFT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 1, ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 2))))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((jm_getTotalRows_0(l_touchButtonLocationHelper) > 2) != 0)
+            BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_TOP_LEFT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 0, 1))
+            if (jexc != 0)
+                return 0
+            ok
+            BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_TOP_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1)), 1))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_TOP_LEFT(this_v, jgetf_NONE(l_cellPositionFactory))
+            BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_TOP_RIGHT(this_v, jgetf_NONE(l_cellPositionFactory))
+        ok
+        if ((jm_getTotalRows_0(l_touchButtonLocationHelper) >= 4) != 0)
+            BasicTouchButtonCellPositionFactory__uset_THIRD_FROM_BOTTOM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 3))))
+            if (jexc != 0)
+                return 0
+            ok
+            BasicTouchButtonCellPositionFactory__uset_FOURTH_FROM_BOTTOM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 4))))
+            if (jexc != 0)
+                return 0
+            ok
+            BasicTouchButtonCellPositionFactory__uset_THIRD_FROM_BOTTOM_LEFT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 0, ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 3))))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            BasicTouchButtonCellPositionFactory__uset_THIRD_FROM_BOTTOM_RIGHT(this_v, jgetf_NONE(l_cellPositionFactory))
+            BasicTouchButtonCellPositionFactory__uset_FOURTH_FROM_BOTTOM_RIGHT(this_v, jgetf_NONE(l_cellPositionFactory))
+            BasicTouchButtonCellPositionFactory__uset_THIRD_FROM_BOTTOM_LEFT(this_v, jgetf_NONE(l_cellPositionFactory))
+        ok
+        if ((jm_getTotalColumns_0(l_touchButtonLocationHelper) >= 4) != 0)
+            BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_THIRD_FROM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 3)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 2))))
+            if (jexc != 0)
+                return 0
+            ok
+            BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_FOURTH_FROM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 4)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 2))))
+            if (jexc != 0)
+                return 0
+            ok
+            BasicTouchButtonCellPositionFactory__uset_BOTTOM_THIRD_FROM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 3)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 1))))
+            if (jexc != 0)
+                return 0
+            ok
+            BasicTouchButtonCellPositionFactory__uset_BOTTOM_FOURTH_FROM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 4)), ji((jm_getTotalRows_0(l_touchButtonLocationHelper) - 1))))
+            if (jexc != 0)
+                return 0
+            ok
+            BasicTouchButtonCellPositionFactory__uset_TOP_SECOND_FROM_LEFT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 1, 0))
+            if (jexc != 0)
+                return 0
+            ok
+            BasicTouchButtonCellPositionFactory__uset_TOP_SECOND_FROM_RIGHT(this_v, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji((jm_getTotalColumns_0(l_touchButtonLocationHelper) - 2)), 0))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_THIRD_FROM_RIGHT(this_v, jgetf_NONE(l_cellPositionFactory))
+            BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_FOURTH_FROM_RIGHT(this_v, jgetf_NONE(l_cellPositionFactory))
+            BasicTouchButtonCellPositionFactory__uset_BOTTOM_THIRD_FROM_RIGHT(this_v, jgetf_NONE(l_cellPositionFactory))
+            BasicTouchButtonCellPositionFactory__uset_BOTTOM_FOURTH_FROM_RIGHT(this_v, jgetf_NONE(l_cellPositionFactory))
+            BasicTouchButtonCellPositionFactory__uset_TOP_SECOND_FROM_LEFT(this_v, jgetf_NONE(l_cellPositionFactory))
+            BasicTouchButtonCellPositionFactory__uset_TOP_SECOND_FROM_RIGHT(this_v, jgetf_NONE(l_cellPositionFactory))
+        ok
     return 0
     return 0
-func BasicTouchButtonCellPositionFactory__new_0
+func BasicTouchButtonCellPositionFactory__new_0 
     this_v = 0
     BasicTouchButtonCellPositionFactory__clinit()
     this_v = jnew(jcid_BasicTouchButtonCellPositionFactory, jsize_BasicTouchButtonCellPositionFactory)

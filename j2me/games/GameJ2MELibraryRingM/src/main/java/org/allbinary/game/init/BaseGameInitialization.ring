@@ -65,8 +65,8 @@ func BaseGameInitialization__init_2 this_v, p_resourceInitializationArray, p_por
         return 0
     ok
     BaseGameInitialization__initFields(this_v)
-    BaseGameInitialization__uset_resourceInitializationArray(this_v, l_resourceInitializationArray)
-    BaseGameInitialization__uset_portion(this_v, l_portion)
+        BaseGameInitialization__uset_resourceInitializationArray(this_v, l_resourceInitializationArray)
+        BaseGameInitialization__uset_portion(this_v, l_portion)
     return 0
     return 0
 func BaseGameInitialization__new_2 p_resourceInitializationArray, p_portion
@@ -84,28 +84,28 @@ func BaseGameInitialization__m_initKey_1__pI this_v, p_portion
     l_portion = p_portion
     return 0
     return 0
-func BaseGameInitialization__m_initKeyMapping_2__pOI this_v, p_abeClientInformation, p_portion
+func BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int this_v, p_abeClientInformation, p_portion
     l_abeClientInformation = 0
     l_portion = 0
     l_abeClientInformation = p_abeClientInformation
     l_portion = p_portion
-    if (jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0())) != 0)
-        jm_init_1__hO(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation)
-        if (jexc != 0)
-            return 0
+        if (jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0())) != 0)
+            jm_init_1__hO__xAbeClientInformationInterface(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str(jr_lit("jls_61b6802087093666")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_remove_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str(jr_lit("jls_61b6802087093666")))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_remove_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
-func BaseGameInitialization__m_init_3__pOOI this_v, p_abeClientInformation, p_commandListener, p_level
+func BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int this_v, p_abeClientInformation, p_commandListener, p_level
     l_abeClientInformation = 0
     l_commandListener = 0
     l_level = 0
@@ -115,176 +115,176 @@ func BaseGameInitialization__m_init_3__pOOI this_v, p_abeClientInformation, p_co
     l_abeClientInformation = p_abeClientInformation
     l_commandListener = p_commandListener
     l_level = p_level
-    l_resourceLoadingLevelFactory = ResourceLoadingLevelFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if ((((not (jm_isInitialized_0(this_v) != 0)) != 0) and (((((l_level = jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))) != 0) or ((l_level = jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory))) != 0))) != 0)) != 0)
-        l_localPortion = 40
-        if ((l_level = jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory))) != 0)
-            l_localPortion = 8
-        ok
-        jm_setInitialized_1__hZ(this_v, 1)
+        l_resourceLoadingLevelFactory = ResourceLoadingLevelFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_initKey_1__hI(this_v, jm_getPortion_0(this_v))
-        if (jexc != 0)
-            return 0
+        if ((((not (jm_isInitialized_0(this_v) != 0)) != 0) and (((((l_level = jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))) != 0) or ((l_level = jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory))) != 0))) != 0)) != 0)
+            l_localPortion = 40
+            if ((l_level = jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory))) != 0)
+                l_localPortion = 8
+            ok
+            jm_setInitialized_1__hZ(this_v, 1)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_initKey_1__hI(this_v, jm_getPortion_0(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int(this_v, l_abeClientInformation, jm_getPortion_0(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_init_0(GameKeyEventFactory__s_getInstance_0())
+            if (jexc != 0)
+                return 0
+            ok
+            l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_addNormalPortion_2__hIS(l_progressCanvas, l_localPortion, jr_str(jr_lit("jls_58be4def4fc8b001")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_init_1__hU(BasicTouchInputFactory__s_getInstance_0(), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
+            if (jexc != 0)
+                return 0
+            ok
+            CancelTouchButtonInputFactory__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_addNormalPortion_2__hIS(l_progressCanvas, l_localPortion, jr_str(jr_lit("jls_d72bcb799d4419e4")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_init_0(CompleteMotionGestureInputToGameMotionGestureInput__s_getInstance_0())
+            if (jexc != 0)
+                return 0
+            ok
+            jm_addNormalPortion_2__hIS(l_progressCanvas, l_localPortion, jr_str(jr_lit("jls_965498d76430d855")))
+            if (jexc != 0)
+                return 0
+            ok
+            GameFeatureImageCacheFactory__s_init_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_addNormalPortion_2__hIS(l_progressCanvas, l_localPortion, jr_str(jr_lit("jls_d411f05cc6f3b90b")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_init_0(jr_aget(BaseGameInitialization__uget_resourceInitializationArray(this_v), BaseGameInitialization__uget_EARLY_RESOURCES(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_initKeyMapping_2__hOI(this_v, l_abeClientInformation, jm_getPortion_0(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_init_0(GameKeyEventFactory__s_getInstance_0())
-        if (jexc != 0)
-            return 0
-        ok
-        l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
-        if (jexc != 0)
-            return 0
-        ok
-        jm_addNormalPortion_2__hIS(l_progressCanvas, l_localPortion, jr_str(jr_lit("jls_58be4def4fc8b001")))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_init_1__hU(BasicTouchInputFactory__s_getInstance_0(), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
-        if (jexc != 0)
-            return 0
-        ok
-        CancelTouchButtonInputFactory__s_getInstance_0()
-        if (jexc != 0)
-            return 0
-        ok
-        jm_addNormalPortion_2__hIS(l_progressCanvas, l_localPortion, jr_str(jr_lit("jls_d72bcb799d4419e4")))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_init_0(CompleteMotionGestureInputToGameMotionGestureInput__s_getInstance_0())
-        if (jexc != 0)
-            return 0
-        ok
-        jm_addNormalPortion_2__hIS(l_progressCanvas, l_localPortion, jr_str(jr_lit("jls_965498d76430d855")))
-        if (jexc != 0)
-            return 0
-        ok
-        GameFeatureImageCacheFactory__s_init_0()
-        if (jexc != 0)
-            return 0
-        ok
-        jm_addNormalPortion_2__hIS(l_progressCanvas, l_localPortion, jr_str(jr_lit("jls_d411f05cc6f3b90b")))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_init_0(jr_aget(BaseGameInitialization__uget_resourceInitializationArray(this_v), BaseGameInitialization__uget_EARLY_RESOURCES(this_v)))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 func BaseGameInitialization__m_resourceInitialization_1__pI this_v, p_level
     l_level = 0
     l_resourceLoadingLevelFactory = 0
     l_level = p_level
-    l_resourceLoadingLevelFactory = ResourceLoadingLevelFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (((jm_resourceAnimationChange_0(this_v) != 0) and ((l_level = jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory))) != 0)) != 0)
-        jm_clearResources_0(this_v)
+        l_resourceLoadingLevelFactory = ResourceLoadingLevelFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_init_0(jr_aget(BaseGameInitialization__uget_resourceInitializationArray(this_v), BaseGameInitialization__uget_EARLY_CHANGABLE_RESOURCES(this_v)))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (((jm_resourceAnimationChange_0(this_v) != 0) and ((l_level = jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))) != 0)) != 0)
-        if (BaseGameInitialization__uget_allLoaded(this_v) != 0)
+        if (((jm_resourceAnimationChange_0(this_v) != 0) and ((l_level = jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory))) != 0)) != 0)
             jm_clearResources_0(this_v)
             if (jexc != 0)
                 return 0
             ok
-        ok
-        if ((jm_size_0(jm_getList_0(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0())) = 0) != 0)
             jm_init_0(jr_aget(BaseGameInitialization__uget_resourceInitializationArray(this_v), BaseGameInitialization__uget_EARLY_CHANGABLE_RESOURCES(this_v)))
             if (jexc != 0)
                 return 0
             ok
         ok
-        jm_init_0(jr_aget(BaseGameInitialization__uget_resourceInitializationArray(this_v), BaseGameInitialization__uget_GAME_CHANGABLE_RESOURCES(this_v)))
-        if (jexc != 0)
-            return 0
+        if (((jm_resourceAnimationChange_0(this_v) != 0) and ((l_level = jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))) != 0)) != 0)
+            if (BaseGameInitialization__uget_allLoaded(this_v) != 0)
+                jm_clearResources_0(this_v)
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
+            if ((jm_size_0(jm_getList_0(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0())) = 0) != 0)
+                jm_init_0(jr_aget(BaseGameInitialization__uget_resourceInitializationArray(this_v), BaseGameInitialization__uget_EARLY_CHANGABLE_RESOURCES(this_v)))
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
+            jm_init_0(jr_aget(BaseGameInitialization__uget_resourceInitializationArray(this_v), BaseGameInitialization__uget_GAME_CHANGABLE_RESOURCES(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+            BaseGameInitialization__uset_allLoaded(this_v, 1)
         ok
-        BaseGameInitialization__uset_allLoaded(this_v, 1)
-    ok
     return 0
     return 0
 func BaseGameInitialization__m_resourceAnimationChange_0 this_v
     l_changedGameFeatureListener = 0
     l_gameConfigurationCentral = 0
-    l_changedGameFeatureListener = ChangedGameFeatureListener__s_getInstance_0()
-    if (jexc != 0)
+        l_changedGameFeatureListener = ChangedGameFeatureListener__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_gameConfigurationCentral = GameConfigurationCentral__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        if (jm_isChangedGameConfiguration_1__hU(l_changedGameFeatureListener, jgetf_SCALE(l_gameConfigurationCentral)) != 0)
+            return 1
+        ok
+        if (jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0())) != 0)
+            return 1
+        ok
         return 0
-    ok
-    l_gameConfigurationCentral = GameConfigurationCentral__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isChangedGameConfiguration_1__hU(l_changedGameFeatureListener, jgetf_SCALE(l_gameConfigurationCentral)) != 0)
-        return 1
-    ok
-    if (jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0())) != 0)
-        return 1
-    ok
-    return 0
     return 0
     return 0
 func BaseGameInitialization__m_clearResources_0 this_v
     l_featuredAnimationInterfaceFactoryInterfaceFactory = 0
-    BaseGameInitialization__uset_allLoaded(this_v, 0)
-    GameFeatureImageCacheFactory__s_releaseAll_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_featuredAnimationInterfaceFactoryInterfaceFactory = FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_clear_0(l_featuredAnimationInterfaceFactoryInterfaceFactory)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_clear_0(FeaturedResourceRelativeRelationshipFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        BaseGameInitialization__uset_allLoaded(this_v, 0)
+        GameFeatureImageCacheFactory__s_releaseAll_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_featuredAnimationInterfaceFactoryInterfaceFactory = FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_clear_0(l_featuredAnimationInterfaceFactoryInterfaceFactory)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_clear_0(FeaturedResourceRelativeRelationshipFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BaseGameInitialization__m_setGameInitialized_1__pZ this_v, p_gameInitialized
     l_gameInitialized = 0
     l_gameInitialized = p_gameInitialized
-    BaseGameInitialization__uset_gameInitialized(this_v, l_gameInitialized)
+        BaseGameInitialization__uset_gameInitialized(this_v, l_gameInitialized)
     return 0
     return 0
 func BaseGameInitialization__m_isGameInitialized_0 this_v
-    return BaseGameInitialization__uget_gameInitialized(this_v)
+        return BaseGameInitialization__uget_gameInitialized(this_v)
     return 0
     return 0
 func BaseGameInitialization__m_getPortion_0 this_v
-    return BaseGameInitialization__uget_portion(this_v)
+        return BaseGameInitialization__uget_portion(this_v)
     return 0
     return 0
 func BaseGameInitialization__m_setInitialized_1__pZ this_v, p_initialized
     l_initialized = 0
     l_initialized = p_initialized
-    BaseGameInitialization__uset_initialized(this_v, l_initialized)
+        BaseGameInitialization__uset_initialized(this_v, l_initialized)
     return 0
     return 0
 func BaseGameInitialization__m_isInitialized_0 this_v
-    return BaseGameInitialization__uget_initialized(this_v)
+        return BaseGameInitialization__uget_initialized(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

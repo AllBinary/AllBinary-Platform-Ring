@@ -58,7 +58,7 @@ func LayerInterfaceFactory__init_0 this_v
     ok
     return LayerInterfaceFactory__initFields(this_v)
     return 0
-func LayerInterfaceFactory__new_0
+func LayerInterfaceFactory__new_0 
     this_v = 0
     LayerInterfaceFactory__clinit()
     this_v = jnew(jcid_LayerInterfaceFactory, jsize_LayerInterfaceFactory)
@@ -70,17 +70,17 @@ func LayerInterfaceFactory__new_0
     return 0
 func LayerInterfaceFactory__s_getInstance_0
     LayerInterfaceFactory__clinit()
-    return LayerInterfaceFactory__sget_SINGLETON()
+        return LayerInterfaceFactory__sget_SINGLETON()
     return 0
     return 0
 func LayerInterfaceFactory__m_init_0 this_v
-    LayerInterfaceFactory__uset_list(this_v, BasicArrayListD__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        LayerInterfaceFactory__uset_list(this_v, BasicArrayListD__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func LayerInterfaceFactory__m_getNexInstance_4__pOIII this_v, p_hashtable, p_x, p_y, p_z
+func LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int this_v, p_hashtable, p_x, p_y, p_z
     l_hashtable = 0
     l_x = 0
     l_y = 0
@@ -92,32 +92,32 @@ func LayerInterfaceFactory__m_getNexInstance_4__pOIII this_v, p_hashtable, p_x, 
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(LayerInterfaceFactory__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), LayerInterfaceFactory__uget_HASHTABLE_LABEL(this_v)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this_v, jgetf_GET_INSTANCE(l_commonStrings))
-    if (jexc != 0)
-        return 0
-    ok
-    l_typeInteger = jm_get_1__hO(l_hashtable, Layer__sget_ID())
-    if (jexc != 0)
-        return 0
-    ok
-    l_layerInterfaceFactoryInterface = jr_aget(jgetf_objectArray(LayerInterfaceFactory__uget_list(this_v)), ji((jm_intValue_0(l_typeInteger) - 1)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_getNextInstance_4__hOIII(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z)
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(LayerInterfaceFactory__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), LayerInterfaceFactory__uget_HASHTABLE_LABEL(this_v)), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this_v, jgetf_GET_INSTANCE(l_commonStrings))
+        if (jexc != 0)
+            return 0
+        ok
+        l_typeInteger = jm_get_1__hO__xAny(l_hashtable, Layer__sget_ID())
+        if (jexc != 0)
+            return 0
+        ok
+        l_layerInterfaceFactoryInterface = jr_aget(jgetf_objectArray(LayerInterfaceFactory__uget_list(this_v)), ji((jm_intValue_0(l_typeInteger) - 1)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z)
     return 0
     return 0
-func LayerInterfaceFactory__m_add_1__pO this_v, p_layerInterfaceFactoryInterface
+func LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface this_v, p_layerInterfaceFactoryInterface
     l_layerInterfaceFactoryInterface = 0
     l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface
-    jm_add_1__hO(LayerInterfaceFactory__uget_list(this_v), l_layerInterfaceFactoryInterface)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xLayerInterfaceFactoryInterface(LayerInterfaceFactory__uget_list(this_v), l_layerInterfaceFactoryInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

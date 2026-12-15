@@ -70,7 +70,7 @@ func SoundStrings__init_0 this_v
     ok
     return SoundStrings__initFields(this_v)
     return 0
-func SoundStrings__new_0
+func SoundStrings__new_0 
     this_v = 0
     SoundStrings__clinit()
     this_v = jnew(jcid_SoundStrings, jsize_SoundStrings)
@@ -82,7 +82,7 @@ func SoundStrings__new_0
     return 0
 func SoundStrings__s_getInstance_0
     SoundStrings__clinit()
-    return SoundStrings__sget_instance()
+        return SoundStrings__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

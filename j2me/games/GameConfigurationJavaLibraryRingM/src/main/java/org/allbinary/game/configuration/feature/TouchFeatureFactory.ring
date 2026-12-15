@@ -57,7 +57,7 @@ func TouchFeatureFactory__initFields this_v
     return 0
 func TouchFeatureFactory__s_getInstance_0
     TouchFeatureFactory__clinit()
-    return TouchFeatureFactory__sget_instance()
+        return TouchFeatureFactory__sget_instance()
     return 0
     return 0
 func TouchFeatureFactory__init_0 this_v
@@ -68,7 +68,7 @@ func TouchFeatureFactory__init_0 this_v
     TouchFeatureFactory__initFields(this_v)
     return 0
     return 0
-func TouchFeatureFactory__new_0
+func TouchFeatureFactory__new_0 
     this_v = 0
     TouchFeatureFactory__clinit()
     this_v = jnew(jcid_TouchFeatureFactory, jsize_TouchFeatureFactory)

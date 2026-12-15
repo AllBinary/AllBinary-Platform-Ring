@@ -44,7 +44,7 @@ func LicenseInitInfo__init_0 this_v
     LicenseInitInfo__initFields(this_v)
     return 0
     return 0
-func LicenseInitInfo__new_0
+func LicenseInitInfo__new_0 
     this_v = 0
     LicenseInitInfo__clinit()
     this_v = jnew(jcid_LicenseInitInfo, jsize_LicenseInitInfo)
@@ -55,30 +55,30 @@ func LicenseInitInfo__new_0
     return this_v
     return 0
 func LicenseInitInfo__m_getLicenseId_0 this_v
-    return LicenseInitInfo__uget_id(this_v)
+        return LicenseInitInfo__uget_id(this_v)
     return 0
     return 0
 func LicenseInitInfo__m_getServer_1__pI this_v, p_index
     l_index = 0
     l_index = p_index
-    return jm_get_1__hI(LicenseInitInfo__uget_serverList(this_v), l_index)
+        return jm_get_1__hI(LicenseInitInfo__uget_serverList(this_v), l_index)
     return 0
     return 0
 func LicenseInitInfo__m_getNumberOfServers_0 this_v
-    return jm_size_0(LicenseInitInfo__uget_serverList(this_v))
+        return jm_size_0(LicenseInitInfo__uget_serverList(this_v))
     return 0
     return 0
 func LicenseInitInfo__m_setLicenseId_1__pS this_v, p_value
     l_value = 0
     l_value = p_value
-    LicenseInitInfo__uset_id(this_v, l_value)
+        LicenseInitInfo__uset_id(this_v, l_value)
     return 0
     return 0
 func LicenseInitInfo__m_clearServers_0 this_v
-    jm_clear_0(LicenseInitInfo__uget_serverList(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_clear_0(LicenseInitInfo__uget_serverList(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LicenseInitInfo__m_setServer_2__pSI this_v, p_value, p_index
@@ -86,31 +86,31 @@ func LicenseInitInfo__m_setServer_2__pSI this_v, p_value, p_index
     l_index = 0
     l_value = p_value
     l_index = p_index
-    jm_addAt_2__hIS(LicenseInitInfo__uget_serverList(this_v), l_index, l_value)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_addAt_2__hIS(LicenseInitInfo__uget_serverList(this_v), l_index, l_value)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LicenseInitInfo__m_addServer_1__pS this_v, p_value
     l_value = 0
     l_value = p_value
-    jm_add_1__hS(LicenseInitInfo__uget_serverList(this_v), l_value)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hS(LicenseInitInfo__uget_serverList(this_v), l_value)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LicenseInitInfo__m_getServerList_0 this_v
-    return LicenseInitInfo__uget_serverList(this_v)
+        return LicenseInitInfo__uget_serverList(this_v)
     return 0
     return 0
-func LicenseInitInfo__m_setServerList_1__pO this_v, p_servers
+func LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList this_v, p_servers
     l_servers = 0
     l_servers = p_servers
-    if ((DebugFactory__s_getInstance_0() = NoDebug__s_getInstance_0()) != 0)
-        LicenseInitInfo__uset_serverList(this_v, l_servers)
-    ok
+        if ((DebugFactory__s_getInstance_0() = NoDebug__s_getInstance_0()) != 0)
+            LicenseInitInfo__uset_serverList(this_v, l_servers)
+        ok
     return 0
     return 0
 

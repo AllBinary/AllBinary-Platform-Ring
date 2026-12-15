@@ -45,7 +45,7 @@ func AllBinaryMediaManagerShutdown__init_0 this_v
     ok
     return AllBinaryMediaManagerShutdown__initFields(this_v)
     return 0
-func AllBinaryMediaManagerShutdown__new_0
+func AllBinaryMediaManagerShutdown__new_0 
     this_v = 0
     AllBinaryMediaManagerShutdown__clinit()
     this_v = jnew(jcid_AllBinaryMediaManagerShutdown, jsize_AllBinaryMediaManagerShutdown)
@@ -61,22 +61,22 @@ func AllBinaryMediaManagerShutdown__s_shutdown_1__pO p_soundsFactoryInterface
     l_commonStrings = 0
     AllBinaryMediaManagerShutdown__clinit()
     l_soundsFactoryInterface = p_soundsFactoryInterface
-    l_logUtil = LogUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str(jr_lit("jls_aa08f4c243a0cad2")))
-    if (jexc != 0)
-        return 0
-    ok
-    AllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface)
-    if (jexc != 0)
-        return 0
-    ok
+        l_logUtil = LogUtil__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str(jr_lit("jls_aa08f4c243a0cad2")))
+        if (jexc != 0)
+            return 0
+        ok
+        AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface(l_soundsFactoryInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

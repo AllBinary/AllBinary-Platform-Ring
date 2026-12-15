@@ -28,14 +28,14 @@ func CollidableAlwaysPickupNeverCollideBehavior__initFields this_v
     return 0
     return 0
 func CollidableAlwaysPickupNeverCollideBehavior__init_0 this_v
-    CollidableNeverCollideBehavior__init_1(this_v, 1)
-    if (jexc != 0)
-        return 0
-    ok
-    CollidableAlwaysPickupNeverCollideBehavior__initFields(this_v)
+        CollidableNeverCollideBehavior__init_1(this_v, 1)
+        if (jexc != 0)
+            return 0
+        ok
+        CollidableAlwaysPickupNeverCollideBehavior__initFields(this_v)
     return 0
     return 0
-func CollidableAlwaysPickupNeverCollideBehavior__new_0
+func CollidableAlwaysPickupNeverCollideBehavior__new_0 
     this_v = 0
     CollidableAlwaysPickupNeverCollideBehavior__clinit()
     this_v = jnew(jcid_CollidableAlwaysPickupNeverCollideBehavior, jsize_CollidableAlwaysPickupNeverCollideBehavior)
@@ -45,10 +45,10 @@ func CollidableAlwaysPickupNeverCollideBehavior__new_0
     ok
     return this_v
     return 0
-func CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO this_v, p_layerInterface
+func CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer this_v, p_layerInterface
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    return jgetf_PICKUP(CollisionTypeFactory__s_getInstance_0())
+        return jgetf_PICKUP(CollisionTypeFactory__s_getInstance_0())
     return 0
     return 0
 

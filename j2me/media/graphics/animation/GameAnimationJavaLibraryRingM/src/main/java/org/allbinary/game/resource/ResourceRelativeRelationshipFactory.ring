@@ -43,7 +43,7 @@ func ResourceRelativeRelationshipFactory__init_0 this_v
     ok
     return ResourceRelativeRelationshipFactory__initFields(this_v)
     return 0
-func ResourceRelativeRelationshipFactory__new_0
+func ResourceRelativeRelationshipFactory__new_0 
     this_v = 0
     ResourceRelativeRelationshipFactory__clinit()
     this_v = jnew(jcid_ResourceRelativeRelationshipFactory, jsize_ResourceRelativeRelationshipFactory)
@@ -56,70 +56,70 @@ func ResourceRelativeRelationshipFactory__new_0
 func ResourceRelativeRelationshipFactory__m_init_1__pI this_v, p_level
     l_level = 0
     l_level = p_level
-    jm_setInitialized_1__hZ(this_v, 1)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setInitialized_1__hZ(this_v, 1)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_1__pS this_v, p_resource
     l_resource = 0
     l_listCanBeNull = 0
     l_resource = p_resource
-    l_listCanBeNull = jm_get_1__hS(ResourceRelativeRelationshipFactory__uget_hashtable(this_v), l_resource)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_listCanBeNull = 0) != 0)
-        return jm_getImmutableInstance_0(ResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this_v))
-    ok
-    return l_listCanBeNull
+        l_listCanBeNull = jm_get_1__hS(ResourceRelativeRelationshipFactory__uget_hashtable(this_v), l_resource)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_listCanBeNull = 0) != 0)
+            return jm_getImmutableInstance_0(ResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this_v))
+        ok
+        return l_listCanBeNull
     return 0
     return 0
-func ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO this_v, p_resource, p_hardPoint
+func ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship this_v, p_resource, p_hardPoint
     l_resource = 0
     l_hardPoint = 0
     l_list = 0
     l_resource = p_resource
     l_hardPoint = p_hardPoint
-    l_list = jm_getResourceRelativeRelationshipList_1__hS(this_v, l_resource)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_list = jm_getImmutableInstance_0(ResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this_v))) != 0)
-        l_list = BasicArrayListD__new_0()
+        l_list = jm_getResourceRelativeRelationshipList_1__hS(this_v, l_resource)
         if (jexc != 0)
             return 0
         ok
-    ok
-    jm_add_1__hO(l_list, l_hardPoint)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_put_2__hSO(ResourceRelativeRelationshipFactory__uget_hashtable(this_v), l_resource, l_list)
-    if (jexc != 0)
-        return 0
-    ok
+        if ((l_list = jm_getImmutableInstance_0(ResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this_v))) != 0)
+            l_list = BasicArrayListD__new_0()
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jm_add_1__hO__xRelativeRelationship(l_list, l_hardPoint)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_put_2__hSO__xString_BasicArrayList(ResourceRelativeRelationshipFactory__uget_hashtable(this_v), l_resource, l_list)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func ResourceRelativeRelationshipFactory__m_isLoadingLevel_1__pI this_v, p_level
     l_level = 0
     l_level = p_level
-    return 0
+        return 0
     return 0
     return 0
 func ResourceRelativeRelationshipFactory__m_isFeature_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func ResourceRelativeRelationshipFactory__m_setInitialized_1__pZ this_v, p_initialized
     l_initialized = 0
     l_initialized = p_initialized
-    ResourceRelativeRelationshipFactory__uset_initialized(this_v, l_initialized)
+        ResourceRelativeRelationshipFactory__uset_initialized(this_v, l_initialized)
     return 0
     return 0
 func ResourceRelativeRelationshipFactory__m_isInitialized_0 this_v
-    return ResourceRelativeRelationshipFactory__uget_initialized(this_v)
+        return ResourceRelativeRelationshipFactory__uget_initialized(this_v)
     return 0
     return 0
 

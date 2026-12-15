@@ -45,21 +45,21 @@ func Points20kPickedUpLayerInterfaceFactory__initFields this_v
     return 0
 func Points20kPickedUpLayerInterfaceFactory__s_init_0
     Points20kPickedUpLayerInterfaceFactory__clinit()
-    Points20kPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(Points20kPickedUpLayerInterfaceFactory__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        Points20kPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(Points20kPickedUpLayerInterfaceFactory__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func Points20kPickedUpLayerInterfaceFactory__init_0 this_v
-    PickedUpLayerInterfaceFactory__init_3(this_v, jgetf_POINTS(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE_2(PointsResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE_2(PointsResources__s_getInstance_0())), 0))
-    if (jexc != 0)
-        return 0
-    ok
-    Points20kPickedUpLayerInterfaceFactory__initFields(this_v)
+        PickedUpLayerInterfaceFactory__init_3(this_v, jgetf_POINTS(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE_2(PointsResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE_2(PointsResources__s_getInstance_0())), 0))
+        if (jexc != 0)
+            return 0
+        ok
+        Points20kPickedUpLayerInterfaceFactory__initFields(this_v)
     return 0
     return 0
-func Points20kPickedUpLayerInterfaceFactory__new_0
+func Points20kPickedUpLayerInterfaceFactory__new_0 
     this_v = 0
     Points20kPickedUpLayerInterfaceFactory__clinit()
     this_v = jnew(jcid_Points20kPickedUpLayerInterfaceFactory, jsize_Points20kPickedUpLayerInterfaceFactory)
@@ -70,21 +70,21 @@ func Points20kPickedUpLayerInterfaceFactory__new_0
     return this_v
     return 0
 func Points20kPickedUpLayerInterfaceFactory__m_getTotal_0 this_v
-    return 1
+        return 1
     return 0
     return 0
 func Points20kPickedUpLayerInterfaceFactory__s_getInstance_0
     Points20kPickedUpLayerInterfaceFactory__clinit()
-    return Points20kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface()
+        return Points20kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface()
     return 0
     return 0
-func Points20kPickedUpLayerInterfaceFactory__m_process_1__pO this_v, p_sourceLayerInterface
+func Points20kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer this_v, p_sourceLayerInterface
     l_sourceLayerInterface = 0
     l_sourceLayerInterface = p_sourceLayerInterface
-    jm_visit_1__hO(Points20kPickedUpLayerInterfaceFactory__uget_pool(this_v), l_sourceLayerInterface)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_visit_1__hO__xAllBinaryLayer(Points20kPickedUpLayerInterfaceFactory__uget_pool(this_v), l_sourceLayerInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

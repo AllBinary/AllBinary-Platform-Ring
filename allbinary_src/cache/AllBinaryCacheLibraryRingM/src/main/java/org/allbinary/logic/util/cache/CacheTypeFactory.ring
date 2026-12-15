@@ -48,7 +48,7 @@ func CacheTypeFactory__init_0 this_v
     ok
     return CacheTypeFactory__initFields(this_v)
     return 0
-func CacheTypeFactory__new_0
+func CacheTypeFactory__new_0 
     this_v = 0
     CacheTypeFactory__clinit()
     this_v = jnew(jcid_CacheTypeFactory, jsize_CacheTypeFactory)
@@ -60,7 +60,7 @@ func CacheTypeFactory__new_0
     return 0
 func CacheTypeFactory__s_getInstance_0
     CacheTypeFactory__clinit()
-    return CacheTypeFactory__sget_instance()
+        return CacheTypeFactory__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

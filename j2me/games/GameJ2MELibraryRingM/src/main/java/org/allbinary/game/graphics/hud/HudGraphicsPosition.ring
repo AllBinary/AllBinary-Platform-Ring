@@ -53,14 +53,14 @@ func HudGraphicsPosition__init_2 this_v, p_point, p_anchor
         return 0
     ok
     HudGraphicsPosition__initFields(this_v)
-    jm_setAnchor_1__hI(this_v, l_anchor)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setPoint_1__hO(this_v, l_point)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setAnchor_1__hI(this_v, l_anchor)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setPoint_1__hO__xGPoint(this_v, l_point)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func HudGraphicsPosition__new_2 p_point, p_anchor
@@ -74,23 +74,23 @@ func HudGraphicsPosition__new_2 p_point, p_anchor
     return this_v
     return 0
 func HudGraphicsPosition__m_getAnchor_0 this_v
-    return HudGraphicsPosition__uget_anchor(this_v)
+        return HudGraphicsPosition__uget_anchor(this_v)
     return 0
     return 0
 func HudGraphicsPosition__m_setAnchor_1__pI this_v, p_anchor
     l_anchor = 0
     l_anchor = p_anchor
-    HudGraphicsPosition__uset_anchor(this_v, l_anchor)
+        HudGraphicsPosition__uset_anchor(this_v, l_anchor)
     return 0
     return 0
 func HudGraphicsPosition__m_getPoint_0 this_v
-    return HudGraphicsPosition__uget_point(this_v)
+        return HudGraphicsPosition__uget_point(this_v)
     return 0
     return 0
-func HudGraphicsPosition__m_setPoint_1__pO this_v, p_point
+func HudGraphicsPosition__m_setPoint_1__pO__xGPoint this_v, p_point
     l_point = 0
     l_point = p_point
-    HudGraphicsPosition__uset_point(this_v, l_point)
+        HudGraphicsPosition__uset_point(this_v, l_point)
     return 0
     return 0
 

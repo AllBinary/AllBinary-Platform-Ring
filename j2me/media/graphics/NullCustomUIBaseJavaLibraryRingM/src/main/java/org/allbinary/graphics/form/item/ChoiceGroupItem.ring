@@ -20,7 +20,7 @@ func ChoiceGroupItem__init_0 this_v
     ok
     return ChoiceGroupItem__initFields(this_v)
     return 0
-func ChoiceGroupItem__new_0
+func ChoiceGroupItem__new_0 
     this_v = 0
     ChoiceGroupItem__clinit()
     this_v = jnew(jcid_ChoiceGroupItem, jsize_ChoiceGroupItem)

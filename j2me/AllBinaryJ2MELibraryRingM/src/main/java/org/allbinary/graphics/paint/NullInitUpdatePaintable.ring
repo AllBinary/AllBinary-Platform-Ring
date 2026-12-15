@@ -46,7 +46,7 @@ func NullInitUpdatePaintable__init_0 this_v
     NullInitUpdatePaintable__initFields(this_v)
     return 0
     return 0
-func NullInitUpdatePaintable__new_0
+func NullInitUpdatePaintable__new_0 
     this_v = 0
     NullInitUpdatePaintable__clinit()
     this_v = jnew(jcid_NullInitUpdatePaintable, jsize_NullInitUpdatePaintable)
@@ -58,7 +58,7 @@ func NullInitUpdatePaintable__new_0
     return 0
 func NullInitUpdatePaintable__s_getInstance_0
     NullInitUpdatePaintable__clinit()
-    return NullInitUpdatePaintable__sget_SINGLETON()
+        return NullInitUpdatePaintable__sget_SINGLETON()
     return 0
     return 0
 

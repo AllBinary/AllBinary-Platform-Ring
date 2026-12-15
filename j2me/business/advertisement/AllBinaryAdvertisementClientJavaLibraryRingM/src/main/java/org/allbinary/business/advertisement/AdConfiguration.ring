@@ -36,18 +36,18 @@ func AdConfiguration__init_1 this_v, p_advertIdArray
         return 0
     ok
     AdConfiguration__initFields(this_v)
-    AdConfiguration__uset_INNERACTIVE(this_v, jr_aget(l_advertIdArray, 0))
-    if (jexc != 0)
-        return 0
-    ok
-    AdConfiguration__uset_ADMOB(this_v, jr_aget(l_advertIdArray, 1))
-    if (jexc != 0)
-        return 0
-    ok
-    AdConfiguration__uset_LEADBOLT(this_v, jr_aget(l_advertIdArray, 2))
-    if (jexc != 0)
-        return 0
-    ok
+        AdConfiguration__uset_INNERACTIVE(this_v, jr_aget(l_advertIdArray, 0))
+        if (jexc != 0)
+            return 0
+        ok
+        AdConfiguration__uset_ADMOB(this_v, jr_aget(l_advertIdArray, 1))
+        if (jexc != 0)
+            return 0
+        ok
+        AdConfiguration__uset_LEADBOLT(this_v, jr_aget(l_advertIdArray, 2))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func AdConfiguration__new_1 p_advertIdArray
@@ -61,10 +61,10 @@ func AdConfiguration__new_1 p_advertIdArray
     return this_v
     return 0
 func AdConfiguration__m_getValidAdSpots_0 this_v
-    return jr_newArray(0)
+        return jr_newArray(0)
     return 0
     return 0
-func AdConfiguration__m_process_1__pO this_v, p_gameState
+func AdConfiguration__m_process_1__pO__xGameState this_v, p_gameState
     l_gameState = 0
     l_gameState = p_gameState
     return 0
@@ -83,7 +83,7 @@ func AdConfiguration__m_setToggleAds_1__pZ this_v, p_showAds
     return 0
     return 0
 func AdConfiguration__m_isShowAds_0 this_v
-    return 1
+        return 1
     return 0
     return 0
 

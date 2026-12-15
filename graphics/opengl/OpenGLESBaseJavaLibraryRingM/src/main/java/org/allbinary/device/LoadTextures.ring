@@ -34,7 +34,7 @@ func LoadTextures__init_0 this_v
     ok
     return LoadTextures__initFields(this_v)
     return 0
-func LoadTextures__new_0
+func LoadTextures__new_0 
     this_v = 0
     LoadTextures__clinit()
     this_v = jnew(jcid_LoadTextures, jsize_LoadTextures)
@@ -44,7 +44,7 @@ func LoadTextures__new_0
     ok
     return this_v
     return 0
-func LoadTextures__m_load_1__pO this_v, p_gl
+func LoadTextures__m_load_1__pO__xGL10 this_v, p_gl
     l_gl = 0
     l_gl = p_gl
     return 0

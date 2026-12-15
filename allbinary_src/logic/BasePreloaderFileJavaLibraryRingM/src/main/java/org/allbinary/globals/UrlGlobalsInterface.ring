@@ -34,7 +34,7 @@ func UrlGlobalsInterface__init_0 this_v
     ok
     return UrlGlobalsInterface__initFields(this_v)
     return 0
-func UrlGlobalsInterface__new_0
+func UrlGlobalsInterface__new_0 
     this_v = 0
     UrlGlobalsInterface__clinit()
     this_v = jnew(jcid_UrlGlobalsInterface, jsize_UrlGlobalsInterface)
@@ -45,19 +45,19 @@ func UrlGlobalsInterface__new_0
     return this_v
     return 0
 func UrlGlobalsInterface__m_getMainPath_0 this_v
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 func UrlGlobalsInterface__m_getTestHtmlPath_0 this_v
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 func UrlGlobalsInterface__m_getWebappPath_0 this_v
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 func UrlGlobalsInterface__m_isTestingMode_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 

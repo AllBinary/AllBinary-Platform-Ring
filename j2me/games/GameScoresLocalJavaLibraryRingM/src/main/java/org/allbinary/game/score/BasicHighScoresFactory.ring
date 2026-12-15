@@ -48,7 +48,7 @@ func BasicHighScoresFactory__init_2 this_v, p_abeClientInformation, p_softwareIn
         return 0
     ok
     BasicHighScoresFactory__initFields(this_v)
-    BasicHighScoresFactory__uset_abeClientInformation(this_v, l_abeClientInformation)
+        BasicHighScoresFactory__uset_abeClientInformation(this_v, l_abeClientInformation)
     return 0
     return 0
 func BasicHighScoresFactory__new_2 p_abeClientInformation, p_softwareInformation
@@ -61,22 +61,22 @@ func BasicHighScoresFactory__new_2 p_abeClientInformation, p_softwareInformation
     ok
     return this_v
     return 0
-func BasicHighScoresFactory__m_fetchHighScores_2__pOO this_v, p_gameInfo, p_highScoresResultsListener
+func BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener this_v, p_gameInfo, p_highScoresResultsListener
     l_gameInfo = 0
     l_highScoresResultsListener = 0
     l_gameInfo = p_gameInfo
     l_highScoresResultsListener = p_highScoresResultsListener
-    jm_putF_3__hSOS(BasicHighScoresFactory__uget_logUtil(this_v), jr_str(jr_lit("jls_0ecc72e6000a2d22")), this_v, BasicHighScoresFactory__uget_FETCH(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_fetchHighScoresPreload_3__hOOZ(this_v, l_gameInfo, l_highScoresResultsListener, 1)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(BasicHighScoresFactory__uget_logUtil(this_v), jr_str(jr_lit("jls_0ecc72e6000a2d22")), this_v, BasicHighScoresFactory__uget_FETCH(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(this_v, l_gameInfo, l_highScoresResultsListener, 1)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ this_v, p_gameInfo, p_highScoresResultsListener, p_preload
+func BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean this_v, p_gameInfo, p_highScoresResultsListener, p_preload
     l_gameInfo = 0
     l_highScoresResultsListener = 0
     l_preload = 0
@@ -84,42 +84,42 @@ func BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ this_v, p_gameInfo
     l_gameInfo = p_gameInfo
     l_highScoresResultsListener = p_highScoresResultsListener
     l_preload = p_preload
-    while 1
-        jr_aset(BasicHighScoresFactory__uget_highScoresArray(this_v), 0, RecordStoreHighScores__s_getInstance_6__hOOSSSO(BasicHighScoresFactory__uget_abeClientInformation(this_v), l_gameInfo, BasicHighScoresFactory__uget_TOP(this_v), BasicHighScoresFactory__uget_PERSONAL_HIGH_SCORES(this_v), BasicHighScoresFactory__uget_SCORES(this_v), ScoreComparator__new_1(1)))
-        if (jexc != 0)
+        while 1
+            jr_aset(BasicHighScoresFactory__uget_highScoresArray(this_v), 0, RecordStoreHighScores__s_getInstance_6__hOOSSSO(BasicHighScoresFactory__uget_abeClientInformation(this_v), l_gameInfo, BasicHighScoresFactory__uget_TOP(this_v), BasicHighScoresFactory__uget_PERSONAL_HIGH_SCORES(this_v), BasicHighScoresFactory__uget_SCORES(this_v), ScoreComparator__new_1(1)))
+            if (jexc != 0)
+                exit
+            ok
+            jm_setHighScoresArray_1__hA(l_highScoresResultsListener, BasicHighScoresFactory__uget_highScoresArray(this_v))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(BasicHighScoresFactory__uget_logUtil(this_v), jgetf_EXCEPTION(BasicHighScoresFactory__uget_commonStrings(this_v)), this_v, BasicHighScoresFactory__uget_FETCH(this_v), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_setHighScoresArray_1__hA(l_highScoresResultsListener, BasicHighScoresFactory__uget_highScoresArray(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(BasicHighScoresFactory__uget_logUtil(this_v), jgetf_EXCEPTION(BasicHighScoresFactory__uget_commonStrings(this_v)), this_v, BasicHighScoresFactory__uget_FETCH(this_v), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func BasicHighScoresFactory__m_createHighScoresHelper_0 this_v
-    return HighScoresHelper2__new_0()
+        return HighScoresHelper2__new_0()
     return 0
     return 0
 func BasicHighScoresFactory__s_loaded_1__pI p_index2
     l_index2 = 0
     BasicHighScoresFactory__clinit()
     l_index2 = p_index2
-    if ((l_index2 >= 0) != 0)
-        return 1
-    ok
-    return 0
+        if ((l_index2 >= 0) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

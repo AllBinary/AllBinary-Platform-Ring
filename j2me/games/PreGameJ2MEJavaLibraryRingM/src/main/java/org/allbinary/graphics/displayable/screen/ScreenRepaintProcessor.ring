@@ -36,7 +36,7 @@ func ScreenRepaintProcessor__init_1 this_v, p_displayable
         return 0
     ok
     ScreenRepaintProcessor__initFields(this_v)
-    ScreenRepaintProcessor__uset_displayable(this_v, l_displayable)
+        ScreenRepaintProcessor__uset_displayable(this_v, l_displayable)
     return 0
     return 0
 func ScreenRepaintProcessor__new_1 p_displayable
@@ -50,10 +50,10 @@ func ScreenRepaintProcessor__new_1 p_displayable
     return this_v
     return 0
 func ScreenRepaintProcessor__m_process_0 this_v
-    ScreenRepaintUtil__s_repaint_1__hO(ScreenRepaintProcessor__uget_displayable(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        ScreenRepaintUtil__s_repaint_1__hO(ScreenRepaintProcessor__uget_displayable(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

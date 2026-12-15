@@ -45,7 +45,7 @@ func ScreenCaptureNoneFactory__init_0 this_v
     ok
     return ScreenCaptureNoneFactory__initFields(this_v)
     return 0
-func ScreenCaptureNoneFactory__new_0
+func ScreenCaptureNoneFactory__new_0 
     this_v = 0
     ScreenCaptureNoneFactory__clinit()
     this_v = jnew(jcid_ScreenCaptureNoneFactory, jsize_ScreenCaptureNoneFactory)
@@ -57,7 +57,7 @@ func ScreenCaptureNoneFactory__new_0
     return 0
 func ScreenCaptureNoneFactory__s_getInstance_0
     ScreenCaptureNoneFactory__clinit()
-    return ScreenCaptureNoneFactory__sget_instance()
+        return ScreenCaptureNoneFactory__sget_instance()
     return 0
     return 0
 

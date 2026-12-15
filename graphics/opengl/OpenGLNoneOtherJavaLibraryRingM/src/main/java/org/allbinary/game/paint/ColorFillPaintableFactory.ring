@@ -45,7 +45,7 @@ func ColorFillPaintableFactory__init_0 this_v
     ok
     return ColorFillPaintableFactory__initFields(this_v)
     return 0
-func ColorFillPaintableFactory__new_0
+func ColorFillPaintableFactory__new_0 
     this_v = 0
     ColorFillPaintableFactory__clinit()
     this_v = jnew(jcid_ColorFillPaintableFactory, jsize_ColorFillPaintableFactory)
@@ -57,24 +57,24 @@ func ColorFillPaintableFactory__new_0
     return 0
 func ColorFillPaintableFactory__s_getInstance_0
     ColorFillPaintableFactory__clinit()
-    return ColorFillPaintableFactory__sget_instance()
+        return ColorFillPaintableFactory__sget_instance()
     return 0
     return 0
-func ColorFillPaintableFactory__m_getInstance_2__pOZ this_v, p_basicColor, p_forThreedCanvas
+func ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean this_v, p_basicColor, p_forThreedCanvas
     l_basicColor = 0
     l_forThreedCanvas = 0
     l_operatingSystem = 0
     l_basicColor = p_basicColor
     l_forThreedCanvas = p_forThreedCanvas
-    l_operatingSystem = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isOverScan_0(l_operatingSystem) != 0)
-        return OverScanColorFillPaintable__new_1(l_basicColor)
-    else
-        return ColorFillPaintable__new_1(l_basicColor)
-    ok
+        l_operatingSystem = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        if (jm_isOverScan_0(l_operatingSystem) != 0)
+            return OverScanColorFillPaintable__new_1(l_basicColor)
+        else
+            return ColorFillPaintable__new_1(l_basicColor)
+        ok
     return 0
     return 0
 

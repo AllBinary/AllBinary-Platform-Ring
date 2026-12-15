@@ -50,7 +50,7 @@ func GDResources__init_0 this_v
     ok
     return GDResources__initFields(this_v)
     return 0
-func GDResources__new_0
+func GDResources__new_0 
     this_v = 0
     GDResources__clinit()
     this_v = jnew(jcid_GDResources, jsize_GDResources)
@@ -62,7 +62,7 @@ func GDResources__new_0
     return 0
 func GDResources__s_getInstance_0
     GDResources__clinit()
-    return GDResources__sget_instance()
+        return GDResources__sget_instance()
     return 0
     return 0
 

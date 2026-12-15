@@ -46,7 +46,7 @@ func GameFeatureEventHandler__init_0 this_v
     GameFeatureEventHandler__initFields(this_v)
     return 0
     return 0
-func GameFeatureEventHandler__new_0
+func GameFeatureEventHandler__new_0 
     this_v = 0
     GameFeatureEventHandler__clinit()
     this_v = jnew(jcid_GameFeatureEventHandler, jsize_GameFeatureEventHandler)
@@ -58,20 +58,20 @@ func GameFeatureEventHandler__new_0
     return 0
 func GameFeatureEventHandler__s_getInstance_0
     GameFeatureEventHandler__clinit()
-    return GameFeatureEventHandler__sget_gameKeyEventHandler()
+        return GameFeatureEventHandler__sget_gameKeyEventHandler()
     return 0
     return 0
-func GameFeatureEventHandler__m_process_2__pOO this_v, p_eventObject, p_eventListenerInterface
+func GameFeatureEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface this_v, p_eventObject, p_eventListenerInterface
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_gameFeatureListenerInterface = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    l_gameFeatureListenerInterface = (l_eventListenerInterface)
-    jm_onGameFeatureChange_1__hO(l_gameFeatureListenerInterface, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        l_gameFeatureListenerInterface = (l_eventListenerInterface)
+        jm_onGameFeatureChange_1__hO__xGameFeatureEvent(l_gameFeatureListenerInterface, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

@@ -45,7 +45,7 @@ func SoundThreadPool__init_0 this_v
     ok
     return SoundThreadPool__initFields(this_v)
     return 0
-func SoundThreadPool__new_0
+func SoundThreadPool__new_0 
     this_v = 0
     SoundThreadPool__clinit()
     this_v = jnew(jcid_SoundThreadPool, jsize_SoundThreadPool)
@@ -57,7 +57,7 @@ func SoundThreadPool__new_0
     return 0
 func SoundThreadPool__s_getInstance_0
     SoundThreadPool__clinit()
-    return SoundThreadPool__sget_instance()
+        return SoundThreadPool__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

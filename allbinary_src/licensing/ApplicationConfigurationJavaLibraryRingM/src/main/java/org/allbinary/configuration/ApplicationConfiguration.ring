@@ -47,13 +47,13 @@ func ApplicationConfiguration__initFields this_v
     return 0
 func ApplicationConfiguration__s_getInstance_0
     ApplicationConfiguration__clinit()
-    if ((ApplicationConfiguration__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        ApplicationConfiguration__sset_instance(ApplicationConfiguration__new_0())
-        if (jexc != 0)
-            return 0
+        if ((ApplicationConfiguration__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            ApplicationConfiguration__sset_instance(ApplicationConfiguration__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return ApplicationConfiguration__sget_instance()
+        return ApplicationConfiguration__sget_instance()
     return 0
     return 0
 func ApplicationConfiguration__init_0 this_v
@@ -64,38 +64,38 @@ func ApplicationConfiguration__init_0 this_v
         return 0
     ok
     ApplicationConfiguration__initFields(this_v)
-    while 1
-        if (jm_isFile_1__hS(FileFactory__s_getInstance_0(), ApplicationConfiguration__uget_FILE(this_v)) != 0)
-            jm_read_0(this_v)
-            if (jexc != 0)
-                exit
+        while 1
+            if (jm_isFile_1__hS(FileFactory__s_getInstance_0(), ApplicationConfiguration__uget_FILE(this_v)) != 0)
+                jm_read_0(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                jm_write_0(this_v)
+                if (jexc != 0)
+                    exit
+                ok
             ok
-        else
-            jm_write_0(this_v)
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0)
-                exit
+                return 0
+            ok
+            jm_put_4__hSOSU(ApplicationConfiguration__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
             ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(ApplicationConfiguration__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func ApplicationConfiguration__new_0
+func ApplicationConfiguration__new_0 
     this_v = 0
     ApplicationConfiguration__clinit()
     this_v = jnew(jcid_ApplicationConfiguration, jsize_ApplicationConfiguration)
@@ -112,82 +112,82 @@ func ApplicationConfiguration__m_read_0 this_v
     l_fullScreen = 0
     l_progressBarView = 0
     l_showTitleBar = 0
-    l_fileInputStreamFactory = FileStreamFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_fileInputStream = jm_getFileInputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ApplicationConfiguration__uget_FILE(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_dataInputStream = AbDataInputStream__new_1(l_fileInputStream)
-    if (jexc != 0)
-        return 0
-    ok
-    l_fullScreen = jm_readInt_0(l_dataInputStream)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_fullScreen = 0) != 0)
-        jm_setFullscreen_1__hZ(this_v, 0)
+        l_fileInputStreamFactory = FileStreamFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    but ((l_fullScreen = 1) != 0)
-        jm_setFullscreen_1__hZ(this_v, 1)
+        l_fileInputStream = jm_getFileInputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ApplicationConfiguration__uget_FILE(this_v))
         if (jexc != 0)
             return 0
         ok
-    else
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_49acbae38248bdee"))))
+        l_dataInputStream = AbDataInputStream__new_1(l_fileInputStream)
         if (jexc != 0)
             return 0
         ok
-    ok
-    l_progressBarView = jm_readInt_0(l_dataInputStream)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_progressBarView = 0) != 0)
-        jm_setProgressBarView_1__hZ(this_v, 0)
+        l_fullScreen = jm_readInt_0(l_dataInputStream)
         if (jexc != 0)
             return 0
         ok
-    but ((l_progressBarView = 1) != 0)
-        jm_setProgressBarView_1__hZ(this_v, 1)
+        if ((l_fullScreen = 0) != 0)
+            jm_setFullscreen_1__hZ(this_v, 0)
+            if (jexc != 0)
+                return 0
+            ok
+        but ((l_fullScreen = 1) != 0)
+            jm_setFullscreen_1__hZ(this_v, 1)
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_49acbae38248bdee"))))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        l_progressBarView = jm_readInt_0(l_dataInputStream)
         if (jexc != 0)
             return 0
         ok
-    else
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_c669c13fba05ad85"))))
+        if ((l_progressBarView = 0) != 0)
+            jm_setProgressBarView_1__hZ(this_v, 0)
+            if (jexc != 0)
+                return 0
+            ok
+        but ((l_progressBarView = 1) != 0)
+            jm_setProgressBarView_1__hZ(this_v, 1)
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_c669c13fba05ad85"))))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        l_showTitleBar = jm_readInt_0(l_dataInputStream)
         if (jexc != 0)
             return 0
         ok
-    ok
-    l_showTitleBar = jm_readInt_0(l_dataInputStream)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_showTitleBar = 0) != 0)
-        jm_setShowTitleBar_1__hZ(this_v, 0)
+        if ((l_showTitleBar = 0) != 0)
+            jm_setShowTitleBar_1__hZ(this_v, 0)
+            if (jexc != 0)
+                return 0
+            ok
+        but ((l_showTitleBar = 1) != 0)
+            jm_setShowTitleBar_1__hZ(this_v, 1)
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_65257279cfbba412"))))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this_v), jr_concat(jr_str(jr_lit("jls_a2327e2f172ca7df")), jm_toString_0(this_v)), this_v, jr_str(jr_lit("jls_81f14637ab2ad676")))
         if (jexc != 0)
             return 0
         ok
-    but ((l_showTitleBar = 1) != 0)
-        jm_setShowTitleBar_1__hZ(this_v, 1)
-        if (jexc != 0)
-            return 0
-        ok
-    else
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_65257279cfbba412"))))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this_v), jr_concat(jr_str(jr_lit("jls_a2327e2f172ca7df")), jm_toString_0(this_v)), this_v, jr_str(jr_lit("jls_81f14637ab2ad676")))
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func ApplicationConfiguration__m_write_0 this_v
@@ -196,183 +196,183 @@ func ApplicationConfiguration__m_write_0 this_v
     l_fileOutputStream = 0
     l_dataOutputStream = 0
     l_e = 0
-    jsave_N73076 = 0
-    l_closeable = NullCloseable__sget_NULL_CLOSEABLE()
-    while 1
-        jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this_v), jr_concat(jr_str(jr_lit("jls_6bcb755cd2c2cbdb")), jm_toString_0(this_v)), this_v, jr_str(jr_lit("jls_80d0afcb851477df")))
-        if (jexc != 0)
+    jsave_N73196 = 0
+        l_closeable = NullCloseable__sget_NULL_CLOSEABLE()
+        while 1
+            jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this_v), jr_concat(jr_str(jr_lit("jls_6bcb755cd2c2cbdb")), jm_toString_0(this_v)), this_v, jr_str(jr_lit("jls_80d0afcb851477df")))
+            if (jexc != 0)
+                exit
+            ok
+            l_fileInputStreamFactory = FileStreamFactory__s_getInstance_0()
+            if (jexc != 0)
+                exit
+            ok
+            l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ApplicationConfiguration__uget_FILE(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            l_dataOutputStream = AbDataOutputStream__new_1(l_fileOutputStream)
+            if (jexc != 0)
+                exit
+            ok
+            l_closeable = l_dataOutputStream
+            if (jm_isFullscreen_0(this_v) != 0)
+                jm_writeInt_1__hI(l_dataOutputStream, 1)
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                jm_writeInt_1__hI(l_dataOutputStream, 0)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            if (jm_isProgressBarView_0(this_v) != 0)
+                jm_writeInt_1__hI(l_dataOutputStream, 1)
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                jm_writeInt_1__hI(l_dataOutputStream, 0)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            if (jm_isShowTitleBar_0(this_v) != 0)
+                jm_writeInt_1__hI(l_dataOutputStream, 1)
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                jm_writeInt_1__hI(l_dataOutputStream, 0)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            jm_flush_0(l_dataOutputStream)
+            if (jexc != 0)
+                exit
+            ok
             exit
-        ok
-        l_fileInputStreamFactory = FileStreamFactory__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ApplicationConfiguration__uget_FILE(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        l_dataOutputStream = AbDataOutputStream__new_1(l_fileOutputStream)
-        if (jexc != 0)
-            exit
-        ok
-        l_closeable = l_dataOutputStream
-        if (jm_isFullscreen_0(this_v) != 0)
-            jm_writeInt_1__hI(l_dataOutputStream, 1)
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jthrow(l_e)
             if (jexc != 0)
-                exit
-            ok
-        else
-            jm_writeInt_1__hI(l_dataOutputStream, 0)
-            if (jexc != 0)
-                exit
+                return 0
             ok
         ok
-        if (jm_isProgressBarView_0(this_v) != 0)
-            jm_writeInt_1__hI(l_dataOutputStream, 1)
-            if (jexc != 0)
-                exit
-            ok
-        else
-            jm_writeInt_1__hI(l_dataOutputStream, 0)
-            if (jexc != 0)
-                exit
-            ok
-        ok
-        if (jm_isShowTitleBar_0(this_v) != 0)
-            jm_writeInt_1__hI(l_dataOutputStream, 1)
-            if (jexc != 0)
-                exit
-            ok
-        else
-            jm_writeInt_1__hI(l_dataOutputStream, 0)
-            if (jexc != 0)
-                exit
-            ok
-        ok
-        jm_flush_0(l_dataOutputStream)
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
+        jsave_N73196 = jexc
         jexc = 0
-        jthrow(l_e)
+            jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
+            if (jexc != 0)
+                return 0
+            ok
+        if (jexc = 0)
+            jexc = jsave_N73196
+        ok
         if (jexc != 0)
             return 0
         ok
-    ok
-    jsave_N73076 = jexc
-    jexc = 0
-    jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable)
-    if (jexc != 0)
-        return 0
-    ok
-    if (jexc = 0)
-        jexc = jsave_N73076
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func ApplicationConfiguration__m_update_1__pO this_v, p_gameFeature
+func ApplicationConfiguration__m_update_1__pO__xFeature this_v, p_gameFeature
     l_gameFeature = 0
     l_features = 0
     l_gameFeature = p_gameFeature
-    if ((l_gameFeature = jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0())) != 0)
-        l_features = Features__s_getInstance_0()
-        if (jexc != 0)
-            return 0
-        ok
-        if (jm_isFeature_1__hO(l_features, l_gameFeature) != 0)
-            if ((not (jm_isFullscreen_0(this_v) != 0)) != 0)
-                jm_setFullscreen_1__hZ(this_v, 1)
-                if (jexc != 0)
-                    return 0
+        if ((l_gameFeature = jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0())) != 0)
+            l_features = Features__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) != 0)
+                if ((not (jm_isFullscreen_0(this_v) != 0)) != 0)
+                    jm_setFullscreen_1__hZ(this_v, 1)
+                    if (jexc != 0)
+                        return 0
+                    ok
+                    jm_write_0(this_v)
+                    if (jexc != 0)
+                        return 0
+                    ok
                 ok
-                jm_write_0(this_v)
-                if (jexc != 0)
-                    return 0
+            else
+                if (jm_isFullscreen_0(this_v) != 0)
+                    jm_setFullscreen_1__hZ(this_v, 0)
+                    if (jexc != 0)
+                        return 0
+                    ok
+                    jm_write_0(this_v)
+                    if (jexc != 0)
+                        return 0
+                    ok
                 ok
             ok
-        else
-            if (jm_isFullscreen_0(this_v) != 0)
-                jm_setFullscreen_1__hZ(this_v, 0)
-                if (jexc != 0)
-                    return 0
-                ok
-                jm_write_0(this_v)
-                if (jexc != 0)
-                    return 0
-                ok
-            ok
         ok
-    ok
     return 0
     return 0
 func ApplicationConfiguration__m_setFullscreen_1__pZ this_v, p_fullscreen
     l_fullscreen = 0
     l_fullscreen = p_fullscreen
-    ApplicationConfiguration__uset_fullscreen(this_v, l_fullscreen)
+        ApplicationConfiguration__uset_fullscreen(this_v, l_fullscreen)
     return 0
     return 0
 func ApplicationConfiguration__m_isFullscreen_0 this_v
-    return ApplicationConfiguration__uget_fullscreen(this_v)
+        return ApplicationConfiguration__uget_fullscreen(this_v)
     return 0
     return 0
 func ApplicationConfiguration__m_setShowTitleBar_1__pZ this_v, p_showTitleBar
     l_showTitleBar = 0
     l_showTitleBar = p_showTitleBar
-    ApplicationConfiguration__uset_showTitleBar(this_v, l_showTitleBar)
+        ApplicationConfiguration__uset_showTitleBar(this_v, l_showTitleBar)
     return 0
     return 0
 func ApplicationConfiguration__m_isShowTitleBar_0 this_v
-    return ApplicationConfiguration__uget_showTitleBar(this_v)
+        return ApplicationConfiguration__uget_showTitleBar(this_v)
     return 0
     return 0
 func ApplicationConfiguration__m_setProgressBarView_1__pZ this_v, p_progressBarView
     l_progressBarView = 0
     l_progressBarView = p_progressBarView
-    ApplicationConfiguration__uset_progressBarView(this_v, l_progressBarView)
+        ApplicationConfiguration__uset_progressBarView(this_v, l_progressBarView)
     return 0
     return 0
 func ApplicationConfiguration__m_isProgressBarView_0 this_v
-    return ApplicationConfiguration__uget_progressBarView(this_v)
+        return ApplicationConfiguration__uget_progressBarView(this_v)
     return 0
     return 0
 func ApplicationConfiguration__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_926145a9edf7c1d9")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendboolean_1__hZ(l_stringBuffer, jm_isFullscreen_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_df70c123775a392e")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendboolean_1__hZ(l_stringBuffer, jm_isProgressBarView_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_14cd6337662a39f7")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendboolean_1__hZ(l_stringBuffer, jm_isShowTitleBar_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_926145a9edf7c1d9")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendboolean_1__hZ(l_stringBuffer, jm_isFullscreen_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_df70c123775a392e")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendboolean_1__hZ(l_stringBuffer, jm_isProgressBarView_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_14cd6337662a39f7")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendboolean_1__hZ(l_stringBuffer, jm_isShowTitleBar_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

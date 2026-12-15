@@ -34,7 +34,7 @@ func ABCharacter__init_0 this_v
     ok
     return ABCharacter__initFields(this_v)
     return 0
-func ABCharacter__new_0
+func ABCharacter__new_0 
     this_v = 0
     ABCharacter__clinit()
     this_v = jnew(jcid_ABCharacter, jsize_ABCharacter)
@@ -48,7 +48,7 @@ func ABCharacter__s_toString_1__pC p_ch
     l_ch = 0
     ABCharacter__clinit()
     l_ch = p_ch
-    return jr_strOfChar(l_ch)
+        return jr_strOfChar(l_ch)
     return 0
     return 0
 

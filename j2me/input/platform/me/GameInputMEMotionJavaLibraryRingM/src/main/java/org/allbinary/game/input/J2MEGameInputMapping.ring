@@ -28,14 +28,14 @@ func J2MEGameInputMapping__initFields this_v
     return 0
     return 0
 func J2MEGameInputMapping__init_0 this_v
-    PersistentInputMapping__init_1(this_v, jgetf_SAVED_INPUT_CONFIGURATION_RECORD_ID(GamePersistanceStrings__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    J2MEGameInputMapping__initFields(this_v)
+        PersistentInputMapping__init_1(this_v, jgetf_SAVED_INPUT_CONFIGURATION_RECORD_ID(GamePersistanceStrings__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        J2MEGameInputMapping__initFields(this_v)
     return 0
     return 0
-func J2MEGameInputMapping__new_0
+func J2MEGameInputMapping__new_0 
     this_v = 0
     J2MEGameInputMapping__clinit()
     this_v = jnew(jcid_J2MEGameInputMapping, jsize_J2MEGameInputMapping)
@@ -45,47 +45,47 @@ func J2MEGameInputMapping__new_0
     ok
     return this_v
     return 0
-func J2MEGameInputMapping__m_init_1__pO this_v, p_abeClientInformation
+func J2MEGameInputMapping__m_init_1__pO__xAbeClientInformationInterface this_v, p_abeClientInformation
     l_abeClientInformation = 0
     l_abeClientInformation = p_abeClientInformation
-    jm_putF_3__hSOS(J2MEGameInputMapping__uget_logUtil(this_v), jgetf_START(J2MEGameInputMapping__uget_commonStrings(this_v)), this_v, jgetf_INIT(J2MEGameInputMapping__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_0(J2MEKeyFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    PersistentInputMapping__m_init_1__hO(this_v, l_abeClientInformation)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((((jm_getTotalMapped_0(this_v) = 0) != 0) or (jm_isDefaultNew_0(this_v) != 0)) != 0)
-        jm_addMapping_1__hU(jm_getInputMapping_0(this_v), jm_getDefault_0(this_v))
+        jm_putF_3__hSOS(J2MEGameInputMapping__uget_logUtil(this_v), jgetf_START(J2MEGameInputMapping__uget_commonStrings(this_v)), this_v, jgetf_INIT(J2MEGameInputMapping__uget_commonStrings(this_v)))
         if (jexc != 0)
             return 0
         ok
-        jm_save_1__hO(this_v, l_abeClientInformation)
+        jm_init_0(J2MEKeyFactory__s_getInstance_0())
         if (jexc != 0)
             return 0
         ok
-    ok
+        PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(this_v, l_abeClientInformation)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((((jm_getTotalMapped_0(this_v) = 0) != 0) or (jm_isDefaultNew_0(this_v) != 0)) != 0)
+            jm_addMapping_1__hU(jm_getInputMapping_0(this_v), jm_getDefault_0(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_save_1__hO__xAbeClientInformationInterface(this_v, l_abeClientInformation)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
-func J2MEGameInputMapping__m_isDelete_1__pO this_v, p_input
+func J2MEGameInputMapping__m_isDelete_1__pO__xInput this_v, p_input
     l_input = 0
     l_input = p_input
-    if ((l_input = jgetf_GAME_D(GameKeyFactory__s_getInstance_0())) != 0)
-        return 1
-    else
+        if ((l_input = jgetf_GAME_D(GameKeyFactory__s_getInstance_0())) != 0)
+            return 1
+        else
+            return 0
+        ok
+    return 0
+    return 0
+func J2MEGameInputMapping__m_isSystemInput_1__pO__xInput this_v, p_input
+    l_input = 0
+    l_input = p_input
         return 0
-    ok
-    return 0
-    return 0
-func J2MEGameInputMapping__m_isSystemInput_1__pO this_v, p_input
-    l_input = 0
-    l_input = p_input
-    return 0
     return 0
     return 0
 

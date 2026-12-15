@@ -41,7 +41,7 @@ func CommonButtons__initFields this_v
     return 0
 func CommonButtons__s_getInstance_0
     CommonButtons__clinit()
-    return CommonButtons__sget_instance()
+        return CommonButtons__sget_instance()
     return 0
     return 0
 func CommonButtons__init_0 this_v
@@ -55,44 +55,44 @@ func CommonButtons__init_0 this_v
         return 0
     ok
     CommonButtons__initFields(this_v)
-    l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_commonButtonSize = 128
-    while ((l_commonButtonSize > 64) != 0)
-        l_totalColumns = jidiv(jm_getLastWidth_0(l_displayInfo), l_commonButtonSize)
+        l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_totalRows = jidiv(jm_getLastHeight_0(l_displayInfo), l_commonButtonSize)
+        l_commonButtonSize = 128
+        while ((l_commonButtonSize > 64) != 0)
+            l_totalColumns = jidiv(jm_getLastWidth_0(l_displayInfo), l_commonButtonSize)
+            if (jexc != 0)
+                exit
+            ok
+            l_totalRows = jidiv(jm_getLastHeight_0(l_displayInfo), l_commonButtonSize)
+            if (jexc != 0)
+                exit
+            ok
+            l_max = l_totalColumns
+            if ((l_totalRows > l_max) != 0)
+                l_max = l_totalRows
+            ok
+            if ((l_max > 9) != 0)
+                exit
+            ok
+            l_commonButtonSize = jishr(l_commonButtonSize, 1)
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_max = l_totalColumns
-        if ((l_totalRows > l_max) != 0)
-            l_max = l_totalRows
+        CommonButtons__uset_STANDARD_BUTTON_SIZE(this_v, l_commonButtonSize)
+        CommonButtons__uset_NORMAL_BUTTON(this_v, Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), CommonButtons__uget_STANDARD_BUTTON_SIZE(this_v), CommonButtons__uget_STANDARD_BUTTON_SIZE(this_v)))
+        if (jexc != 0)
+            return 0
         ok
-        if ((l_max > 9) != 0)
-            exit
+        CommonButtons__uset_LARGE_BUTTON(this_v, Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jishl(CommonButtons__uget_STANDARD_BUTTON_SIZE(this_v), 1), jishl(CommonButtons__uget_STANDARD_BUTTON_SIZE(this_v), 1)))
+        if (jexc != 0)
+            return 0
         ok
-        l_commonButtonSize = jishr(l_commonButtonSize, 1)
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    CommonButtons__uset_STANDARD_BUTTON_SIZE(this_v, l_commonButtonSize)
-    CommonButtons__uset_NORMAL_BUTTON(this_v, Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), CommonButtons__uget_STANDARD_BUTTON_SIZE(this_v), CommonButtons__uget_STANDARD_BUTTON_SIZE(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    CommonButtons__uset_LARGE_BUTTON(this_v, Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jishl(CommonButtons__uget_STANDARD_BUTTON_SIZE(this_v), 1), jishl(CommonButtons__uget_STANDARD_BUTTON_SIZE(this_v), 1)))
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func CommonButtons__new_0
+func CommonButtons__new_0 
     this_v = 0
     CommonButtons__clinit()
     this_v = jnew(jcid_CommonButtons, jsize_CommonButtons)

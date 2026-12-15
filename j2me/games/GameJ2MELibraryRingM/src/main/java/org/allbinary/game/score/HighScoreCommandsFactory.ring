@@ -40,18 +40,18 @@ func HighScoreCommandsFactory__initFields this_v
     return 0
 func HighScoreCommandsFactory__s_getInstance_0
     HighScoreCommandsFactory__clinit()
-    return HighScoreCommandsFactory__sget_instance()
+        return HighScoreCommandsFactory__sget_instance()
     return 0
     return 0
 func HighScoreCommandsFactory__init_0 this_v
-    HighScoreCommandsBaseFactory__init_1(this_v, jr_arrayOfL([jgetf_PERSONAL(HighScoreCommands__s_getInstance_0()), jgetf_WORLD(HighScoreCommands__s_getInstance_0())]))
-    if (jexc != 0)
-        return 0
-    ok
-    HighScoreCommandsFactory__initFields(this_v)
+        HighScoreCommandsBaseFactory__init_1(this_v, jr_arrayOfL([jgetf_PERSONAL(HighScoreCommands__s_getInstance_0()), jgetf_WORLD(HighScoreCommands__s_getInstance_0())]))
+        if (jexc != 0)
+            return 0
+        ok
+        HighScoreCommandsFactory__initFields(this_v)
     return 0
     return 0
-func HighScoreCommandsFactory__new_0
+func HighScoreCommandsFactory__new_0 
     this_v = 0
     HighScoreCommandsFactory__clinit()
     this_v = jnew(jcid_HighScoreCommandsFactory, jsize_HighScoreCommandsFactory)

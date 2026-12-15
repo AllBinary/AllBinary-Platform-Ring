@@ -34,7 +34,7 @@ func IconLayerFactory__init_0 this_v
     ok
     return IconLayerFactory__initFields(this_v)
     return 0
-func IconLayerFactory__new_0
+func IconLayerFactory__new_0 
     this_v = 0
     IconLayerFactory__clinit()
     this_v = jnew(jcid_IconLayerFactory, jsize_IconLayerFactory)
@@ -52,7 +52,7 @@ func IconLayerFactory__s_getInstance_3__pOII p_animationInterface, p_width, p_he
     l_animationInterface = p_animationInterface
     l_width = p_width
     l_height = p_height
-    return IconLayer__new_3(l_animationInterface, l_width, l_height)
+        return IconLayer__new_3(l_animationInterface, l_width, l_height)
     return 0
     return 0
 

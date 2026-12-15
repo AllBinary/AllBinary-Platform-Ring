@@ -34,7 +34,7 @@ func ItemPaintable__init_0 this_v
     ok
     return ItemPaintable__initFields(this_v)
     return 0
-func ItemPaintable__new_0
+func ItemPaintable__new_0 
     this_v = 0
     ItemPaintable__clinit()
     this_v = jnew(jcid_ItemPaintable, jsize_ItemPaintable)
@@ -44,7 +44,7 @@ func ItemPaintable__new_0
     ok
     return this_v
     return 0
-func ItemPaintable__m_paint_4__pOIII this_v, p_graphics, p_currentIndex, p_x, p_y
+func ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int this_v, p_graphics, p_currentIndex, p_x, p_y
     l_graphics = 0
     l_currentIndex = 0
     l_x = 0

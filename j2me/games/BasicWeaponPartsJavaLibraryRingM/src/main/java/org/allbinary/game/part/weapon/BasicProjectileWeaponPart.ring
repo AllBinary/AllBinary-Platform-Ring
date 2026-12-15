@@ -34,7 +34,7 @@ func BasicProjectileWeaponPart__s_createBasicProjectileWeaponPart_2__pOO p_anima
     BasicProjectileWeaponPart__clinit()
     l_animationInterface = p_animationInterface
     l_weaponLayerCircularStaticPool = p_weaponLayerCircularStaticPool
-    return BasicProjectileWeaponPart__new_6(l_animationInterface, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER(), l_weaponLayerCircularStaticPool, WeaponProperties__sget_NULL_WEAPON_PROPERTIES(), NoScoreable__s_getInstance_0(), RelativeRelationship__sget_NULL_RELATIVE_RELATIONSHIP())
+        return BasicProjectileWeaponPart__new_6(l_animationInterface, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER(), l_weaponLayerCircularStaticPool, WeaponProperties__sget_NULL_WEAPON_PROPERTIES(), NoScoreable__s_getInstance_0(), RelativeRelationship__sget_NULL_RELATIVE_RELATIONSHIP())
     return 0
     return 0
 func BasicProjectileWeaponPart__init_6 this_v, p_animationInterface, p_sourceLayerInterface, p_weaponLayerCircularStaticPool, p_weaponProperties, p_scoreableInterface, p_relativeRelationship
@@ -50,12 +50,12 @@ func BasicProjectileWeaponPart__init_6 this_v, p_animationInterface, p_sourceLay
     l_weaponProperties = p_weaponProperties
     l_scoreableInterface = p_scoreableInterface
     l_relativeRelationship = p_relativeRelationship
-    BasicWeaponPart__init_5(this_v, l_animationInterface, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
-    if (jexc != 0)
-        return 0
-    ok
-    BasicProjectileWeaponPart__initFields(this_v)
-    BasicProjectileWeaponPart__uset_weaponLayerCircularStaticPool(this_v, l_weaponLayerCircularStaticPool)
+        BasicWeaponPart__init_5(this_v, l_animationInterface, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
+        if (jexc != 0)
+            return 0
+        ok
+        BasicProjectileWeaponPart__initFields(this_v)
+        BasicProjectileWeaponPart__uset_weaponLayerCircularStaticPool(this_v, l_weaponLayerCircularStaticPool)
     return 0
     return 0
 func BasicProjectileWeaponPart__new_6 p_animationInterface, p_sourceLayerInterface, p_weaponLayerCircularStaticPool, p_weaponProperties, p_scoreableInterface, p_relativeRelationship
@@ -68,7 +68,7 @@ func BasicProjectileWeaponPart__new_6 p_animationInterface, p_sourceLayerInterfa
     ok
     return this_v
     return 0
-func BasicProjectileWeaponPart__m_processScore_5__pOIIOO this_v, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface
+func BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface this_v, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface
     l_allbinaryLayerManager = 0
     l_angle = 0
     l_otherAngle = 0
@@ -80,14 +80,14 @@ func BasicProjectileWeaponPart__m_processScore_5__pOIIOO this_v, p_allbinaryLaye
     l_otherAngle = p_otherAngle
     l_weaponProperties = p_weaponProperties
     l_scoreableInterface = p_scoreableInterface
-    l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(BasicProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this_v), jm_getOwnerLayerInterface_0(this_v), jm_getX_0(BasicProjectileWeaponPart__uget_relativeRelationship(this_v)), jm_getY_0(BasicProjectileWeaponPart__uget_relativeRelationship(this_v)), jm_getZ_0(BasicProjectileWeaponPart__uget_relativeRelationship(this_v)), l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
-    if (jexc != 0)
-        return 0
-    ok
+        l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(BasicProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this_v), jm_getOwnerLayerInterface_0(this_v), jm_getX_0(BasicProjectileWeaponPart__uget_relativeRelationship(this_v)), jm_getY_0(BasicProjectileWeaponPart__uget_relativeRelationship(this_v)), jm_getZ_0(BasicProjectileWeaponPart__uget_relativeRelationship(this_v)), l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

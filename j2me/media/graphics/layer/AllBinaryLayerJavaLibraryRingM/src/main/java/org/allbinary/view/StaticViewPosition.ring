@@ -34,11 +34,11 @@ func StaticViewPosition__init_3 this_v, p_x, p_y, p_z
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    ViewPosition__init_3(this_v, l_x, l_y, l_z)
-    if (jexc != 0)
-        return 0
-    ok
-    StaticViewPosition__initFields(this_v)
+        ViewPosition__init_3(this_v, l_x, l_y, l_z)
+        if (jexc != 0)
+            return 0
+        ok
+        StaticViewPosition__initFields(this_v)
     return 0
     return 0
 func StaticViewPosition__new_3 p_x, p_y, p_z
@@ -52,15 +52,15 @@ func StaticViewPosition__new_3 p_x, p_y, p_z
     return this_v
     return 0
 func StaticViewPosition__m_getX_0 this_v
-    return jm_getRawX_0(this_v)
+        return jm_getRawX_0(this_v)
     return 0
     return 0
 func StaticViewPosition__m_getY_0 this_v
-    return jm_getRawY_0(this_v)
+        return jm_getRawY_0(this_v)
     return 0
     return 0
 func StaticViewPosition__m_getZ_0 this_v
-    return jm_getRawZ_0(this_v)
+        return jm_getRawZ_0(this_v)
     return 0
     return 0
 

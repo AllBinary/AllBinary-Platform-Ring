@@ -30,11 +30,11 @@ func GameConfigurationGauge__initFields this_v
 func GameConfigurationGauge__init_1 this_v, p_gameConfiguration
     l_gameConfiguration = 0
     l_gameConfiguration = p_gameConfiguration
-    Gauge__init_4(this_v, jm_getName_0(l_gameConfiguration), jm_booleanValue_0(jm_isModifiable_0(l_gameConfiguration)), ji((jm_intValue_0(jm_getMaxValue_0(l_gameConfiguration)) - jm_intValue_0(jm_getMinValue_0(l_gameConfiguration)))), ji((jm_intValue_0(jm_getValue_0(l_gameConfiguration)) - jm_intValue_0(jm_getMinValue_0(l_gameConfiguration)))))
-    if (jexc != 0)
-        return 0
-    ok
-    GameConfigurationGauge__initFields(this_v)
+        Gauge__init_4(this_v, jm_getName_0(l_gameConfiguration), jm_booleanValue_0(jm_isModifiable_0(l_gameConfiguration)), ji((jm_intValue_0(jm_getMaxValue_0(l_gameConfiguration)) - jm_intValue_0(jm_getMinValue_0(l_gameConfiguration)))), ji((jm_intValue_0(jm_getValue_0(l_gameConfiguration)) - jm_intValue_0(jm_getMinValue_0(l_gameConfiguration)))))
+        if (jexc != 0)
+            return 0
+        ok
+        GameConfigurationGauge__initFields(this_v)
     return 0
     return 0
 func GameConfigurationGauge__new_1 p_gameConfiguration

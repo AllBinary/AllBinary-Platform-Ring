@@ -57,7 +57,7 @@ func OperatingSystemFactory__initFields this_v
     return 0
 func OperatingSystemFactory__s_getInstance_0
     OperatingSystemFactory__clinit()
-    return OperatingSystemFactory__sget_instance()
+        return OperatingSystemFactory__sget_instance()
     return 0
     return 0
 func OperatingSystemFactory__init_0 this_v
@@ -68,7 +68,7 @@ func OperatingSystemFactory__init_0 this_v
     OperatingSystemFactory__initFields(this_v)
     return 0
     return 0
-func OperatingSystemFactory__new_0
+func OperatingSystemFactory__new_0 
     this_v = 0
     OperatingSystemFactory__clinit()
     this_v = jnew(jcid_OperatingSystemFactory, jsize_OperatingSystemFactory)
@@ -86,102 +86,102 @@ func OperatingSystemFactory__m_getOperatingSystemInstance_0 this_v
     l_osVersion = 0
     l_log = 0
     l_e = 0
-    while 1
-        l_operatingSystems = OperatingSystems__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        l_systemProperties = SystemProperties__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        l_osName = jm_getName_0(l_systemProperties)
-        if (jexc != 0)
-            exit
-        ok
-        l_osArch = jm_getArch_0(l_systemProperties)
-        if (jexc != 0)
-            exit
-        ok
-        l_osVersion = jm_getVersion_0(l_systemProperties)
-        if (jexc != 0)
-            exit
-        ok
-        if ((not (OperatingSystemFactory__uget_hasDetected(this_v) != 0)) != 0)
-            jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this_v), jr_concat(jr_str(jr_lit("jls_83d24f14df4b3cbf")), l_osName), this_v, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this_v)))
+        while 1
+            l_operatingSystems = OperatingSystems__s_getInstance_0()
             if (jexc != 0)
                 exit
             ok
-            OperatingSystemFactory__uset_hasDetected(this_v, 1)
-            if ((jm_indexOf_1__hS(l_osName, jgetf_LINUX(l_operatingSystems)) >= 0) != 0)
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0)
-                    jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this_v), jr_str(jr_lit("jls_451b4f3e3f95f06f")), this_v, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this_v)))
+            l_systemProperties = SystemProperties__s_getInstance_0()
+            if (jexc != 0)
+                exit
+            ok
+            l_osName = jm_getName_0(l_systemProperties)
+            if (jexc != 0)
+                exit
+            ok
+            l_osArch = jm_getArch_0(l_systemProperties)
+            if (jexc != 0)
+                exit
+            ok
+            l_osVersion = jm_getVersion_0(l_systemProperties)
+            if (jexc != 0)
+                exit
+            ok
+            if ((not (OperatingSystemFactory__uget_hasDetected(this_v) != 0)) != 0)
+                jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this_v), jr_concat(jr_str(jr_lit("jls_83d24f14df4b3cbf")), l_osName), this_v, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this_v)))
+                if (jexc != 0)
+                    exit
+                ok
+                OperatingSystemFactory__uset_hasDetected(this_v, 1)
+                if ((jm_indexOf_1__hS(l_osName, jgetf_LINUX(l_operatingSystems)) >= 0) != 0)
+                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0)
+                        jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this_v), jr_str(jr_lit("jls_451b4f3e3f95f06f")), this_v, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this_v)))
+                        if (jexc != 0)
+                            exit
+                        ok
+                    ok
+                    OperatingSystemFactory__uset_genericOperatingSystem(this_v, jm_getOperatingSystemInstance_0(LinuxOperatingSystemFactory__s_getInstance_0()))
+                    if (jexc != 0)
+                        exit
+                    ok
+                but ((jm_indexOf_1__hS(l_osName, jgetf_WINDOWS(l_operatingSystems)) >= 0) != 0)
+                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0)
+                        jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this_v), jr_str(jr_lit("jls_a1732daa22b24d58")), this_v, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this_v)))
+                        if (jexc != 0)
+                            exit
+                        ok
+                    ok
+                    OperatingSystemFactory__uset_genericOperatingSystem(this_v, jm_getOperatingSystemInstance_0(WindowsOperatingSystemFactory__s_getInstance_0()))
+                    if (jexc != 0)
+                        exit
+                    ok
+                but ((jm_indexOf_1__hS(l_osName, jgetf_SOLARIS(l_operatingSystems)) >= 0) != 0)
+                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0)
+                        jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this_v), jr_str(jr_lit("jls_bdd2b6728b634ab2")), this_v, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this_v)))
+                        if (jexc != 0)
+                            exit
+                        ok
+                    ok
+                    OperatingSystemFactory__uset_genericOperatingSystem(this_v, jm_getOperatingSystemInstance_0(SolarisOperatingSystemFactory__s_getInstance_0()))
+                    if (jexc != 0)
+                        exit
+                    ok
+                else
+                    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_68d401b3ca1a4c0b"))), l_osName))))
                     if (jexc != 0)
                         exit
                     ok
                 ok
-                OperatingSystemFactory__uset_genericOperatingSystem(this_v, jm_getOperatingSystemInstance_0(LinuxOperatingSystemFactory__s_getInstance_0()))
+                l_log = LogFactory__s_getInstanceF_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_3ac060ec3054042c"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), OperatingSystemFactory__uget_genericOperatingSystem(this_v)))), this_v, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this_v)))
                 if (jexc != 0)
                     exit
                 ok
-            but ((jm_indexOf_1__hS(l_osName, jgetf_WINDOWS(l_operatingSystems)) >= 0) != 0)
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0)
-                    jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this_v), jr_str(jr_lit("jls_a1732daa22b24d58")), this_v, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this_v)))
-                    if (jexc != 0)
-                        exit
-                    ok
-                ok
-                OperatingSystemFactory__uset_genericOperatingSystem(this_v, jm_getOperatingSystemInstance_0(WindowsOperatingSystemFactory__s_getInstance_0()))
+                jr_println(jm_toString_0(l_log))
                 if (jexc != 0)
                     exit
                 ok
-            but ((jm_indexOf_1__hS(l_osName, jgetf_SOLARIS(l_operatingSystems)) >= 0) != 0)
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0)
-                    jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this_v), jr_str(jr_lit("jls_bdd2b6728b634ab2")), this_v, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this_v)))
-                    if (jexc != 0)
-                        exit
-                    ok
-                ok
-                OperatingSystemFactory__uset_genericOperatingSystem(this_v, jm_getOperatingSystemInstance_0(SolarisOperatingSystemFactory__s_getInstance_0()))
-                if (jexc != 0)
-                    exit
-                ok
-            else
-                jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_68d401b3ca1a4c0b"))), l_osName))))
+                jm_putL_1__hO__xLog(OperatingSystemFactory__uget_logUtil(this_v), l_log)
                 if (jexc != 0)
                     exit
                 ok
             ok
-            l_log = LogFactory__s_getInstanceF_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_3ac060ec3054042c"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), OperatingSystemFactory__uget_genericOperatingSystem(this_v)))), this_v, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this_v)))
-            if (jexc != 0)
-                exit
+            return OperatingSystemFactory__uget_genericOperatingSystem(this_v)
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0)
+                jm_put_4__hSOSU(OperatingSystemFactory__uget_logUtil(this_v), jgetf_EXCEPTION(OperatingSystemFactory__uget_commonStrings(this_v)), this_v, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this_v)), l_e)
+                if (jexc != 0)
+                    return 0
+                ok
             ok
-            jr_println(jm_toString_0(l_log))
-            if (jexc != 0)
-                exit
-            ok
-            jm_putL_1__hO(OperatingSystemFactory__uget_logUtil(this_v), l_log)
-            if (jexc != 0)
-                exit
-            ok
+            return NoOperatingSystem__sget_NO_OPERATING_SYSTEM()
         ok
-        return OperatingSystemFactory__uget_genericOperatingSystem(this_v)
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0)
-            jm_put_4__hSOSU(OperatingSystemFactory__uget_logUtil(this_v), jgetf_EXCEPTION(OperatingSystemFactory__uget_commonStrings(this_v)), this_v, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this_v)), l_e)
-            if (jexc != 0)
-                return 0
-            ok
+        if (jexc != 0)
+            return 0
         ok
-        return NoOperatingSystem__sget_NO_OPERATING_SYSTEM()
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

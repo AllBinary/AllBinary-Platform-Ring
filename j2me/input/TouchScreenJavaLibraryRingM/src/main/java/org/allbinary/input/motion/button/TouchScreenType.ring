@@ -36,7 +36,7 @@ func TouchScreenType__init_1 this_v, p_name
         return 0
     ok
     TouchScreenType__initFields(this_v)
-    TouchScreenType__uset_name(this_v, l_name)
+        TouchScreenType__uset_name(this_v, l_name)
     return 0
     return 0
 func TouchScreenType__new_1 p_name
@@ -50,11 +50,11 @@ func TouchScreenType__new_1 p_name
     return this_v
     return 0
 func TouchScreenType__m_getName_0 this_v
-    return TouchScreenType__uget_name(this_v)
+        return TouchScreenType__uget_name(this_v)
     return 0
     return 0
 func TouchScreenType__m_toString_0 this_v
-    return jm_getName_0(this_v)
+        return jm_getName_0(this_v)
     return 0
     return 0
 

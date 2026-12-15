@@ -45,7 +45,7 @@ func DragVelocityBehavior__init_0 this_v
     ok
     return DragVelocityBehavior__initFields(this_v)
     return 0
-func DragVelocityBehavior__new_0
+func DragVelocityBehavior__new_0 
     this_v = 0
     DragVelocityBehavior__clinit()
     this_v = jnew(jcid_DragVelocityBehavior, jsize_DragVelocityBehavior)
@@ -55,7 +55,7 @@ func DragVelocityBehavior__new_0
     ok
     return this_v
     return 0
-func DragVelocityBehavior__m_reduce_3__pOII this_v, p_velocityProperties, p_nominator, p_denominator
+func DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int this_v, p_velocityProperties, p_nominator, p_denominator
     l_velocityProperties = 0
     l_nominator = 0
     l_denominator = 0
@@ -63,37 +63,61 @@ func DragVelocityBehavior__m_reduce_3__pOII this_v, p_velocityProperties, p_nomi
     l_velocityProperties = p_velocityProperties
     l_nominator = p_nominator
     l_denominator = p_denominator
-    if ((jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties)) != 0) != 0)
+        if ((jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties)) != 0) != 0)
+            l_basicDecimal = jm_getVelocityXBasicDecimalP_0(l_velocityProperties)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_multiplyint_1__hI(l_basicDecimal, l_nominator)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_divideint_1__hI(l_basicDecimal, l_denominator)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if ((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0) != 0)
+            l_basicDecimal = jm_getVelocityYBasicDecimalP_0(l_velocityProperties)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_multiplyint_1__hI(l_basicDecimal, l_nominator)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_divideint_1__hI(l_basicDecimal, l_denominator)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+    return 0
+    return 0
+func DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int this_v, p_velocityProperties, p_nominator, p_denominator
+    l_velocityProperties = 0
+    l_nominator = 0
+    l_denominator = 0
+    l_basicDecimal = 0
+    l_velocityProperties = p_velocityProperties
+    l_nominator = p_nominator
+    l_denominator = p_denominator
         l_basicDecimal = jm_getVelocityXBasicDecimalP_0(l_velocityProperties)
         if (jexc != 0)
             return 0
         ok
-        jm_multiplyint_1__hI(l_basicDecimal, l_nominator)
-        if (jexc != 0)
-            return 0
+        if ((jm_getUnscaled_0(l_basicDecimal) != 0) != 0)
+            jm_multiplyint_1__hI(l_basicDecimal, l_nominator)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_divideint_1__hI(l_basicDecimal, l_denominator)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_divideint_1__hI(l_basicDecimal, l_denominator)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if ((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0) != 0)
-        l_basicDecimal = jm_getVelocityYBasicDecimalP_0(l_velocityProperties)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_multiplyint_1__hI(l_basicDecimal, l_nominator)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_divideint_1__hI(l_basicDecimal, l_denominator)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
-func DragVelocityBehavior__m_reduceX_3__pOII this_v, p_velocityProperties, p_nominator, p_denominator
+func DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int this_v, p_velocityProperties, p_nominator, p_denominator
     l_velocityProperties = 0
     l_nominator = 0
     l_denominator = 0
@@ -101,44 +125,20 @@ func DragVelocityBehavior__m_reduceX_3__pOII this_v, p_velocityProperties, p_nom
     l_velocityProperties = p_velocityProperties
     l_nominator = p_nominator
     l_denominator = p_denominator
-    l_basicDecimal = jm_getVelocityXBasicDecimalP_0(l_velocityProperties)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_getUnscaled_0(l_basicDecimal) != 0) != 0)
-        jm_multiplyint_1__hI(l_basicDecimal, l_nominator)
-        if (jexc != 0)
-            return 0
+        if ((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0) != 0)
+            l_basicDecimal = jm_getVelocityYBasicDecimalP_0(l_velocityProperties)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_multiplyint_1__hI(l_basicDecimal, l_nominator)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_divideint_1__hI(l_basicDecimal, l_denominator)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_divideint_1__hI(l_basicDecimal, l_denominator)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    return 0
-    return 0
-func DragVelocityBehavior__m_reduceY_3__pOII this_v, p_velocityProperties, p_nominator, p_denominator
-    l_velocityProperties = 0
-    l_nominator = 0
-    l_denominator = 0
-    l_basicDecimal = 0
-    l_velocityProperties = p_velocityProperties
-    l_nominator = p_nominator
-    l_denominator = p_denominator
-    if ((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0) != 0)
-        l_basicDecimal = jm_getVelocityYBasicDecimalP_0(l_velocityProperties)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_multiplyint_1__hI(l_basicDecimal, l_nominator)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_divideint_1__hI(l_basicDecimal, l_denominator)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 

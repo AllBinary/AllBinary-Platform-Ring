@@ -45,7 +45,7 @@ func AboutCommandProcessor__init_0 this_v
     ok
     return AboutCommandProcessor__initFields(this_v)
     return 0
-func AboutCommandProcessor__new_0
+func AboutCommandProcessor__new_0 
     this_v = 0
     AboutCommandProcessor__clinit()
     this_v = jnew(jcid_AboutCommandProcessor, jsize_AboutCommandProcessor)
@@ -57,20 +57,20 @@ func AboutCommandProcessor__new_0
     return 0
 func AboutCommandProcessor__s_getInstance_0
     AboutCommandProcessor__clinit()
-    return AboutCommandProcessor__sget_instance()
+        return AboutCommandProcessor__sget_instance()
     return 0
     return 0
-func AboutCommandProcessor__m_process_3__pOOO this_v, p_midletCommandListener, p_command, p_canvas
+func AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas this_v, p_midletCommandListener, p_command, p_canvas
     l_midletCommandListener = 0
     l_command = 0
     l_canvas = 0
     l_midletCommandListener = p_midletCommandListener
     l_command = p_command
     l_canvas = p_canvas
-    jm_commandAction_2__hOO(l_midletCommandListener, l_command, l_canvas)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_commandAction_2__hOO__xCommand_Canvas(l_midletCommandListener, l_command, l_canvas)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

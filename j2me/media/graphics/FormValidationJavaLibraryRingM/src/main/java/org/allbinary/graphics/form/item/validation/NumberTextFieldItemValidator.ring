@@ -42,10 +42,10 @@ func NumberTextFieldItemValidator__init_4 this_v, p_textFieldItem, p_maxChars, p
         return 0
     ok
     NumberTextFieldItemValidator__initFields(this_v)
-    NumberTextFieldItemValidator__uset_textFieldItem(this_v, l_textFieldItem)
-    NumberTextFieldItemValidator__uset_min(this_v, l_min)
-    NumberTextFieldItemValidator__uset_max(this_v, l_max)
-    NumberTextFieldItemValidator__uset_maxChars(this_v, l_maxChars)
+        NumberTextFieldItemValidator__uset_textFieldItem(this_v, l_textFieldItem)
+        NumberTextFieldItemValidator__uset_min(this_v, l_min)
+        NumberTextFieldItemValidator__uset_max(this_v, l_max)
+        NumberTextFieldItemValidator__uset_maxChars(this_v, l_maxChars)
     return 0
     return 0
 func NumberTextFieldItemValidator__new_4 p_textFieldItem, p_maxChars, p_min, p_max
@@ -58,16 +58,16 @@ func NumberTextFieldItemValidator__new_4 p_textFieldItem, p_maxChars, p_min, p_m
     ok
     return this_v
     return 0
-func NumberTextFieldItemValidator__m_isNumberValid_1__pO this_v, p_value
+func NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger this_v, p_value
     l_value = 0
     l_value = p_value
-    return jgetf_TRUE(BooleanFactory__s_getInstance_0())
+        return jgetf_TRUE(BooleanFactory__s_getInstance_0())
     return 0
     return 0
-func NumberTextFieldItemValidator__m_toNumberVector_1__pO this_v, p_value
+func NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger this_v, p_value
     l_value = 0
     l_value = p_value
-    return BasicArrayListD__new_0()
+        return BasicArrayListD__new_0()
     return 0
     return 0
 func NumberTextFieldItemValidator__m_isValid_0 this_v
@@ -75,51 +75,51 @@ func NumberTextFieldItemValidator__m_isValid_0 this_v
     l_string = 0
     l_textLength = 0
     l_e = 0
-    l_result = jgetf_TRUE(BooleanFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_string = jm_getString_0(NumberTextFieldItemValidator__uget_textFieldItem(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_textLength = jm_length_0(l_string)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((((l_textLength > 0) != 0) and ((l_textLength < NumberTextFieldItemValidator__uget_maxChars(this_v)) != 0)) != 0)
-        while 1
-            Integer__s_parseInt_1__hS(jm_getString_0(NumberTextFieldItemValidator__uget_textFieldItem(this_v)))
-            if (jexc != 0)
-                exit
-            ok
-            exit
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_NumberFormatException)) != 0))
-            l_e = jexc
-            jexc = 0
-            l_result = jgetf_FALSE(BooleanFactory__s_getInstance_0())
-            if (jexc != 0)
-                return 0
-            ok
-        ok
+        l_result = jgetf_TRUE(BooleanFactory__s_getInstance_0())
         if (jexc != 0)
             return 0
         ok
-    else
-        if ((l_textLength < 1) != 0)
-            l_result = jgetf_FALSE(BooleanFactory__s_getInstance_0())
+        l_string = jm_getString_0(NumberTextFieldItemValidator__uget_textFieldItem(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_textLength = jm_length_0(l_string)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((((l_textLength > 0) != 0) and ((l_textLength < NumberTextFieldItemValidator__uget_maxChars(this_v)) != 0)) != 0)
+            while 1
+                Integer__s_parseInt_1__hS(jm_getString_0(NumberTextFieldItemValidator__uget_textFieldItem(this_v)))
+                if (jexc != 0)
+                    exit
+                ok
+                exit
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_NumberFormatException)) != 0))
+                l_e = jexc
+                jexc = 0
+                l_result = jgetf_FALSE(BooleanFactory__s_getInstance_0())
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
             if (jexc != 0)
                 return 0
             ok
-        but ((l_textLength > NumberTextFieldItemValidator__uget_maxChars(this_v)) != 0)
-            l_result = jgetf_FALSE(BooleanFactory__s_getInstance_0())
-            if (jexc != 0)
-                return 0
+        else
+            if ((l_textLength < 1) != 0)
+                l_result = jgetf_FALSE(BooleanFactory__s_getInstance_0())
+                if (jexc != 0)
+                    return 0
+                ok
+            but ((l_textLength > NumberTextFieldItemValidator__uget_maxChars(this_v)) != 0)
+                l_result = jgetf_FALSE(BooleanFactory__s_getInstance_0())
+                if (jexc != 0)
+                    return 0
+                ok
             ok
         ok
-    ok
-    return l_result
+        return l_result
     return 0
     return 0
 func NumberTextFieldItemValidator__m_toList_0 this_v
@@ -132,98 +132,98 @@ func NumberTextFieldItemValidator__m_toList_0 this_v
     l_stringMaker = 0
     l_number = 0
     l_e = 0
-    l_list = BasicArrayListD__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_string = jm_getString_0(NumberTextFieldItemValidator__uget_textFieldItem(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_textLength = jm_length_0(l_string)
-    if (jexc != 0)
-        return 0
-    ok
-    l_label = jm_getLabel_0(NumberTextFieldItemValidator__uget_textFieldItem(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_name = jm_substring_2__hII(l_label, 0, ji((jm_length_0(l_label) - 2)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_smallIntegerSingletonFactory = SmallIntegerSingletonFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_stringMaker = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if ((((l_textLength > 0) != 0) and ((l_textLength < NumberTextFieldItemValidator__uget_maxChars(this_v)) != 0)) != 0)
-        while 1
-            l_number = jm_createInstance_1__hI(l_smallIntegerSingletonFactory, Integer__s_parseInt_1__hS(jm_getString_0(NumberTextFieldItemValidator__uget_textFieldItem(this_v))))
-            if (jexc != 0)
-                exit
-            ok
-            if ((jm_intValue_0(l_number) > NumberTextFieldItemValidator__uget_min(this_v)) != 0)
-                jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
-                if (jexc != 0)
-                    exit
-                ok
-                jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), jr_str(jr_lit("jls_e3ef3641264f1e98")))))
-                if (jexc != 0)
-                    exit
-                ok
-            but ((jm_intValue_0(l_number) > NumberTextFieldItemValidator__uget_max(this_v)) != 0)
-                jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
-                if (jexc != 0)
-                    exit
-                ok
-                jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), jr_str(jr_lit("jls_ccc2d326d778ac32")))))
-                if (jexc != 0)
-                    exit
-                ok
-            ok
-            exit
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_NumberFormatException)) != 0))
-            l_e = jexc
-            jexc = 0
-            jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
-            if (jexc != 0)
-                return 0
-            ok
-            jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), jr_str(jr_lit("jls_f47854d31b128d06")))))
-            if (jexc != 0)
-                return 0
-            ok
-        ok
+        l_list = BasicArrayListD__new_0()
         if (jexc != 0)
             return 0
         ok
-    else
-        if ((l_textLength < 1) != 0)
-            jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
+        l_string = jm_getString_0(NumberTextFieldItemValidator__uget_textFieldItem(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_textLength = jm_length_0(l_string)
+        if (jexc != 0)
+            return 0
+        ok
+        l_label = jm_getLabel_0(NumberTextFieldItemValidator__uget_textFieldItem(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_name = jm_substring_2__hII(l_label, 0, ji((jm_length_0(l_label) - 2)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_smallIntegerSingletonFactory = SmallIntegerSingletonFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_stringMaker = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        if ((((l_textLength > 0) != 0) and ((l_textLength < NumberTextFieldItemValidator__uget_maxChars(this_v)) != 0)) != 0)
+            while 1
+                l_number = jm_createInstance_1__hI(l_smallIntegerSingletonFactory, Integer__s_parseInt_1__hS(jm_getString_0(NumberTextFieldItemValidator__uget_textFieldItem(this_v))))
+                if (jexc != 0)
+                    exit
+                ok
+                if ((jm_intValue_0(l_number) > NumberTextFieldItemValidator__uget_min(this_v)) != 0)
+                    jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), jr_str(jr_lit("jls_e3ef3641264f1e98")))))
+                    if (jexc != 0)
+                        exit
+                    ok
+                but ((jm_intValue_0(l_number) > NumberTextFieldItemValidator__uget_max(this_v)) != 0)
+                    jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), jr_str(jr_lit("jls_ccc2d326d778ac32")))))
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+                exit
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_NumberFormatException)) != 0))
+                l_e = jexc
+                jexc = 0
+                jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
+                if (jexc != 0)
+                    return 0
+                ok
+                jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), jr_str(jr_lit("jls_f47854d31b128d06")))))
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
             if (jexc != 0)
                 return 0
             ok
-            jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), jr_str(jr_lit("jls_62085dc0c57cfd5c")))))
-            if (jexc != 0)
-                return 0
-            ok
-        but ((l_textLength > NumberTextFieldItemValidator__uget_maxChars(this_v)) != 0)
-            jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
-            if (jexc != 0)
-                return 0
-            ok
-            jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), jr_str(jr_lit("jls_caa7f0213eb4903f")))))
-            if (jexc != 0)
-                return 0
+        else
+            if ((l_textLength < 1) != 0)
+                jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
+                if (jexc != 0)
+                    return 0
+                ok
+                jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), jr_str(jr_lit("jls_62085dc0c57cfd5c")))))
+                if (jexc != 0)
+                    return 0
+                ok
+            but ((l_textLength > NumberTextFieldItemValidator__uget_maxChars(this_v)) != 0)
+                jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
+                if (jexc != 0)
+                    return 0
+                ok
+                jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), jr_str(jr_lit("jls_caa7f0213eb4903f")))))
+                if (jexc != 0)
+                    return 0
+                ok
             ok
         ok
-    ok
-    return l_list
+        return l_list
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

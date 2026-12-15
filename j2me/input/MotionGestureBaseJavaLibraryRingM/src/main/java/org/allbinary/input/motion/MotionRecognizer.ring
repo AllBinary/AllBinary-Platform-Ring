@@ -34,7 +34,7 @@ func MotionRecognizer__init_0 this_v
     ok
     return MotionRecognizer__initFields(this_v)
     return 0
-func MotionRecognizer__new_0
+func MotionRecognizer__new_0 
     this_v = 0
     MotionRecognizer__clinit()
     this_v = jnew(jcid_MotionRecognizer, jsize_MotionRecognizer)

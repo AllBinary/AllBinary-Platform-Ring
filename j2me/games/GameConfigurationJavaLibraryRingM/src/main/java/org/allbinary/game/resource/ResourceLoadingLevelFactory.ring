@@ -74,7 +74,7 @@ func ResourceLoadingLevelFactory__init_0 this_v
     ok
     return ResourceLoadingLevelFactory__initFields(this_v)
     return 0
-func ResourceLoadingLevelFactory__new_0
+func ResourceLoadingLevelFactory__new_0 
     this_v = 0
     ResourceLoadingLevelFactory__clinit()
     this_v = jnew(jcid_ResourceLoadingLevelFactory, jsize_ResourceLoadingLevelFactory)
@@ -86,7 +86,7 @@ func ResourceLoadingLevelFactory__new_0
     return 0
 func ResourceLoadingLevelFactory__s_getInstance_0
     ResourceLoadingLevelFactory__clinit()
-    return ResourceLoadingLevelFactory__sget_instance()
+        return ResourceLoadingLevelFactory__sget_instance()
     return 0
     return 0
 func ResourceLoadingLevelFactory__m_getLevelString_1__pI this_v, p_level
@@ -94,24 +94,24 @@ func ResourceLoadingLevelFactory__m_getLevelString_1__pI this_v, p_level
     l_index = 0
     jfirst_N66737 = 0
     l_level = p_level
-    l_index = 0
-    jfirst_N66737 = 1
-    while 1
-        if (not (jfirst_N66737 != 0))
-            l_index = ji((l_index + 1))
+        l_index = 0
+        jfirst_N66737 = 1
+        while 1
+            if (not (jfirst_N66737 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N66737 = 0
+            if (not ((l_index < jr_alen(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this_v))) != 0))
+                exit
+            ok
+            if ((l_level = jm_getLevel_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this_v), l_index))) != 0)
+                return jm_getName_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this_v), l_index))
+            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-        jfirst_N66737 = 0
-        if (not ((l_index < jr_alen(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this_v))) != 0))
-            exit
-        ok
-        if ((l_level = jm_getLevel_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this_v), l_index))) != 0)
-            return jm_getName_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this_v), l_index))
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return jr_strOfLong(l_level)
+        return jr_strOfLong(l_level)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

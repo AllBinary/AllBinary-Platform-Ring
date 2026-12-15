@@ -42,8 +42,8 @@ func PlayerType__init_2 this_v, p_name, p_value
         return 0
     ok
     PlayerType__initFields(this_v)
-    PlayerType__uset_name(this_v, l_name)
-    PlayerType__uset_id(this_v, l_value)
+        PlayerType__uset_name(this_v, l_name)
+        PlayerType__uset_id(this_v, l_value)
     return 0
     return 0
 func PlayerType__new_2 p_name, p_value
@@ -57,15 +57,15 @@ func PlayerType__new_2 p_name, p_value
     return this_v
     return 0
 func PlayerType__m_getId_0 this_v
-    return PlayerType__uget_id(this_v)
+        return PlayerType__uget_id(this_v)
     return 0
     return 0
 func PlayerType__m_getName_0 this_v
-    return PlayerType__uget_name(this_v)
+        return PlayerType__uget_name(this_v)
     return 0
     return 0
 func PlayerType__m_toString_0 this_v
-    return jm_getName_0(this_v)
+        return jm_getName_0(this_v)
     return 0
     return 0
 

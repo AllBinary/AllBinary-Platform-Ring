@@ -34,7 +34,7 @@ func Paintable__init_0 this_v
     ok
     return Paintable__initFields(this_v)
     return 0
-func Paintable__new_0
+func Paintable__new_0 
     this_v = 0
     Paintable__clinit()
     this_v = jnew(jcid_Paintable, jsize_Paintable)
@@ -44,17 +44,17 @@ func Paintable__new_0
     ok
     return this_v
     return 0
-func Paintable__m_setBasicColorP_1__pO this_v, p_basicColor
+func Paintable__m_setBasicColorP_1__pO__xBasicColor this_v, p_basicColor
     l_basicColor = 0
     l_basicColor = p_basicColor
     return 0
     return 0
-func Paintable__m_paint_1__pO this_v, p_graphics
+func Paintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0
     return 0
-func Paintable__m_paintThreed_1__pO this_v, p_graphics
+func Paintable__m_paintThreed_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0

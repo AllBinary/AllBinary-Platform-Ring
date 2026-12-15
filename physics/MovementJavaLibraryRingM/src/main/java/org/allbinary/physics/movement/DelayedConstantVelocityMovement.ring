@@ -37,11 +37,11 @@ func DelayedConstantVelocityMovement__init_2 this_v, p_basicDecimal, p_velocityP
     l_velocityProperties = 0
     l_basicDecimal = p_basicDecimal
     l_velocityProperties = p_velocityProperties
-    BasicConstantVelocityMovement__init_2(this_v, l_basicDecimal, l_velocityProperties)
-    if (jexc != 0)
-        return 0
-    ok
-    DelayedConstantVelocityMovement__initFields(this_v)
+        BasicConstantVelocityMovement__init_2(this_v, l_basicDecimal, l_velocityProperties)
+        if (jexc != 0)
+            return 0
+        ok
+        DelayedConstantVelocityMovement__initFields(this_v)
     return 0
     return 0
 func DelayedConstantVelocityMovement__new_2 p_basicDecimal, p_velocityProperties
@@ -54,7 +54,7 @@ func DelayedConstantVelocityMovement__new_2 p_basicDecimal, p_velocityProperties
     ok
     return this_v
     return 0
-func DelayedConstantVelocityMovement__m_init_3__pOII this_v, p_speedBasicDecimal, p_angle, p_otherAngle
+func DelayedConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int this_v, p_speedBasicDecimal, p_angle, p_otherAngle
     l_speedBasicDecimal = 0
     l_angle = 0
     l_otherAngle = 0
@@ -63,15 +63,15 @@ func DelayedConstantVelocityMovement__m_init_3__pOII this_v, p_speedBasicDecimal
     l_otherAngle = p_otherAngle
     return 0
     return 0
-func DelayedConstantVelocityMovement__m_process_1__pO this_v, p_layer
+func DelayedConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer this_v, p_layer
     l_layer = 0
     l_layer = p_layer
-    if (jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(this_v), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0)
-        BasicConstantVelocityMovement__m_process_1__hO(this_v, l_layer)
-        if (jexc != 0)
-            return 0
+        if (jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(this_v), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0)
+            BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this_v, l_layer)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 

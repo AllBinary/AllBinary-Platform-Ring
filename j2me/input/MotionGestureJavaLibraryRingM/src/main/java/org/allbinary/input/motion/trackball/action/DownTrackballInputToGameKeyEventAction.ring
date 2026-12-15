@@ -40,24 +40,24 @@ func DownTrackballInputToGameKeyEventAction__initFields this_v
     return 0
 func DownTrackballInputToGameKeyEventAction__s_getInstance_0
     DownTrackballInputToGameKeyEventAction__clinit()
-    if ((DownTrackballInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        DownTrackballInputToGameKeyEventAction__sset_instance(DownTrackballInputToGameKeyEventAction__new_0())
-        if (jexc != 0)
-            return 0
+        if ((DownTrackballInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            DownTrackballInputToGameKeyEventAction__sset_instance(DownTrackballInputToGameKeyEventAction__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return DownTrackballInputToGameKeyEventAction__sget_instance()
+        return DownTrackballInputToGameKeyEventAction__sget_instance()
     return 0
     return 0
 func DownTrackballInputToGameKeyEventAction__init_0 this_v
-    GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_f6026153c29eb60a")), jgetf_DOWN(TrackballMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    DownTrackballInputToGameKeyEventAction__initFields(this_v)
+        GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_f6026153c29eb60a")), jgetf_DOWN(TrackballMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        DownTrackballInputToGameKeyEventAction__initFields(this_v)
     return 0
     return 0
-func DownTrackballInputToGameKeyEventAction__new_0
+func DownTrackballInputToGameKeyEventAction__new_0 
     this_v = 0
     DownTrackballInputToGameKeyEventAction__clinit()
     this_v = jnew(jcid_DownTrackballInputToGameKeyEventAction, jsize_DownTrackballInputToGameKeyEventAction)

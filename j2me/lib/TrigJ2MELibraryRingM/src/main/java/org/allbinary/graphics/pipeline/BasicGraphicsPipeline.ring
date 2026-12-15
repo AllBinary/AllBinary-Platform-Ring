@@ -40,7 +40,7 @@ func BasicGraphicsPipeline__init_1 this_v, p_points
         return 0
     ok
     BasicGraphicsPipeline__initFields(this_v)
-    BasicGraphicsPipeline__uset_pointBasicArrayList(this_v, l_points)
+        BasicGraphicsPipeline__uset_pointBasicArrayList(this_v, l_points)
     return 0
     return 0
 func BasicGraphicsPipeline__new_1 p_points
@@ -53,10 +53,10 @@ func BasicGraphicsPipeline__new_1 p_points
     ok
     return this_v
     return 0
-func BasicGraphicsPipeline__m_setInitMatrix_1__pO this_v, p_points
+func BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList this_v, p_points
     l_points = 0
     l_points = p_points
-    BasicGraphicsPipeline__uset_pointBasicArrayList(this_v, l_points)
+        BasicGraphicsPipeline__uset_pointBasicArrayList(this_v, l_points)
     return 0
     return 0
 func BasicGraphicsPipeline__m_createMatrix_0 this_v
@@ -73,58 +73,58 @@ func BasicGraphicsPipeline__m_translate_2__pII this_v, p_x, p_y
     jfirst_N67185 = 0
     l_x = p_x
     l_y = p_y
-    l_newBasicArrayList = BasicArrayListD__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jm_size_0(BasicGraphicsPipeline__uget_pointBasicArrayList(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_pointFactory = PointFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_secondPoint = 0
-    l_index = 0
-    jfirst_N67185 = 1
-    while 1
-        if (not (jfirst_N67185 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N67185 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this_v)), l_index)
+        l_newBasicArrayList = BasicArrayListD__new_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if ((jm_getX_0(l_secondPoint) != 1000) != 0)
-            jm_add_1__hU(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji((jm_getX_0(l_secondPoint) + l_x)), ji((jm_getY_0(l_secondPoint) + l_y))))
+        l_size = jm_size_0(BasicGraphicsPipeline__uget_pointBasicArrayList(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_pointFactory = PointFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_secondPoint = 0
+        l_index = 0
+        jfirst_N67185 = 1
+        while 1
+            if (not (jfirst_N67185 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N67185 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this_v)), l_index)
             if (jexc != 0)
                 exit
             ok
-        else
-            jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
-            if (jexc != 0)
-                exit
+            if ((jm_getX_0(l_secondPoint) != 1000) != 0)
+                jm_add_1__hU(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji((jm_getX_0(l_secondPoint) + l_x)), ji((jm_getY_0(l_secondPoint) + l_y))))
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
+                if (jexc != 0)
+                    exit
+                ok
             ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    BasicGraphicsPipeline__uset_pointBasicArrayList(this_v, l_newBasicArrayList)
+        BasicGraphicsPipeline__uset_pointBasicArrayList(this_v, l_newBasicArrayList)
     return 0
     return 0
-func BasicGraphicsPipeline__m_rotateToAngle_1__pO this_v, p_angle
+func BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle this_v, p_angle
     l_angle = 0
     l_angle = p_angle
-    jm_rotate_1__hI(this_v, jm_getValue_0(l_angle))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_rotate_1__hI(this_v, jm_getValue_0(l_angle))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicGraphicsPipeline__m_rotate_1__pI this_v, p_angle
@@ -142,79 +142,79 @@ func BasicGraphicsPipeline__m_rotate_1__pI this_v, p_angle
     l_index = 0
     jfirst_N68031 = 0
     l_angle = p_angle
-    l_newBasicArrayList = BasicArrayListD__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_secondPoint = 0
-    l_y = 0
-    l_secondX = 0
-    l_secondY = 0
-    l_point = 0
-    l_pointFactory = PointFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jm_size_0(BasicGraphicsPipeline__uget_pointBasicArrayList(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_sin = 0
-    l_cos = 0
-    l_index = 0
-    jfirst_N68031 = 1
-    while 1
-        if (not (jfirst_N68031 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N68031 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this_v)), l_index)
+        l_newBasicArrayList = BasicArrayListD__new_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if ((jm_getX_0(l_secondPoint) != 1000) != 0)
-            l_sin = jm_sin_1__hI(BasicGraphicsPipeline__uget_noDecimalTrigTable(this_v), l_angle)
-            if (jexc != 0)
-                exit
-            ok
-            l_cos = jm_cos_1__hI(BasicGraphicsPipeline__uget_noDecimalTrigTable(this_v), l_angle)
-            if (jexc != 0)
-                exit
-            ok
-            l_y = jlmul(jm_getY_0(l_secondPoint), l_sin)
-            if (jexc != 0)
-                exit
-            ok
-            l_secondX = jlsub((jlmul(jm_getX_0(l_secondPoint), l_cos)), l_y)
-            if (jexc != 0)
-                exit
-            ok
-            l_secondY = jladd((jlmul(jm_getX_0(l_secondPoint), l_sin)), (jlmul(jm_getY_0(l_secondPoint), l_cos)))
-            if (jexc != 0)
-                exit
-            ok
-            l_point = jm_createXY_2__hII(l_pointFactory, jidiv(ji(l_secondX), 10000), jidiv(ji(l_secondY), 10000))
-            if (jexc != 0)
-                exit
-            ok
-            jm_add_1__hO(l_newBasicArrayList, l_point)
-            if (jexc != 0)
-                exit
-            ok
-        else
-            jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
-            if (jexc != 0)
-                exit
-            ok
+        l_secondPoint = 0
+        l_y = 0
+        l_secondX = 0
+        l_secondY = 0
+        l_point = 0
+        l_pointFactory = PointFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    BasicGraphicsPipeline__uset_pointBasicArrayList(this_v, l_newBasicArrayList)
+        l_size = jm_size_0(BasicGraphicsPipeline__uget_pointBasicArrayList(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_sin = 0
+        l_cos = 0
+        l_index = 0
+        jfirst_N68031 = 1
+        while 1
+            if (not (jfirst_N68031 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N68031 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this_v)), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            if ((jm_getX_0(l_secondPoint) != 1000) != 0)
+                l_sin = jm_sin_1__hI(BasicGraphicsPipeline__uget_noDecimalTrigTable(this_v), l_angle)
+                if (jexc != 0)
+                    exit
+                ok
+                l_cos = jm_cos_1__hI(BasicGraphicsPipeline__uget_noDecimalTrigTable(this_v), l_angle)
+                if (jexc != 0)
+                    exit
+                ok
+                l_y = jlmul(jm_getY_0(l_secondPoint), l_sin)
+                if (jexc != 0)
+                    exit
+                ok
+                l_secondX = jlsub((jlmul(jm_getX_0(l_secondPoint), l_cos)), l_y)
+                if (jexc != 0)
+                    exit
+                ok
+                l_secondY = jladd((jlmul(jm_getX_0(l_secondPoint), l_sin)), (jlmul(jm_getY_0(l_secondPoint), l_cos)))
+                if (jexc != 0)
+                    exit
+                ok
+                l_point = jm_createXY_2__hII(l_pointFactory, jidiv(ji(l_secondX), 10000), jidiv(ji(l_secondY), 10000))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point)
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        BasicGraphicsPipeline__uset_pointBasicArrayList(this_v, l_newBasicArrayList)
     return 0
     return 0
 func BasicGraphicsPipeline__m_mirror_1__pI this_v, p_width
@@ -229,72 +229,72 @@ func BasicGraphicsPipeline__m_mirror_1__pI this_v, p_width
     l_index = 0
     jfirst_N69012 = 0
     l_width = p_width
-    l_pointFactory = PointFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_halfWidth = (jishr(l_width, 1))
-    l_newBasicArrayList = BasicArrayListD__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_secondPoint = 0
-    l_newX = 0
-    l_point = 0
-    l_size = jm_size_0(BasicGraphicsPipeline__uget_pointBasicArrayList(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N69012 = 1
-    while 1
-        if (not (jfirst_N69012 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N69012 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this_v)), l_index)
+        l_pointFactory = PointFactory__s_getInstance_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if ((jm_getX_0(l_secondPoint) != 1000) != 0)
-            l_newX = 0
-            if ((jm_getX_0(l_secondPoint) > l_halfWidth) != 0)
-                l_newX = ji((l_halfWidth - (ji((jm_getX_0(l_secondPoint) - l_halfWidth)))))
+        l_halfWidth = (jishr(l_width, 1))
+        l_newBasicArrayList = BasicArrayListD__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_secondPoint = 0
+        l_newX = 0
+        l_point = 0
+        l_size = jm_size_0(BasicGraphicsPipeline__uget_pointBasicArrayList(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_index = 0
+        jfirst_N69012 = 1
+        while 1
+            if (not (jfirst_N69012 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N69012 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this_v)), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            if ((jm_getX_0(l_secondPoint) != 1000) != 0)
+                l_newX = 0
+                if ((jm_getX_0(l_secondPoint) > l_halfWidth) != 0)
+                    l_newX = ji((l_halfWidth - (ji((jm_getX_0(l_secondPoint) - l_halfWidth)))))
+                    if (jexc != 0)
+                        exit
+                    ok
+                else
+                    l_newX = ji((l_halfWidth + (ji((l_halfWidth - jm_getX_0(l_secondPoint))))))
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+                l_point = jm_createXY_2__hII(l_pointFactory, l_newX, jm_getY_0(l_secondPoint))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point)
                 if (jexc != 0)
                     exit
                 ok
             else
-                l_newX = ji((l_halfWidth + (ji((l_halfWidth - jm_getX_0(l_secondPoint))))))
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
                 if (jexc != 0)
                     exit
                 ok
             ok
-            l_point = jm_createXY_2__hII(l_pointFactory, l_newX, jm_getY_0(l_secondPoint))
-            if (jexc != 0)
-                exit
-            ok
-            jm_add_1__hO(l_newBasicArrayList, l_point)
-            if (jexc != 0)
-                exit
-            ok
-        else
-            jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
-            if (jexc != 0)
-                exit
-            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    BasicGraphicsPipeline__uset_pointBasicArrayList(this_v, l_newBasicArrayList)
+        BasicGraphicsPipeline__uset_pointBasicArrayList(this_v, l_newBasicArrayList)
     return 0
     return 0
 func BasicGraphicsPipeline__m_getMatrix_0 this_v
-    return BasicGraphicsPipeline__uget_pointBasicArrayList(this_v)
+        return BasicGraphicsPipeline__uget_pointBasicArrayList(this_v)
     return 0
     return 0
 

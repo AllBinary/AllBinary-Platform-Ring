@@ -20,7 +20,7 @@ func Resource__init_0 this_v
     ok
     return Resource__initFields(this_v)
     return 0
-func Resource__new_0
+func Resource__new_0 
     this_v = 0
     Resource__clinit()
     this_v = jnew(jcid_Resource, jsize_Resource)
@@ -34,7 +34,7 @@ func Resource__m_dispose_0 this_v
     return 0
     return 0
 func Resource__m_isDisposed_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 

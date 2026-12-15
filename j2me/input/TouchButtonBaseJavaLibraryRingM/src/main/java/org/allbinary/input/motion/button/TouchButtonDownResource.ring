@@ -40,18 +40,18 @@ func TouchButtonDownResource__initFields this_v
     return 0
 func TouchButtonDownResource__s_getInstance_0
     TouchButtonDownResource__clinit()
-    return TouchButtonDownResource__sget_instance()
+        return TouchButtonDownResource__sget_instance()
     return 0
     return 0
 func TouchButtonDownResource__init_0 this_v
-    TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_8dd6f4f89a6afefd")), jr_str(jr_lit("jls_f8aca134de99d619")))
-    if (jexc != 0)
-        return 0
-    ok
-    TouchButtonDownResource__initFields(this_v)
+        TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_8dd6f4f89a6afefd")), jr_str(jr_lit("jls_f8aca134de99d619")))
+        if (jexc != 0)
+            return 0
+        ok
+        TouchButtonDownResource__initFields(this_v)
     return 0
     return 0
-func TouchButtonDownResource__new_0
+func TouchButtonDownResource__new_0 
     this_v = 0
     TouchButtonDownResource__clinit()
     this_v = jnew(jcid_TouchButtonDownResource, jsize_TouchButtonDownResource)

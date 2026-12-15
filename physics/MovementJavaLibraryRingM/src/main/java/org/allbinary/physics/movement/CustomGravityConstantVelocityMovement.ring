@@ -37,12 +37,12 @@ func CustomGravityConstantVelocityMovement__init_2 this_v, p_speedBasicDecimal, 
     l_customGravity = 0
     l_speedBasicDecimal = p_speedBasicDecimal
     l_customGravity = p_customGravity
-    BasicConstantVelocityMovement__init_2(this_v, l_speedBasicDecimal, VelocityProperties__new_2(ji(jm_getUnscaled_0(l_speedBasicDecimal)), ji(jm_getUnscaled_0(l_speedBasicDecimal))))
-    if (jexc != 0)
-        return 0
-    ok
-    CustomGravityConstantVelocityMovement__initFields(this_v)
-    CustomGravityConstantVelocityMovement__uset_customGravity(this_v, l_customGravity)
+        BasicConstantVelocityMovement__init_2(this_v, l_speedBasicDecimal, VelocityProperties__new_2(ji(jm_getUnscaled_0(l_speedBasicDecimal)), ji(jm_getUnscaled_0(l_speedBasicDecimal))))
+        if (jexc != 0)
+            return 0
+        ok
+        CustomGravityConstantVelocityMovement__initFields(this_v)
+        CustomGravityConstantVelocityMovement__uset_customGravity(this_v, l_customGravity)
     return 0
     return 0
 func CustomGravityConstantVelocityMovement__new_2 p_speedBasicDecimal, p_customGravity
@@ -55,26 +55,26 @@ func CustomGravityConstantVelocityMovement__new_2 p_speedBasicDecimal, p_customG
     ok
     return this_v
     return 0
-func CustomGravityConstantVelocityMovement__m_process_1__pO this_v, p_layer
+func CustomGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer this_v, p_layer
     l_layer = 0
     l_velocityProperties = 0
     l_layer = p_layer
-    BasicConstantVelocityMovement__m_process_1__hO(this_v, l_layer)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_process_2__hUI(CustomGravityConstantVelocityMovement__uget_gravityUtil(this_v), jm_getVelocityProperties_0(this_v), CustomGravityConstantVelocityMovement__uget_customGravity(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_velocityProperties = jm_getVelocityProperties_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_limitMaxYForwardVelocity_0(l_velocityProperties)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this_v, l_layer)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_process_2__hUI(CustomGravityConstantVelocityMovement__uget_gravityUtil(this_v), jm_getVelocityProperties_0(this_v), CustomGravityConstantVelocityMovement__uget_customGravity(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_velocityProperties = jm_getVelocityProperties_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_limitMaxYForwardVelocity_0(l_velocityProperties)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

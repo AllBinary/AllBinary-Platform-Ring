@@ -93,7 +93,7 @@ func LogFormatUtil__initFields this_v
     return 0
 func LogFormatUtil__s_getInstance_0
     LogFormatUtil__clinit()
-    return LogFormatUtil__sget_instance()
+        return LogFormatUtil__sget_instance()
     return 0
     return 0
 func LogFormatUtil__init_0 this_v
@@ -104,7 +104,7 @@ func LogFormatUtil__init_0 this_v
     LogFormatUtil__initFields(this_v)
     return 0
     return 0
-func LogFormatUtil__new_0
+func LogFormatUtil__new_0 
     this_v = 0
     LogFormatUtil__clinit()
     this_v = jnew(jcid_LogFormatUtil, jsize_LogFormatUtil)
@@ -114,7 +114,7 @@ func LogFormatUtil__new_0
     ok
     return this_v
     return 0
-func LogFormatUtil__m_get_4__pSSSO this_v, p_className, p_functionName, p_specialMessage, p_exception
+func LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any this_v, p_className, p_functionName, p_specialMessage, p_exception
     l_className = 0
     l_functionName = 0
     l_specialMessage = 0
@@ -124,27 +124,27 @@ func LogFormatUtil__m_get_4__pSSSO this_v, p_className, p_functionName, p_specia
     l_functionName = p_functionName
     l_specialMessage = p_specialMessage
     l_exception = p_exception
-    l_stringBuffer = jm_getF_2__hSS(this_v, l_className, l_functionName)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO(this_v, l_exception)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, l_specialMessage)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(LogFormatUtil__uget_commonSeps(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = jm_getF_2__hSS(this_v, l_className, l_functionName)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this_v, l_exception)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, l_specialMessage)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(LogFormatUtil__uget_commonSeps(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 func LogFormatUtil__m_getS_3__pSSS this_v, p_className, p_functionName, p_specialMessage
@@ -155,23 +155,23 @@ func LogFormatUtil__m_getS_3__pSSS this_v, p_className, p_functionName, p_specia
     l_className = p_className
     l_functionName = p_functionName
     l_specialMessage = p_specialMessage
-    l_stringBuffer = jm_getF_2__hSS(this_v, l_className, l_functionName)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, l_specialMessage)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(LogFormatUtil__uget_commonSeps(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = jm_getF_2__hSS(this_v, l_className, l_functionName)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, l_specialMessage)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(LogFormatUtil__uget_commonSeps(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 func LogFormatUtil__m_getF_2__pSS this_v, p_className, p_functionName
@@ -180,78 +180,78 @@ func LogFormatUtil__m_getF_2__pSS this_v, p_className, p_functionName
     l_stringBuffer = 0
     l_className = p_className
     l_functionName = p_functionName
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_TIME(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_getAsString_0(LogFormatUtil__uget_timeStampUtil(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_CLASS_NAME(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, l_className)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_FUNCTION_CALL(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, l_functionName)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_stringBuffer
-    return 0
-    return 0
-func LogFormatUtil__m_getO_1__pO this_v, p_exception
-    l_exception = 0
-    l_stringBuffer = 0
-    l_exceptionAsString = 0
-    l_exception = p_exception
-    if ((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this_v))) != 0)
         l_stringBuffer = StringMaker__new_0()
         if (jexc != 0)
             return 0
         ok
-        jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_LOG_ERROR(this_v))
+        jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_TIME(this_v))
         if (jexc != 0)
             return 0
         ok
-        l_exceptionAsString = jm_toString_0(l_exception)
+        jm_append_1__hS(l_stringBuffer, jm_getAsString_0(LogFormatUtil__uget_timeStampUtil(this_v)))
         if (jexc != 0)
             return 0
         ok
-        jm_append_1__hS(l_stringBuffer, l_exceptionAsString)
+        jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_CLASS_NAME(this_v))
         if (jexc != 0)
             return 0
         ok
-        jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_STACK_TRACE(this_v))
+        jm_append_1__hS(l_stringBuffer, l_className)
         if (jexc != 0)
             return 0
         ok
+        jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_FUNCTION_CALL(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, l_functionName)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_stringBuffer
+    return 0
+    return 0
+func LogFormatUtil__m_getO_1__pO__xAny this_v, p_exception
+    l_exception = 0
+    l_stringBuffer = 0
+    l_exceptionAsString = 0
+    l_exception = p_exception
         if ((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this_v))) != 0)
-            jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO(LogFormatUtil__uget_exceptionUtil(this_v), l_exception))
+            l_stringBuffer = StringMaker__new_0()
             if (jexc != 0)
                 return 0
             ok
+            jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_LOG_ERROR(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            l_exceptionAsString = jm_toString_0(l_exception)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, l_exceptionAsString)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_STACK_TRACE(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            if ((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this_v))) != 0)
+                jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this_v), l_exception))
+                if (jexc != 0)
+                    return 0
+                ok
+            else
+                jm_append_1__hS(l_stringBuffer, jgetf_NULL_STRING(LogFormatUtil__uget_stringUtil(this_v)))
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
+            return jm_toString_0(l_stringBuffer)
         else
-            jm_append_1__hS(l_stringBuffer, jgetf_NULL_STRING(LogFormatUtil__uget_stringUtil(this_v)))
-            if (jexc != 0)
-                return 0
-            ok
+            return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
         ok
-        return jm_toString_0(l_stringBuffer)
-    else
-        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

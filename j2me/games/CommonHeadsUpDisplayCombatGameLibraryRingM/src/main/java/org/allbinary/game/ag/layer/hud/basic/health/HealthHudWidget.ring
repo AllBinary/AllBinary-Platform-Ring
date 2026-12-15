@@ -57,38 +57,38 @@ func HealthHudWidget__init_4 this_v, p_animationInterface, p_healthInterface, p_
     l_healthInterface = p_healthInterface
     l_location = p_location
     l_direction = p_direction
-    BasicHud__init_4(this_v, l_location, l_direction, 2, jgetf_WHITE(BasicColorFactory__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    HealthHudWidget__initFields(this_v)
-    HealthHudWidget__uset_animationInterface(this_v, l_animationInterface)
-    HealthHudWidget__uset_healthInterface(this_v, l_healthInterface)
-    jm_addListener_1__hO(HealthHudWidget__uget_healthInterface(this_v), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    HealthHudWidget__uset_healthScale(this_v, ji(((jidiv(jm_getMaxHealth_0(HealthHudWidget__uget_healthInterface(this_v)), 6)) + 1)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_onHealthChange_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    HealthHudWidget__uset_updateMaxWidth(this_v, ji(jr_imul(jm_getMaxHealth_0(l_healthInterface), 16)))
-    if (jexc != 0)
-        return 0
-    ok
-    HealthHudWidget__uset_updateMaxHeight(this_v, 16)
-    HealthHudWidget__uset_xArray(this_v, jr_newArray(30))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_update_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicHud__init_4(this_v, l_location, l_direction, 2, jgetf_WHITE(BasicColorFactory__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        HealthHudWidget__initFields(this_v)
+        HealthHudWidget__uset_animationInterface(this_v, l_animationInterface)
+        HealthHudWidget__uset_healthInterface(this_v, l_healthInterface)
+        jm_addListener_1__hO(HealthHudWidget__uget_healthInterface(this_v), this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        HealthHudWidget__uset_healthScale(this_v, ji(((jidiv(jm_getMaxHealth_0(HealthHudWidget__uget_healthInterface(this_v)), 6)) + 1)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_onHealthChange_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        HealthHudWidget__uset_updateMaxWidth(this_v, ji(jr_imul(jm_getMaxHealth_0(l_healthInterface), 16)))
+        if (jexc != 0)
+            return 0
+        ok
+        HealthHudWidget__uset_updateMaxHeight(this_v, 16)
+        HealthHudWidget__uset_xArray(this_v, jr_newArray(30))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_update_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func HealthHudWidget__new_4 p_animationInterface, p_healthInterface, p_location, p_direction
@@ -104,91 +104,91 @@ func HealthHudWidget__new_4 p_animationInterface, p_healthInterface, p_location,
 func HealthHudWidget__m_update_0 this_v
     l_index = 0
     jfirst_N70183 = 0
-    if ((HealthHudWidget__uget_xArray(this_v) != 0) != 0)
-        l_index = 0
-        jfirst_N70183 = 1
-        while 1
-            if (not (jfirst_N70183 != 0))
-                l_index = ji((l_index + 1))
-            ok
-            jfirst_N70183 = 0
-            if (not ((l_index < jr_alen(HealthHudWidget__uget_xArray(this_v))) != 0))
-                exit
-            ok
-            jr_aset(HealthHudWidget__uget_xArray(this_v), l_index, ji((jm_getX_0(this_v) + (ji(jr_imul(l_index, 16))))))
+        if ((HealthHudWidget__uget_xArray(this_v) != 0) != 0)
+            l_index = 0
+            jfirst_N70183 = 1
+            while 1
+                if (not (jfirst_N70183 != 0))
+                    l_index = ji((l_index + 1))
+                ok
+                jfirst_N70183 = 0
+                if (not ((l_index < jr_alen(HealthHudWidget__uget_xArray(this_v))) != 0))
+                    exit
+                ok
+                jr_aset(HealthHudWidget__uget_xArray(this_v), l_index, ji((jm_getX_0(this_v) + (ji(jr_imul(l_index, 16))))))
+                if (jexc != 0)
+                    exit
+                ok
+            end
             if (jexc != 0)
-                exit
+                return 0
             ok
-        end
-        if (jexc != 0)
-            return 0
         ok
-    ok
     return 0
     return 0
 func HealthHudWidget__m_setX_1__pI this_v, p_x
     l_x = 0
     l_x = p_x
-    BasicHud__m_setX_1__hI(this_v, l_x)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_update_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicHud__m_setX_1__hI(this_v, l_x)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_update_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func HealthHudWidget__m_onHealthChange_0 this_v
-    HealthHudWidget__uset_max(this_v, (jidiv(jm_getHealth_0(HealthHudWidget__uget_healthInterface(this_v)), HealthHudWidget__uget_healthScale(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
-    HealthHudWidget__uset_timeDelayHelper(this_v, NoTimeDelayHelper__sget_SINGLETON())
-    if ((((HealthHudWidget__uget_max(this_v) <= 1) != 0) and (jm_isAlive_0(HealthHudWidget__uget_healthInterface(this_v)) != 0)) != 0)
-        HealthHudWidget__uset_max(this_v, 1)
-        if ((ji((HealthHudWidget__uget_healthScale(this_v) - jm_getHealth_0(HealthHudWidget__uget_healthInterface(this_v)))) > jidiv((ji(jr_imul(HealthHudWidget__uget_healthScale(this_v), 2))), 3)) != 0)
-            HealthHudWidget__uset_timeDelayHelper(this_v, HealthHudWidget__uget_slowBeatTimeDelayHelper(this_v))
-        but ((ji((HealthHudWidget__uget_healthScale(this_v) - jm_getHealth_0(HealthHudWidget__uget_healthInterface(this_v)))) > jidiv(HealthHudWidget__uget_healthScale(this_v), 3)) != 0)
-            HealthHudWidget__uset_timeDelayHelper(this_v, HealthHudWidget__uget_mediumBeatTimeDelayHelper(this_v))
-        else
-            HealthHudWidget__uset_timeDelayHelper(this_v, HealthHudWidget__uget_fastBeatTimeDelayHelper(this_v))
+        HealthHudWidget__uset_max(this_v, (jidiv(jm_getHealth_0(HealthHudWidget__uget_healthInterface(this_v)), HealthHudWidget__uget_healthScale(this_v))))
+        if (jexc != 0)
+            return 0
         ok
-    ok
+        HealthHudWidget__uset_timeDelayHelper(this_v, NoTimeDelayHelper__sget_SINGLETON())
+        if ((((HealthHudWidget__uget_max(this_v) <= 1) != 0) and (jm_isAlive_0(HealthHudWidget__uget_healthInterface(this_v)) != 0)) != 0)
+            HealthHudWidget__uset_max(this_v, 1)
+            if ((ji((HealthHudWidget__uget_healthScale(this_v) - jm_getHealth_0(HealthHudWidget__uget_healthInterface(this_v)))) > jidiv((ji(jr_imul(HealthHudWidget__uget_healthScale(this_v), 2))), 3)) != 0)
+                HealthHudWidget__uset_timeDelayHelper(this_v, HealthHudWidget__uget_slowBeatTimeDelayHelper(this_v))
+            but ((ji((HealthHudWidget__uget_healthScale(this_v) - jm_getHealth_0(HealthHudWidget__uget_healthInterface(this_v)))) > jidiv(HealthHudWidget__uget_healthScale(this_v), 3)) != 0)
+                HealthHudWidget__uset_timeDelayHelper(this_v, HealthHudWidget__uget_mediumBeatTimeDelayHelper(this_v))
+            else
+                HealthHudWidget__uset_timeDelayHelper(this_v, HealthHudWidget__uget_fastBeatTimeDelayHelper(this_v))
+            ok
+        ok
     return 0
     return 0
-func HealthHudWidget__m_paint_1__pO this_v, p_graphics
+func HealthHudWidget__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_index = 0
     jfirst_N71174 = 0
     l_graphics = p_graphics
-    jm_process_1__hO(HealthHudWidget__uget_myFontProcessor(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N71174 = 1
-    while 1
-        if (not (jfirst_N71174 != 0))
-            l_index = ji((l_index + 1))
+        jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
         ok
-        jfirst_N71174 = 0
-        if (not ((l_index < HealthHudWidget__uget_max(this_v)) != 0))
-            exit
-        ok
-        if (jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(this_v), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(this_v))) != 0)
-            jm_paintXY_3__hOII(HealthHudWidget__uget_animationInterface(this_v), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this_v), l_index), jm_getY_0(this_v))
-            if (jexc != 0)
+        l_index = 0
+        jfirst_N71174 = 1
+        while 1
+            if (not (jfirst_N71174 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N71174 = 0
+            if (not ((l_index < HealthHudWidget__uget_max(this_v)) != 0))
                 exit
             ok
+            if (jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(this_v), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(this_v))) != 0)
+                jm_paintXY_3__hOII__xGraphics_int_int(HealthHudWidget__uget_animationInterface(this_v), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this_v), l_index), jm_getY_0(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func HealthHudWidget__m_paintThreed_1__pO this_v, p_graphics
+func HealthHudWidget__m_paintThreed_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0

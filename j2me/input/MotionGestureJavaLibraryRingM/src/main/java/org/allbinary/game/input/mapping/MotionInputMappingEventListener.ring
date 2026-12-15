@@ -34,7 +34,7 @@ func MotionInputMappingEventListener__init_0 this_v
     ok
     return MotionInputMappingEventListener__initFields(this_v)
     return 0
-func MotionInputMappingEventListener__new_0
+func MotionInputMappingEventListener__new_0 
     this_v = 0
     MotionInputMappingEventListener__clinit()
     this_v = jnew(jcid_MotionInputMappingEventListener, jsize_MotionInputMappingEventListener)
@@ -44,26 +44,26 @@ func MotionInputMappingEventListener__new_0
     ok
     return this_v
     return 0
-func MotionInputMappingEventListener__m_onEvent_1__pO this_v, p_eventObject
+func MotionInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
     l_eventObject = 0
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func MotionInputMappingEventListener__m_onInputMappingEvent_1__pO this_v, p_inputMappingEvent
+func MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent this_v, p_inputMappingEvent
     l_inputMappingEvent = 0
     l_inputMappingEvent = p_inputMappingEvent
-    jm_updateAll_0(GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_updateAll_1__hU(BasicTouchInputFactory__s_getInstance_0(), jm_getInputToGameKeyMapping_0(l_inputMappingEvent))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_updateAll_0(GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_updateAll_1__hU(BasicTouchInputFactory__s_getInstance_0(), jm_getInputToGameKeyMapping_0(l_inputMappingEvent))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

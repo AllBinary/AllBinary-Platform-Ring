@@ -43,14 +43,14 @@ func ImageRotationAnimationFactory__init_7 this_v, p_image, p_width, p_height, p
     l_dy = p_dy
     l_angleIncrement = p_angleIncrement
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    BaseImageAnimationFactory__init_7(this_v, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_width, l_height, 0, 0, l_animationBehaviorFactory)
-    if (jexc != 0)
-        return 0
-    ok
-    ImageRotationAnimationFactory__initFields(this_v)
-    ImageRotationAnimationFactory__uset_angleIncrement(this_v, l_angleIncrement)
-    jsetf_dx(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_v), l_dx)
-    jsetf_dy(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_v), l_dy)
+        BaseImageAnimationFactory__init_7(this_v, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_width, l_height, 0, 0, l_animationBehaviorFactory)
+        if (jexc != 0)
+            return 0
+        ok
+        ImageRotationAnimationFactory__initFields(this_v)
+        ImageRotationAnimationFactory__uset_angleIncrement(this_v, l_angleIncrement)
+        jsetf_dx(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_v), l_dx)
+        jsetf_dy(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_v), l_dy)
     return 0
     return 0
 func ImageRotationAnimationFactory__new_7 p_image, p_width, p_height, p_dx, p_dy, p_angleIncrement, p_animationBehaviorFactory
@@ -66,19 +66,19 @@ func ImageRotationAnimationFactory__new_7 p_image, p_width, p_height, p_dx, p_dy
 func ImageRotationAnimationFactory__m_getInstance_1__pI this_v, p_instanceId
     l_instanceId = 0
     l_instanceId = p_instanceId
-    if ((((jgetf_dx(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)) != 0) != 0) or ((jgetf_dy(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)) != 0) != 0)) != 0)
-        jm_processAdjust_1__hO(ImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this_v), this_v)
-        if (jexc != 0)
-            return 0
+        if ((((jgetf_dx(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)) != 0) != 0) or ((jgetf_dy(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)) != 0) != 0)) != 0)
+            jm_processAdjust_1__hO(ImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this_v), this_v)
+            if (jexc != 0)
+                return 0
+            ok
+            return AdjustedImageBaseRotationAnimation__new_6(jm_getImage_0(this_v), AngleInfo__s_getInstance_1__hI(ImageRotationAnimationFactory__uget_angleIncrement(this_v)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jgetf_dx(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_dy(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jm_getOrCreateInstance_0(ImageRotationAnimationFactory__uget_animationBehaviorFactory(this_v)))
+        else
+            return ImageBaseRotationAnimation__new_4(jm_getImage_0(this_v), AngleInfo__s_getInstance_1__hI(ImageRotationAnimationFactory__uget_angleIncrement(this_v)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(ImageRotationAnimationFactory__uget_animationBehaviorFactory(this_v)))
         ok
-        return AdjustedImageBaseRotationAnimation__new_6(jm_getImage_0(this_v), AngleInfo__s_getInstance_1__hI(ImageRotationAnimationFactory__uget_angleIncrement(this_v)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jgetf_dx(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_dy(ImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jm_getOrCreateInstance_0(ImageRotationAnimationFactory__uget_animationBehaviorFactory(this_v)))
-    else
-        return ImageBaseRotationAnimation__new_4(jm_getImage_0(this_v), AngleInfo__s_getInstance_1__hI(ImageRotationAnimationFactory__uget_angleIncrement(this_v)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(ImageRotationAnimationFactory__uget_animationBehaviorFactory(this_v)))
-    ok
     return 0
     return 0
 func ImageRotationAnimationFactory__m_getAngleIncrementP_0 this_v
-    return ImageRotationAnimationFactory__uget_angleIncrement(this_v)
+        return ImageRotationAnimationFactory__uget_angleIncrement(this_v)
     return 0
     return 0
 

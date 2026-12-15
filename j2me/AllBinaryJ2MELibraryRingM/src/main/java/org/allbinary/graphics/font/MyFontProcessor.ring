@@ -45,7 +45,7 @@ func MyFontProcessor__init_0 this_v
     ok
     return MyFontProcessor__initFields(this_v)
     return 0
-func MyFontProcessor__new_0
+func MyFontProcessor__new_0 
     this_v = 0
     MyFontProcessor__clinit()
     this_v = jnew(jcid_MyFontProcessor, jsize_MyFontProcessor)
@@ -59,7 +59,7 @@ func MyFontProcessor__s_defaultCharWidth_1__pO p_font
     l_font = 0
     MyFontProcessor__clinit()
     l_font = p_font
-    return jm_charWidth_1__hC(l_font, 67)
+        return jm_charWidth_1__hC(l_font, 67)
     return 0
     return 0
 func MyFontProcessor__s_defaultStringWidth_2__pOI p_font, p_size
@@ -68,15 +68,15 @@ func MyFontProcessor__s_defaultStringWidth_2__pOI p_font, p_size
     MyFontProcessor__clinit()
     l_font = p_font
     l_size = p_size
-    return ji(jr_imul(MyFontProcessor__s_defaultCharWidth_1__hO(l_font), l_size))
+        return ji(jr_imul(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font), l_size))
     return 0
     return 0
 func MyFontProcessor__s_getInstance_0
     MyFontProcessor__clinit()
-    return MyFontProcessor__sget_instance()
+        return MyFontProcessor__sget_instance()
     return 0
     return 0
-func MyFontProcessor__m_process_1__pO this_v, p_graphics
+func MyFontProcessor__m_process_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0

@@ -105,7 +105,7 @@ func AbeClientInformationData__initFields this_v
     return 0
 func AbeClientInformationData__s_getInstance_0
     AbeClientInformationData__clinit()
-    return AbeClientInformationData__sget_instance()
+        return AbeClientInformationData__sget_instance()
     return 0
     return 0
 func AbeClientInformationData__init_0 this_v
@@ -116,7 +116,7 @@ func AbeClientInformationData__init_0 this_v
     AbeClientInformationData__initFields(this_v)
     return 0
     return 0
-func AbeClientInformationData__new_0
+func AbeClientInformationData__new_0 
     this_v = 0
     AbeClientInformationData__clinit()
     this_v = jnew(jcid_AbeClientInformationData, jsize_AbeClientInformationData)

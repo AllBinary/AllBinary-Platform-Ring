@@ -34,7 +34,7 @@ func CustomGameMenuUtil__init_0 this_v
     ok
     return CustomGameMenuUtil__initFields(this_v)
     return 0
-func CustomGameMenuUtil__new_0
+func CustomGameMenuUtil__new_0 
     this_v = 0
     CustomGameMenuUtil__clinit()
     this_v = jnew(jcid_CustomGameMenuUtil, jsize_CustomGameMenuUtil)
@@ -49,18 +49,18 @@ func CustomGameMenuUtil__s_add_1__pO p_canvas
     l_gameCommandsFactory = 0
     CustomGameMenuUtil__clinit()
     l_canvas = p_canvas
-    l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (AppletUtil__s_isAppletLoader_1__hO(l_canvas) != 0)
-    but (J2MEUtil__s_isHTML_0() != 0)
-    else
-        jm_addCommand_1__hU(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory))
+        l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    ok
+        if (AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas) != 0)
+        but (J2MEUtil__s_isHTML_0() != 0)
+        else
+            jm_addCommand_1__hU(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 

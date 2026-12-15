@@ -19,13 +19,13 @@ func EGLConfig__init_0 this_v
         return 0
     ok
     EGLConfig__initFields(this_v)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func EGLConfig__new_0
+func EGLConfig__new_0 
     this_v = 0
     EGLConfig__clinit()
     this_v = jnew(jcid_EGLConfig, jsize_EGLConfig)

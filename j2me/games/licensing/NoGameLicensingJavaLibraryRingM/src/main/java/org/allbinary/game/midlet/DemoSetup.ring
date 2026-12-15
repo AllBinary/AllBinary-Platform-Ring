@@ -34,7 +34,7 @@ func DemoSetup__init_0 this_v
     ok
     return DemoSetup__initFields(this_v)
     return 0
-func DemoSetup__new_0
+func DemoSetup__new_0 
     this_v = 0
     DemoSetup__clinit()
     this_v = jnew(jcid_DemoSetup, jsize_DemoSetup)
@@ -44,7 +44,7 @@ func DemoSetup__new_0
     ok
     return this_v
     return 0
-func DemoSetup__m_init_1__pO this_v, p_gameMidlet
+func DemoSetup__m_init_1__pO__xGameMidlet this_v, p_gameMidlet
     l_gameMidlet = 0
     l_gameMidlet = p_gameMidlet
     return 0

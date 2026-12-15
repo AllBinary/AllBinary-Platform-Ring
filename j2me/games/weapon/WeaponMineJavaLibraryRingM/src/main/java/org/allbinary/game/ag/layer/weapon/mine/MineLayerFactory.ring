@@ -36,7 +36,7 @@ func MineLayerFactory__init_1 this_v, p_viewPositionFactoryInterface
         return 0
     ok
     MineLayerFactory__initFields(this_v)
-    MineLayerFactory__uset_viewPositionFactoryInterface(this_v, l_viewPositionFactoryInterface)
+        MineLayerFactory__uset_viewPositionFactoryInterface(this_v, l_viewPositionFactoryInterface)
     return 0
     return 0
 func MineLayerFactory__new_1 p_viewPositionFactoryInterface
@@ -50,7 +50,7 @@ func MineLayerFactory__new_1 p_viewPositionFactoryInterface
     return this_v
     return 0
 func MineLayerFactory__m_getInstance_0 this_v
-    return MineLayer__new_1(jm_getInstance_0(MineLayerFactory__uget_viewPositionFactoryInterface(this_v)))
+        return MineLayer__new_1(jm_getInstance_0(MineLayerFactory__uget_viewPositionFactoryInterface(this_v)))
     return 0
     return 0
 

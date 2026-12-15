@@ -41,15 +41,15 @@ func AdjustedImageBaseRotationAnimation__init_6 this_v, p_image, p_angleInfo, p_
     l_dx = p_dx
     l_dy = p_dy
     l_animationBehavior = p_animationBehavior
-    ImageBaseRotationAnimation__init_4(this_v, l_image, l_angleInfo, l_totalAngle, l_animationBehavior)
-    if (jexc != 0)
-        return 0
-    ok
-    AdjustedImageBaseRotationAnimation__initFields(this_v)
-    jm_init_2__hII(this_v, l_dx, l_dy)
-    if (jexc != 0)
-        return 0
-    ok
+        ImageBaseRotationAnimation__init_4(this_v, l_image, l_angleInfo, l_totalAngle, l_animationBehavior)
+        if (jexc != 0)
+            return 0
+        ok
+        AdjustedImageBaseRotationAnimation__initFields(this_v)
+        jm_init_2__hII(this_v, l_dx, l_dy)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func AdjustedImageBaseRotationAnimation__new_6 p_image, p_angleInfo, p_totalAngle, p_dx, p_dy, p_animationBehavior
@@ -67,21 +67,21 @@ func AdjustedImageBaseRotationAnimation__m_init_2__pII this_v, p_dx, p_dy
     l_dy = 0
     l_dx = p_dx
     l_dy = p_dy
-    AdjustedImageBaseRotationAnimation__uset_dx(this_v, l_dx)
-    AdjustedImageBaseRotationAnimation__uset_dy(this_v, l_dy)
+        AdjustedImageBaseRotationAnimation__uset_dx(this_v, l_dx)
+        AdjustedImageBaseRotationAnimation__uset_dy(this_v, l_dy)
     return 0
     return 0
-func AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
+func AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int this_v, p_graphics, p_x, p_y
     l_graphics = 0
     l_x = 0
     l_y = 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    ImageBaseRotationAnimation__m_paintXY_3__hOII(this_v, l_graphics, ji((l_x + AdjustedImageBaseRotationAnimation__uget_dx(this_v))), ji((l_y + AdjustedImageBaseRotationAnimation__uget_dy(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        ImageBaseRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int(this_v, l_graphics, ji((l_x + AdjustedImageBaseRotationAnimation__uget_dx(this_v))), ji((l_y + AdjustedImageBaseRotationAnimation__uget_dy(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

@@ -46,11 +46,11 @@ func MineLayer__initFields this_v
 func MineLayer__init_1 this_v, p_viewPosition
     l_viewPosition = 0
     l_viewPosition = p_viewPosition
-    SimpleWeaponLayer__init_8(this_v, MineLayer__sget_NAME(), RemoteInfo__sget_REMOTE_INFO(), ((-1)), jm_getMovmentInstance_0(NoMovementFactory__s_getInstance_0()), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(MineWeaponResources__s_getInstance_0())), 0), SimpleWeaponLayer__s_createDestroyed_0(), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 10, 10), l_viewPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    MineLayer__initFields(this_v)
+        SimpleWeaponLayer__init_8(this_v, MineLayer__sget_NAME(), RemoteInfo__sget_REMOTE_INFO(), ((-1)), jm_getMovmentInstance_0(NoMovementFactory__s_getInstance_0()), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(MineWeaponResources__s_getInstance_0())), 0), SimpleWeaponLayer__s_createDestroyed_0(), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 10, 10), l_viewPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        MineLayer__initFields(this_v)
     return 0
     return 0
 func MineLayer__new_1 p_viewPosition
@@ -70,18 +70,18 @@ func MineLayer__m_initXYZ_3__pIII this_v, p_x, p_y, p_z
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    jm_setPosition_3__hIII(this_v, ji((l_x + 5)), ji((l_y + 5)), l_z)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addListener_1__hO(MineLayer__uget_viewPositionEventHandler(this_v), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), DropWeaponSound__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setPosition_3__hIII(this_v, ji((l_x + 5)), ji((l_y + 5)), l_z)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addListener_1__hO__xAllBinaryLayer(MineLayer__uget_viewPositionEventHandler(this_v), this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), DropWeaponSound__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func MineLayer__m_damage_2__pII this_v, p_damage, p_damageType
@@ -89,35 +89,35 @@ func MineLayer__m_damage_2__pII this_v, p_damage, p_damageType
     l_damageType = 0
     l_damage = p_damage
     l_damageType = p_damageType
-    MineLayer__uset_totalDamage(this_v, ji((jm_getInitDamage_0(this_v) + 1)))
-    if (jexc != 0)
-        return 0
-    ok
+        MineLayer__uset_totalDamage(this_v, ji((jm_getInitDamage_0(this_v) + 1)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func MineLayer__m_getDamage_1__pI this_v, p_damageType
     l_damageType = 0
     l_damageType = p_damageType
-    SimpleWeaponLayer__m_getDamage_1__hI(this_v, l_damageType)
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_getInitDamage_0(this_v)
+        SimpleWeaponLayer__m_getDamage_1__hI(this_v, l_damageType)
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_getInitDamage_0(this_v)
     return 0
     return 0
 func MineLayer__m_setDestroyed_1__pZ this_v, p_destroyed
     l_destroyed = 0
     l_destroyed = p_destroyed
-    SimpleWeaponLayer__m_setDestroyed_1__hZ(this_v, l_destroyed)
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isDestroyed_0(this_v) != 0)
-        jm_removeListener_1__hO(MineLayer__uget_viewPositionEventHandler(this_v), this_v)
+        SimpleWeaponLayer__m_setDestroyed_1__hZ(this_v, l_destroyed)
         if (jexc != 0)
             return 0
         ok
-    ok
+        if (jm_isDestroyed_0(this_v) != 0)
+            jm_removeListener_1__hO(MineLayer__uget_viewPositionEventHandler(this_v), this_v)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

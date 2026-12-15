@@ -50,7 +50,7 @@ func NullGameCanvasRunnable__init_0 this_v
     ok
     return NullGameCanvasRunnable__initFields(this_v)
     return 0
-func NullGameCanvasRunnable__new_0
+func NullGameCanvasRunnable__new_0 
     this_v = 0
     NullGameCanvasRunnable__clinit()
     this_v = jnew(jcid_NullGameCanvasRunnable, jsize_NullGameCanvasRunnable)
@@ -61,15 +61,15 @@ func NullGameCanvasRunnable__new_0
     return this_v
     return 0
 func NullGameCanvasRunnable__m_getTitle_0 this_v
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 func NullGameCanvasRunnable__m_isInitialized_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullGameCanvasRunnable__m_isPaused_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullGameCanvasRunnable__m_unPause_0 this_v
@@ -79,7 +79,7 @@ func NullGameCanvasRunnable__m_pause_0 this_v
     return 0
     return 0
 func NullGameCanvasRunnable__m_isHighScoreSubmitted_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullGameCanvasRunnable__m_setHighScoreSubmitted_1__pZ this_v, p_highScoreSubmitted
@@ -91,57 +91,57 @@ func NullGameCanvasRunnable__m_processGameOver_0 this_v
     return 0
     return 0
 func NullGameCanvasRunnable__m_isGameOver_0 this_v
+        return 0
     return 0
     return 0
-    return 0
-func NullGameCanvasRunnable__m_initCommands_1__pO this_v, p_cmdListener
+func NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener this_v, p_cmdListener
     l_cmdListener = 0
     l_cmdListener = p_cmdListener
     return 0
     return 0
 func NullGameCanvasRunnable__m_getCurrentStateHashtable_0 this_v
-    return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
+        return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
     return 0
     return 0
 func NullGameCanvasRunnable__m_getLoadStateHashtable_0 this_v
-    return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
+        return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
     return 0
     return 0
-func NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO this_v, p_hashtable
+func NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable this_v, p_hashtable
     l_hashtable = 0
     l_hashtable = p_hashtable
     return 0
     return 0
 func NullGameCanvasRunnable__m_getType_0 this_v
-    return ((-1))
+        return ((-1))
     return 0
     return 0
-func NullGameCanvasRunnable__m_setGameState_1__pO this_v, p_gameState
+func NullGameCanvasRunnable__m_setGameState_1__pO__xGameState this_v, p_gameState
     l_gameState = 0
     l_gameState = p_gameState
     return 0
     return 0
 func NullGameCanvasRunnable__m_getGameState_0 this_v
-    return jgetf_NO_GAME_STATE(NullGameCanvasRunnable__uget_gameStateFactory(this_v))
+        return jgetf_NO_GAME_STATE(NullGameCanvasRunnable__uget_gameStateFactory(this_v))
     return 0
     return 0
-func NullGameCanvasRunnable__m_itemStateChanged_1__pO this_v, p_item
+func NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem this_v, p_item
     l_item = 0
     l_item = p_item
     return 0
     return 0
-func NullGameCanvasRunnable__m_paint_1__pO this_v, p_graphics
+func NullGameCanvasRunnable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0
     return 0
-func NullGameCanvasRunnable__m_paintThreed_1__pO this_v, p_graphics
+func NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0
     return 0
 func NullGameCanvasRunnable__m_isRunning_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullGameCanvasRunnable__m_setRunning_1__pZ this_v, p_isRunning
@@ -149,7 +149,7 @@ func NullGameCanvasRunnable__m_setRunning_1__pZ this_v, p_isRunning
     l_isRunning = p_isRunning
     return 0
     return 0
-func NullGameCanvasRunnable__m_setThread_1__pO this_v, p_thread
+func NullGameCanvasRunnable__m_setThread_1__pO__xThread this_v, p_thread
     l_thread = 0
     l_thread = p_thread
     return 0

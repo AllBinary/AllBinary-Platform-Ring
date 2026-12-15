@@ -45,7 +45,7 @@ func ItemPaintableFactory__init_0 this_v
     ok
     return ItemPaintableFactory__initFields(this_v)
     return 0
-func ItemPaintableFactory__new_0
+func ItemPaintableFactory__new_0 
     this_v = 0
     ItemPaintableFactory__clinit()
     this_v = jnew(jcid_ItemPaintableFactory, jsize_ItemPaintableFactory)
@@ -57,13 +57,13 @@ func ItemPaintableFactory__new_0
     return 0
 func ItemPaintableFactory__s_getInstance_0
     ItemPaintableFactory__clinit()
-    return ItemPaintableFactory__sget_instance()
+        return ItemPaintableFactory__sget_instance()
     return 0
     return 0
-func ItemPaintableFactory__m_getInstanceItemPaintable_1__pO this_v, p_paintableForm
+func ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm this_v, p_paintableForm
     l_paintableForm = 0
     l_paintableForm = p_paintableForm
-    return ItemPaintableFactory__sget_instance()
+        return ItemPaintableFactory__sget_instance()
     return 0
     return 0
 

@@ -51,7 +51,7 @@ func BasicDecimal__s_createBigDecimal_1__pO p_bigDecimal
     l_bigDecimal = 0
     BasicDecimal__clinit()
     l_bigDecimal = p_bigDecimal
-    return BasicDecimal__new_1(jm_getUnscaled_0(l_bigDecimal))
+        return BasicDecimal__new_1(jm_getUnscaled_0(l_bigDecimal))
     return 0
     return 0
 func BasicDecimal__init_1 this_v, p_units
@@ -62,11 +62,11 @@ func BasicDecimal__init_1 this_v, p_units
         return 0
     ok
     BasicDecimal__initFields(this_v)
-    BasicDecimal__uset_units(this_v, l_units)
-    jm_updateScaled_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicDecimal__uset_units(this_v, l_units)
+        jm_updateScaled_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicDecimal__new_1 p_units
@@ -82,190 +82,190 @@ func BasicDecimal__new_1 p_units
 func BasicDecimal__m_setint_1__pI this_v, p_value
     l_value = 0
     l_value = p_value
-    BasicDecimal__uset_units(this_v, l_value)
-    jm_updateScaled_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicDecimal__uset_units(this_v, l_value)
+        jm_updateScaled_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicDecimal__m_setlong_1__pL this_v, p_value
     l_value = 0
     l_value = p_value
-    BasicDecimal__uset_units(this_v, l_value)
-    jm_updateScaled_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicDecimal__uset_units(this_v, l_value)
+        jm_updateScaled_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func BasicDecimal__m_set_1__pO this_v, p_bigDecimal
+func BasicDecimal__m_set_1__pO__xBasicDecimal this_v, p_bigDecimal
     l_bigDecimal = 0
     l_bigDecimal = p_bigDecimal
-    BasicDecimal__uset_units(this_v, jm_getUnscaled_0(l_bigDecimal))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_updateScaled_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicDecimal__uset_units(this_v, jm_getUnscaled_0(l_bigDecimal))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_updateScaled_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicDecimal__m_addint_1__pI this_v, p_value
     l_value = 0
     l_value = p_value
-    BasicDecimal__uset_units(this_v, jladd(BasicDecimal__uget_units(this_v), l_value))
-    jm_updateScaled_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicDecimal__uset_units(this_v, jladd(BasicDecimal__uget_units(this_v), l_value))
+        jm_updateScaled_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicDecimal__m_addlong_1__pL this_v, p_value
     l_value = 0
     l_value = p_value
-    BasicDecimal__uset_units(this_v, jladd(BasicDecimal__uget_units(this_v), l_value))
-    jm_updateScaled_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicDecimal__uset_units(this_v, jladd(BasicDecimal__uget_units(this_v), l_value))
+        jm_updateScaled_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func BasicDecimal__m_add_1__pO this_v, p_bigDecimal
+func BasicDecimal__m_add_1__pO__xBasicDecimal this_v, p_bigDecimal
     l_bigDecimal = 0
     l_bigDecimal = p_bigDecimal
-    BasicDecimal__uset_units(this_v, jladd(BasicDecimal__uget_units(this_v), jm_getUnscaled_0(l_bigDecimal)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_updateScaled_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicDecimal__uset_units(this_v, jladd(BasicDecimal__uget_units(this_v), jm_getUnscaled_0(l_bigDecimal)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_updateScaled_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicDecimal__m_subtractint_1__pI this_v, p_value
     l_value = 0
     l_value = p_value
-    BasicDecimal__uset_units(this_v, jlsub(BasicDecimal__uget_units(this_v), l_value))
-    jm_updateScaled_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicDecimal__uset_units(this_v, jlsub(BasicDecimal__uget_units(this_v), l_value))
+        jm_updateScaled_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicDecimal__m_subtractlong_1__pL this_v, p_value
     l_value = 0
     l_value = p_value
-    BasicDecimal__uset_units(this_v, jlsub(BasicDecimal__uget_units(this_v), l_value))
-    jm_updateScaled_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicDecimal__uset_units(this_v, jlsub(BasicDecimal__uget_units(this_v), l_value))
+        jm_updateScaled_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func BasicDecimal__m_subtract_1__pO this_v, p_bigDecimal
+func BasicDecimal__m_subtract_1__pO__xBasicDecimal this_v, p_bigDecimal
     l_bigDecimal = 0
     l_bigDecimal = p_bigDecimal
-    BasicDecimal__uset_units(this_v, jlsub(BasicDecimal__uget_units(this_v), jm_getUnscaled_0(l_bigDecimal)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_updateScaled_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicDecimal__uset_units(this_v, jlsub(BasicDecimal__uget_units(this_v), jm_getUnscaled_0(l_bigDecimal)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_updateScaled_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicDecimal__m_multiplyint_1__pI this_v, p_value
     l_value = 0
     l_value = p_value
-    BasicDecimal__uset_units(this_v, jlmul(BasicDecimal__uget_units(this_v), l_value))
-    jm_updateScaled_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicDecimal__uset_units(this_v, jlmul(BasicDecimal__uget_units(this_v), l_value))
+        jm_updateScaled_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicDecimal__m_multiplylong_1__pL this_v, p_value
     l_value = 0
     l_value = p_value
-    BasicDecimal__uset_units(this_v, jlmul(BasicDecimal__uget_units(this_v), l_value))
-    jm_updateScaled_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicDecimal__uset_units(this_v, jlmul(BasicDecimal__uget_units(this_v), l_value))
+        jm_updateScaled_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func BasicDecimal__m_multiply_1__pO this_v, p_bigDecimal
+func BasicDecimal__m_multiply_1__pO__xBasicDecimal this_v, p_bigDecimal
     l_bigDecimal = 0
     l_bigDecimal = p_bigDecimal
-    BasicDecimal__uset_units(this_v, jlmul(BasicDecimal__uget_units(this_v), jm_getUnscaled_0(l_bigDecimal)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_updateScaled_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicDecimal__uset_units(this_v, jlmul(BasicDecimal__uget_units(this_v), jm_getUnscaled_0(l_bigDecimal)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_updateScaled_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicDecimal__m_divideint_1__pI this_v, p_value
     l_value = 0
     l_value = p_value
-    BasicDecimal__uset_units(this_v, jldiv(BasicDecimal__uget_units(this_v), l_value))
-    jm_updateScaled_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicDecimal__uset_units(this_v, jldiv(BasicDecimal__uget_units(this_v), l_value))
+        jm_updateScaled_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicDecimal__m_dividelong_1__pL this_v, p_value
     l_value = 0
     l_value = p_value
-    BasicDecimal__uset_units(this_v, jldiv(BasicDecimal__uget_units(this_v), l_value))
-    jm_updateScaled_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicDecimal__uset_units(this_v, jldiv(BasicDecimal__uget_units(this_v), l_value))
+        jm_updateScaled_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func BasicDecimal__m_divide_1__pO this_v, p_bigDecimal
+func BasicDecimal__m_divide_1__pO__xBasicDecimal this_v, p_bigDecimal
     l_bigDecimal = 0
     l_bigDecimal = p_bigDecimal
-    BasicDecimal__uset_units(this_v, jldiv(BasicDecimal__uget_units(this_v), jm_getUnscaled_0(l_bigDecimal)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_updateScaled_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicDecimal__uset_units(this_v, jldiv(BasicDecimal__uget_units(this_v), jm_getUnscaled_0(l_bigDecimal)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_updateScaled_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicDecimal__m_getUnscaled_0 this_v
-    return BasicDecimal__uget_units(this_v)
+        return BasicDecimal__uget_units(this_v)
     return 0
     return 0
 func BasicDecimal__m_updateScaled_0 this_v
-    BasicDecimal__uset_scaled(this_v, ji((jldiv(BasicDecimal__uget_units(this_v), BasicDecimal__uget_factorValue(this_v)))))
+        BasicDecimal__uset_scaled(this_v, ji((jldiv(BasicDecimal__uget_units(this_v), BasicDecimal__uget_factorValue(this_v)))))
     return 0
     return 0
 func BasicDecimal__m_getScaled_0 this_v
-    return BasicDecimal__uget_scaled(this_v)
+        return BasicDecimal__uget_scaled(this_v)
     return 0
     return 0
 func BasicDecimal__m_toString_0 this_v
-    return jr_strOfLong(BasicDecimal__uget_units(this_v))
+        return jr_strOfLong(BasicDecimal__uget_units(this_v))
     return 0
     return 0
 func BasicDecimal__m_getScaledFactor_0 this_v
-    return BasicDecimal__uget_factor(this_v)
+        return BasicDecimal__uget_factor(this_v)
     return 0
     return 0
 func BasicDecimal__m_getScaledFactorValue_0 this_v
-    return BasicDecimal__uget_factorValue(this_v)
+        return BasicDecimal__uget_factorValue(this_v)
     return 0
     return 0
 

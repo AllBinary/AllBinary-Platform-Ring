@@ -36,7 +36,7 @@ func OpenGLBitmapFactory__init_0 this_v
     ok
     return OpenGLBitmapFactory__initFields(this_v)
     return 0
-func OpenGLBitmapFactory__new_0
+func OpenGLBitmapFactory__new_0 
     this_v = 0
     OpenGLBitmapFactory__clinit()
     this_v = jnew(jcid_OpenGLBitmapFactory, jsize_OpenGLBitmapFactory)
@@ -48,29 +48,29 @@ func OpenGLBitmapFactory__new_0
     return 0
 func OpenGLBitmapFactory__s_getInstance_0
     OpenGLBitmapFactory__clinit()
-    return OpenGLBitmapFactory__sget_instance()
+        return OpenGLBitmapFactory__sget_instance()
     return 0
     return 0
-func OpenGLBitmapFactory__m_createBitmap_3__pIIO this_v, p_width, p_height, p_config
+func OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig this_v, p_width, p_height, p_config
     l_width = 0
     l_height = 0
     l_config = 0
     l_width = p_width
     l_height = p_height
     l_config = p_config
-    return OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
+        return OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
     return 0
     return 0
-func OpenGLBitmapFactory__m_decodeStream_1__pO this_v, p_inputStream
+func OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream this_v, p_inputStream
     l_inputStream = 0
     l_inputStream = p_inputStream
-    return OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
+        return OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
     return 0
     return 0
-func OpenGLBitmapFactory__m_createBitmap_1__pO this_v, p_image
+func OpenGLBitmapFactory__m_createBitmap_1__pO__xImage this_v, p_image
     l_image = 0
     l_image = p_image
-    return OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
+        return OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
     return 0
     return 0
 

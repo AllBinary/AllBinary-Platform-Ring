@@ -36,7 +36,7 @@ func DestroyEventFactory__init_1 this_v, p_combatGameCanvas
         return 0
     ok
     DestroyEventFactory__initFields(this_v)
-    DestroyEventFactory__uset_combatGameCanvas(this_v, l_combatGameCanvas)
+        DestroyEventFactory__uset_combatGameCanvas(this_v, l_combatGameCanvas)
     return 0
     return 0
 func DestroyEventFactory__new_1 p_combatGameCanvas
@@ -50,7 +50,7 @@ func DestroyEventFactory__new_1 p_combatGameCanvas
     return this_v
     return 0
 func DestroyEventFactory__m_getInstance_0 this_v
-    return DestroyedEvent__new_1(DestroyEventFactory__uget_combatGameCanvas(this_v))
+        return DestroyedEvent__new_1(DestroyEventFactory__uget_combatGameCanvas(this_v))
     return 0
     return 0
 

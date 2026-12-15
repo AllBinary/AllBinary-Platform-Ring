@@ -46,7 +46,7 @@ func ProcessPaintableSingletonFactory__init_0 this_v
     ProcessPaintableSingletonFactory__initFields(this_v)
     return 0
     return 0
-func ProcessPaintableSingletonFactory__new_0
+func ProcessPaintableSingletonFactory__new_0 
     this_v = 0
     ProcessPaintableSingletonFactory__clinit()
     this_v = jnew(jcid_ProcessPaintableSingletonFactory, jsize_ProcessPaintableSingletonFactory)
@@ -58,7 +58,7 @@ func ProcessPaintableSingletonFactory__new_0
     return 0
 func ProcessPaintableSingletonFactory__s_getInstance_0
     ProcessPaintableSingletonFactory__clinit()
-    return ProcessPaintableSingletonFactory__sget_SINGLETON()
+        return ProcessPaintableSingletonFactory__sget_SINGLETON()
     return 0
     return 0
 

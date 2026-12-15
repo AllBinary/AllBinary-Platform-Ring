@@ -40,9 +40,9 @@ func PickedUpLayerInterfaceFactory__init_3 this_v, p_pickeUpLayerType, p_iconLay
         return 0
     ok
     PickedUpLayerInterfaceFactory__initFields(this_v)
-    PickedUpLayerInterfaceFactory__uset_pickedUpLayerType(this_v, l_pickeUpLayerType)
-    PickedUpLayerInterfaceFactory__uset_animationInterface(this_v, l_animationInterface)
-    PickedUpLayerInterfaceFactory__uset_iconLayer(this_v, l_iconLayer)
+        PickedUpLayerInterfaceFactory__uset_pickedUpLayerType(this_v, l_pickeUpLayerType)
+        PickedUpLayerInterfaceFactory__uset_animationInterface(this_v, l_animationInterface)
+        PickedUpLayerInterfaceFactory__uset_iconLayer(this_v, l_iconLayer)
     return 0
     return 0
 func PickedUpLayerInterfaceFactory__new_3 p_pickeUpLayerType, p_iconLayer, p_animationInterface
@@ -56,15 +56,15 @@ func PickedUpLayerInterfaceFactory__new_3 p_pickeUpLayerType, p_iconLayer, p_ani
     return this_v
     return 0
 func PickedUpLayerInterfaceFactory__m_getIconLayer_0 this_v
-    return PickedUpLayerInterfaceFactory__uget_iconLayer(this_v)
+        return PickedUpLayerInterfaceFactory__uget_iconLayer(this_v)
     return 0
     return 0
 func PickedUpLayerInterfaceFactory__m_getAnimationInterface_0 this_v
-    return PickedUpLayerInterfaceFactory__uget_animationInterface(this_v)
+        return PickedUpLayerInterfaceFactory__uget_animationInterface(this_v)
     return 0
     return 0
 func PickedUpLayerInterfaceFactory__m_getPickedUpLayerType_0 this_v
-    return PickedUpLayerInterfaceFactory__uget_pickedUpLayerType(this_v)
+        return PickedUpLayerInterfaceFactory__uget_pickedUpLayerType(this_v)
     return 0
     return 0
 

@@ -31,7 +31,7 @@ func NullOpenGLProcessorFactory__init_0 this_v
     ok
     return NullOpenGLProcessorFactory__initFields(this_v)
     return 0
-func NullOpenGLProcessorFactory__new_0
+func NullOpenGLProcessorFactory__new_0 
     this_v = 0
     NullOpenGLProcessorFactory__clinit()
     this_v = jnew(jcid_NullOpenGLProcessorFactory, jsize_NullOpenGLProcessorFactory)
@@ -43,7 +43,7 @@ func NullOpenGLProcessorFactory__new_0
     return 0
 func NullOpenGLProcessorFactory__s_getInstance_0
     NullOpenGLProcessorFactory__clinit()
-    return NullOpenGLProcessorFactory__sget_instance()
+        return NullOpenGLProcessorFactory__sget_instance()
     return 0
     return 0
 

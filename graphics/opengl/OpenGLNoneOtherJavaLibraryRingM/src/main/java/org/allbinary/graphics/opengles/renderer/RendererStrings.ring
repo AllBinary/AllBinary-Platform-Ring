@@ -66,7 +66,7 @@ func RendererStrings__init_0 this_v
     ok
     return RendererStrings__initFields(this_v)
     return 0
-func RendererStrings__new_0
+func RendererStrings__new_0 
     this_v = 0
     RendererStrings__clinit()
     this_v = jnew(jcid_RendererStrings, jsize_RendererStrings)
@@ -78,7 +78,7 @@ func RendererStrings__new_0
     return 0
 func RendererStrings__s_getInstance_0
     RendererStrings__clinit()
-    return RendererStrings__sget_instance()
+        return RendererStrings__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

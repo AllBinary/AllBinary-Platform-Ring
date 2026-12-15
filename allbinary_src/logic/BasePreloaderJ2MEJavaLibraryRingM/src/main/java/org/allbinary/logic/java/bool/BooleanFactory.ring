@@ -70,7 +70,7 @@ func BooleanFactory__init_0 this_v
     ok
     return BooleanFactory__initFields(this_v)
     return 0
-func BooleanFactory__new_0
+func BooleanFactory__new_0 
     this_v = 0
     BooleanFactory__clinit()
     this_v = jnew(jcid_BooleanFactory, jsize_BooleanFactory)
@@ -82,17 +82,17 @@ func BooleanFactory__new_0
     return 0
 func BooleanFactory__s_getInstance_0
     BooleanFactory__clinit()
-    return BooleanFactory__sget_instance()
+        return BooleanFactory__sget_instance()
     return 0
     return 0
 func BooleanFactory__m_toStringb_1__pZ this_v, p_bool
     l_bool = 0
     l_bool = p_bool
-    if (l_bool != 0)
-        return BooleanFactory__uget_TRUE_STRING(this_v)
-    else
-        return BooleanFactory__uget_FALSE_STRING(this_v)
-    ok
+        if (l_bool != 0)
+            return BooleanFactory__uget_TRUE_STRING(this_v)
+        else
+            return BooleanFactory__uget_FALSE_STRING(this_v)
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

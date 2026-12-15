@@ -45,7 +45,7 @@ func CaptionAnimationHelperBase__init_0 this_v
     ok
     return CaptionAnimationHelperBase__initFields(this_v)
     return 0
-func CaptionAnimationHelperBase__new_0
+func CaptionAnimationHelperBase__new_0 
     this_v = 0
     CaptionAnimationHelperBase__clinit()
     this_v = jnew(jcid_CaptionAnimationHelperBase, jsize_CaptionAnimationHelperBase)
@@ -56,20 +56,20 @@ func CaptionAnimationHelperBase__new_0
     return this_v
     return 0
 func CaptionAnimationHelperBase__m_isShowing_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func CaptionAnimationHelperBase__m_tick_0 this_v
     return 0
     return 0
-func CaptionAnimationHelperBase__m_update_2__pSO this_v, p_message, p_basicColor
+func CaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor this_v, p_message, p_basicColor
     l_message = 0
     l_basicColor = 0
     l_message = p_message
     l_basicColor = p_basicColor
     return 0
     return 0
-func CaptionAnimationHelperBase__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
+func CaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int this_v, p_graphics, p_x, p_y
     l_graphics = 0
     l_x = 0
     l_y = 0

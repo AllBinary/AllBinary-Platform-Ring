@@ -40,7 +40,7 @@ func NullRunnable__initFields this_v
     return 0
 func NullRunnable__s_getInstance_0
     NullRunnable__clinit()
-    return NullRunnable__sget_instance()
+        return NullRunnable__sget_instance()
     return 0
     return 0
 func NullRunnable__init_0 this_v
@@ -51,7 +51,7 @@ func NullRunnable__init_0 this_v
     NullRunnable__initFields(this_v)
     return 0
     return 0
-func NullRunnable__new_0
+func NullRunnable__new_0 
     this_v = 0
     NullRunnable__clinit()
     this_v = jnew(jcid_NullRunnable, jsize_NullRunnable)

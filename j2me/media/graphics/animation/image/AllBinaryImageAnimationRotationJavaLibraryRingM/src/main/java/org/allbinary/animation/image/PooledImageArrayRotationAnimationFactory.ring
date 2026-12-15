@@ -40,15 +40,15 @@ func PooledImageArrayRotationAnimationFactory__s_createFactory_2__pOO p_image, p
     PooledImageArrayRotationAnimationFactory__clinit()
     l_image = p_image
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    l_totalAngle = jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_angleIncrement = (jidiv(l_totalAngle, jm_getGameControlFidelity_0(GameConfigurationCentral__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    return PooledImageArrayRotationAnimationFactory__new_7(l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), ji((0 - (jishr(jm_getWidth_0(l_image), 2)))), ji((0 - (jishr(jm_getHeight_0(l_image), 2)))), l_angleIncrement, l_animationBehaviorFactory)
+        l_totalAngle = jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        l_angleIncrement = (jidiv(l_totalAngle, jm_getGameControlFidelity_0(GameConfigurationCentral__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        return PooledImageArrayRotationAnimationFactory__new_7(l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), ji((0 - (jishr(jm_getWidth_0(l_image), 2)))), ji((0 - (jishr(jm_getHeight_0(l_image), 2)))), l_angleIncrement, l_animationBehaviorFactory)
     return 0
     return 0
 func PooledImageArrayRotationAnimationFactory__s_createDXY_4__pOIIO p_image, p_dx, p_dy, p_animationBehaviorFactory
@@ -63,15 +63,15 @@ func PooledImageArrayRotationAnimationFactory__s_createDXY_4__pOIIO p_image, p_d
     l_dx = p_dx
     l_dy = p_dy
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    l_totalAngle = jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_angleIncrement = (jidiv(l_totalAngle, jm_getGameControlFidelity_0(GameConfigurationCentral__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    return PooledImageArrayRotationAnimationFactory__new_7(l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), l_dx, l_dy, l_angleIncrement, l_animationBehaviorFactory)
+        l_totalAngle = jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        l_angleIncrement = (jidiv(l_totalAngle, jm_getGameControlFidelity_0(GameConfigurationCentral__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        return PooledImageArrayRotationAnimationFactory__new_7(l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), l_dx, l_dy, l_angleIncrement, l_animationBehaviorFactory)
     return 0
     return 0
 func PooledImageArrayRotationAnimationFactory__init_7 this_v, p_image, p_width, p_height, p_dx, p_dy, p_angleIncrement, p_animationBehaviorFactory
@@ -96,19 +96,19 @@ func PooledImageArrayRotationAnimationFactory__init_7 this_v, p_image, p_width, 
         return 0
     ok
     PooledImageArrayRotationAnimationFactory__initFields(this_v)
-    PooledImageArrayRotationAnimationFactory__uset_animationBehaviorFactory(this_v, l_animationBehaviorFactory)
-    l_totalAngle = jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_imageArray = jm_generate_3__hOII(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle)
-    if (jexc != 0)
-        return 0
-    ok
-    PooledImageArrayRotationAnimationFactory__uset_allBinaryImageRotationAnimationInfo(this_v, ImageArrayRotationAnimationInfo__new_5(l_imageArray, l_angleIncrement, l_totalAngle, l_dx, l_dy))
-    if (jexc != 0)
-        return 0
-    ok
+        PooledImageArrayRotationAnimationFactory__uset_animationBehaviorFactory(this_v, l_animationBehaviorFactory)
+        l_totalAngle = jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        l_imageArray = jm_generate_3__hOII__xImage_int_int(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle)
+        if (jexc != 0)
+            return 0
+        ok
+        PooledImageArrayRotationAnimationFactory__uset_allBinaryImageRotationAnimationInfo(this_v, ImageArrayRotationAnimationInfo__new_5(l_imageArray, l_angleIncrement, l_totalAngle, l_dx, l_dy))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PooledImageArrayRotationAnimationFactory__new_7 p_image, p_width, p_height, p_dx, p_dy, p_angleIncrement, p_animationBehaviorFactory
@@ -124,10 +124,10 @@ func PooledImageArrayRotationAnimationFactory__new_7 p_image, p_width, p_height,
 func PooledImageArrayRotationAnimationFactory__m_getInstance_1__pI this_v, p_instanceId
     l_instanceId = 0
     l_instanceId = p_instanceId
-    return AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRotationAnimationInfo_2__hOU(PooledImageArrayRotationAnimationFactory__uget_allBinaryImageRotationAnimationInfo(this_v), jm_getOrCreateInstance_0(PooledImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this_v)))
+        return AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRotationAnimationInfo_2__hOU(PooledImageArrayRotationAnimationFactory__uget_allBinaryImageRotationAnimationInfo(this_v), jm_getOrCreateInstance_0(PooledImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this_v)))
     return 0
     return 0
-func PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO this_v, p_scaleProperties
+func PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties this_v, p_scaleProperties
     l_scaleProperties = 0
     l_scaleProperties = p_scaleProperties
     return 0

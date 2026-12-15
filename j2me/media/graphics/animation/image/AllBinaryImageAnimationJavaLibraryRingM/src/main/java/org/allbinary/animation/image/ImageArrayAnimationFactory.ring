@@ -50,10 +50,10 @@ func ImageArrayAnimationFactory__init_4 this_v, p_imageArray, p_dx, p_dy, p_anim
         return 0
     ok
     ImageArrayAnimationFactory__initFields(this_v)
-    ImageArrayAnimationFactory__uset_imageArray(this_v, l_imageArray)
-    ImageArrayAnimationFactory__uset_animationBehaviorFactory(this_v, l_animationBehaviorFactory)
-    ImageArrayAnimationFactory__uset_dx(this_v, l_dx)
-    ImageArrayAnimationFactory__uset_dy(this_v, l_dy)
+        ImageArrayAnimationFactory__uset_imageArray(this_v, l_imageArray)
+        ImageArrayAnimationFactory__uset_animationBehaviorFactory(this_v, l_animationBehaviorFactory)
+        ImageArrayAnimationFactory__uset_dx(this_v, l_dx)
+        ImageArrayAnimationFactory__uset_dy(this_v, l_dy)
     return 0
     return 0
 func ImageArrayAnimationFactory__new_4 p_imageArray, p_dx, p_dy, p_animationBehaviorFactory
@@ -69,14 +69,14 @@ func ImageArrayAnimationFactory__new_4 p_imageArray, p_dx, p_dy, p_animationBeha
 func ImageArrayAnimationFactory__m_getInstance_1__pI this_v, p_instanceId
     l_instanceId = 0
     l_instanceId = p_instanceId
-    if ((((ImageArrayAnimationFactory__uget_dx(this_v) != 0) != 0) or ((ImageArrayAnimationFactory__uget_dy(this_v) != 0) != 0)) != 0)
-        return AdjustedImageArrayAnimation__new_4(ImageArrayAnimationFactory__uget_imageArray(this_v), ImageArrayAnimationFactory__uget_dx(this_v), ImageArrayAnimationFactory__uget_dy(this_v), jm_getOrCreateInstance_0(ImageArrayAnimationFactory__uget_animationBehaviorFactory(this_v)))
-    else
-        return ImageArrayAnimation__new_2(ImageArrayAnimationFactory__uget_imageArray(this_v), AnimationBehavior__s_getInstance_0())
-    ok
+        if ((((ImageArrayAnimationFactory__uget_dx(this_v) != 0) != 0) or ((ImageArrayAnimationFactory__uget_dy(this_v) != 0) != 0)) != 0)
+            return AdjustedImageArrayAnimation__new_4(ImageArrayAnimationFactory__uget_imageArray(this_v), ImageArrayAnimationFactory__uget_dx(this_v), ImageArrayAnimationFactory__uget_dy(this_v), jm_getOrCreateInstance_0(ImageArrayAnimationFactory__uget_animationBehaviorFactory(this_v)))
+        else
+            return ImageArrayAnimation__new_2(ImageArrayAnimationFactory__uget_imageArray(this_v), AnimationBehavior__s_getInstance_0())
+        ok
     return 0
     return 0
-func ImageArrayAnimationFactory__m_setInitialScale_1__pO this_v, p_scaleProperties
+func ImageArrayAnimationFactory__m_setInitialScale_1__pO__xScaleProperties this_v, p_scaleProperties
     l_scaleProperties = 0
     l_scaleProperties = p_scaleProperties
     return 0

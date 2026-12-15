@@ -45,7 +45,7 @@ func FormUtil__init_0 this_v
     ok
     return FormUtil__initFields(this_v)
     return 0
-func FormUtil__new_0
+func FormUtil__new_0 
     this_v = 0
     FormUtil__clinit()
     this_v = jnew(jcid_FormUtil, jsize_FormUtil)
@@ -57,26 +57,26 @@ func FormUtil__new_0
     return 0
 func FormUtil__s_getInstance_0
     FormUtil__clinit()
-    return FormUtil__sget_instance()
+        return FormUtil__sget_instance()
     return 0
     return 0
 func FormUtil__m_createFormRectangle_0 this_v
     l_displayInfo = 0
     l_pointFactory = 0
     l_rectangle = 0
-    l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_pointFactory = PointFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_rectangle = Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, 30, 10), ji((jm_getLastWidth_0(l_displayInfo) - 30)), ji((jm_getLastHeight_0(l_displayInfo) - 35)))
-    if (jexc != 0)
-        return 0
-    ok
-    return l_rectangle
+        l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_pointFactory = PointFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_rectangle = Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, 30, 10), ji((jm_getLastWidth_0(l_displayInfo) - 30)), ji((jm_getLastHeight_0(l_displayInfo) - 35)))
+        if (jexc != 0)
+            return 0
+        ok
+        return l_rectangle
     return 0
     return 0
 

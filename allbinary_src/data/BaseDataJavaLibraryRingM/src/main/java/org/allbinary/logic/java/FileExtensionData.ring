@@ -49,7 +49,7 @@ func FileExtensionData__initFields this_v
     return 0
 func FileExtensionData__s_getInstance_0
     FileExtensionData__clinit()
-    return FileExtensionData__sget_instance()
+        return FileExtensionData__sget_instance()
     return 0
     return 0
 func FileExtensionData__init_0 this_v
@@ -60,7 +60,7 @@ func FileExtensionData__init_0 this_v
     FileExtensionData__initFields(this_v)
     return 0
     return 0
-func FileExtensionData__new_0
+func FileExtensionData__new_0 
     this_v = 0
     FileExtensionData__clinit()
     this_v = jnew(jcid_FileExtensionData, jsize_FileExtensionData)

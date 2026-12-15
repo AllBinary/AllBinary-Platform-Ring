@@ -45,18 +45,18 @@ func TrueTypeFontUtil__initFields this_v
     return 0
 func TrueTypeFontUtil__s_getInstance_0
     TrueTypeFontUtil__clinit()
-    return TrueTypeFontUtil__sget_instance()
+        return TrueTypeFontUtil__sget_instance()
     return 0
     return 0
 func TrueTypeFontUtil__init_0 this_v
-    TrueTypeFontUtilBase__init_1(this_v, 1)
-    if (jexc != 0)
-        return 0
-    ok
-    TrueTypeFontUtil__initFields(this_v)
+        TrueTypeFontUtilBase__init_1(this_v, 1)
+        if (jexc != 0)
+            return 0
+        ok
+        TrueTypeFontUtil__initFields(this_v)
     return 0
     return 0
-func TrueTypeFontUtil__new_0
+func TrueTypeFontUtil__new_0 
     this_v = 0
     TrueTypeFontUtil__clinit()
     this_v = jnew(jcid_TrueTypeFontUtil, jsize_TrueTypeFontUtil)
@@ -69,22 +69,22 @@ func TrueTypeFontUtil__new_0
 func TrueTypeFontUtil__m_getAsTextureSize_1__pI this_v, p_textureSize
     l_textureSize = 0
     l_textureSize = p_textureSize
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TrueTypeFontUtil__m_getCellSize_1__pI this_v, p_cellSize
     l_cellSize = 0
     l_cellSize = p_cellSize
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func TrueTypeFontUtil__m_getFontBitmap_4__pSIIO this_v, p_filename, p_fontSize, p_cellSize, p_basicColor
+func TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor this_v, p_filename, p_fontSize, p_cellSize, p_basicColor
     l_filename = 0
     l_fontSize = 0
     l_cellSize = 0
@@ -93,16 +93,16 @@ func TrueTypeFontUtil__m_getFontBitmap_4__pSIIO this_v, p_filename, p_fontSize, 
     l_fontSize = p_fontSize
     l_cellSize = p_cellSize
     l_basicColor = p_basicColor
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TrueTypeFontUtil__m_saveFontAtlasAsFile_0 this_v
     return 0
     return 0
-func TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO this_v, p_gl, p_filename, p_cellSize, p_basicColor
+func TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor this_v, p_gl, p_filename, p_cellSize, p_basicColor
     l_gl = 0
     l_filename = 0
     l_cellSize = 0
@@ -111,10 +111,10 @@ func TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO this_v, p_gl, p_filename, p_ce
     l_filename = p_filename
     l_cellSize = p_cellSize
     l_basicColor = p_basicColor
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TrueTypeFontUtil__m_getFontWidths_2__pSI this_v, p_filename, p_fontSize
@@ -122,10 +122,10 @@ func TrueTypeFontUtil__m_getFontWidths_2__pSI this_v, p_filename, p_fontSize
     l_fontSize = 0
     l_filename = p_filename
     l_fontSize = p_fontSize
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

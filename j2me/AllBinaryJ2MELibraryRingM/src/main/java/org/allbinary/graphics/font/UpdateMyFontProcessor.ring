@@ -36,7 +36,7 @@ func UpdateMyFontProcessor__init_1 this_v, p_keyValueDrawCharArray
         return 0
     ok
     UpdateMyFontProcessor__initFields(this_v)
-    UpdateMyFontProcessor__uset_updateMeasurementProcessor(this_v, l_keyValueDrawCharArray)
+        UpdateMyFontProcessor__uset_updateMeasurementProcessor(this_v, l_keyValueDrawCharArray)
     return 0
     return 0
 func UpdateMyFontProcessor__new_1 p_keyValueDrawCharArray
@@ -49,13 +49,13 @@ func UpdateMyFontProcessor__new_1 p_keyValueDrawCharArray
     ok
     return this_v
     return 0
-func UpdateMyFontProcessor__m_process_1__pO this_v, p_graphics
+func UpdateMyFontProcessor__m_process_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_updateMeasurement_1__hO(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_updateMeasurement_1__hO__xGraphics(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

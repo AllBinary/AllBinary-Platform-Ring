@@ -40,7 +40,7 @@ func ThirdPartyStoreFactory__initFields this_v
     return 0
 func ThirdPartyStoreFactory__s_getInstance_0
     ThirdPartyStoreFactory__clinit()
-    return ThirdPartyStoreFactory__sget_instance()
+        return ThirdPartyStoreFactory__sget_instance()
     return 0
     return 0
 func ThirdPartyStoreFactory__init_0 this_v
@@ -51,7 +51,7 @@ func ThirdPartyStoreFactory__init_0 this_v
     ThirdPartyStoreFactory__initFields(this_v)
     return 0
     return 0
-func ThirdPartyStoreFactory__new_0
+func ThirdPartyStoreFactory__new_0 
     this_v = 0
     ThirdPartyStoreFactory__clinit()
     this_v = jnew(jcid_ThirdPartyStoreFactory, jsize_ThirdPartyStoreFactory)

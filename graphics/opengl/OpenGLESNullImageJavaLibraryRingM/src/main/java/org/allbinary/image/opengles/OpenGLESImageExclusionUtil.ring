@@ -50,7 +50,7 @@ func OpenGLESImageExclusionUtil__init_0 this_v
     ok
     return OpenGLESImageExclusionUtil__initFields(this_v)
     return 0
-func OpenGLESImageExclusionUtil__new_0
+func OpenGLESImageExclusionUtil__new_0 
     this_v = 0
     OpenGLESImageExclusionUtil__clinit()
     this_v = jnew(jcid_OpenGLESImageExclusionUtil, jsize_OpenGLESImageExclusionUtil)
@@ -62,13 +62,13 @@ func OpenGLESImageExclusionUtil__new_0
     return 0
 func OpenGLESImageExclusionUtil__s_getInstance_0
     OpenGLESImageExclusionUtil__clinit()
-    return OpenGLESImageExclusionUtil__sget_instance()
+        return OpenGLESImageExclusionUtil__sget_instance()
     return 0
     return 0
-func OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO this_v, p_image
+func OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage this_v, p_image
     l_image = 0
     l_image = p_image
-    return 0
+        return 0
     return 0
     return 0
 

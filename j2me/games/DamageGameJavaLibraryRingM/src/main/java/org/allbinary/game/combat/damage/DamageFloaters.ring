@@ -45,7 +45,7 @@ func DamageFloaters__init_0 this_v
     ok
     return DamageFloaters__initFields(this_v)
     return 0
-func DamageFloaters__new_0
+func DamageFloaters__new_0 
     this_v = 0
     DamageFloaters__clinit()
     this_v = jnew(jcid_DamageFloaters, jsize_DamageFloaters)
@@ -57,7 +57,7 @@ func DamageFloaters__new_0
     return 0
 func DamageFloaters__s_getInstance_0
     DamageFloaters__clinit()
-    return DamageFloaters__sget_SINGLETON()
+        return DamageFloaters__sget_SINGLETON()
     return 0
     return 0
 func DamageFloaters__m_add_1__pI this_v, p_damage

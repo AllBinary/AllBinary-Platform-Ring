@@ -37,12 +37,12 @@ func NumberLayersSequenceAI__init_4 this_v, p_numberOfEnemiesLeft, p_artificialI
     l_artificialIntelligenceInterface = p_artificialIntelligenceInterface
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    SequenceAI__init_3(this_v, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput)
-    if (jexc != 0)
-        return 0
-    ok
-    NumberLayersSequenceAI__initFields(this_v)
-    NumberLayersSequenceAI__uset_numberOfLayersLeft(this_v, l_numberOfEnemiesLeft)
+        SequenceAI__init_3(this_v, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput)
+        if (jexc != 0)
+            return 0
+        ok
+        NumberLayersSequenceAI__initFields(this_v)
+        NumberLayersSequenceAI__uset_numberOfLayersLeft(this_v, l_numberOfEnemiesLeft)
     return 0
     return 0
 func NumberLayersSequenceAI__new_4 p_numberOfEnemiesLeft, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput
@@ -55,21 +55,21 @@ func NumberLayersSequenceAI__new_4 p_numberOfEnemiesLeft, p_artificialIntelligen
     ok
     return this_v
     return 0
-func NumberLayersSequenceAI__m_processAI_1__pO this_v, p_allBinaryLayerManager
+func NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    if ((jm_getIndex_0(this_v) = 0) != 0)
-        if ((jm_getSize_0(l_allBinaryLayerManager) < NumberLayersSequenceAI__uget_numberOfLayersLeft(this_v)) != 0)
-            jm_setIndex_1__hI(this_v, 1)
-            if (jexc != 0)
-                return 0
+        if ((jm_getIndex_0(this_v) = 0) != 0)
+            if ((jm_getSize_0(l_allBinaryLayerManager) < NumberLayersSequenceAI__uget_numberOfLayersLeft(this_v)) != 0)
+                jm_setIndex_1__hI(this_v, 1)
+                if (jexc != 0)
+                    return 0
+                ok
             ok
         ok
-    ok
-    SequenceAI__m_processAI_1__hO(this_v, l_allBinaryLayerManager)
-    if (jexc != 0)
-        return 0
-    ok
+        SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this_v, l_allBinaryLayerManager)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

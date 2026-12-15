@@ -34,7 +34,7 @@ func IndexedAnimationToImageArrayUtil__init_0 this_v
     ok
     return IndexedAnimationToImageArrayUtil__initFields(this_v)
     return 0
-func IndexedAnimationToImageArrayUtil__new_0
+func IndexedAnimationToImageArrayUtil__new_0 
     this_v = 0
     IndexedAnimationToImageArrayUtil__clinit()
     this_v = jnew(jcid_IndexedAnimationToImageArrayUtil, jsize_IndexedAnimationToImageArrayUtil)
@@ -51,42 +51,42 @@ func IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO p_width, p_height, 
     l_size = 0
     l_imageArray = 0
     l_index = 0
-    jfirst_N71234 = 0
+    jfirst_N71261 = 0
     IndexedAnimationToImageArrayUtil__clinit()
     l_width = p_width
     l_height = p_height
     l_sequentialAnimationInterface = p_sequentialAnimationInterface
-    l_size = jm_getAnimationSize_0(l_sequentialAnimationInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    l_imageArray = jr_newArray(l_size)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N71234 = 1
-    while 1
-        if (not (jfirst_N71234 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N71234 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        jm_setFrame_1__hI(l_sequentialAnimationInterface, l_index)
+        l_size = jm_getAnimationSize_0(l_sequentialAnimationInterface)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface))
+        l_imageArray = jr_newArray(l_size)
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_imageArray
+        l_index = 0
+        jfirst_N71261 = 1
+        while 1
+            if (not (jfirst_N71261 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N71261 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            jm_setFrame_1__hI(l_sequentialAnimationInterface, l_index)
+            if (jexc != 0)
+                exit
+            ok
+            jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface))
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        return l_imageArray
     return 0
     return 0
 

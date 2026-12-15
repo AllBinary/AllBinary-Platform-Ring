@@ -38,8 +38,8 @@ func ResourceLoadingLevel__init_2 this_v, p_name, p_level
         return 0
     ok
     ResourceLoadingLevel__initFields(this_v)
-    ResourceLoadingLevel__uset_name(this_v, l_name)
-    ResourceLoadingLevel__uset_level(this_v, l_level)
+        ResourceLoadingLevel__uset_name(this_v, l_name)
+        ResourceLoadingLevel__uset_level(this_v, l_level)
     return 0
     return 0
 func ResourceLoadingLevel__new_2 p_name, p_level
@@ -53,11 +53,11 @@ func ResourceLoadingLevel__new_2 p_name, p_level
     return this_v
     return 0
 func ResourceLoadingLevel__m_getLevel_0 this_v
-    return ResourceLoadingLevel__uget_level(this_v)
+        return ResourceLoadingLevel__uget_level(this_v)
     return 0
     return 0
 func ResourceLoadingLevel__m_getName_0 this_v
-    return ResourceLoadingLevel__uget_name(this_v)
+        return ResourceLoadingLevel__uget_name(this_v)
     return 0
     return 0
 

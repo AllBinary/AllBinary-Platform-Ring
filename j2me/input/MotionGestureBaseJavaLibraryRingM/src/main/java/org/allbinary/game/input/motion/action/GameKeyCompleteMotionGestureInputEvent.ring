@@ -51,20 +51,20 @@ func GameKeyCompleteMotionGestureInputEvent__init_3 this_v, p_name, p_motionGest
     l_name = p_name
     l_motionGestureInput = p_motionGestureInput
     l_inputToGameKeyMapping = p_inputToGameKeyMapping
-    CompleteMotionGestureInputEvent__init_2(this_v, l_name, l_motionGestureInput)
-    if (jexc != 0)
-        return 0
-    ok
-    GameKeyCompleteMotionGestureInputEvent__initFields(this_v)
-    GameKeyCompleteMotionGestureInputEvent__uset_inputToGameKeyMapping(this_v, l_inputToGameKeyMapping)
-    jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0(), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_update_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        CompleteMotionGestureInputEvent__init_2(this_v, l_name, l_motionGestureInput)
+        if (jexc != 0)
+            return 0
+        ok
+        GameKeyCompleteMotionGestureInputEvent__initFields(this_v)
+        GameKeyCompleteMotionGestureInputEvent__uset_inputToGameKeyMapping(this_v, l_inputToGameKeyMapping)
+        jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0(), this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_update_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameKeyCompleteMotionGestureInputEvent__new_3 p_name, p_motionGestureInput, p_inputToGameKeyMapping
@@ -78,58 +78,58 @@ func GameKeyCompleteMotionGestureInputEvent__new_3 p_name, p_motionGestureInput,
     return this_v
     return 0
 func GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0 this_v
-    return GameKeyCompleteMotionGestureInputEvent__uget_SOURCE_ID(this_v)
+        return GameKeyCompleteMotionGestureInputEvent__uget_SOURCE_ID(this_v)
     return 0
     return 0
 func GameKeyCompleteMotionGestureInputEvent__m_update_0 this_v
     l_e = 0
     l_commonStrings = 0
-    while 1
-        jm_setGameKey_1__hU(this_v, jm_getInstance_1__hI(GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(this_v), jm_getId_0(jm_getMotionGestureInput_0(this_v))))
-        if (jexc != 0)
+        while 1
+            jm_setGameKey_1__hU(this_v, jm_getInstance_1__hI(GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(this_v), jm_getId_0(jm_getMotionGestureInput_0(this_v))))
+            if (jexc != 0)
+                exit
+            ok
+            jm_setGameKeyEvent_1__hU(this_v, jm_getInstanceForInput_2__hOO(GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(this_v), this_v, jm_getGameKey_0(this_v)))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(GameKeyCompleteMotionGestureInputEvent__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_UPDATE(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_setGameKeyEvent_1__hU(this_v, jm_getInstanceForInput_2__hOO(GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(this_v), this_v, jm_getGameKey_0(this_v)))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(GameKeyCompleteMotionGestureInputEvent__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_UPDATE(l_commonStrings), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO this_v, p_gameKeyEvent
+func GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-    GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this_v, l_gameKeyEvent)
+        GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this_v, l_gameKeyEvent)
     return 0
     return 0
 func GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0 this_v
-    return GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this_v)
+        return GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this_v)
     return 0
     return 0
-func GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO this_v, p_gameKey
+func GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey this_v, p_gameKey
     l_gameKey = 0
     l_gameKey = p_gameKey
-    GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this_v, l_gameKey)
+        GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this_v, l_gameKey)
     return 0
     return 0
 func GameKeyCompleteMotionGestureInputEvent__m_getGameKey_0 this_v
-    return GameKeyCompleteMotionGestureInputEvent__uget_gameKey(this_v)
+        return GameKeyCompleteMotionGestureInputEvent__uget_gameKey(this_v)
     return 0
     return 0
 

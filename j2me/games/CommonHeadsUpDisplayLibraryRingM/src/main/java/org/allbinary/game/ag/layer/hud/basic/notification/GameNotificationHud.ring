@@ -56,11 +56,11 @@ func GameNotificationHud__init_4 this_v, p_location, p_direction, p_bufferZone, 
     l_direction = p_direction
     l_bufferZone = p_bufferZone
     l_basicColor = p_basicColor
-    BasicHud__init_4(this_v, l_location, l_direction, l_bufferZone, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    GameNotificationHud__initFields(this_v)
+        BasicHud__init_4(this_v, l_location, l_direction, l_bufferZone, l_basicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        GameNotificationHud__initFields(this_v)
     return 0
     return 0
 func GameNotificationHud__new_4 p_location, p_direction, p_bufferZone, p_basicColor
@@ -73,32 +73,32 @@ func GameNotificationHud__new_4 p_location, p_direction, p_bufferZone, p_basicCo
     ok
     return this_v
     return 0
-func GameNotificationHud__m_onEvent_1__pO this_v, p_eventObject
+func GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
     l_eventObject = 0
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func GameNotificationHud__m_onGameNotificationEvent_1__pO this_v, p_gameNotificationEvent
-    l_gameNotificationEvent = 0
-    l_gameNotificationEvent = p_gameNotificationEvent
-    if ((GameNotificationHud__uget_lastGameNotificationEvent(this_v) != l_gameNotificationEvent) != 0)
-        GameNotificationHud__uset_lastGameNotificationEvent(this_v, l_gameNotificationEvent)
-        jm_putF_3__hSOS(GameNotificationHud__uget_logUtil(this_v), jm_getString_0(l_gameNotificationEvent), this_v, GameNotificationHud__uget_METHOD_NAME(this_v))
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
         if (jexc != 0)
             return 0
         ok
-    ok
-    jm_add_4__hSUUU(this_v, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent))
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func GameNotificationHud__m_add_4__pSOOO this_v, p_string, p_seconds, p_basicColor, p_permanent
+func GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent this_v, p_gameNotificationEvent
+    l_gameNotificationEvent = 0
+    l_gameNotificationEvent = p_gameNotificationEvent
+        if ((GameNotificationHud__uget_lastGameNotificationEvent(this_v) != l_gameNotificationEvent) != 0)
+            GameNotificationHud__uset_lastGameNotificationEvent(this_v, l_gameNotificationEvent)
+            jm_putF_3__hSOS(GameNotificationHud__uget_logUtil(this_v), jm_getString_0(l_gameNotificationEvent), this_v, GameNotificationHud__uget_METHOD_NAME(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jm_add_4__hSUUU(this_v, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent))
+        if (jexc != 0)
+            return 0
+        ok
+    return 0
+    return 0
+func GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean this_v, p_string, p_seconds, p_basicColor, p_permanent
     l_string = 0
     l_seconds = 0
     l_basicColor = 0
@@ -112,7 +112,7 @@ func GameNotificationHud__m_add_4__pSOOO this_v, p_string, p_seconds, p_basicCol
 func GameNotificationHud__m_processTick_0 this_v
     return 0
     return 0
-func GameNotificationHud__m_paint_1__pO this_v, p_graphics
+func GameNotificationHud__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0

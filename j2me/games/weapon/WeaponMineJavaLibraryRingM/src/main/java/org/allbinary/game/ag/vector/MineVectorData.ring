@@ -46,7 +46,7 @@ func MineVectorData__init_0 this_v
     MineVectorData__initFields(this_v)
     return 0
     return 0
-func MineVectorData__new_0
+func MineVectorData__new_0 
     this_v = 0
     MineVectorData__clinit()
     this_v = jnew(jcid_MineVectorData, jsize_MineVectorData)

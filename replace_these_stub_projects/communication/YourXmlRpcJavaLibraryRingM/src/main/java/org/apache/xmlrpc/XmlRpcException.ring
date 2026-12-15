@@ -18,11 +18,11 @@ func XmlRpcException__init_2 this_v, p_code, p_message
     l_message = 0
     l_code = p_code
     l_message = p_message
-    Exception__init_1(this_v, l_message)
-    if (jexc != 0)
-        return 0
-    ok
-    XmlRpcException__initFields(this_v)
+        Exception__init_1(this_v, l_message)
+        if (jexc != 0)
+            return 0
+        ok
+        XmlRpcException__initFields(this_v)
     return 0
     return 0
 func XmlRpcException__new_2 p_code, p_message

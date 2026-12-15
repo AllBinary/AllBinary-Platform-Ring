@@ -45,7 +45,7 @@ func CaptionResources__init_0 this_v
     ok
     return CaptionResources__initFields(this_v)
     return 0
-func CaptionResources__new_0
+func CaptionResources__new_0 
     this_v = 0
     CaptionResources__clinit()
     this_v = jnew(jcid_CaptionResources, jsize_CaptionResources)

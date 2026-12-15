@@ -50,7 +50,7 @@ func OpenGLImageSpecificFactory__init_0 this_v
     ok
     return OpenGLImageSpecificFactory__initFields(this_v)
     return 0
-func OpenGLImageSpecificFactory__new_0
+func OpenGLImageSpecificFactory__new_0 
     this_v = 0
     OpenGLImageSpecificFactory__clinit()
     this_v = jnew(jcid_OpenGLImageSpecificFactory, jsize_OpenGLImageSpecificFactory)
@@ -62,7 +62,7 @@ func OpenGLImageSpecificFactory__new_0
     return 0
 func OpenGLImageSpecificFactory__s_getInstance_0
     OpenGLImageSpecificFactory__clinit()
-    return OpenGLImageSpecificFactory__sget_instance()
+        return OpenGLImageSpecificFactory__sget_instance()
     return 0
     return 0
 

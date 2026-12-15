@@ -34,7 +34,7 @@ func MotionLaptopGameInputMapping__init_0 this_v
     ok
     return MotionLaptopGameInputMapping__initFields(this_v)
     return 0
-func MotionLaptopGameInputMapping__new_0
+func MotionLaptopGameInputMapping__new_0 
     this_v = 0
     MotionLaptopGameInputMapping__clinit()
     this_v = jnew(jcid_MotionLaptopGameInputMapping, jsize_MotionLaptopGameInputMapping)
@@ -45,7 +45,7 @@ func MotionLaptopGameInputMapping__new_0
     return this_v
     return 0
 func MotionLaptopGameInputMapping__m_getDefault_0 this_v
-    return jm_getInputMapping_0(MotionLaptopDefaultGameInputMapping__new_0())
+        return jm_getInputMapping_0(MotionLaptopDefaultGameInputMapping__new_0())
     return 0
     return 0
 

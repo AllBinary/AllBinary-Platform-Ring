@@ -30,11 +30,11 @@ func ImageArraySingletonAnimationInterfaceFactory__initFields this_v
 func ImageArraySingletonAnimationInterfaceFactory__init_1 this_v, p_imageArray
     l_imageArray = 0
     l_imageArray = p_imageArray
-    SingletonAnimationInterfaceFactory__init_1(this_v, ImageArrayAnimation__new_2(l_imageArray, AnimationBehavior__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    ImageArraySingletonAnimationInterfaceFactory__initFields(this_v)
+        SingletonAnimationInterfaceFactory__init_1(this_v, ImageArrayAnimation__new_2(l_imageArray, AnimationBehavior__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        ImageArraySingletonAnimationInterfaceFactory__initFields(this_v)
     return 0
     return 0
 func ImageArraySingletonAnimationInterfaceFactory__new_1 p_imageArray

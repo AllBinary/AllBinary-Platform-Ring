@@ -45,7 +45,7 @@ func ChangedGameFeatureListener__init_0 this_v
     ok
     return ChangedGameFeatureListener__initFields(this_v)
     return 0
-func ChangedGameFeatureListener__new_0
+func ChangedGameFeatureListener__new_0 
     this_v = 0
     ChangedGameFeatureListener__clinit()
     this_v = jnew(jcid_ChangedGameFeatureListener, jsize_ChangedGameFeatureListener)
@@ -57,13 +57,13 @@ func ChangedGameFeatureListener__new_0
     return 0
 func ChangedGameFeatureListener__s_getInstance_0
     ChangedGameFeatureListener__clinit()
-    return ChangedGameFeatureListener__sget_gameFeatureListener()
+        return ChangedGameFeatureListener__sget_gameFeatureListener()
     return 0
     return 0
-func ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO this_v, p_gameConfiguration
+func ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration this_v, p_gameConfiguration
     l_gameConfiguration = 0
     l_gameConfiguration = p_gameConfiguration
-    return jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this_v), l_gameConfiguration)
+        return jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(this_v), l_gameConfiguration)
     return 0
     return 0
 

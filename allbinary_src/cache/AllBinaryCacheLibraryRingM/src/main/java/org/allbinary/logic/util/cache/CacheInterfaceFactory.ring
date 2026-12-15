@@ -35,7 +35,7 @@ func CacheInterfaceFactory__init_0 this_v
     CacheInterfaceFactory__initFields(this_v)
     return 0
     return 0
-func CacheInterfaceFactory__new_0
+func CacheInterfaceFactory__new_0 
     this_v = 0
     CacheInterfaceFactory__clinit()
     this_v = jnew(jcid_CacheInterfaceFactory, jsize_CacheInterfaceFactory)
@@ -51,10 +51,10 @@ func CacheInterfaceFactory__s_getInstance_2__pOO p_cacheType, p_cachePolicy
     CacheInterfaceFactory__clinit()
     l_cacheType = p_cacheType
     l_cachePolicy = p_cachePolicy
-    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_e6bc6fd8a34a16ae")), jm_toString_0(l_cacheType))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_e6bc6fd8a34a16ae")), jm_toString_0(l_cacheType))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

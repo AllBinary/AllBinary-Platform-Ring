@@ -45,7 +45,7 @@ func MidletExitProcessorFactory__init_0 this_v
     ok
     return MidletExitProcessorFactory__initFields(this_v)
     return 0
-func MidletExitProcessorFactory__new_0
+func MidletExitProcessorFactory__new_0 
     this_v = 0
     MidletExitProcessorFactory__clinit()
     this_v = jnew(jcid_MidletExitProcessorFactory, jsize_MidletExitProcessorFactory)
@@ -57,17 +57,17 @@ func MidletExitProcessorFactory__new_0
     return 0
 func MidletExitProcessorFactory__s_getInstance_0
     MidletExitProcessorFactory__clinit()
-    return MidletExitProcessorFactory__sget_instance()
+        return MidletExitProcessorFactory__sget_instance()
     return 0
     return 0
-func MidletExitProcessorFactory__m_getExitInstance_1__pO this_v, p_midlet
+func MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet this_v, p_midlet
     l_midlet = 0
     l_midlet = p_midlet
-    if (((AppletUtil__s_isAppletLoader_1__hO(l_midlet) != 0) or (J2MEUtil__s_isJ2ME_0() != 0)) != 0)
-        return Processor__s_getInstance_0()
-    else
-        return MidletExitProcessor__new_1(l_midlet)
-    ok
+        if (((AppletUtil__s_isAppletLoader_1__hO__xMIDlet(l_midlet) != 0) or (J2MEUtil__s_isJ2ME_0() != 0)) != 0)
+            return Processor__s_getInstance_0()
+        else
+            return MidletExitProcessor__new_1(l_midlet)
+        ok
     return 0
     return 0
 

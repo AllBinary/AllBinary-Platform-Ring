@@ -45,7 +45,7 @@ func ThreedResources__init_0 this_v
     ok
     return ThreedResources__initFields(this_v)
     return 0
-func ThreedResources__new_0
+func ThreedResources__new_0 
     this_v = 0
     ThreedResources__clinit()
     this_v = jnew(jcid_ThreedResources, jsize_ThreedResources)
@@ -57,7 +57,7 @@ func ThreedResources__new_0
     return 0
 func ThreedResources__s_getThreedResources_0
     ThreedResources__clinit()
-    return ThreedResources__sget_threedResources()
+        return ThreedResources__sget_threedResources()
     return 0
     return 0
 func ThreedResources__m_add_0 this_v

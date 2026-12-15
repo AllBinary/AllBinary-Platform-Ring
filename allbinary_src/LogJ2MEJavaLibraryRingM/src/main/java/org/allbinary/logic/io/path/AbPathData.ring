@@ -53,7 +53,7 @@ func AbPathData__initFields this_v
     return 0
 func AbPathData__s_getInstance_0
     AbPathData__clinit()
-    return AbPathData__sget_instance()
+        return AbPathData__sget_instance()
     return 0
     return 0
 func AbPathData__init_0 this_v
@@ -64,7 +64,7 @@ func AbPathData__init_0 this_v
     AbPathData__initFields(this_v)
     return 0
     return 0
-func AbPathData__new_0
+func AbPathData__new_0 
     this_v = 0
     AbPathData__clinit()
     this_v = jnew(jcid_AbPathData, jsize_AbPathData)

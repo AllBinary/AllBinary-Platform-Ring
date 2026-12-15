@@ -75,27 +75,27 @@ func LocalPlayerInputIdFactory__init_0 this_v
         return 0
     ok
     LocalPlayerInputIdFactory__initFields(this_v)
-    l_index = ji((jr_alen(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this_v)) - 1))
-    jfirst_N67697 = 1
-    while 1
-        if (not (jfirst_N67697 != 0))
-            l_index = ji((l_index - 1))
-        ok
-        jfirst_N67697 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        jr_aset(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this_v), l_index, ((-1)))
+        l_index = ji((jr_alen(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this_v)) - 1))
+        jfirst_N67697 = 1
+        while 1
+            if (not (jfirst_N67697 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N67697 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            jr_aset(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this_v), l_index, ((-1)))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func LocalPlayerInputIdFactory__new_0
+func LocalPlayerInputIdFactory__new_0 
     this_v = 0
     LocalPlayerInputIdFactory__clinit()
     this_v = jnew(jcid_LocalPlayerInputIdFactory, jsize_LocalPlayerInputIdFactory)
@@ -107,13 +107,13 @@ func LocalPlayerInputIdFactory__new_0
     return 0
 func LocalPlayerInputIdFactory__s_getInstance_0
     LocalPlayerInputIdFactory__clinit()
-    return LocalPlayerInputIdFactory__sget_instance()
+        return LocalPlayerInputIdFactory__sget_instance()
     return 0
     return 0
 func LocalPlayerInputIdFactory__m_getDeviceId_1__pI this_v, p_playerInputId
     l_playerInputId = 0
     l_playerInputId = p_playerInputId
-    return jr_aget(LocalPlayerInputIdFactory__uget_playerIdToDeviceId(this_v), l_playerInputId)
+        return jr_aget(LocalPlayerInputIdFactory__uget_playerIdToDeviceId(this_v), l_playerInputId)
     return 0
     return 0
 func LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI this_v, p_deviceId
@@ -122,121 +122,121 @@ func LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI this_v, p_deviceId
     l_playerInputId = 0
     jfirst_N68032 = 0
     l_deviceId = p_deviceId
-    l_index = 0
-    if ((l_deviceId < LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID(this_v)) != 0)
-        l_playerInputId = jr_aget(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this_v), l_deviceId)
-        if (jexc != 0)
-            return 0
-        ok
-        if ((l_playerInputId != ((-1))) != 0)
-            return l_playerInputId
-        ok
-    else
-        l_index = ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this_v) - 1))
-        jfirst_N68032 = 1
-        while 1
-            if (not (jfirst_N68032 != 0))
-                l_index = ji((l_index - 1))
+        l_index = 0
+        if ((l_deviceId < LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID(this_v)) != 0)
+            l_playerInputId = jr_aget(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this_v), l_deviceId)
+            if (jexc != 0)
+                return 0
             ok
-            jfirst_N68032 = 0
-            if (not ((l_index >= 0) != 0))
-                exit
+            if ((l_playerInputId != ((-1))) != 0)
+                return l_playerInputId
             ok
-            if ((jr_aget(LocalPlayerInputIdFactory__uget_playerIdToDeviceId(this_v), l_index) = l_deviceId) != 0)
-                return l_index
+        else
+            l_index = ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this_v) - 1))
+            jfirst_N68032 = 1
+            while 1
+                if (not (jfirst_N68032 != 0))
+                    l_index = ji((l_index - 1))
+                ok
+                jfirst_N68032 = 0
+                if (not ((l_index >= 0) != 0))
+                    exit
+                ok
+                if ((jr_aget(LocalPlayerInputIdFactory__uget_playerIdToDeviceId(this_v), l_index) = l_deviceId) != 0)
+                    return l_index
+                ok
+            end
+            if (jexc != 0)
+                return 0
             ok
-        end
+        ok
+        l_index = LocalPlayerInputIdFactory__uget_totalDevicesMapped(this_v)
+        if ((l_deviceId < LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID(this_v)) != 0)
+            jr_aset(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this_v), l_deviceId, l_index)
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_96d1d7f2ee93a7b6"))), l_deviceId), jr_str(jr_lit("jls_d9d9772e5a3bc54e")))), this_v, jr_str(jr_lit("jls_6d0e3edec84d2dd0")))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jr_aset(LocalPlayerInputIdFactory__uget_playerIdToDeviceId(this_v), l_index, l_deviceId)
         if (jexc != 0)
             return 0
         ok
-    ok
-    l_index = LocalPlayerInputIdFactory__uget_totalDevicesMapped(this_v)
-    if ((l_deviceId < LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID(this_v)) != 0)
-        jr_aset(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this_v), l_deviceId, l_index)
+        jm_addPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), LocalPlayerInputIdFactory__uget_totalDevicesMapped(this_v))
         if (jexc != 0)
             return 0
         ok
-    else
-        jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_96d1d7f2ee93a7b6"))), l_deviceId), jr_str(jr_lit("jls_d9d9772e5a3bc54e")))), this_v, jr_str(jr_lit("jls_6d0e3edec84d2dd0")))
+        LocalPlayerInputIdFactory__uset_totalDevicesMapped(this_v, ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this_v) + 1)))
+        jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_96d1d7f2ee93a7b6"))), l_deviceId), jr_str(jr_lit("jls_d8b47a59299d9700"))), l_index), jr_str(jr_lit("jls_3db6dcc6f7c9a322"))), LocalPlayerInputIdFactory__uget_totalDevicesMapped(this_v))), this_v, jr_str(jr_lit("jls_6d0e3edec84d2dd0")))
         if (jexc != 0)
             return 0
         ok
-    ok
-    jr_aset(LocalPlayerInputIdFactory__uget_playerIdToDeviceId(this_v), l_index, l_deviceId)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), LocalPlayerInputIdFactory__uget_totalDevicesMapped(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    LocalPlayerInputIdFactory__uset_totalDevicesMapped(this_v, ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this_v) + 1)))
-    jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_96d1d7f2ee93a7b6"))), l_deviceId), jr_str(jr_lit("jls_d8b47a59299d9700"))), l_index), jr_str(jr_lit("jls_3db6dcc6f7c9a322"))), LocalPlayerInputIdFactory__uget_totalDevicesMapped(this_v))), this_v, jr_str(jr_lit("jls_6d0e3edec84d2dd0")))
-    if (jexc != 0)
-        return 0
-    ok
-    return l_index
+        return l_index
     return 0
     return 0
 func LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0 this_v
     l_total = 0
     l_index = 0
     jfirst_N68841 = 0
-    l_total = 0
-    l_index = ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this_v) - 1))
-    jfirst_N68841 = 1
-    while 1
-        if (not (jfirst_N68841 != 0))
-            l_index = ji((l_index - 1))
+        l_total = 0
+        l_index = ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this_v) - 1))
+        jfirst_N68841 = 1
+        while 1
+            if (not (jfirst_N68841 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N68841 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            if ((jr_aget(LocalPlayerInputIdFactory__uget_playersInPlay(this_v), l_index) = 1) != 0)
+                l_total = ji((l_total + 1))
+            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-        jfirst_N68841 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        if ((jr_aget(LocalPlayerInputIdFactory__uget_playersInPlay(this_v), l_index) = 1) != 0)
-            l_total = ji((l_total + 1))
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_total
+        return l_total
     return 0
     return 0
 func LocalPlayerInputIdFactory__m_isPlayerInPlay_1__pI this_v, p_playerInputId
     l_playerInputId = 0
     l_playerInputId = p_playerInputId
-    return jr_aget(LocalPlayerInputIdFactory__uget_playersInPlay(this_v), l_playerInputId)
+        return jr_aget(LocalPlayerInputIdFactory__uget_playersInPlay(this_v), l_playerInputId)
     return 0
     return 0
 func LocalPlayerInputIdFactory__m_setPlayerInPlay_1__pI this_v, p_playerInputId
     l_playerInputId = 0
     l_playerInputId = p_playerInputId
-    jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_4b7d3a24d026aa05"))), l_playerInputId)), this_v, jr_str(jr_lit("jls_7ede5896acf83091")))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(LocalPlayerInputIdFactory__uget_playersInPlay(this_v), l_playerInputId, 1)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_4b7d3a24d026aa05"))), l_playerInputId)), this_v, jr_str(jr_lit("jls_7ede5896acf83091")))
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(LocalPlayerInputIdFactory__uget_playersInPlay(this_v), l_playerInputId, 1)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LocalPlayerInputIdFactory__m_setPlayerOutOfPlay_1__pI this_v, p_playerInputId
     l_playerInputId = 0
     l_playerInputId = p_playerInputId
-    jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_35c64f6054404f1f"))), l_playerInputId)), this_v, jr_str(jr_lit("jls_689efb936fed7a9f")))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(LocalPlayerInputIdFactory__uget_playersInPlay(this_v), l_playerInputId, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_35c64f6054404f1f"))), l_playerInputId)), this_v, jr_str(jr_lit("jls_689efb936fed7a9f")))
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(LocalPlayerInputIdFactory__uget_playersInPlay(this_v), l_playerInputId, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LocalPlayerInputIdFactory__m_getPlayersInPlay_0 this_v
-    return LocalPlayerInputIdFactory__uget_playersInPlay(this_v)
+        return LocalPlayerInputIdFactory__uget_playersInPlay(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

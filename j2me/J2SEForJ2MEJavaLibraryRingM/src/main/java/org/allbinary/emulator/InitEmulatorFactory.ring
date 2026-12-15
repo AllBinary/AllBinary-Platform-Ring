@@ -50,7 +50,7 @@ func InitEmulatorFactory__init_0 this_v
     ok
     return InitEmulatorFactory__initFields(this_v)
     return 0
-func InitEmulatorFactory__new_0
+func InitEmulatorFactory__new_0 
     this_v = 0
     InitEmulatorFactory__clinit()
     this_v = jnew(jcid_InitEmulatorFactory, jsize_InitEmulatorFactory)
@@ -62,17 +62,17 @@ func InitEmulatorFactory__new_0
     return 0
 func InitEmulatorFactory__s_getInstance_0
     InitEmulatorFactory__clinit()
-    return InitEmulatorFactory__sget_instance()
+        return InitEmulatorFactory__sget_instance()
     return 0
     return 0
 func InitEmulatorFactory__m_setInitEmulator_1__pZ this_v, p_initEmulator
     l_initEmulator = 0
     l_initEmulator = p_initEmulator
-    InitEmulatorFactory__uset_initEmulator(this_v, l_initEmulator)
+        InitEmulatorFactory__uset_initEmulator(this_v, l_initEmulator)
     return 0
     return 0
 func InitEmulatorFactory__m_isInitEmulator_0 this_v
-    return InitEmulatorFactory__uget_initEmulator(this_v)
+        return InitEmulatorFactory__uget_initEmulator(this_v)
     return 0
     return 0
 

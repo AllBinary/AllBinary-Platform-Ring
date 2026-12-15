@@ -44,11 +44,11 @@ func TimeDelayHelper__init_1 this_v, p_delay
         return 0
     ok
     TimeDelayHelper__initFields(this_v)
-    TimeDelayHelper__uset_delay(this_v, l_delay)
-    jm_setStartTimeTNT_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        TimeDelayHelper__uset_delay(this_v, l_delay)
+        jm_setStartTimeTNT_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TimeDelayHelper__new_1 p_delay
@@ -63,49 +63,49 @@ func TimeDelayHelper__new_1 p_delay
     return 0
 func TimeDelayHelper__m_isTimeTNT_0 this_v
     l_currentTime = 0
-    l_currentTime = System__s_currentTimeMillis_0()
-    if (jexc != 0)
+        l_currentTime = System__s_currentTimeMillis_0()
+        if (jexc != 0)
+            return 0
+        ok
+        if ((jlsub(l_currentTime, TimeDelayHelper__uget_startTime(this_v)) > TimeDelayHelper__uget_delay(this_v)) != 0)
+            TimeDelayHelper__uset_startTime(this_v, l_currentTime)
+            return 1
+        ok
         return 0
-    ok
-    if ((jlsub(l_currentTime, TimeDelayHelper__uget_startTime(this_v)) > TimeDelayHelper__uget_delay(this_v)) != 0)
-        TimeDelayHelper__uset_startTime(this_v, l_currentTime)
-        return 1
-    ok
-    return 0
     return 0
     return 0
 func TimeDelayHelper__m_isTimeSinceTNT_1__pI this_v, p_delay
     l_delay = 0
     l_currentTime = 0
     l_delay = p_delay
-    l_currentTime = System__s_currentTimeMillis_0()
-    if (jexc != 0)
+        l_currentTime = System__s_currentTimeMillis_0()
+        if (jexc != 0)
+            return 0
+        ok
+        if ((jlsub(l_currentTime, TimeDelayHelper__uget_startTime(this_v)) > l_delay) != 0)
+            TimeDelayHelper__uset_startTime(this_v, l_currentTime)
+            return 1
+        ok
         return 0
-    ok
-    if ((jlsub(l_currentTime, TimeDelayHelper__uget_startTime(this_v)) > l_delay) != 0)
-        TimeDelayHelper__uset_startTime(this_v, l_currentTime)
-        return 1
-    ok
-    return 0
     return 0
     return 0
 func TimeDelayHelper__m_isTime_1__pL this_v, p_currentTime
     l_currentTime = 0
     l_currentTime = p_currentTime
-    if ((jlsub(l_currentTime, TimeDelayHelper__uget_startTime(this_v)) > TimeDelayHelper__uget_delay(this_v)) != 0)
-        TimeDelayHelper__uset_startTime(this_v, l_currentTime)
-        return 1
-    ok
-    return 0
+        if ((jlsub(l_currentTime, TimeDelayHelper__uget_startTime(this_v)) > TimeDelayHelper__uget_delay(this_v)) != 0)
+            TimeDelayHelper__uset_startTime(this_v, l_currentTime)
+            return 1
+        ok
+        return 0
     return 0
     return 0
 func TimeDelayHelper__m_isTimeWithoutReset_1__pL this_v, p_currentTime
     l_currentTime = 0
     l_currentTime = p_currentTime
-    if ((jlsub(l_currentTime, TimeDelayHelper__uget_startTime(this_v)) > TimeDelayHelper__uget_delay(this_v)) != 0)
-        return 1
-    ok
-    return 0
+        if ((jlsub(l_currentTime, TimeDelayHelper__uget_startTime(this_v)) > TimeDelayHelper__uget_delay(this_v)) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
 func TimeDelayHelper__m_isTimeSince_2__pIL this_v, p_delay, p_currentTime
@@ -113,21 +113,21 @@ func TimeDelayHelper__m_isTimeSince_2__pIL this_v, p_delay, p_currentTime
     l_currentTime = 0
     l_delay = p_delay
     l_currentTime = p_currentTime
-    if ((jlsub(l_currentTime, TimeDelayHelper__uget_startTime(this_v)) > TimeDelayHelper__uget_delay(this_v)) != 0)
-        TimeDelayHelper__uset_startTime(this_v, l_currentTime)
-        return 1
-    ok
-    return 0
+        if ((jlsub(l_currentTime, TimeDelayHelper__uget_startTime(this_v)) > TimeDelayHelper__uget_delay(this_v)) != 0)
+            TimeDelayHelper__uset_startTime(this_v, l_currentTime)
+            return 1
+        ok
+        return 0
     return 0
     return 0
 func TimeDelayHelper__m_getElapsedTNT_0 this_v
-    return jlsub(System__s_currentTimeMillis_0(), TimeDelayHelper__uget_startTime(this_v))
+        return jlsub(System__s_currentTimeMillis_0(), TimeDelayHelper__uget_startTime(this_v))
     return 0
     return 0
 func TimeDelayHelper__m_getElapsed_1__pL this_v, p_currentTime
     l_currentTime = 0
     l_currentTime = p_currentTime
-    return jlsub(l_currentTime, TimeDelayHelper__uget_startTime(this_v))
+        return jlsub(l_currentTime, TimeDelayHelper__uget_startTime(this_v))
     return 0
     return 0
 func TimeDelayHelper__m_isElapsed_2__pLL this_v, p_currentTime, p_time
@@ -135,62 +135,62 @@ func TimeDelayHelper__m_isElapsed_2__pLL this_v, p_currentTime, p_time
     l_time = 0
     l_currentTime = p_currentTime
     l_time = p_time
-    if ((jm_getElapsed_1__hL(this_v, l_currentTime) > l_time) != 0)
-        return 1
-    else
-        return 0
-    ok
+        if ((jm_getElapsed_1__hL(this_v, l_currentTime) > l_time) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
 func TimeDelayHelper__m_isElapsedTNT_1__pL this_v, p_time
     l_time = 0
     l_time = p_time
-    if ((jm_getElapsedTNT_0(this_v) > l_time) != 0)
-        return 1
-    else
-        return 0
-    ok
+        if ((jm_getElapsedTNT_0(this_v) > l_time) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
 func TimeDelayHelper__m_setStartTime_1__pL this_v, p_startTime
     l_startTime = 0
     l_startTime = p_startTime
-    TimeDelayHelper__uset_startTime(this_v, l_startTime)
+        TimeDelayHelper__uset_startTime(this_v, l_startTime)
     return 0
     return 0
 func TimeDelayHelper__m_getStartTime_0 this_v
-    return TimeDelayHelper__uget_startTime(this_v)
+        return TimeDelayHelper__uget_startTime(this_v)
     return 0
     return 0
 func TimeDelayHelper__m_setStartTimeTNT_0 this_v
-    TimeDelayHelper__uset_startTime(this_v, System__s_currentTimeMillis_0())
-    if (jexc != 0)
-        return 0
-    ok
+        TimeDelayHelper__uset_startTime(this_v, System__s_currentTimeMillis_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TimeDelayHelper__m_pause_0 this_v
-    TimeDelayHelper__uset_elapsedTimeAtPause(this_v, jm_getElapsedTNT_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    TimeDelayHelper__uset_startTime(this_v, Long__sget_MAX_VALUE())
+        TimeDelayHelper__uset_elapsedTimeAtPause(this_v, jm_getElapsedTNT_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        TimeDelayHelper__uset_startTime(this_v, Long__sget_MAX_VALUE())
     return 0
     return 0
 func TimeDelayHelper__m_resume_0 this_v
-    if ((TimeDelayHelper__uget_elapsedTimeAtPause(this_v) != Long__sget_MIN_VALUE()) != 0)
-        TimeDelayHelper__uset_startTime(this_v, jladd(System__s_currentTimeMillis_0(), TimeDelayHelper__uget_elapsedTimeAtPause(this_v)))
-        if (jexc != 0)
-            return 0
+        if ((TimeDelayHelper__uget_elapsedTimeAtPause(this_v) != Long__sget_MIN_VALUE()) != 0)
+            TimeDelayHelper__uset_startTime(this_v, jladd(System__s_currentTimeMillis_0(), TimeDelayHelper__uget_elapsedTimeAtPause(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+            TimeDelayHelper__uset_elapsedTimeAtPause(this_v, Long__sget_MIN_VALUE())
+            jm_setStartTimeTNT_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
+            return 1
         ok
-        TimeDelayHelper__uset_elapsedTimeAtPause(this_v, Long__sget_MIN_VALUE())
-        jm_setStartTimeTNT_0(this_v)
-        if (jexc != 0)
-            return 0
-        ok
-        return 1
-    ok
-    return 0
+        return 0
     return 0
     return 0
 func TimeDelayHelper__m_toStringAt_1__pL this_v, p_currentTime
@@ -199,23 +199,23 @@ func TimeDelayHelper__m_toStringAt_1__pL this_v, p_currentTime
     l_commonLabels = 0
     l_elapsedAsString = 0
     l_currentTime = p_currentTime
-    l_elapsed = jm_getElapsed_1__hL(this_v, l_currentTime)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_elapsed > 0) != 0)
-        l_commonLabels = CommonLabels__s_getInstance_0()
+        l_elapsed = jm_getElapsed_1__hL(this_v, l_currentTime)
         if (jexc != 0)
             return 0
         ok
-        l_elapsedAsString = jr_strOfLong(l_elapsed)
-        if (jexc != 0)
-            return 0
+        if ((l_elapsed > 0) != 0)
+            l_commonLabels = CommonLabels__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            l_elapsedAsString = jr_strOfLong(l_elapsed)
+            if (jexc != 0)
+                return 0
+            ok
+            return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonLabels)), TimeDelayHelper__uget_startTime(this_v)), jgetf_CURRENT(l_commonLabels)), l_currentTime), jgetf_ELAPSED(l_commonLabels)), l_elapsedAsString))
+        else
+            return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
         ok
-        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonLabels)), TimeDelayHelper__uget_startTime(this_v)), jgetf_CURRENT(l_commonLabels)), l_currentTime), jgetf_ELAPSED(l_commonLabels)), l_elapsedAsString))
-    else
-        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-    ok
     return 0
     return 0
 func TimeDelayHelper__m_toString_0 this_v
@@ -223,27 +223,27 @@ func TimeDelayHelper__m_toString_0 this_v
     l_elapsed = 0
     l_commonLabels = 0
     l_elapsedAsString = 0
-    l_currentTime = System__s_currentTimeMillis_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_elapsed = jm_getElapsed_1__hL(this_v, l_currentTime)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_elapsed > 0) != 0)
-        l_commonLabels = CommonLabels__s_getInstance_0()
+        l_currentTime = System__s_currentTimeMillis_0()
         if (jexc != 0)
             return 0
         ok
-        l_elapsedAsString = jr_strOfLong(l_elapsed)
+        l_elapsed = jm_getElapsed_1__hL(this_v, l_currentTime)
         if (jexc != 0)
             return 0
         ok
-        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonLabels)), TimeDelayHelper__uget_startTime(this_v)), jgetf_CURRENT(l_commonLabels)), l_currentTime), jgetf_ELAPSED(l_commonLabels)), l_elapsedAsString))
-    else
-        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-    ok
+        if ((l_elapsed > 0) != 0)
+            l_commonLabels = CommonLabels__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            l_elapsedAsString = jr_strOfLong(l_elapsed)
+            if (jexc != 0)
+                return 0
+            ok
+            return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonLabels)), TimeDelayHelper__uget_startTime(this_v)), jgetf_CURRENT(l_commonLabels)), l_currentTime), jgetf_ELAPSED(l_commonLabels)), l_elapsedAsString))
+        else
+            return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        ok
     return 0
     return 0
 

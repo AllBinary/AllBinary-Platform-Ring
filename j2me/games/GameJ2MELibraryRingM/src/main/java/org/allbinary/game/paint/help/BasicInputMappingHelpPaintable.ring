@@ -37,16 +37,16 @@ func BasicInputMappingHelpPaintable__init_2 this_v, p_gameInputMappingArray, p_b
     l_basicColor = 0
     l_gameInputMappingArray = p_gameInputMappingArray
     l_basicColor = p_basicColor
-    HelpPaintable__init_3(this_v, jr_str(jr_lit("jls_b093236ab89a68c4")), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    BasicInputMappingHelpPaintable__initFields(this_v)
-    BasicInputMappingHelpPaintable__uset_gameInputMappingArray(this_v, l_gameInputMappingArray)
-    jm_update_2__hOO(this_v, BasicInputMappingHelpPaintable__uget_NONE(this_v), BasicInputMappingHelpPaintable__uget_NONE(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        HelpPaintable__init_3(this_v, jr_str(jr_lit("jls_b093236ab89a68c4")), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), l_basicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        BasicInputMappingHelpPaintable__initFields(this_v)
+        BasicInputMappingHelpPaintable__uset_gameInputMappingArray(this_v, l_gameInputMappingArray)
+        jm_update_2__hOO(this_v, BasicInputMappingHelpPaintable__uget_NONE(this_v), BasicInputMappingHelpPaintable__uget_NONE(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicInputMappingHelpPaintable__new_2 p_gameInputMappingArray, p_basicColor
@@ -59,7 +59,7 @@ func BasicInputMappingHelpPaintable__new_2 p_gameInputMappingArray, p_basicColor
     ok
     return this_v
     return 0
-func BasicInputMappingHelpPaintable__m_update_2__pOO this_v, p_selectedGameKey, p_selectedInput
+func BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input this_v, p_selectedGameKey, p_selectedInput
     l_selectedGameKey = 0
     l_selectedInput = 0
     l_gameKeyMapping = 0
@@ -74,64 +74,64 @@ func BasicInputMappingHelpPaintable__m_update_2__pOO this_v, p_selectedGameKey, 
     jfirst_N69665 = 0
     l_selectedGameKey = p_selectedGameKey
     l_selectedInput = p_selectedInput
-    l_gameKeyMapping = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_EQUAL = jr_str(jr_lit("jls_ad3c014ab73f323b"))
-    l_stringMaker = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jr_alen(BasicInputMappingHelpPaintable__uget_gameInputMappingArray(this_v))
-    l_keyInfo = jr_newArray(l_size)
-    if (jexc != 0)
-        return 0
-    ok
-    l_gameInputMapping = 0
-    l_gameKey = 0
-    l_list = 0
-    l_index = 0
-    jfirst_N69665 = 1
-    while 1
-        if (not (jfirst_N69665 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N69665 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_gameInputMapping = jr_aget(BasicInputMappingHelpPaintable__uget_gameInputMappingArray(this_v), l_index)
+        l_gameKeyMapping = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_gameKey = jm_getGameKey_0(l_gameInputMapping)
+        l_EQUAL = jr_str(jr_lit("jls_ad3c014ab73f323b"))
+        l_stringMaker = StringMaker__new_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
+        l_size = jr_alen(BasicInputMappingHelpPaintable__uget_gameInputMappingArray(this_v))
+        l_keyInfo = jr_newArray(l_size)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
+        l_gameInputMapping = 0
+        l_gameKey = 0
+        l_list = 0
+        l_index = 0
+        jfirst_N69665 = 1
+        while 1
+            if (not (jfirst_N69665 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N69665 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_gameInputMapping = jr_aget(BasicInputMappingHelpPaintable__uget_gameInputMappingArray(this_v), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            l_gameKey = jm_getGameKey_0(l_gameInputMapping)
+            if (jexc != 0)
+                exit
+            ok
+            l_list = jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
+            if (jexc != 0)
+                exit
+            ok
+            jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
+            if (jexc != 0)
+                exit
+            ok
+            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this_v, l_list)))))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO(this_v, l_list)))))
+        HelpPaintable__m_setInputInfoP_1__hA(this_v, l_keyInfo)
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    HelpPaintable__m_setInputInfoP_1__hA(this_v, l_keyInfo)
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func BasicInputMappingHelpPaintable__m_get_1__pO this_v, p_keyList
+func BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList this_v, p_keyList
     l_keyList = 0
     l_commonSeps = 0
     l_stringBuffer = 0
@@ -141,67 +141,67 @@ func BasicInputMappingHelpPaintable__m_get_1__pO this_v, p_keyList
     l_index = 0
     jfirst_N70340 = 0
     l_keyList = p_keyList
-    l_commonSeps = CommonSeps__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_AND = jr_str(jr_lit("jls_6fd9f0f308945771"))
-    l_key = 0
-    l_size = jm_size_0(l_keyList)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N70340 = 1
-    while 1
-        if (not (jfirst_N70340 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N70340 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_key = jr_aget(jgetf_objectArray(l_keyList), l_index)
+        l_commonSeps = CommonSeps__s_getInstance_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_key))
+        l_stringBuffer = StringMaker__new_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if ((ji((l_index + 1)) < jm_size_0(l_keyList)) != 0)
-            if ((jm_size_0(l_keyList) = 2) != 0)
-                jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)), l_AND)
-                if (jexc != 0)
-                    exit
-                ok
-            else
-                if ((ji((l_index + 2)) = jm_size_0(l_keyList)) != 0)
-                    jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps))
-                    if (jexc != 0)
-                        exit
-                    ok
-                    jm_append_1__hS(l_stringBuffer, l_AND)
+        l_AND = jr_str(jr_lit("jls_6fd9f0f308945771"))
+        l_key = 0
+        l_size = jm_size_0(l_keyList)
+        if (jexc != 0)
+            return 0
+        ok
+        l_index = 0
+        jfirst_N70340 = 1
+        while 1
+            if (not (jfirst_N70340 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N70340 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_key = jr_aget(jgetf_objectArray(l_keyList), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            jm_append_1__hS(l_stringBuffer, jm_getName_0(l_key))
+            if (jexc != 0)
+                exit
+            ok
+            if ((ji((l_index + 1)) < jm_size_0(l_keyList)) != 0)
+                if ((jm_size_0(l_keyList) = 2) != 0)
+                    jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)), l_AND)
                     if (jexc != 0)
                         exit
                     ok
                 else
-                    jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps))
-                    if (jexc != 0)
-                        exit
+                    if ((ji((l_index + 2)) = jm_size_0(l_keyList)) != 0)
+                        jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps))
+                        if (jexc != 0)
+                            exit
+                        ok
+                        jm_append_1__hS(l_stringBuffer, l_AND)
+                        if (jexc != 0)
+                            exit
+                        ok
+                    else
+                        jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps))
+                        if (jexc != 0)
+                            exit
+                        ok
                     ok
                 ok
             ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

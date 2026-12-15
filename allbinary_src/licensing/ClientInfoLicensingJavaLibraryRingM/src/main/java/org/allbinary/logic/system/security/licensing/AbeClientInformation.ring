@@ -41,11 +41,11 @@ func AbeClientInformation__init_4 this_v, p_name, p_version, p_specialName, p_sh
     l_version = p_version
     l_specialName = p_specialName
     l_shortName = p_shortName
-    ClientInformation__init_4(this_v, l_name, l_version, l_specialName, l_shortName)
-    if (jexc != 0)
-        return 0
-    ok
-    AbeClientInformation__initFields(this_v)
+        ClientInformation__init_4(this_v, l_name, l_version, l_specialName, l_shortName)
+        if (jexc != 0)
+            return 0
+        ok
+        AbeClientInformation__initFields(this_v)
     return 0
     return 0
 func AbeClientInformation__new_4 p_name, p_version, p_specialName, p_shortName
@@ -65,63 +65,63 @@ func AbeClientInformation__m_init_0 this_v
     l_commonStrings = 0
     l_e = 0
     l_logUtil = 0
-    while 1
-        jm_setOperatingSystemInterface_1__hU(this_v, jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()))
-        if (jexc != 0)
-            exit
-        ok
-        l_licenseInitInfo = jm_read_0(LicenseInitInfoUtil__s_getInstance_0())
-        if (jexc != 0)
-            exit
-        ok
-        jm_setLicenseId_1__hS(this_v, jm_getLicenseId_0(l_licenseInitInfo))
-        if (jexc != 0)
-            exit
-        ok
-        jm_setLicenseServers_1__hU(this_v, jm_getServerList_0(l_licenseInitInfo))
-        if (jexc != 0)
-            exit
-        ok
-        l_stringValidationUtil = StringValidationUtil__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getLicenseId_0(this_v)) != 0)
-            l_NONE = jr_str(jr_lit("jls_e8f10a4bbd08c5e5"))
-            jm_setLicenseId_1__hS(this_v, l_NONE)
+        while 1
+            jm_setOperatingSystemInterface_1__hU(this_v, jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()))
             if (jexc != 0)
                 exit
             ok
-        ok
-        l_commonStrings = CommonStrings__s_getInstance_0()
-        if (jexc != 0)
+            l_licenseInitInfo = jm_read_0(LicenseInitInfoUtil__s_getInstance_0())
+            if (jexc != 0)
+                exit
+            ok
+            jm_setLicenseId_1__hS(this_v, jm_getLicenseId_0(l_licenseInitInfo))
+            if (jexc != 0)
+                exit
+            ok
+            jm_setLicenseServers_1__hU(this_v, jm_getServerList_0(l_licenseInitInfo))
+            if (jexc != 0)
+                exit
+            ok
+            l_stringValidationUtil = StringValidationUtil__s_getInstance_0()
+            if (jexc != 0)
+                exit
+            ok
+            if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getLicenseId_0(this_v)) != 0)
+                l_NONE = jr_str(jr_lit("jls_e8f10a4bbd08c5e5"))
+                jm_setLicenseId_1__hS(this_v, l_NONE)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                exit
+            ok
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hU(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_5ee0621ace0f8c81"))), jm_getSpecialName_0(this_v))), this_v, jgetf_CONSTRUCTOR(l_commonStrings))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_logUtil = LogUtil__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hU(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_5ee0621ace0f8c81"))), jm_getSpecialName_0(this_v))), this_v, jgetf_CONSTRUCTOR(l_commonStrings))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_logUtil = LogUtil__s_getInstance_0()
-        if (jexc != 0)
-            return 0
-        ok
-        l_commonStrings = CommonStrings__s_getInstance_0()
-        if (jexc != 0)
-            return 0
-        ok
-        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

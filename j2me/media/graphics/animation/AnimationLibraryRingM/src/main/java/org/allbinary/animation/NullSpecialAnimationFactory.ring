@@ -46,7 +46,7 @@ func NullSpecialAnimationFactory__init_0 this_v
     NullSpecialAnimationFactory__initFields(this_v)
     return 0
     return 0
-func NullSpecialAnimationFactory__new_0
+func NullSpecialAnimationFactory__new_0 
     this_v = 0
     NullSpecialAnimationFactory__clinit()
     this_v = jnew(jcid_NullSpecialAnimationFactory, jsize_NullSpecialAnimationFactory)
@@ -58,22 +58,22 @@ func NullSpecialAnimationFactory__new_0
     return 0
 func NullSpecialAnimationFactory__s_getFactoryInstance_0
     NullSpecialAnimationFactory__clinit()
-    return NullSpecialAnimationFactory__sget_NULL_SPECIAL_ANIMATION_FACTORY()
+        return NullSpecialAnimationFactory__sget_NULL_SPECIAL_ANIMATION_FACTORY()
     return 0
     return 0
 func NullSpecialAnimationFactory__m_getInstance_1__pI this_v, p_instanceId
     l_instanceId = 0
     l_instanceId = p_instanceId
-    return SpecialAnimation__s_getInstance_0()
+        return SpecialAnimation__s_getInstance_0()
     return 0
     return 0
-func NullSpecialAnimationFactory__m_getInstanceAnimation_1__pO this_v, p_animationInterface
+func NullSpecialAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation this_v, p_animationInterface
     l_animationInterface = 0
     l_animationInterface = p_animationInterface
-    return SpecialAnimation__s_getInstance_0()
+        return SpecialAnimation__s_getInstance_0()
     return 0
     return 0
-func NullSpecialAnimationFactory__m_setInitialScale_1__pO this_v, p_scaleProperties
+func NullSpecialAnimationFactory__m_setInitialScale_1__pO__xScaleProperties this_v, p_scaleProperties
     l_scaleProperties = 0
     l_scaleProperties = p_scaleProperties
     return 0

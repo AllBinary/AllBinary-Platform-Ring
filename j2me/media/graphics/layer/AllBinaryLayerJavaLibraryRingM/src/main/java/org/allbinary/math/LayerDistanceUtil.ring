@@ -50,7 +50,7 @@ func LayerDistanceUtil__init_0 this_v
     ok
     return LayerDistanceUtil__initFields(this_v)
     return 0
-func LayerDistanceUtil__new_0
+func LayerDistanceUtil__new_0 
     this_v = 0
     LayerDistanceUtil__clinit()
     this_v = jnew(jcid_LayerDistanceUtil, jsize_LayerDistanceUtil)
@@ -62,28 +62,28 @@ func LayerDistanceUtil__new_0
     return 0
 func LayerDistanceUtil__s_getInstance_0
     LayerDistanceUtil__clinit()
-    return LayerDistanceUtil__sget_instance()
+        return LayerDistanceUtil__sget_instance()
     return 0
     return 0
-func LayerDistanceUtil__m_getDistance_2__pOO this_v, p_layerInterface, p_layerInterface2
+func LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer this_v, p_layerInterface, p_layerInterface2
     l_layerInterface = 0
     l_layerInterface2 = 0
     l_dx = 0
     l_dy = 0
     l_layerInterface = p_layerInterface
     l_layerInterface2 = p_layerInterface2
-    l_dx = ji(((ji((jm_getXP_0(l_layerInterface) + jm_getHalfWidth_0(l_layerInterface)))) - (ji((jm_getXP_0(l_layerInterface2) + jm_getHalfWidth_0(l_layerInterface2))))))
-    if (jexc != 0)
-        return 0
-    ok
-    l_dy = ji(((ji((jm_getYP_0(l_layerInterface) + jm_getHalfHeight_0(l_layerInterface)))) - (ji((jm_getYP_0(l_layerInterface2) + jm_getHalfHeight_0(l_layerInterface2))))))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this_v), ji(((ji(jr_imul(l_dx, l_dx))) + (ji(jr_imul(l_dy, l_dy))))))
+        l_dx = ji(((ji((jm_getXP_0(l_layerInterface) + jm_getHalfWidth_0(l_layerInterface)))) - (ji((jm_getXP_0(l_layerInterface2) + jm_getHalfWidth_0(l_layerInterface2))))))
+        if (jexc != 0)
+            return 0
+        ok
+        l_dy = ji(((ji((jm_getYP_0(l_layerInterface) + jm_getHalfHeight_0(l_layerInterface)))) - (ji((jm_getYP_0(l_layerInterface2) + jm_getHalfHeight_0(l_layerInterface2))))))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this_v), ji(((ji(jr_imul(l_dx, l_dx))) + (ji(jr_imul(l_dy, l_dy))))))
     return 0
     return 0
-func LayerDistanceUtil__m_getDistance3D_2__pOO this_v, p_layerInterface, p_layerInterface2
+func LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer this_v, p_layerInterface, p_layerInterface2
     l_layerInterface = 0
     l_layerInterface2 = 0
     l_dx = 0
@@ -91,37 +91,37 @@ func LayerDistanceUtil__m_getDistance3D_2__pOO this_v, p_layerInterface, p_layer
     l_dz = 0
     l_layerInterface = p_layerInterface
     l_layerInterface2 = p_layerInterface2
-    l_dx = ji(((ji((jm_getXP_0(l_layerInterface) + jm_getHalfWidth_0(l_layerInterface)))) - (ji((jm_getXP_0(l_layerInterface2) + jm_getHalfWidth_0(l_layerInterface2))))))
-    if (jexc != 0)
-        return 0
-    ok
-    l_dy = ji(((ji((jm_getYP_0(l_layerInterface) + jm_getHalfHeight_0(l_layerInterface)))) - (ji((jm_getYP_0(l_layerInterface2) + jm_getHalfHeight_0(l_layerInterface2))))))
-    if (jexc != 0)
-        return 0
-    ok
-    l_dz = ji(((ji((jm_getZP_0(l_layerInterface) + jm_getHalfDepth_0(l_layerInterface)))) - (ji((jm_getZP_0(l_layerInterface2) + jm_getHalfDepth_0(l_layerInterface2))))))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this_v), ji((ji(((ji(jr_imul(l_dx, l_dx))) + (ji(jr_imul(l_dy, l_dy))))) + (ji(jr_imul(l_dz, l_dz))))))
+        l_dx = ji(((ji((jm_getXP_0(l_layerInterface) + jm_getHalfWidth_0(l_layerInterface)))) - (ji((jm_getXP_0(l_layerInterface2) + jm_getHalfWidth_0(l_layerInterface2))))))
+        if (jexc != 0)
+            return 0
+        ok
+        l_dy = ji(((ji((jm_getYP_0(l_layerInterface) + jm_getHalfHeight_0(l_layerInterface)))) - (ji((jm_getYP_0(l_layerInterface2) + jm_getHalfHeight_0(l_layerInterface2))))))
+        if (jexc != 0)
+            return 0
+        ok
+        l_dz = ji(((ji((jm_getZP_0(l_layerInterface) + jm_getHalfDepth_0(l_layerInterface)))) - (ji((jm_getZP_0(l_layerInterface2) + jm_getHalfDepth_0(l_layerInterface2))))))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this_v), ji((ji(((ji(jr_imul(l_dx, l_dx))) + (ji(jr_imul(l_dy, l_dy))))) + (ji(jr_imul(l_dz, l_dz))))))
     return 0
     return 0
-func LayerDistanceUtil__m_getDistanceAt_2__pOO this_v, p_layerInterface, p_point
+func LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint this_v, p_layerInterface, p_point
     l_layerInterface = 0
     l_point = 0
     l_dx = 0
     l_dy = 0
     l_layerInterface = p_layerInterface
     l_point = p_point
-    l_dx = ji((jm_getXP_0(l_layerInterface) - jm_getX_0(l_point)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_dy = ji((jm_getYP_0(l_layerInterface) - jm_getY_0(l_point)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this_v), ji(((ji(jr_imul(l_dx, l_dx))) + (ji(jr_imul(l_dy, l_dy))))))
+        l_dx = ji((jm_getXP_0(l_layerInterface) - jm_getX_0(l_point)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_dy = ji((jm_getYP_0(l_layerInterface) - jm_getY_0(l_point)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this_v), ji(((ji(jr_imul(l_dx, l_dx))) + (ji(jr_imul(l_dy, l_dy))))))
     return 0
     return 0
 

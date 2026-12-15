@@ -46,7 +46,7 @@ func WebappClassLoaderInfo__init_0 this_v
     WebappClassLoaderInfo__initFields(this_v)
     return 0
     return 0
-func WebappClassLoaderInfo__new_0
+func WebappClassLoaderInfo__new_0 
     this_v = 0
     WebappClassLoaderInfo__clinit()
     this_v = jnew(jcid_WebappClassLoaderInfo, jsize_WebappClassLoaderInfo)
@@ -60,12 +60,12 @@ func WebappClassLoaderInfo__s_setLoader_1__pO p_classLoader
     l_classLoader = 0
     WebappClassLoaderInfo__clinit()
     l_classLoader = p_classLoader
-    WebappClassLoaderInfo__sset_classLoader(l_classLoader)
+        WebappClassLoaderInfo__sset_classLoader(l_classLoader)
     return 0
     return 0
 func WebappClassLoaderInfo__s_getLoader_0
     WebappClassLoaderInfo__clinit()
-    return WebappClassLoaderInfo__sget_classLoader()
+        return WebappClassLoaderInfo__sget_classLoader()
     return 0
     return 0
 

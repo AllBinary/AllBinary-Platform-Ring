@@ -48,7 +48,7 @@ func GameCanvasRunnable__init_1 this_v, p_allBinaryGameCanvas
         return 0
     ok
     GameCanvasRunnable__initFields(this_v)
-    GameCanvasRunnable__uset_allBinaryGameCanvas(this_v, l_allBinaryGameCanvas)
+        GameCanvasRunnable__uset_allBinaryGameCanvas(this_v, l_allBinaryGameCanvas)
     return 0
     return 0
 func GameCanvasRunnable__new_1 p_allBinaryGameCanvas
@@ -64,43 +64,43 @@ func GameCanvasRunnable__new_1 p_allBinaryGameCanvas
 func GameCanvasRunnable__m_run_0 this_v
     l_e = 0
     l_commonStrings = 0
-    while 1
-        jm_setStartTime_1__hL(jm_getLoopTimeHelperP_0(GameCanvasRunnable__uget_allBinaryGameCanvas(this_v)), jm_setStartTime_0(GameCanvasRunnable__uget_gameTickTimeDelayHelper(this_v)))
-        if (jexc != 0)
+        while 1
+            jm_setStartTime_1__hL(jm_getLoopTimeHelperP_0(GameCanvasRunnable__uget_allBinaryGameCanvas(this_v)), jm_setStartTime_0(GameCanvasRunnable__uget_gameTickTimeDelayHelper(this_v)))
+            if (jexc != 0)
+                exit
+            ok
+            jm_update_0(GameCanvasRunnable__uget_gameTickDisplayInfoSingleton(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            jm_processGame_0(GameCanvasRunnable__uget_allBinaryGameCanvas(this_v))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(GameCanvasRunnable__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_RUN(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_update_0(GameCanvasRunnable__uget_gameTickDisplayInfoSingleton(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        jm_processGame_0(GameCanvasRunnable__uget_allBinaryGameCanvas(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(GameCanvasRunnable__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_RUN(l_commonStrings), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func GameCanvasRunnable__m_processLoopSleep_0 this_v
-    jm_processLoopSleep_0(GameCanvasRunnable__uget_allBinaryGameCanvas(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_processLoopSleep_0(GameCanvasRunnable__uget_allBinaryGameCanvas(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

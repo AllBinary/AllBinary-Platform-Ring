@@ -30,7 +30,7 @@ func NumberInSameGroupSequence__initFields this_v
     return 0
 func NumberInSameGroupSequence__s_getInstance_0
     NumberInSameGroupSequence__clinit()
-    return NumberInSameGroupSequence__new_0()
+        return NumberInSameGroupSequence__new_0()
     return 0
     return 0
 func NumberInSameGroupSequence__init_0 this_v
@@ -40,57 +40,57 @@ func NumberInSameGroupSequence__init_0 this_v
         return 0
     ok
     NumberInSameGroupSequence__initFields(this_v)
-    l_smallIntegerSingletonFactory = SmallIntegerSingletonFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_ZERO(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 100))
-    if (jexc != 0)
-        return 0
-    ok
-    NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_ONE(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 101))
-    if (jexc != 0)
-        return 0
-    ok
-    NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_TWO(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 102))
-    if (jexc != 0)
-        return 0
-    ok
-    NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_THREE(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 103))
-    if (jexc != 0)
-        return 0
-    ok
-    NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_FOUR(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 104))
-    if (jexc != 0)
-        return 0
-    ok
-    NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_FIVE(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 105))
-    if (jexc != 0)
-        return 0
-    ok
-    NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_SIX(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 106))
-    if (jexc != 0)
-        return 0
-    ok
-    NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_SEVEN(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 107))
-    if (jexc != 0)
-        return 0
-    ok
-    NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_EIGHT(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 108))
-    if (jexc != 0)
-        return 0
-    ok
-    NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_NINE(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 109))
-    if (jexc != 0)
-        return 0
-    ok
-    NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE(this_v, jr_arrayOfL([NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_ZERO(this_v), NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_ONE(this_v), NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_THREE(this_v), NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_FOUR(this_v), NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_FIVE(this_v), NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_SIX(this_v), NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_SEVEN(this_v), NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_EIGHT(this_v), NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_NINE(this_v)]))
-    if (jexc != 0)
-        return 0
-    ok
+        l_smallIntegerSingletonFactory = SmallIntegerSingletonFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_ZERO(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 100))
+        if (jexc != 0)
+            return 0
+        ok
+        NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_ONE(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 101))
+        if (jexc != 0)
+            return 0
+        ok
+        NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_TWO(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 102))
+        if (jexc != 0)
+            return 0
+        ok
+        NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_THREE(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 103))
+        if (jexc != 0)
+            return 0
+        ok
+        NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_FOUR(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 104))
+        if (jexc != 0)
+            return 0
+        ok
+        NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_FIVE(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 105))
+        if (jexc != 0)
+            return 0
+        ok
+        NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_SIX(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 106))
+        if (jexc != 0)
+            return 0
+        ok
+        NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_SEVEN(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 107))
+        if (jexc != 0)
+            return 0
+        ok
+        NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_EIGHT(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 108))
+        if (jexc != 0)
+            return 0
+        ok
+        NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_NINE(this_v, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 109))
+        if (jexc != 0)
+            return 0
+        ok
+        NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE(this_v, jr_arrayOfL([NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_ZERO(this_v), NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_ONE(this_v), NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_THREE(this_v), NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_FOUR(this_v), NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_FIVE(this_v), NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_SIX(this_v), NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_SEVEN(this_v), NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_EIGHT(this_v), NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_NINE(this_v)]))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func NumberInSameGroupSequence__new_0
+func NumberInSameGroupSequence__new_0 
     this_v = 0
     NumberInSameGroupSequence__clinit()
     this_v = jnew(jcid_NumberInSameGroupSequence, jsize_NumberInSameGroupSequence)

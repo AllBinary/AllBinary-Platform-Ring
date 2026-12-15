@@ -57,7 +57,7 @@ func ExplosionResources__initFields this_v
     return 0
 func ExplosionResources__s_getInstance_0
     ExplosionResources__clinit()
-    return ExplosionResources__sget_instance()
+        return ExplosionResources__sget_instance()
     return 0
     return 0
 func ExplosionResources__init_0 this_v
@@ -68,7 +68,7 @@ func ExplosionResources__init_0 this_v
     ExplosionResources__initFields(this_v)
     return 0
     return 0
-func ExplosionResources__new_0
+func ExplosionResources__new_0 
     this_v = 0
     ExplosionResources__clinit()
     this_v = jnew(jcid_ExplosionResources, jsize_ExplosionResources)

@@ -42,14 +42,14 @@ func Input__init_2 this_v, p_id, p_name
         return 0
     ok
     Input__initFields(this_v)
-    jm_setId_1__hI(this_v, l_id)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setName_1__hS(this_v, l_name)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setId_1__hI(this_v, l_id)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setName_1__hS(this_v, l_name)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func Input__new_2 p_id, p_name
@@ -63,48 +63,48 @@ func Input__new_2 p_id, p_name
     return this_v
     return 0
 func Input__m_getId_0 this_v
-    return Input__uget_id(this_v)
+        return Input__uget_id(this_v)
     return 0
     return 0
 func Input__m_setId_1__pI this_v, p_key
     l_key = 0
     l_key = p_key
-    Input__uset_id(this_v, l_key)
+        Input__uset_id(this_v, l_key)
     return 0
     return 0
 func Input__m_getName_0 this_v
-    return Input__uget_name(this_v)
+        return Input__uget_name(this_v)
     return 0
     return 0
 func Input__m_setName_1__pS this_v, p_keyName
     l_keyName = 0
     l_keyName = p_keyName
-    Input__uset_name(this_v, l_keyName)
+        Input__uset_name(this_v, l_keyName)
     return 0
     return 0
 func Input__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5e76f9640107b2bb")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_getName_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_302c2597133427b3")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jm_getId_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5e76f9640107b2bb")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_302c2597133427b3")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jm_getId_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

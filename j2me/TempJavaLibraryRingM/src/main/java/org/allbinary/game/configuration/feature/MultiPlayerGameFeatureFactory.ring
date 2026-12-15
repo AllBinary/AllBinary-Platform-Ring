@@ -26,7 +26,7 @@ func MultiPlayerGameFeatureFactory__initFields this_v
     return 0
 func MultiPlayerGameFeatureFactory__s_getInstance_0
     MultiPlayerGameFeatureFactory__clinit()
-    return MultiPlayerGameFeatureFactory__sget_instance()
+        return MultiPlayerGameFeatureFactory__sget_instance()
     return 0
     return 0
 func MultiPlayerGameFeatureFactory__init_0 this_v
@@ -37,7 +37,7 @@ func MultiPlayerGameFeatureFactory__init_0 this_v
     MultiPlayerGameFeatureFactory__initFields(this_v)
     return 0
     return 0
-func MultiPlayerGameFeatureFactory__new_0
+func MultiPlayerGameFeatureFactory__new_0 
     this_v = 0
     MultiPlayerGameFeatureFactory__clinit()
     this_v = jnew(jcid_MultiPlayerGameFeatureFactory, jsize_MultiPlayerGameFeatureFactory)
@@ -47,7 +47,7 @@ func MultiPlayerGameFeatureFactory__new_0
     ok
     return this_v
     return 0
-func MultiPlayerGameFeatureFactory__m_addCommands_1__pO this_v, p_anyType
+func MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
     return 0

@@ -34,11 +34,11 @@ func ComboSequenceAI__init_3 this_v, p_artificialIntelligenceInterface, p_ownerL
     l_artificialIntelligenceInterface = p_artificialIntelligenceInterface
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    SequenceAI__init_3(this_v, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput)
-    if (jexc != 0)
-        return 0
-    ok
-    ComboSequenceAI__initFields(this_v)
+        SequenceAI__init_3(this_v, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput)
+        if (jexc != 0)
+            return 0
+        ok
+        ComboSequenceAI__initFields(this_v)
     return 0
     return 0
 func ComboSequenceAI__new_3 p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput
@@ -51,40 +51,40 @@ func ComboSequenceAI__new_3 p_artificialIntelligenceInterface, p_ownerLayerInter
     ok
     return this_v
     return 0
-func ComboSequenceAI__m_processAI_1__pO this_v, p_allBinaryLayerManager
+func ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_artificialIntelligenceInterfaceArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N70244 = 0
+    jfirst_N70259 = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    l_artificialIntelligenceInterfaceArray = jm_getArtificialIntelligenceInterface_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jr_alen(l_artificialIntelligenceInterfaceArray)
-    l_index = 0
-    jfirst_N70244 = 1
-    while 1
-        if (not (jfirst_N70244 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N70244 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        jm_setIndex_1__hI(this_v, l_index)
+        l_artificialIntelligenceInterfaceArray = jm_getArtificialIntelligenceInterface_0(this_v)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        SequenceAI__m_processAI_1__hO(this_v, l_allBinaryLayerManager)
+        l_size = jr_alen(l_artificialIntelligenceInterfaceArray)
+        l_index = 0
+        jfirst_N70259 = 1
+        while 1
+            if (not (jfirst_N70259 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N70259 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            jm_setIndex_1__hI(this_v, l_index)
+            if (jexc != 0)
+                exit
+            ok
+            SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this_v, l_allBinaryLayerManager)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 

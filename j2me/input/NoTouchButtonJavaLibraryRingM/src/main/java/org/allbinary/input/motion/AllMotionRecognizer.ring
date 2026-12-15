@@ -45,10 +45,10 @@ func AllMotionRecognizer__init_0 this_v
         return 0
     ok
     AllMotionRecognizer__initFields(this_v)
-    AllMotionRecognizer__uset_id(this_v, ji((AllMotionRecognizer__sset_index(ji((AllMotionRecognizer__sget_index() + 1))) - 1)))
+        AllMotionRecognizer__uset_id(this_v, ji((AllMotionRecognizer__sset_index(ji((AllMotionRecognizer__sget_index() + 1))) - 1)))
     return 0
     return 0
-func AllMotionRecognizer__new_0
+func AllMotionRecognizer__new_0 
     this_v = 0
     AllMotionRecognizer__clinit()
     this_v = jnew(jcid_AllMotionRecognizer, jsize_AllMotionRecognizer)
@@ -114,7 +114,7 @@ func AllMotionRecognizer__m_processScrolledMotionEvent_4__pIIII this_v, p_x, p_y
     return 0
     return 0
 func AllMotionRecognizer__m_getId_0 this_v
-    return AllMotionRecognizer__uget_id(this_v)
+        return AllMotionRecognizer__uget_id(this_v)
     return 0
     return 0
 

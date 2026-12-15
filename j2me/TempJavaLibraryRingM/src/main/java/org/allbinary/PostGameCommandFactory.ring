@@ -45,7 +45,7 @@ func PostGameCommandFactory__init_0 this_v
     ok
     return PostGameCommandFactory__initFields(this_v)
     return 0
-func PostGameCommandFactory__new_0
+func PostGameCommandFactory__new_0 
     this_v = 0
     PostGameCommandFactory__clinit()
     this_v = jnew(jcid_PostGameCommandFactory, jsize_PostGameCommandFactory)
@@ -57,13 +57,13 @@ func PostGameCommandFactory__new_0
     return 0
 func PostGameCommandFactory__s_getInstance_0
     PostGameCommandFactory__clinit()
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PostGameCommandFactory__m_addCommands_1__pO this_v, p_canvas
+func PostGameCommandFactory__m_addCommands_1__pO__xCanvas this_v, p_canvas
     l_canvas = 0
     l_canvas = p_canvas
     return 0

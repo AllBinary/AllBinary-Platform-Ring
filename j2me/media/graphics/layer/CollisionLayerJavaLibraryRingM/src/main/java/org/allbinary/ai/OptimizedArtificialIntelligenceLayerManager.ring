@@ -28,14 +28,14 @@ func OptimizedArtificialIntelligenceLayerManager__initFields this_v
     return 0
     return 0
 func OptimizedArtificialIntelligenceLayerManager__init_0 this_v
-    LayerManager__init_1(this_v, LayerManagerNoDebug__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    OptimizedArtificialIntelligenceLayerManager__initFields(this_v)
+        LayerManager__init_1(this_v, LayerManagerNoDebug__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        OptimizedArtificialIntelligenceLayerManager__initFields(this_v)
     return 0
     return 0
-func OptimizedArtificialIntelligenceLayerManager__new_0
+func OptimizedArtificialIntelligenceLayerManager__new_0 
     this_v = 0
     OptimizedArtificialIntelligenceLayerManager__clinit()
     this_v = jnew(jcid_OptimizedArtificialIntelligenceLayerManager, jsize_OptimizedArtificialIntelligenceLayerManager)

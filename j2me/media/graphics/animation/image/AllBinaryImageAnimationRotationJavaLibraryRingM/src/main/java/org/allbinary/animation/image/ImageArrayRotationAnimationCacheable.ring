@@ -32,11 +32,11 @@ func ImageArrayRotationAnimationCacheable__init_2 this_v, p_anyType, p_animation
     l_animationBehavior = 0
     l_anyType = p_anyType
     l_animationBehavior = p_animationBehavior
-    AdjustedImageArrayRotationAnimation__init_6(this_v, jm_getImageArray_0((l_anyType)), jm_getAngleInfoP_0((l_anyType)), jm_getTotalAngle_0((l_anyType)), jm_getDx_0((l_anyType)), jm_getDy_0((l_anyType)), l_animationBehavior)
-    if (jexc != 0)
-        return 0
-    ok
-    ImageArrayRotationAnimationCacheable__initFields(this_v)
+        AdjustedImageArrayRotationAnimation__init_6(this_v, jm_getImageArray_0((l_anyType)), jm_getAngleInfoP_0((l_anyType)), jm_getTotalAngle_0((l_anyType)), jm_getDx_0((l_anyType)), jm_getDy_0((l_anyType)), l_animationBehavior)
+        if (jexc != 0)
+            return 0
+        ok
+        ImageArrayRotationAnimationCacheable__initFields(this_v)
     return 0
     return 0
 func ImageArrayRotationAnimationCacheable__new_2 p_anyType, p_animationBehavior
@@ -50,11 +50,11 @@ func ImageArrayRotationAnimationCacheable__new_2 p_anyType, p_animationBehavior
     return this_v
     return 0
 func ImageArrayRotationAnimationCacheable__m_getKey_0 this_v
-    return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+        return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
     return 0
     return 0
 func ImageArrayRotationAnimationCacheable__m_toString_0 this_v
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 

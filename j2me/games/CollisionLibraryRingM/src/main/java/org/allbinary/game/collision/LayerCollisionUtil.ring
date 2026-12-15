@@ -41,7 +41,7 @@ func LayerCollisionUtil__initFields this_v
     return 0
 func LayerCollisionUtil__s_getInstance_0
     LayerCollisionUtil__clinit()
-    return LayerCollisionUtil__sget_instance()
+        return LayerCollisionUtil__sget_instance()
     return 0
     return 0
 func LayerCollisionUtil__init_0 this_v
@@ -52,28 +52,28 @@ func LayerCollisionUtil__init_0 this_v
         return 0
     ok
     LayerCollisionUtil__initFields(this_v)
-    l_features = Features__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_gameFeatureFactory = GameFeatureFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (((jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0()) != 0) and ((not (jm_isFeature_1__hU(l_features, jgetf_COLLISIONS_FORCED_TWO_DIMENSIONAL(l_gameFeatureFactory)) != 0)) != 0)) != 0)
-        LayerCollisionUtil__uset_collisionProcessor(this_v, CollisionThreedProcessor__new_0())
+        l_features = Features__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    else
-        LayerCollisionUtil__uset_collisionProcessor(this_v, Collision2DProcessor__new_0())
+        l_gameFeatureFactory = GameFeatureFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    ok
+        if (((jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0()) != 0) and ((not (jm_isFeature_1__hU(l_features, jgetf_COLLISIONS_FORCED_TWO_DIMENSIONAL(l_gameFeatureFactory)) != 0)) != 0)) != 0)
+            LayerCollisionUtil__uset_collisionProcessor(this_v, CollisionThreedProcessor__new_0())
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            LayerCollisionUtil__uset_collisionProcessor(this_v, Collision2DProcessor__new_0())
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
-func LayerCollisionUtil__new_0
+func LayerCollisionUtil__new_0 
     this_v = 0
     LayerCollisionUtil__clinit()
     this_v = jnew(jcid_LayerCollisionUtil, jsize_LayerCollisionUtil)
@@ -83,12 +83,12 @@ func LayerCollisionUtil__new_0
     ok
     return this_v
     return 0
-func LayerCollisionUtil__m_isCollision_2__pOO this_v, p_myLayer, p_myLayer2
+func LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer this_v, p_myLayer, p_myLayer2
     l_myLayer = 0
     l_myLayer2 = 0
     l_myLayer = p_myLayer
     l_myLayer2 = p_myLayer2
-    return jm_isCollision_2__hOO(LayerCollisionUtil__uget_collisionProcessor(this_v), l_myLayer, l_myLayer2)
+        return jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(LayerCollisionUtil__uget_collisionProcessor(this_v), l_myLayer, l_myLayer2)
     return 0
     return 0
 

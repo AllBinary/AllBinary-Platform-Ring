@@ -37,13 +37,13 @@ func GameInputProcessorComposite__init_2 this_v, p_name, p_gameInputProcessorInt
     l_gameInputProcessorInterface = 0
     l_name = p_name
     l_gameInputProcessorInterface = p_gameInputProcessorInterface
-    PlayerGameInput__init_3(this_v, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)))
-    if (jexc != 0)
-        return 0
-    ok
-    GameInputProcessorComposite__initFields(this_v)
-    GameInputProcessorComposite__uset_name(this_v, l_name)
-    GameInputProcessorComposite__uset_gameInputProcessorInterface(this_v, l_gameInputProcessorInterface)
+        PlayerGameInput__init_3(this_v, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)))
+        if (jexc != 0)
+            return 0
+        ok
+        GameInputProcessorComposite__initFields(this_v)
+        GameInputProcessorComposite__uset_name(this_v, l_name)
+        GameInputProcessorComposite__uset_gameInputProcessorInterface(this_v, l_gameInputProcessorInterface)
     return 0
     return 0
 func GameInputProcessorComposite__new_2 p_name, p_gameInputProcessorInterface
@@ -59,32 +59,32 @@ func GameInputProcessorComposite__new_2 p_name, p_gameInputProcessorInterface
 func GameInputProcessorComposite__m_update_0 this_v
     l_list = 0
     l_e = 0
-    while 1
-        l_list = jm_getGameKeyEventList_0(this_v)
-        if (jexc != 0)
+        while 1
+            l_list = jm_getGameKeyEventList_0(this_v)
+            if (jexc != 0)
+                exit
+            ok
+            jm_onInput_1__hO__xBasicArrayList(GameInputProcessorComposite__uget_gameInputProcessorInterface(this_v), l_list)
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(GameInputProcessorComposite__uget_logUtil(this_v), jgetf_EXCEPTION(GameInputProcessorComposite__uget_commonStrings(this_v)), this_v, jgetf_UPDATE(GameInputProcessorComposite__uget_commonStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_onInput_1__hO(GameInputProcessorComposite__uget_gameInputProcessorInterface(this_v), l_list)
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(GameInputProcessorComposite__uget_logUtil(this_v), jgetf_EXCEPTION(GameInputProcessorComposite__uget_commonStrings(this_v)), this_v, jgetf_UPDATE(GameInputProcessorComposite__uget_commonStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func GameInputProcessorComposite__m_toString_0 this_v
-    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), PlayerGameInput__m_toString_0(this_v)), GameInputProcessorComposite__uget_NAME_LABEL(this_v)), GameInputProcessorComposite__uget_name(this_v)))
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), PlayerGameInput__m_toString_0(this_v)), GameInputProcessorComposite__uget_NAME_LABEL(this_v)), GameInputProcessorComposite__uget_name(this_v)))
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

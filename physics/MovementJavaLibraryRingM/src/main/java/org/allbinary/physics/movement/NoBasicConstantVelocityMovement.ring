@@ -28,14 +28,14 @@ func NoBasicConstantVelocityMovement__initFields this_v
     return 0
     return 0
 func NoBasicConstantVelocityMovement__init_0 this_v
-    BasicConstantVelocityMovement__init_2(this_v, BasicDecimal__sget_ZERO_BIGDECIMAL(), BasicVelocityProperties__new_0())
-    if (jexc != 0)
-        return 0
-    ok
-    NoBasicConstantVelocityMovement__initFields(this_v)
+        BasicConstantVelocityMovement__init_2(this_v, BasicDecimal__sget_ZERO_BIGDECIMAL(), BasicVelocityProperties__new_0())
+        if (jexc != 0)
+            return 0
+        ok
+        NoBasicConstantVelocityMovement__initFields(this_v)
     return 0
     return 0
-func NoBasicConstantVelocityMovement__new_0
+func NoBasicConstantVelocityMovement__new_0 
     this_v = 0
     NoBasicConstantVelocityMovement__clinit()
     this_v = jnew(jcid_NoBasicConstantVelocityMovement, jsize_NoBasicConstantVelocityMovement)
@@ -45,7 +45,7 @@ func NoBasicConstantVelocityMovement__new_0
     ok
     return this_v
     return 0
-func NoBasicConstantVelocityMovement__m_process_1__pO this_v, p_layer
+func NoBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer this_v, p_layer
     l_layer = 0
     l_layer = p_layer
     return 0

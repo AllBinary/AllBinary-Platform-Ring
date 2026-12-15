@@ -36,11 +36,11 @@ func UsernameValidator__init_4 this_v, p_textFieldItem, p_min, p_max, p_allowOnE
     l_min = p_min
     l_max = p_max
     l_allowOnEmpty = p_allowOnEmpty
-    TextFieldItemValidator__init_4(this_v, l_textFieldItem, l_min, l_max, l_allowOnEmpty)
-    if (jexc != 0)
-        return 0
-    ok
-    UsernameValidator__initFields(this_v)
+        TextFieldItemValidator__init_4(this_v, l_textFieldItem, l_min, l_max, l_allowOnEmpty)
+        if (jexc != 0)
+            return 0
+        ok
+        UsernameValidator__initFields(this_v)
     return 0
     return 0
 func UsernameValidator__new_4 p_textFieldItem, p_min, p_max, p_allowOnEmpty

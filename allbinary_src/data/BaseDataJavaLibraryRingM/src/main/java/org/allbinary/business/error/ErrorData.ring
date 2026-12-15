@@ -49,7 +49,7 @@ func ErrorData__initFields this_v
     return 0
 func ErrorData__s_getInstance_0
     ErrorData__clinit()
-    return ErrorData__sget_instance()
+        return ErrorData__sget_instance()
     return 0
     return 0
 func ErrorData__init_0 this_v
@@ -60,7 +60,7 @@ func ErrorData__init_0 this_v
     ErrorData__initFields(this_v)
     return 0
     return 0
-func ErrorData__new_0
+func ErrorData__new_0 
     this_v = 0
     ErrorData__clinit()
     this_v = jnew(jcid_ErrorData, jsize_ErrorData)

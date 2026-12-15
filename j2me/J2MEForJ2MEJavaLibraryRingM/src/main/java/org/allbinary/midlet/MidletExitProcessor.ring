@@ -36,7 +36,7 @@ func MidletExitProcessor__init_1 this_v, p_midlet
         return 0
     ok
     MidletExitProcessor__initFields(this_v)
-    MidletExitProcessor__uset_midlet(this_v, l_midlet)
+        MidletExitProcessor__uset_midlet(this_v, l_midlet)
     return 0
     return 0
 func MidletExitProcessor__new_1 p_midlet

@@ -39,42 +39,42 @@ func KeyPressesAI__init_3 this_v, p_hashtable, p_ownerLayerInterface, p_gameInpu
     l_objectArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N71134 = 0
+    jfirst_N71192 = 0
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    BasicAI__init_2(this_v, l_ownerLayerInterface, l_gameInput)
-    if (jexc != 0)
-        return 0
-    ok
-    KeyPressesAI__initFields(this_v)
-    KeyPressesAI__uset_keys(this_v, jr_newArray(jm_size_0(l_hashtable)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jr_alen(l_objectArray)
-    l_index = 0
-    jfirst_N71134 = 1
-    while 1
-        if (not (jfirst_N71134 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N71134 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        jr_aset(KeyPressesAI__uget_keys(this_v), l_index, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)))
+        BasicAI__init_2(this_v, l_ownerLayerInterface, l_gameInput)
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
+        KeyPressesAI__initFields(this_v)
+        KeyPressesAI__uset_keys(this_v, jr_newArray(jm_size_0(l_hashtable)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
+        if (jexc != 0)
+            return 0
+        ok
+        l_size = jr_alen(l_objectArray)
+        l_index = 0
+        jfirst_N71192 = 1
+        while 1
+            if (not (jfirst_N71192 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N71192 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            jr_aset(KeyPressesAI__uget_keys(this_v), l_index, jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index)))
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func KeyPressesAI__new_3 p_hashtable, p_ownerLayerInterface, p_gameInput
@@ -87,69 +87,69 @@ func KeyPressesAI__new_3 p_hashtable, p_ownerLayerInterface, p_gameInput
     ok
     return this_v
     return 0
-func KeyPressesAI__m_processAI_1__pO this_v, p_allBinaryLayerManager
+func KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_index = 0
-    jfirst_N71417 = 0
+    jfirst_N71475 = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    if (KeyPressesAI__uget_on(this_v) != 0)
-        l_index = 0
-        jfirst_N71417 = 1
-        while 1
-            if (not (jfirst_N71417 != 0))
-                l_index = ji((l_index + 1))
-            ok
-            jfirst_N71417 = 0
-            if (not ((l_index < jr_alen(KeyPressesAI__uget_keys(this_v))) != 0))
-                exit
-            ok
-            BasicAI__m_processKeyAI_1__hI(this_v, jm_intValue_0(jr_aget(KeyPressesAI__uget_keys(this_v), l_index)))
+        if (KeyPressesAI__uget_on(this_v) != 0)
+            l_index = 0
+            jfirst_N71475 = 1
+            while 1
+                if (not (jfirst_N71475 != 0))
+                    l_index = ji((l_index + 1))
+                ok
+                jfirst_N71475 = 0
+                if (not ((l_index < jr_alen(KeyPressesAI__uget_keys(this_v))) != 0))
+                    exit
+                ok
+                BasicAI__m_processKeyAI_1__hI(this_v, jm_intValue_0(jr_aget(KeyPressesAI__uget_keys(this_v), l_index)))
+                if (jexc != 0)
+                    exit
+                ok
+            end
             if (jexc != 0)
-                exit
+                return 0
             ok
-        end
-        if (jexc != 0)
-            return 0
         ok
-    ok
     return 0
     return 0
 func KeyPressesAI__m_toggle_0 this_v
-    if (jm_isOn_0(this_v) != 0)
+        if (jm_isOn_0(this_v) != 0)
+            jm_setOn_1__hZ(this_v, 0)
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_setOn_1__hZ(this_v, 1)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+    return 0
+    return 0
+func KeyPressesAI__m_disable_0 this_v
         jm_setOn_1__hZ(this_v, 0)
         if (jexc != 0)
             return 0
         ok
-    else
+    return 0
+    return 0
+func KeyPressesAI__m_enable_0 this_v
         jm_setOn_1__hZ(this_v, 1)
         if (jexc != 0)
             return 0
         ok
-    ok
-    return 0
-    return 0
-func KeyPressesAI__m_disable_0 this_v
-    jm_setOn_1__hZ(this_v, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func KeyPressesAI__m_enable_0 this_v
-    jm_setOn_1__hZ(this_v, 1)
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func KeyPressesAI__m_setOn_1__pZ this_v, p_on
     l_on = 0
     l_on = p_on
-    KeyPressesAI__uset_on(this_v, l_on)
+        KeyPressesAI__uset_on(this_v, l_on)
     return 0
     return 0
 func KeyPressesAI__m_isOn_0 this_v
-    return KeyPressesAI__uget_on(this_v)
+        return KeyPressesAI__uget_on(this_v)
     return 0
     return 0
 

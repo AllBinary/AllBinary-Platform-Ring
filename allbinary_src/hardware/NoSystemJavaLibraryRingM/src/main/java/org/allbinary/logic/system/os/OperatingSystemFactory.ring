@@ -49,7 +49,7 @@ func OperatingSystemFactory__initFields this_v
     return 0
 func OperatingSystemFactory__s_getInstance_0
     OperatingSystemFactory__clinit()
-    return OperatingSystemFactory__sget_instance()
+        return OperatingSystemFactory__sget_instance()
     return 0
     return 0
 func OperatingSystemFactory__init_0 this_v
@@ -60,7 +60,7 @@ func OperatingSystemFactory__init_0 this_v
     OperatingSystemFactory__initFields(this_v)
     return 0
     return 0
-func OperatingSystemFactory__new_0
+func OperatingSystemFactory__new_0 
     this_v = 0
     OperatingSystemFactory__clinit()
     this_v = jnew(jcid_OperatingSystemFactory, jsize_OperatingSystemFactory)
@@ -74,37 +74,37 @@ func OperatingSystemFactory__m_getOperatingSystemInstance_0 this_v
     l_commonStrings = 0
     l_osString = 0
     l_e = 0
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    while 1
-        l_osString = jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_3ac060ec3054042c"))), jm_toString_0(OperatingSystemFactory__uget_genericOperatingSystem(this_v))))
-        if (jexc != 0)
-            exit
-        ok
-        jr_println(l_osString)
-        if (jexc != 0)
-            exit
-        ok
-        jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this_v), l_osString, this_v, jgetf_GET_INSTANCE(l_commonStrings))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(OperatingSystemFactory__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
-    return OperatingSystemFactory__uget_genericOperatingSystem(this_v)
+        while 1
+            l_osString = jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_3ac060ec3054042c"))), jm_toString_0(OperatingSystemFactory__uget_genericOperatingSystem(this_v))))
+            if (jexc != 0)
+                exit
+            ok
+            jr_println(l_osString)
+            if (jexc != 0)
+                exit
+            ok
+            jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this_v), l_osString, this_v, jgetf_GET_INSTANCE(l_commonStrings))
+            if (jexc != 0)
+                exit
+            ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(OperatingSystemFactory__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if (jexc != 0)
+            return 0
+        ok
+        return OperatingSystemFactory__uget_genericOperatingSystem(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

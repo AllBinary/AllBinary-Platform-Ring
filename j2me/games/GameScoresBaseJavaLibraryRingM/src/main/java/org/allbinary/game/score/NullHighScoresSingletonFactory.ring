@@ -45,7 +45,7 @@ func NullHighScoresSingletonFactory__init_0 this_v
     ok
     return NullHighScoresSingletonFactory__initFields(this_v)
     return 0
-func NullHighScoresSingletonFactory__new_0
+func NullHighScoresSingletonFactory__new_0 
     this_v = 0
     NullHighScoresSingletonFactory__clinit()
     this_v = jnew(jcid_NullHighScoresSingletonFactory, jsize_NullHighScoresSingletonFactory)
@@ -57,7 +57,7 @@ func NullHighScoresSingletonFactory__new_0
     return 0
 func NullHighScoresSingletonFactory__s_getInstance_0
     NullHighScoresSingletonFactory__clinit()
-    return NullHighScoresSingletonFactory__sget_SINGLETON()
+        return NullHighScoresSingletonFactory__sget_SINGLETON()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

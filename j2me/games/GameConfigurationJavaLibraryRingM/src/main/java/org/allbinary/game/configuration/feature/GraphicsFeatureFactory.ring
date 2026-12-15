@@ -77,7 +77,7 @@ func GraphicsFeatureFactory__initFields this_v
     return 0
 func GraphicsFeatureFactory__s_getInstance_0
     GraphicsFeatureFactory__clinit()
-    return GraphicsFeatureFactory__sget_instance()
+        return GraphicsFeatureFactory__sget_instance()
     return 0
     return 0
 func GraphicsFeatureFactory__init_0 this_v
@@ -88,7 +88,7 @@ func GraphicsFeatureFactory__init_0 this_v
     GraphicsFeatureFactory__initFields(this_v)
     return 0
     return 0
-func GraphicsFeatureFactory__new_0
+func GraphicsFeatureFactory__new_0 
     this_v = 0
     GraphicsFeatureFactory__clinit()
     this_v = jnew(jcid_GraphicsFeatureFactory, jsize_GraphicsFeatureFactory)

@@ -50,7 +50,7 @@ func BasicWeaponPartCircularPool__init_0 this_v
     ok
     return BasicWeaponPartCircularPool__initFields(this_v)
     return 0
-func BasicWeaponPartCircularPool__new_0
+func BasicWeaponPartCircularPool__new_0 
     this_v = 0
     BasicWeaponPartCircularPool__clinit()
     this_v = jnew(jcid_BasicWeaponPartCircularPool, jsize_BasicWeaponPartCircularPool)
@@ -60,16 +60,16 @@ func BasicWeaponPartCircularPool__new_0
     ok
     return this_v
     return 0
-func BasicWeaponPartCircularPool__m_init_1__pO this_v, p_basicWeaponPartFactoryInterface
+func BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface this_v, p_basicWeaponPartFactoryInterface
     l_basicWeaponPartFactoryInterface = 0
     l_basicWeaponPartFactoryInterface = p_basicWeaponPartFactoryInterface
-    BasicWeaponPartCircularPool__uset_basicWeaponPart(this_v, jm_getInstance_0(l_basicWeaponPartFactoryInterface))
-    if (jexc != 0)
-        return 0
-    ok
+        BasicWeaponPartCircularPool__uset_basicWeaponPart(this_v, jm_getInstance_0(l_basicWeaponPartFactoryInterface))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func BasicWeaponPartCircularPool__m_getInstance_4__pOOOO this_v, p_sourceLayerInterface, p_weaponProperties, p_scoreableInterface, p_relativeRelationship
+func BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship this_v, p_sourceLayerInterface, p_weaponProperties, p_scoreableInterface, p_relativeRelationship
     l_sourceLayerInterface = 0
     l_weaponProperties = 0
     l_scoreableInterface = 0
@@ -78,11 +78,11 @@ func BasicWeaponPartCircularPool__m_getInstance_4__pOOOO this_v, p_sourceLayerIn
     l_weaponProperties = p_weaponProperties
     l_scoreableInterface = p_scoreableInterface
     l_relativeRelationship = p_relativeRelationship
-    jm_init_4__hOOOO(BasicWeaponPartCircularPool__uget_basicWeaponPart(this_v), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
-    if (jexc != 0)
-        return 0
-    ok
-    return BasicWeaponPartCircularPool__uget_basicWeaponPart(this_v)
+        jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(BasicWeaponPartCircularPool__uget_basicWeaponPart(this_v), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
+        if (jexc != 0)
+            return 0
+        ok
+        return BasicWeaponPartCircularPool__uget_basicWeaponPart(this_v)
     return 0
     return 0
 

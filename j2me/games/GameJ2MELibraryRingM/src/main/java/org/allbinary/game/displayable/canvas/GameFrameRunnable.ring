@@ -48,7 +48,7 @@ func GameFrameRunnable__init_1 this_v, p_allBinaryGameCanvas
         return 0
     ok
     GameFrameRunnable__initFields(this_v)
-    GameFrameRunnable__uset_allBinaryGameCanvas(this_v, l_allBinaryGameCanvas)
+        GameFrameRunnable__uset_allBinaryGameCanvas(this_v, l_allBinaryGameCanvas)
     return 0
     return 0
 func GameFrameRunnable__new_1 p_allBinaryGameCanvas
@@ -65,43 +65,43 @@ func GameFrameRunnable__m_run_0 this_v
     l_allBinaryGameCanvas = 0
     l_e = 0
     l_commonStrings = 0
-    while 1
-        l_allBinaryGameCanvas = GameFrameRunnable__uget_allBinaryGameCanvas(this_v)
-        jm_setStartTime_1__hL(jm_getLoopTimeHelperP_0(l_allBinaryGameCanvas), jm_setStartTime_0(GameFrameRunnable__uget_gameTickTimeDelayHelper(this_v)))
-        if (jexc != 0)
-            exit
-        ok
-        jm_update_0(GameFrameRunnable__uget_gameTickDisplayInfoSingleton(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        jm_processGame_0(l_allBinaryGameCanvas)
-        if (jexc != 0)
-            exit
-        ok
-        if ((((not (jm_isRunning_0(l_allBinaryGameCanvas) != 0)) != 0) or (jm_isPaused_0(l_allBinaryGameCanvas) != 0)) != 0)
-            jm_notifyDonePainting_0(l_allBinaryGameCanvas)
+        while 1
+            l_allBinaryGameCanvas = GameFrameRunnable__uget_allBinaryGameCanvas(this_v)
+            jm_setStartTime_1__hL(jm_getLoopTimeHelperP_0(l_allBinaryGameCanvas), jm_setStartTime_0(GameFrameRunnable__uget_gameTickTimeDelayHelper(this_v)))
             if (jexc != 0)
                 exit
             ok
+            jm_update_0(GameFrameRunnable__uget_gameTickDisplayInfoSingleton(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            jm_processGame_0(l_allBinaryGameCanvas)
+            if (jexc != 0)
+                exit
+            ok
+            if ((((not (jm_isRunning_0(l_allBinaryGameCanvas) != 0)) != 0) or (jm_isPaused_0(l_allBinaryGameCanvas) != 0)) != 0)
+                jm_notifyDonePainting_0(l_allBinaryGameCanvas)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(GameFrameRunnable__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_RUN(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(GameFrameRunnable__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_RUN(l_commonStrings), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 

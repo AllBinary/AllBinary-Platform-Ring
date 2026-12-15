@@ -45,7 +45,7 @@ func DataOutputStreamFactory__init_0 this_v
     ok
     return DataOutputStreamFactory__initFields(this_v)
     return 0
-func DataOutputStreamFactory__new_0
+func DataOutputStreamFactory__new_0 
     this_v = 0
     DataOutputStreamFactory__clinit()
     this_v = jnew(jcid_DataOutputStreamFactory, jsize_DataOutputStreamFactory)
@@ -57,23 +57,23 @@ func DataOutputStreamFactory__new_0
     return 0
 func DataOutputStreamFactory__s_getInstance_0
     DataOutputStreamFactory__clinit()
-    return DataOutputStreamFactory__sget_instance()
+        return DataOutputStreamFactory__sget_instance()
     return 0
     return 0
-func DataOutputStreamFactory__m_getInstanceForAbFile_1__pO this_v, p_file
+func DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile this_v, p_file
     l_file = 0
     l_idFileOutputStream = 0
     l_idOutData = 0
     l_file = p_file
-    l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
-    if (jexc != 0)
-        return 0
-    ok
-    l_idOutData = AbDataOutputStream__new_1(l_idFileOutputStream)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_idOutData
+        l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
+        if (jexc != 0)
+            return 0
+        ok
+        l_idOutData = AbDataOutputStream__new_1(l_idFileOutputStream)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_idOutData
     return 0
     return 0
 func DataOutputStreamFactory__m_getInstance_2__pSS this_v, p_filePath, p_fileName
@@ -84,19 +84,19 @@ func DataOutputStreamFactory__m_getInstance_2__pSS this_v, p_filePath, p_fileNam
     l_idOutData = 0
     l_filePath = p_filePath
     l_fileName = p_fileName
-    l_fileStreamFactory = FileStreamFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS(l_fileStreamFactory, l_filePath, l_fileName)
-    if (jexc != 0)
-        return 0
-    ok
-    l_idOutData = AbDataOutputStream__new_1(l_fileOutputStream)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_idOutData
+        l_fileStreamFactory = FileStreamFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS(l_fileStreamFactory, l_filePath, l_fileName)
+        if (jexc != 0)
+            return 0
+        ok
+        l_idOutData = AbDataOutputStream__new_1(l_fileOutputStream)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_idOutData
     return 0
     return 0
 

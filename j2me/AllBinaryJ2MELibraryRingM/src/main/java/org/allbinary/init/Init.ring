@@ -39,7 +39,7 @@ func Init__init_0 this_v
     ok
     return Init__initFields(this_v)
     return 0
-func Init__new_0
+func Init__new_0 
     this_v = 0
     Init__clinit()
     this_v = jnew(jcid_Init, jsize_Init)

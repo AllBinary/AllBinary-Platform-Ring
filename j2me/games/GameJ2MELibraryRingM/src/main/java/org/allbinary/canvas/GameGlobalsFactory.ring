@@ -58,7 +58,7 @@ func GameGlobalsFactory__init_0 this_v
     ok
     return GameGlobalsFactory__initFields(this_v)
     return 0
-func GameGlobalsFactory__new_0
+func GameGlobalsFactory__new_0 
     this_v = 0
     GameGlobalsFactory__clinit()
     this_v = jnew(jcid_GameGlobalsFactory, jsize_GameGlobalsFactory)
@@ -70,7 +70,7 @@ func GameGlobalsFactory__new_0
     return 0
 func GameGlobalsFactory__s_getInstance_0
     GameGlobalsFactory__clinit()
-    return GameGlobalsFactory__sget_instance()
+        return GameGlobalsFactory__sget_instance()
     return 0
     return 0
 

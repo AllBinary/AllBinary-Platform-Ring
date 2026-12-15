@@ -35,7 +35,7 @@ func FrictionProperties__init_0 this_v
     FrictionProperties__initFields(this_v)
     return 0
     return 0
-func FrictionProperties__new_0
+func FrictionProperties__new_0 
     this_v = 0
     FrictionProperties__clinit()
     this_v = jnew(jcid_FrictionProperties, jsize_FrictionProperties)
@@ -45,15 +45,15 @@ func FrictionProperties__new_0
     ok
     return this_v
     return 0
-func FrictionProperties__m_friction_2__pOI this_v, p_velocityProperties, p_nominator
+func FrictionProperties__m_friction_2__pOI__xVelocityProperties_int this_v, p_velocityProperties, p_nominator
     l_velocityProperties = 0
     l_nominator = 0
     l_velocityProperties = p_velocityProperties
     l_nominator = p_nominator
-    jm_reduce_3__hOII(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jm_reduce_3__hOII__xVelocityProperties_int_int(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

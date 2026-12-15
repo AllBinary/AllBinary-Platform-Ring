@@ -35,7 +35,7 @@ func J2MEUtil__init_0 this_v
     J2MEUtil__initFields(this_v)
     return 0
     return 0
-func J2MEUtil__new_0
+func J2MEUtil__new_0 
     this_v = 0
     J2MEUtil__clinit()
     this_v = jnew(jcid_J2MEUtil, jsize_J2MEUtil)
@@ -47,17 +47,17 @@ func J2MEUtil__new_0
     return 0
 func J2MEUtil__s_isJ2ME_0
     J2MEUtil__clinit()
-    return 1
+        return 1
     return 0
     return 0
 func J2MEUtil__s_isJ2SE_0
     J2MEUtil__clinit()
-    return 0
+        return 0
     return 0
     return 0
 func J2MEUtil__s_isHTML_0
     J2MEUtil__clinit()
-    return 0
+        return 0
     return 0
     return 0
 

@@ -26,13 +26,13 @@ func ABCustomItem__initFields this_v
     return 0
 func ABCustomItem__s_getNullInstance_0
     ABCustomItem__clinit()
-    if ((ABCustomItem__sget_NULL_CUSTOM_ITEM() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        ABCustomItem__sset_NULL_CUSTOM_ITEM(ABCustomItem__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
-        if (jexc != 0)
-            return 0
+        if ((ABCustomItem__sget_NULL_CUSTOM_ITEM() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            ABCustomItem__sset_NULL_CUSTOM_ITEM(ABCustomItem__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return ABCustomItem__sget_NULL_CUSTOM_ITEM()
+        return ABCustomItem__sget_NULL_CUSTOM_ITEM()
     return 0
     return 0
 func ABCustomItem__init_3 this_v, p_label, p_backgroundBasicColor, p_foregroundBasicColor
@@ -59,12 +59,12 @@ func ABCustomItem__new_3 p_label, p_backgroundBasicColor, p_foregroundBasicColor
     ok
     return this_v
     return 0
-func ABCustomItem__m_setOwner_1__pO this_v, p_owner
+func ABCustomItem__m_setOwner_1__pO__xScreen this_v, p_owner
     l_owner = 0
     l_owner = p_owner
     return 0
     return 0
-func ABCustomItem__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
+func ABCustomItem__m_paintXY_3__pOII__xGraphics_int_int this_v, p_graphics, p_x, p_y
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -73,7 +73,7 @@ func ABCustomItem__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
     l_y = p_y
     return 0
     return 0
-func ABCustomItem__m_paintUnselected_3__pOII this_v, p_graphics, p_x, p_y
+func ABCustomItem__m_paintUnselected_3__pOII__xGraphics_int_int this_v, p_graphics, p_x, p_y
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -83,11 +83,11 @@ func ABCustomItem__m_paintUnselected_3__pOII this_v, p_graphics, p_x, p_y
     return 0
     return 0
 func ABCustomItem__m_isFocusable_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func ABCustomItem__m_getLabel_0 this_v
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 func ABCustomItem__m_setLabel_1__pS this_v, p_label
@@ -96,7 +96,7 @@ func ABCustomItem__m_setLabel_1__pS this_v, p_label
     return 0
     return 0
 func ABCustomItem__m_getHeight_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func ABCustomItem__m_setHeight_1__pI this_v, p_height
@@ -105,7 +105,7 @@ func ABCustomItem__m_setHeight_1__pI this_v, p_height
     return 0
     return 0
 func ABCustomItem__m_getValue_0 this_v
-    return 0.0
+        return 0.0
     return 0
     return 0
 func ABCustomItem__m_setValue_1__pD this_v, p_value
@@ -114,14 +114,14 @@ func ABCustomItem__m_setValue_1__pD this_v, p_value
     return 0
     return 0
 func ABCustomItem__m_getMinimumWidth_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func ABCustomItem__m_getMinimumHeight_0 this_v
+        return 0
     return 0
     return 0
-    return 0
-func ABCustomItem__m_preMeasurement_1__pO this_v, p_graphics
+func ABCustomItem__m_preMeasurement_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0

@@ -66,7 +66,7 @@ func PrimitiveLongSingleton__init_0 this_v
     ok
     return PrimitiveLongSingleton__initFields(this_v)
     return 0
-func PrimitiveLongSingleton__new_0
+func PrimitiveLongSingleton__new_0 
     this_v = 0
     PrimitiveLongSingleton__clinit()
     this_v = jnew(jcid_PrimitiveLongSingleton, jsize_PrimitiveLongSingleton)
@@ -78,7 +78,7 @@ func PrimitiveLongSingleton__new_0
     return 0
 func PrimitiveLongSingleton__s_getInstance_0
     PrimitiveLongSingleton__clinit()
-    return PrimitiveLongSingleton__sget_instance()
+        return PrimitiveLongSingleton__sget_instance()
     return 0
     return 0
 func PrimitiveLongSingleton__m_getNumberFromChar_1__pC this_v, p_numberAsChar
@@ -87,28 +87,28 @@ func PrimitiveLongSingleton__m_getNumberFromChar_1__pC this_v, p_numberAsChar
     l_index = 0
     jfirst_N66717 = 0
     l_numberAsChar = p_numberAsChar
-    l_size = jr_alen(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this_v))
-    l_index = 0
-    jfirst_N66717 = 1
-    while 1
-        if (not (jfirst_N66717 != 0))
-            l_index = ji((l_index + 1))
+        l_size = jr_alen(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this_v))
+        l_index = 0
+        jfirst_N66717 = 1
+        while 1
+            if (not (jfirst_N66717 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N66717 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            if ((jr_aget(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this_v), l_index) = l_numberAsChar) != 0)
+                return jr_aget(PrimitiveLongSingleton__uget_NUMBER_ARRAY(this_v), l_index)
+            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-        jfirst_N66717 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
+        jthrow(Exception__new_1(jm_toString_0(jm_appendchar_1__hC(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_acb8d7af47a0b66d"))), l_numberAsChar))))
+        if (jexc != 0)
+            return 0
         ok
-        if ((jr_aget(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this_v), l_index) = l_numberAsChar) != 0)
-            return jr_aget(PrimitiveLongSingleton__uget_NUMBER_ARRAY(this_v), l_index)
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    jthrow(Exception__new_1(jm_toString_0(jm_appendchar_1__hC(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_acb8d7af47a0b66d"))), l_numberAsChar))))
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -53,7 +53,7 @@ func StoreRoleFactory__initFields this_v
     return 0
 func StoreRoleFactory__s_getInstance_0
     StoreRoleFactory__clinit()
-    return StoreRoleFactory__sget_instance()
+        return StoreRoleFactory__sget_instance()
     return 0
     return 0
 func StoreRoleFactory__init_0 this_v
@@ -63,33 +63,33 @@ func StoreRoleFactory__init_0 this_v
         return 0
     ok
     StoreRoleFactory__initFields(this_v)
-    l_basicUserRoleFactory = BasicUserRoleFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_1__hU(StoreRoleFactory__uget_roles(this_v), jgetf_CUSTOMER(l_basicUserRoleFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_1__hU(StoreRoleFactory__uget_roles(this_v), jgetf_SUBSCRIBERCUSTOMER(l_basicUserRoleFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_1__hU(StoreRoleFactory__uget_roles(this_v), jgetf_WHOLESALECUSTOMER(l_basicUserRoleFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_1__hU(StoreRoleFactory__uget_subscriberRoles(this_v), jgetf_SUBSCRIBERCUSTOMER(l_basicUserRoleFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_1__hU(StoreRoleFactory__uget_wholesaleRoles(this_v), jgetf_WHOLESALECUSTOMER(l_basicUserRoleFactory))
-    if (jexc != 0)
-        return 0
-    ok
+        l_basicUserRoleFactory = BasicUserRoleFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_1__hU(StoreRoleFactory__uget_roles(this_v), jgetf_CUSTOMER(l_basicUserRoleFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_1__hU(StoreRoleFactory__uget_roles(this_v), jgetf_SUBSCRIBERCUSTOMER(l_basicUserRoleFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_1__hU(StoreRoleFactory__uget_roles(this_v), jgetf_WHOLESALECUSTOMER(l_basicUserRoleFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_1__hU(StoreRoleFactory__uget_subscriberRoles(this_v), jgetf_SUBSCRIBERCUSTOMER(l_basicUserRoleFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_1__hU(StoreRoleFactory__uget_wholesaleRoles(this_v), jgetf_WHOLESALECUSTOMER(l_basicUserRoleFactory))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func StoreRoleFactory__new_0
+func StoreRoleFactory__new_0 
     this_v = 0
     StoreRoleFactory__clinit()
     this_v = jnew(jcid_StoreRoleFactory, jsize_StoreRoleFactory)
@@ -100,15 +100,15 @@ func StoreRoleFactory__new_0
     return this_v
     return 0
 func StoreRoleFactory__m_getRoles_0 this_v
-    return StoreRoleFactory__uget_roles(this_v)
+        return StoreRoleFactory__uget_roles(this_v)
     return 0
     return 0
 func StoreRoleFactory__m_getSubscriberRoles_0 this_v
-    return StoreRoleFactory__uget_subscriberRoles(this_v)
+        return StoreRoleFactory__uget_subscriberRoles(this_v)
     return 0
     return 0
 func StoreRoleFactory__m_getWholesaleRoles_0 this_v
-    return StoreRoleFactory__uget_wholesaleRoles(this_v)
+        return StoreRoleFactory__uget_wholesaleRoles(this_v)
     return 0
     return 0
 

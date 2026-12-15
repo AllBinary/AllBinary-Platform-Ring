@@ -39,15 +39,15 @@ func DestroyedEvent__initFields this_v
 func DestroyedEvent__init_1 this_v, p_combatGameCanvas
     l_combatGameCanvas = 0
     l_combatGameCanvas = p_combatGameCanvas
-    AllBinaryEventObject__init_1(this_v, DestroyedEventHandler__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    DestroyedEvent__initFields(this_v)
-    jm_setAllBinaryGameCanvas_1__hO(this_v, l_combatGameCanvas)
-    if (jexc != 0)
-        return 0
-    ok
+        AllBinaryEventObject__init_1(this_v, DestroyedEventHandler__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        DestroyedEvent__initFields(this_v)
+        jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas(this_v, l_combatGameCanvas)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DestroyedEvent__new_1 p_combatGameCanvas
@@ -61,52 +61,52 @@ func DestroyedEvent__new_1 p_combatGameCanvas
     return this_v
     return 0
 func DestroyedEvent__m_getAllBinaryGameCanvas_0 this_v
-    return DestroyedEvent__uget_allBinaryGameCanvas(this_v)
+        return DestroyedEvent__uget_allBinaryGameCanvas(this_v)
     return 0
     return 0
 func DestroyedEvent__m_getLayerInterface_0 this_v
-    return DestroyedEvent__uget_allBinaryLayerInterface(this_v)
+        return DestroyedEvent__uget_allBinaryLayerInterface(this_v)
     return 0
     return 0
-func DestroyedEvent__m_setAllBinaryGameCanvas_1__pO this_v, p_allBinaryGameCanvas
+func DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas this_v, p_allBinaryGameCanvas
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
-    DestroyedEvent__uset_allBinaryGameCanvas(this_v, l_allBinaryGameCanvas)
+        DestroyedEvent__uset_allBinaryGameCanvas(this_v, l_allBinaryGameCanvas)
     return 0
     return 0
-func DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO this_v, p_allBinaryLayerInterface
+func DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer this_v, p_allBinaryLayerInterface
     l_allBinaryLayerInterface = 0
     l_allBinaryLayerInterface = p_allBinaryLayerInterface
-    DestroyedEvent__uset_allBinaryLayerInterface(this_v, l_allBinaryLayerInterface)
+        DestroyedEvent__uset_allBinaryLayerInterface(this_v, l_allBinaryLayerInterface)
     return 0
     return 0
 func DestroyedEvent__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_106820a3c4bd5c1c")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_e9e365d0388d879e")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_0(DestroyedEvent__uget_allBinaryLayerInterface(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_65e073563f63bded")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getAllBinaryGameCanvas_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_106820a3c4bd5c1c")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_e9e365d0388d879e")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(DestroyedEvent__uget_allBinaryLayerInterface(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_65e073563f63bded")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getAllBinaryGameCanvas_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

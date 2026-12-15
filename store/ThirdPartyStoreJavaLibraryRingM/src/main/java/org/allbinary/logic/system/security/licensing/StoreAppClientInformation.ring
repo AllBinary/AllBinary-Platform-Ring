@@ -39,12 +39,12 @@ func StoreAppClientInformation__init_5 this_v, p_name, p_version, p_specialName,
     l_specialName = p_specialName
     l_shortName = p_shortName
     l_longArrayIdentifier = p_longArrayIdentifier
-    AbeClientInformation__init_4(this_v, l_name, l_version, l_specialName, l_shortName)
-    if (jexc != 0)
-        return 0
-    ok
-    StoreAppClientInformation__initFields(this_v)
-    StoreAppClientInformation__uset_longArrayIdentifier(this_v, l_longArrayIdentifier)
+        AbeClientInformation__init_4(this_v, l_name, l_version, l_specialName, l_shortName)
+        if (jexc != 0)
+            return 0
+        ok
+        StoreAppClientInformation__initFields(this_v)
+        StoreAppClientInformation__uset_longArrayIdentifier(this_v, l_longArrayIdentifier)
     return 0
     return 0
 func StoreAppClientInformation__new_5 p_name, p_version, p_specialName, p_shortName, p_longArrayIdentifier
@@ -58,7 +58,7 @@ func StoreAppClientInformation__new_5 p_name, p_version, p_specialName, p_shortN
     return this_v
     return 0
 func StoreAppClientInformation__m_getLongArrayIdentifier_0 this_v
-    return StoreAppClientInformation__uget_longArrayIdentifier(this_v)
+        return StoreAppClientInformation__uget_longArrayIdentifier(this_v)
     return 0
     return 0
 

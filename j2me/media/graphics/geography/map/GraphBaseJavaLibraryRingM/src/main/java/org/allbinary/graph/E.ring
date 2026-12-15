@@ -31,7 +31,7 @@ func E__init_0 this_v
     ok
     return E__initFields(this_v)
     return 0
-func E__new_0
+func E__new_0 
     this_v = 0
     E__clinit()
     this_v = jnew(jcid_E, jsize_E)
@@ -42,7 +42,7 @@ func E__new_0
     return this_v
     return 0
 func E__m_newInstance_0 this_v
-    return E__sget_e()
+        return E__sget_e()
     return 0
     return 0
 

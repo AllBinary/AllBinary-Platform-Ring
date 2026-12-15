@@ -44,11 +44,11 @@ func DemoRunnable__init_1 this_v, p_demoGameMidlet
         return 0
     ok
     DemoRunnable__initFields(this_v)
-    DemoRunnable__uset_demoGameMidlet(this_v, l_demoGameMidlet)
-    DemoRunnable__uset_startDemoGameMidletEvent(this_v, DemoGameMidletEvent__new_2(DemoRunnable__uget_demoGameMidlet(this_v), jgetf_START_DEMO(DemoGameMidletStateFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
+        DemoRunnable__uset_demoGameMidlet(this_v, l_demoGameMidlet)
+        DemoRunnable__uset_startDemoGameMidletEvent(this_v, DemoGameMidletEvent__new_2(DemoRunnable__uget_demoGameMidlet(this_v), jgetf_START_DEMO(DemoGameMidletStateFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoRunnable__new_1 p_demoGameMidlet
@@ -63,52 +63,52 @@ func DemoRunnable__new_1 p_demoGameMidlet
     return 0
 func DemoRunnable__m_run_0 this_v
     l_e = 0
-    while 1
-        jm_putF_3__hSOS(DemoRunnable__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(jr_lit("jls_bbf8dd7014fa60f2")))), this_v, jgetf_RUN(DemoRunnable__uget_commonStrings(this_v)))
-        if (jexc != 0)
+        while 1
+            jm_putF_3__hSOS(DemoRunnable__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(jr_lit("jls_bbf8dd7014fa60f2")))), this_v, jgetf_RUN(DemoRunnable__uget_commonStrings(this_v)))
+            if (jexc != 0)
+                exit
+            ok
+            jm_commandAction_2__hUU(DemoRunnable__uget_demoGameMidlet(this_v), jgetf_SET_DISPLAYABLE(MyCommandsFactory__s_getInstance_0()), ProgressCanvasFactory__s_getInstance_0())
+            if (jexc != 0)
+                exit
+            ok
+            jm_setGameCanvasRunnableInterface_1__hU(DemoRunnable__uget_demoGameMidlet(this_v), jm_createDemoGameCanvasRunnableInterface_0(DemoRunnable__uget_demoGameMidlet(this_v)))
+            if (jexc != 0)
+                exit
+            ok
+            jm_demoSetup_0(DemoRunnable__uget_demoGameMidlet(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            jm_fireEvent_1__hO(DemoGameMidletEventHandler__s_getInstance_0(), DemoRunnable__uget_startDemoGameMidletEvent(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            jm_startGameCanvasRunnableInterface_0(DemoRunnable__uget_demoGameMidlet(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            jm_postDemoSetup_0(DemoRunnable__uget_demoGameMidlet(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            jm_putF_3__hSOS(DemoRunnable__uget_logUtil(this_v), jgetf_END_RUNNABLE(DemoRunnable__uget_commonStrings(this_v)), this_v, jgetf_RUN(DemoRunnable__uget_commonStrings(this_v)))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(DemoRunnable__uget_logUtil(this_v), jgetf_EXCEPTION(DemoRunnable__uget_commonStrings(this_v)), this_v, jgetf_RUN(DemoRunnable__uget_commonStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_commandAction_2__hUU(DemoRunnable__uget_demoGameMidlet(this_v), jgetf_SET_DISPLAYABLE(MyCommandsFactory__s_getInstance_0()), ProgressCanvasFactory__s_getInstance_0())
-        if (jexc != 0)
-            exit
-        ok
-        jm_setGameCanvasRunnableInterface_1__hU(DemoRunnable__uget_demoGameMidlet(this_v), jm_createDemoGameCanvasRunnableInterface_0(DemoRunnable__uget_demoGameMidlet(this_v)))
-        if (jexc != 0)
-            exit
-        ok
-        jm_demoSetup_0(DemoRunnable__uget_demoGameMidlet(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        jm_fireEvent_1__hO(DemoGameMidletEventHandler__s_getInstance_0(), DemoRunnable__uget_startDemoGameMidletEvent(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        jm_startGameCanvasRunnableInterface_0(DemoRunnable__uget_demoGameMidlet(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        jm_postDemoSetup_0(DemoRunnable__uget_demoGameMidlet(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        jm_putF_3__hSOS(DemoRunnable__uget_logUtil(this_v), jgetf_END_RUNNABLE(DemoRunnable__uget_commonStrings(this_v)), this_v, jgetf_RUN(DemoRunnable__uget_commonStrings(this_v)))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(DemoRunnable__uget_logUtil(this_v), jgetf_EXCEPTION(DemoRunnable__uget_commonStrings(this_v)), this_v, jgetf_RUN(DemoRunnable__uget_commonStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

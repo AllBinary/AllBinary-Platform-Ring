@@ -34,7 +34,7 @@ func GameEventHandlerUtil__init_0 this_v
     ok
     return GameEventHandlerUtil__initFields(this_v)
     return 0
-func GameEventHandlerUtil__new_0
+func GameEventHandlerUtil__new_0 
     this_v = 0
     GameEventHandlerUtil__clinit()
     this_v = jnew(jcid_GameEventHandlerUtil, jsize_GameEventHandlerUtil)
@@ -46,14 +46,14 @@ func GameEventHandlerUtil__new_0
     return 0
 func GameEventHandlerUtil__s_removeAllListeners_0
     GameEventHandlerUtil__clinit()
-    jm_removeAllListeners_0(UpGameKeyEventHandler__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_removeAllListeners_0(DownGameKeyEventHandler__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jm_removeAllListeners_0(UpGameKeyEventHandler__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_removeAllListeners_0(DownGameKeyEventHandler__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

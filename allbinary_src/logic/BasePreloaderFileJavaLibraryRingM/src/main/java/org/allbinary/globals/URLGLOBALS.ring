@@ -45,7 +45,7 @@ func URLGLOBALS__init_0 this_v
     ok
     return URLGLOBALS__initFields(this_v)
     return 0
-func URLGLOBALS__new_0
+func URLGLOBALS__new_0 
     this_v = 0
     URLGLOBALS__clinit()
     this_v = jnew(jcid_URLGLOBALS, jsize_URLGLOBALS)
@@ -59,27 +59,27 @@ func URLGLOBALS__s_init_1__pO p_urlGlobalsInterface
     l_urlGlobalsInterface = 0
     URLGLOBALS__clinit()
     l_urlGlobalsInterface = p_urlGlobalsInterface
-    URLGLOBALS__sset_urlGlobalsInterface(l_urlGlobalsInterface)
+        URLGLOBALS__sset_urlGlobalsInterface(l_urlGlobalsInterface)
     return 0
     return 0
 func URLGLOBALS__s_isTestingMode_0
     URLGLOBALS__clinit()
-    return jm_isTestingMode_0(URLGLOBALS__sget_urlGlobalsInterface())
+        return jm_isTestingMode_0(URLGLOBALS__sget_urlGlobalsInterface())
     return 0
     return 0
 func URLGLOBALS__s_getWebappPath_0
     URLGLOBALS__clinit()
-    return jm_getWebappPath_0(URLGLOBALS__sget_urlGlobalsInterface())
+        return jm_getWebappPath_0(URLGLOBALS__sget_urlGlobalsInterface())
     return 0
     return 0
 func URLGLOBALS__s_getTestHtmlPath_0
     URLGLOBALS__clinit()
-    return jm_getTestHtmlPath_0(URLGLOBALS__sget_urlGlobalsInterface())
+        return jm_getTestHtmlPath_0(URLGLOBALS__sget_urlGlobalsInterface())
     return 0
     return 0
 func URLGLOBALS__s_getMainPath_0
     URLGLOBALS__clinit()
-    return jm_getMainPath_0(URLGLOBALS__sget_urlGlobalsInterface())
+        return jm_getMainPath_0(URLGLOBALS__sget_urlGlobalsInterface())
     return 0
     return 0
 

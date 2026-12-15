@@ -39,14 +39,14 @@ func ExplosionBasicSound__initFields this_v
     return 0
     return 0
 func ExplosionBasicSound__init_0 this_v
-    CompositeSound__init_1(this_v, jr_str(jr_lit("jls_6f0735f1dc859862")))
-    if (jexc != 0)
-        return 0
-    ok
-    ExplosionBasicSound__initFields(this_v)
+        CompositeSound__init_1(this_v, jr_str(jr_lit("jls_6f0735f1dc859862")))
+        if (jexc != 0)
+            return 0
+        ok
+        ExplosionBasicSound__initFields(this_v)
     return 0
     return 0
-func ExplosionBasicSound__new_0
+func ExplosionBasicSound__new_0 
     this_v = 0
     ExplosionBasicSound__clinit()
     this_v = jnew(jcid_ExplosionBasicSound, jsize_ExplosionBasicSound)
@@ -58,7 +58,7 @@ func ExplosionBasicSound__new_0
     return 0
 func ExplosionBasicSound__s_getInstance_0
     ExplosionBasicSound__clinit()
-    return ExplosionBasicSound__sget_soundInterface()
+        return ExplosionBasicSound__sget_soundInterface()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

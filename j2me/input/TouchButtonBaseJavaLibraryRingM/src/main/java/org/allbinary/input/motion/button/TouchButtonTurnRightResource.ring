@@ -40,18 +40,18 @@ func TouchButtonTurnRightResource__initFields this_v
     return 0
 func TouchButtonTurnRightResource__s_getInstance_0
     TouchButtonTurnRightResource__clinit()
-    return TouchButtonTurnRightResource__sget_instance()
+        return TouchButtonTurnRightResource__sget_instance()
     return 0
     return 0
 func TouchButtonTurnRightResource__init_0 this_v
-    TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_d87c9136eb4a19bd")), jr_str(jr_lit("jls_e858ff94c3b9fc19")))
-    if (jexc != 0)
-        return 0
-    ok
-    TouchButtonTurnRightResource__initFields(this_v)
+        TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_d87c9136eb4a19bd")), jr_str(jr_lit("jls_e858ff94c3b9fc19")))
+        if (jexc != 0)
+            return 0
+        ok
+        TouchButtonTurnRightResource__initFields(this_v)
     return 0
     return 0
-func TouchButtonTurnRightResource__new_0
+func TouchButtonTurnRightResource__new_0 
     this_v = 0
     TouchButtonTurnRightResource__clinit()
     this_v = jnew(jcid_TouchButtonTurnRightResource, jsize_TouchButtonTurnRightResource)

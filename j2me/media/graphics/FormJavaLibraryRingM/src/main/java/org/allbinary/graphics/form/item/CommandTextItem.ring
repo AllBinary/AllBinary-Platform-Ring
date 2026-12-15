@@ -39,12 +39,12 @@ func CommandTextItem__init_5 this_v, p_command, p_layout, p_altText, p_backgroun
     l_altText = p_altText
     l_backgroundBasicColor = p_backgroundBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-    ABTextItem__init_5(this_v, jm_getLabel_0(l_command), l_layout, l_altText, l_backgroundBasicColor, l_foregroundBasicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    CommandTextItem__initFields(this_v)
-    CommandTextItem__uset_command(this_v, l_command)
+        ABTextItem__init_5(this_v, jm_getLabel_0(l_command), l_layout, l_altText, l_backgroundBasicColor, l_foregroundBasicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        CommandTextItem__initFields(this_v)
+        CommandTextItem__uset_command(this_v, l_command)
     return 0
     return 0
 func CommandTextItem__new_5 p_command, p_layout, p_altText, p_backgroundBasicColor, p_foregroundBasicColor
@@ -58,11 +58,11 @@ func CommandTextItem__new_5 p_command, p_layout, p_altText, p_backgroundBasicCol
     return this_v
     return 0
 func CommandTextItem__m_isFocusable_0 this_v
-    return 1
+        return 1
     return 0
     return 0
 func CommandTextItem__m_getCommand_0 this_v
-    return CommandTextItem__uget_command(this_v)
+        return CommandTextItem__uget_command(this_v)
     return 0
     return 0
 

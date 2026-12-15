@@ -1,3 +1,4 @@
+// jbinary EclipseDisplay org.eclipse.swt.widgets.Display
 //
 // * 
 // * AllBinary Open License Version 1 
@@ -34,7 +35,7 @@ func EclipseDisplay__init_0 this_v
     ok
     return EclipseDisplay__initFields(this_v)
     return 0
-func EclipseDisplay__new_0
+func EclipseDisplay__new_0 
     this_v = 0
     EclipseDisplay__clinit()
     this_v = jnew(jcid_EclipseDisplay, jsize_EclipseDisplay)

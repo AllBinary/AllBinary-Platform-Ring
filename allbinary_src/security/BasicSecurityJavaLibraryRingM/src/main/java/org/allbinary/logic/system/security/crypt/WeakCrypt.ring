@@ -68,28 +68,28 @@ func WeakCrypt__init_1 this_v, p_key
         return 0
     ok
     WeakCrypt__initFields(this_v)
-    while 1
-        jm_init_1__hU(WeakCrypt__uget_abCrypt(this_v), jr_aget(WeakCrypt__sget_keys(), l_key))
-        if (jexc != 0)
+        while 1
+            jm_init_1__hU(WeakCrypt__uget_abCrypt(this_v), jr_aget(WeakCrypt__sget_keys(), l_key))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_186157fdacbf30b0")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_186157fdacbf30b0")), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func WeakCrypt__new_1 p_key
@@ -107,26 +107,26 @@ func WeakCrypt__m_encrypt_1__pS this_v, p_value
     l_crypted = 0
     l_e = 0
     l_value = p_value
-    while 1
-        l_crypted = jm_encrypt_1__hU(WeakCrypt__uget_abCrypt(this_v), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this_v), l_value))
-        if (jexc != 0)
+        while 1
+            l_crypted = jm_encrypt_1__hU(WeakCrypt__uget_abCrypt(this_v), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this_v), l_value))
+            if (jexc != 0)
+                exit
+            ok
+            return DatabaseEncoder__s_encode_1__hA(l_crypted)
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("jls_dd73901c2fa68014")), this_v, jr_str(jr_lit("jls_a20a03fd57c26623")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
         ok
-        return DatabaseEncoder__s_encode_1__hA(l_crypted)
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("jls_dd73901c2fa68014")), this_v, jr_str(jr_lit("jls_a20a03fd57c26623")), l_e)
         if (jexc != 0)
             return 0
         ok
-        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func WeakCrypt__m_decrypt_1__pS this_v, p_value
@@ -134,26 +134,26 @@ func WeakCrypt__m_decrypt_1__pS this_v, p_value
     l_decrypted = 0
     l_e = 0
     l_value = p_value
-    while 1
-        l_decrypted = jm_decrypt_1__hU(WeakCrypt__uget_abCrypt(this_v), DatabaseEncoder__s_decode_1__hS(l_value))
-        if (jexc != 0)
+        while 1
+            l_decrypted = jm_decrypt_1__hU(WeakCrypt__uget_abCrypt(this_v), DatabaseEncoder__s_decode_1__hS(l_value))
+            if (jexc != 0)
+                exit
+            ok
+            return jr_newString1(l_decrypted)
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("jls_22f660162dab4e66")), this_v, jr_str(jr_lit("jls_e7f5efc7fcc17f95")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
         ok
-        return jr_newString1(l_decrypted)
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("jls_22f660162dab4e66")), this_v, jr_str(jr_lit("jls_e7f5efc7fcc17f95")), l_e)
         if (jexc != 0)
             return 0
         ok
-        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

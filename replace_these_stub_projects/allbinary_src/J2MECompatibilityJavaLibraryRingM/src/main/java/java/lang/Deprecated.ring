@@ -20,7 +20,7 @@ func Deprecated__init_0 this_v
     ok
     return Deprecated__initFields(this_v)
     return 0
-func Deprecated__new_0
+func Deprecated__new_0 
     this_v = 0
     Deprecated__clinit()
     this_v = jnew(jcid_Deprecated, jsize_Deprecated)

@@ -118,7 +118,7 @@ func CanvasStrings__init_0 this_v
     ok
     return CanvasStrings__initFields(this_v)
     return 0
-func CanvasStrings__new_0
+func CanvasStrings__new_0 
     this_v = 0
     CanvasStrings__clinit()
     this_v = jnew(jcid_CanvasStrings, jsize_CanvasStrings)
@@ -130,7 +130,7 @@ func CanvasStrings__new_0
     return 0
 func CanvasStrings__s_getInstance_0
     CanvasStrings__clinit()
-    return CanvasStrings__sget_instance()
+        return CanvasStrings__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

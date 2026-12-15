@@ -40,24 +40,24 @@ func RollLeftOrientationInputToGameKeyEventAction__initFields this_v
     return 0
 func RollLeftOrientationInputToGameKeyEventAction__s_getInstance_0
     RollLeftOrientationInputToGameKeyEventAction__clinit()
-    if ((RollLeftOrientationInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        RollLeftOrientationInputToGameKeyEventAction__sset_instance(RollLeftOrientationInputToGameKeyEventAction__new_0())
-        if (jexc != 0)
-            return 0
+        if ((RollLeftOrientationInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            RollLeftOrientationInputToGameKeyEventAction__sset_instance(RollLeftOrientationInputToGameKeyEventAction__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return RollLeftOrientationInputToGameKeyEventAction__sget_instance()
+        return RollLeftOrientationInputToGameKeyEventAction__sget_instance()
     return 0
     return 0
 func RollLeftOrientationInputToGameKeyEventAction__init_0 this_v
-    GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_add9a8812d9420a9")), jgetf_ROLL_LEFT(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    RollLeftOrientationInputToGameKeyEventAction__initFields(this_v)
+        GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_add9a8812d9420a9")), jgetf_ROLL_LEFT(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        RollLeftOrientationInputToGameKeyEventAction__initFields(this_v)
     return 0
     return 0
-func RollLeftOrientationInputToGameKeyEventAction__new_0
+func RollLeftOrientationInputToGameKeyEventAction__new_0 
     this_v = 0
     RollLeftOrientationInputToGameKeyEventAction__clinit()
     this_v = jnew(jcid_RollLeftOrientationInputToGameKeyEventAction, jsize_RollLeftOrientationInputToGameKeyEventAction)

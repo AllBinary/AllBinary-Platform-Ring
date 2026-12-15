@@ -36,7 +36,7 @@ func GameProcessor__init_1 this_v, p_gameCanvas
         return 0
     ok
     GameProcessor__initFields(this_v)
-    GameProcessor__uset_gameCanvas(this_v, l_gameCanvas)
+        GameProcessor__uset_gameCanvas(this_v, l_gameCanvas)
     return 0
     return 0
 func GameProcessor__new_1 p_gameCanvas
@@ -50,10 +50,10 @@ func GameProcessor__new_1 p_gameCanvas
     return this_v
     return 0
 func GameProcessor__m_process_0 this_v
-    jm_processPlayingGame_0(GameProcessor__uget_gameCanvas(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_processPlayingGame_0(GameProcessor__uget_gameCanvas(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

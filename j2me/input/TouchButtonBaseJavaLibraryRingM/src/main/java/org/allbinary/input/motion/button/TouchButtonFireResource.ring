@@ -40,18 +40,18 @@ func TouchButtonFireResource__initFields this_v
     return 0
 func TouchButtonFireResource__s_getInstance_0
     TouchButtonFireResource__clinit()
-    return TouchButtonFireResource__sget_instance()
+        return TouchButtonFireResource__sget_instance()
     return 0
     return 0
 func TouchButtonFireResource__init_0 this_v
-    TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_4b34c04a9cdbeb5e")), jr_str(jr_lit("jls_63561c12e60293f7")))
-    if (jexc != 0)
-        return 0
-    ok
-    TouchButtonFireResource__initFields(this_v)
+        TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_4b34c04a9cdbeb5e")), jr_str(jr_lit("jls_63561c12e60293f7")))
+        if (jexc != 0)
+            return 0
+        ok
+        TouchButtonFireResource__initFields(this_v)
     return 0
     return 0
-func TouchButtonFireResource__new_0
+func TouchButtonFireResource__new_0 
     this_v = 0
     TouchButtonFireResource__clinit()
     this_v = jnew(jcid_TouchButtonFireResource, jsize_TouchButtonFireResource)

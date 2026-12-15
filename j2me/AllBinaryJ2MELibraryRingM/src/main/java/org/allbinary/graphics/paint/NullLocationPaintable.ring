@@ -45,7 +45,7 @@ func NullLocationPaintable__init_0 this_v
     ok
     return NullLocationPaintable__initFields(this_v)
     return 0
-func NullLocationPaintable__new_0
+func NullLocationPaintable__new_0 
     this_v = 0
     NullLocationPaintable__clinit()
     this_v = jnew(jcid_NullLocationPaintable, jsize_NullLocationPaintable)
@@ -57,7 +57,7 @@ func NullLocationPaintable__new_0
     return 0
 func NullLocationPaintable__s_getInstance_0
     NullLocationPaintable__clinit()
-    return NullLocationPaintable__sget_instanceC()
+        return NullLocationPaintable__sget_instanceC()
     return 0
     return 0
 

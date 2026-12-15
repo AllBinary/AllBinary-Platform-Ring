@@ -45,7 +45,7 @@ func NoDragVelocityBehavior__init_0 this_v
     ok
     return NoDragVelocityBehavior__initFields(this_v)
     return 0
-func NoDragVelocityBehavior__new_0
+func NoDragVelocityBehavior__new_0 
     this_v = 0
     NoDragVelocityBehavior__clinit()
     this_v = jnew(jcid_NoDragVelocityBehavior, jsize_NoDragVelocityBehavior)

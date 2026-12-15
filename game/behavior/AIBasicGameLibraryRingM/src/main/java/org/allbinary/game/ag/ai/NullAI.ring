@@ -35,7 +35,7 @@ func NullAI__init_0 this_v
     NullAI__initFields(this_v)
     return 0
     return 0
-func NullAI__new_0
+func NullAI__new_0 
     this_v = 0
     NullAI__clinit()
     this_v = jnew(jcid_NullAI, jsize_NullAI)
@@ -45,7 +45,7 @@ func NullAI__new_0
     ok
     return this_v
     return 0
-func NullAI__m_processAI_1__pO this_v, p_allBinaryLayerManager
+func NullAI__m_processAI_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     return 0

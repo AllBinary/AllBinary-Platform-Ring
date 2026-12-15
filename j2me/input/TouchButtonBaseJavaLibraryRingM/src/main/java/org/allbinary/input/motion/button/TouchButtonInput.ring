@@ -50,19 +50,19 @@ func TouchButtonInput__init_2 this_v, p_id, p_name
     l_inputFactory = 0
     l_id = p_id
     l_name = p_name
-    Input__init_2(this_v, l_id, l_name)
-    if (jexc != 0)
-        return 0
-    ok
-    TouchButtonInput__initFields(this_v)
-    l_inputFactory = InputFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hIO(l_inputFactory, jm_getId_0(this_v), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        Input__init_2(this_v, l_id, l_name)
+        if (jexc != 0)
+            return 0
+        ok
+        TouchButtonInput__initFields(this_v)
+        l_inputFactory = InputFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hIO(l_inputFactory, jm_getId_0(this_v), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TouchButtonInput__new_2 p_id, p_name
@@ -75,46 +75,46 @@ func TouchButtonInput__new_2 p_id, p_name
     ok
     return this_v
     return 0
-func TouchButtonInput__m_update_1__pO this_v, p_inputToGameKeyMapping
+func TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping this_v, p_inputToGameKeyMapping
     l_inputToGameKeyMapping = 0
     l_gameKey = 0
     l_e = 0
     l_commonStrings = 0
     l_inputToGameKeyMapping = p_inputToGameKeyMapping
-    while 1
-        l_gameKey = jm_getInstance_1__hI(l_inputToGameKeyMapping, jm_getId_0(this_v))
-        if (jexc != 0)
+        while 1
+            l_gameKey = jm_getInstance_1__hI(l_inputToGameKeyMapping, jm_getId_0(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            TouchButtonInput__uset_gameKeyEvent(this_v, jm_getInstanceForInput_2__hOO(TouchButtonInput__uget_gameKeyEventFactory(this_v), this_v, l_gameKey))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(TouchButtonInput__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_UPDATE(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        TouchButtonInput__uset_gameKeyEvent(this_v, jm_getInstanceForInput_2__hOO(TouchButtonInput__uget_gameKeyEventFactory(this_v), this_v, l_gameKey))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(TouchButtonInput__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_UPDATE(l_commonStrings), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func TouchButtonInput__m_getSourceId_0 this_v
-    return TouchButtonInput__uget_TOUCH_BUTTON_SOURCE_ID(this_v)
+        return TouchButtonInput__uget_TOUCH_BUTTON_SOURCE_ID(this_v)
     return 0
     return 0
 func TouchButtonInput__m_getGameKeyEvent_0 this_v
-    return TouchButtonInput__uget_gameKeyEvent(this_v)
+        return TouchButtonInput__uget_gameKeyEvent(this_v)
     return 0
     return 0
 

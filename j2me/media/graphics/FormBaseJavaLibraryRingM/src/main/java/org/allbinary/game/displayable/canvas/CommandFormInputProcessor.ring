@@ -73,12 +73,12 @@ func CommandFormInputProcessor__init_4 this_v, p_gameKeyEventList, p_playerInput
     l_playerInputId = p_playerInputId
     l_gameCanvas = p_gameCanvas
     l_form = p_form
-    BasicMenuInputProcessor__init_3(this_v, l_gameKeyEventList, l_playerInputId, l_gameCanvas)
-    if (jexc != 0)
-        return 0
-    ok
-    CommandFormInputProcessor__initFields(this_v)
-    CommandFormInputProcessor__uset_form(this_v, l_form)
+        BasicMenuInputProcessor__init_3(this_v, l_gameKeyEventList, l_playerInputId, l_gameCanvas)
+        if (jexc != 0)
+            return 0
+        ok
+        CommandFormInputProcessor__initFields(this_v)
+        CommandFormInputProcessor__uset_form(this_v, l_form)
     return 0
     return 0
 func CommandFormInputProcessor__new_4 p_gameKeyEventList, p_playerInputId, p_gameCanvas, p_form
@@ -94,24 +94,24 @@ func CommandFormInputProcessor__new_4 p_gameKeyEventList, p_playerInputId, p_gam
 func CommandFormInputProcessor__m_processInput_1__pI this_v, p_key
     l_key = 0
     l_key = p_key
-    if ((((((((l_key = Canvas__sget_LEFT()) != 0) or ((l_key = Canvas__sget_RIGHT()) != 0)) != 0) or ((l_key = Canvas__sget_UP()) != 0)) != 0) or ((l_key = Canvas__sget_DOWN()) != 0)) != 0)
-        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
-        if (jexc != 0)
-            return 0
+        if ((((((((l_key = Canvas__sget_LEFT()) != 0) or ((l_key = Canvas__sget_RIGHT()) != 0)) != 0) or ((l_key = Canvas__sget_UP()) != 0)) != 0) or ((l_key = Canvas__sget_DOWN()) != 0)) != 0)
+            jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+            if (jexc != 0)
+                return 0
+            ok
+            jm_processInputKey_1__hI(CommandFormInputProcessor__uget_form(this_v), l_key)
+            if (jexc != 0)
+                return 0
+            ok
+            return 1
+        but ((l_key = Canvas__sget_FIRE()) != 0)
+            jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+            if (jexc != 0)
+                return 0
+            ok
+            return jm_processCommand_0(this_v)
         ok
-        jm_processInputKey_1__hI(CommandFormInputProcessor__uget_form(this_v), l_key)
-        if (jexc != 0)
-            return 0
-        ok
-        return 1
-    but ((l_key = Canvas__sget_FIRE()) != 0)
-        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
-        if (jexc != 0)
-            return 0
-        ok
-        return jm_processCommand_0(this_v)
-    ok
-    return 0
+        return 0
     return 0
     return 0
 func CommandFormInputProcessor__m_processCommand_0 this_v
@@ -119,39 +119,39 @@ func CommandFormInputProcessor__m_processCommand_0 this_v
     l_command = 0
     l_features = 0
     l_openGLFeatureFactory = 0
-    l_commandCurrentSelectionForm = CommandFormInputProcessor__uget_form(this_v)
-    l_command = jm_getSelectedCommand_0(l_commandCurrentSelectionForm)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(CommandFormInputProcessor__uget_logUtil(this_v), jm_toString_0(l_command), this_v, CommandFormInputProcessor__uget_PROCESS_COMMAND(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_features = Features__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (((((SWTUtil__sget_isSWT() != 0) and (jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)) != 0)) != 0) and ((l_command != jgetf_EXIT_COMMAND(GameCommandsFactory__s_getInstance_0())) != 0)) != 0)
-        jm_run_0(CommandRunnable__new_2(this_v, l_command))
+        l_commandCurrentSelectionForm = CommandFormInputProcessor__uget_form(this_v)
+        l_command = jm_getSelectedCommand_0(l_commandCurrentSelectionForm)
         if (jexc != 0)
             return 0
         ok
-    else
-        jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this_v, l_command))
+        jm_putF_3__hSOS(CommandFormInputProcessor__uget_logUtil(this_v), jm_toString_0(l_command), this_v, CommandFormInputProcessor__uget_PROCESS_COMMAND(this_v))
         if (jexc != 0)
             return 0
         ok
-    ok
-    if ((l_command = jgetf_QUIT_COMMAND(GameCommandsFactory__s_getInstance_0())) != 0)
-        return ((-1))
-    else
-        return 1
-    ok
+        l_features = Features__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        if (((((SWTUtil__sget_isSWT() != 0) and (jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)) != 0)) != 0) and ((l_command != jgetf_EXIT_COMMAND(GameCommandsFactory__s_getInstance_0())) != 0)) != 0)
+            jm_run_0(CommandRunnable__new_2(this_v, l_command))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this_v, l_command))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if ((l_command = jgetf_QUIT_COMMAND(GameCommandsFactory__s_getInstance_0())) != 0)
+            return ((-1))
+        else
+            return 1
+        ok
     return 0
     return 0
 func CommandFormInputProcessor__m_processInputList_0 this_v
@@ -161,171 +161,171 @@ func CommandFormInputProcessor__m_processInputList_0 this_v
     l_key = 0
     l_gameKeyEvent = 0
     l_index = 0
-    jfirst_N83522 = 0
+    jfirst_N83635 = 0
     l_e = 0
-    while 1
-        l_motionInputsIndex = jm_processMotionInputs_0(this_v)
-        if (jexc != 0)
-            exit
-        ok
-        l_list = jm_getGameKeyEventList_0(this_v)
-        if (jexc != 0)
-            exit
-        ok
-        l_size = jm_size_0(l_list)
-        if (jexc != 0)
-            exit
-        ok
-        l_key = 0
-        l_gameKeyEvent = 0
-        l_index = 0
-        jfirst_N83522 = 1
         while 1
-            if (not (jfirst_N83522 != 0))
-                l_index = ji((l_index + 1))
-            ok
-            jfirst_N83522 = 0
-            if (not ((l_index < l_size) != 0))
-                exit
-            ok
-            l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
+            l_motionInputsIndex = jm_processMotionInputs_0(this_v)
             if (jexc != 0)
                 exit
             ok
-            l_key = jm_getKey_0(l_gameKeyEvent)
+            l_list = jm_getGameKeyEventList_0(this_v)
             if (jexc != 0)
                 exit
             ok
-            if ((jm_getSourceId_0(l_gameKeyEvent) != CommandFormInputProcessor__uget_MOTION_GESTURE_SOURCE_ID(this_v)) != 0)
-                if ((jm_processInput_1__hI(this_v, l_key) = 1) != 0)
+            l_size = jm_size_0(l_list)
+            if (jexc != 0)
+                exit
+            ok
+            l_key = 0
+            l_gameKeyEvent = 0
+            l_index = 0
+            jfirst_N83635 = 1
+            while 1
+                if (not (jfirst_N83635 != 0))
+                    l_index = ji((l_index + 1))
+                ok
+                jfirst_N83635 = 0
+                if (not ((l_index < l_size) != 0))
                     exit
                 ok
+                l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
+                if (jexc != 0)
+                    exit
+                ok
+                l_key = jm_getKey_0(l_gameKeyEvent)
+                if (jexc != 0)
+                    exit
+                ok
+                if ((jm_getSourceId_0(l_gameKeyEvent) != CommandFormInputProcessor__uget_MOTION_GESTURE_SOURCE_ID(this_v)) != 0)
+                    if ((jm_processInput_1__hI(this_v, l_key) = 1) != 0)
+                        exit
+                    ok
+                ok
+            end
+            if (jexc != 0)
+                exit
             ok
+            jm_clear_0(this_v)
+            if (jexc != 0)
+                exit
+            ok
+            if ((((l_size > 0) != 0) or ((l_motionInputsIndex >= 0) != 0)) != 0)
+                return 1
+            else
+                return ((-1))
+            ok
+            exit
         end
-        if (jexc != 0)
-            exit
-        ok
-        jm_clear_0(this_v)
-        if (jexc != 0)
-            exit
-        ok
-        if ((((l_size > 0) != 0) or ((l_motionInputsIndex >= 0) != 0)) != 0)
-            return 1
-        else
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(CommandFormInputProcessor__uget_logUtil(this_v), jgetf_EXCEPTION(CommandFormInputProcessor__uget_commonStrings(this_v)), this_v, jgetf_PROCESS_INPUT(CommandFormInputProcessor__uget_gameInputStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
             return ((-1))
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(CommandFormInputProcessor__uget_logUtil(this_v), jgetf_EXCEPTION(CommandFormInputProcessor__uget_commonStrings(this_v)), this_v, jgetf_PROCESS_INPUT(CommandFormInputProcessor__uget_gameInputStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-        return ((-1))
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func CommandFormInputProcessor__m_processMotionInputs_0 this_v
     l_lastIndex = 0
     l_motionGestureEvent = 0
-    l_lastIndex = ji((jm_size_0(CommandFormInputProcessor__uget_motionGestureEventList(this_v)) - 1))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_lastIndex >= 0) != 0)
-        l_motionGestureEvent = jr_aget(jgetf_objectArray(CommandFormInputProcessor__uget_motionGestureEventList(this_v)), l_lastIndex)
+        l_lastIndex = ji((jm_size_0(CommandFormInputProcessor__uget_motionGestureEventList(this_v)) - 1))
         if (jexc != 0)
             return 0
         ok
-        jm_processMotionInput_1__hO(this_v, l_motionGestureEvent)
+        if ((l_lastIndex >= 0) != 0)
+            l_motionGestureEvent = jr_aget(jgetf_objectArray(CommandFormInputProcessor__uget_motionGestureEventList(this_v)), l_lastIndex)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_processMotionInput_1__hO__xMotionGestureEvent(this_v, l_motionGestureEvent)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jm_clear_0(CommandFormInputProcessor__uget_motionGestureEventList(this_v))
         if (jexc != 0)
             return 0
         ok
-    ok
-    jm_clear_0(CommandFormInputProcessor__uget_motionGestureEventList(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return l_lastIndex
+        return l_lastIndex
     return 0
     return 0
-func CommandFormInputProcessor__m_processMotionInput_1__pO this_v, p_motionGestureEvent
+func CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent this_v, p_motionGestureEvent
     l_motionGestureEvent = 0
     l_touchMotionGestureFactory = 0
     l_motionGestureInput = 0
     l_point = 0
     l_index = 0
     l_motionGestureEvent = p_motionGestureEvent
-    l_touchMotionGestureFactory = TouchMotionGestureFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_motionGestureInput = jm_getMotionGesture_0(l_motionGestureEvent)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_motionGestureInput = jgetf_RELEASED(l_touchMotionGestureFactory)) != 0)
-        l_point = jm_getCurrentPoint_0(l_motionGestureEvent)
+        l_touchMotionGestureFactory = TouchMotionGestureFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        if (jm_isInForm_1__hO(CommandFormInputProcessor__uget_form(this_v), l_point) != 0)
-            l_index = jm_getSelectedIndexForPoint_1__hO(CommandFormInputProcessor__uget_form(this_v), l_point)
+        l_motionGestureInput = jm_getMotionGesture_0(l_motionGestureEvent)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_motionGestureInput = jgetf_RELEASED(l_touchMotionGestureFactory)) != 0)
+            l_point = jm_getCurrentPoint_0(l_motionGestureEvent)
             if (jexc != 0)
                 return 0
             ok
-            if ((l_index != ((-1))) != 0)
-                jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+            if (jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this_v), l_point) != 0)
+                l_index = jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this_v), l_point)
                 if (jexc != 0)
                     return 0
                 ok
-                if ((l_index = jm_getSelectedIndex_0(CommandFormInputProcessor__uget_form(this_v))) != 0)
-                    if (jm_isTimeTNT_0(CommandFormInputProcessor__uget_clickTimeHelper(this_v)) != 0)
-                        jm_processCommand_0(this_v)
+                if ((l_index != ((-1))) != 0)
+                    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+                    if (jexc != 0)
+                        return 0
+                    ok
+                    if ((l_index = jm_getSelectedIndex_0(CommandFormInputProcessor__uget_form(this_v))) != 0)
+                        if (jm_isTimeTNT_0(CommandFormInputProcessor__uget_clickTimeHelper(this_v)) != 0)
+                            jm_processCommand_0(this_v)
+                            if (jexc != 0)
+                                return 0
+                            ok
+                        ok
+                    else
+                        jm_setSelectedIndex_1__hI(CommandFormInputProcessor__uget_form(this_v), l_index)
                         if (jexc != 0)
                             return 0
                         ok
                     ok
                 else
-                    jm_setSelectedIndex_1__hI(CommandFormInputProcessor__uget_form(this_v), l_index)
+                ok
+            ok
+            if (CommandFormInputProcessor__uget_hasPressed(this_v) != 0)
+                if ((not (jm_isTimeTNT_0(CommandFormInputProcessor__uget_doubleClickTimeHelper(this_v)) != 0)) != 0)
+                    jm_putF_3__hSOS(CommandFormInputProcessor__uget_logUtil(this_v), jr_str(jr_lit("jls_df8ab06db961d2aa")), this_v, jgetf_PROCESS_MOTION_INPUT(CommandFormInputProcessor__uget_gameInputStrings(this_v)))
+                    if (jexc != 0)
+                        return 0
+                    ok
+                    jm_processCommand_0(this_v)
                     if (jexc != 0)
                         return 0
                     ok
                 ok
-            else
-            ok
-        ok
-        if (CommandFormInputProcessor__uget_hasPressed(this_v) != 0)
-            if ((not (jm_isTimeTNT_0(CommandFormInputProcessor__uget_doubleClickTimeHelper(this_v)) != 0)) != 0)
-                jm_putF_3__hSOS(CommandFormInputProcessor__uget_logUtil(this_v), jr_str(jr_lit("jls_df8ab06db961d2aa")), this_v, jgetf_PROCESS_MOTION_INPUT(CommandFormInputProcessor__uget_gameInputStrings(this_v)))
-                if (jexc != 0)
-                    return 0
-                ok
-                jm_processCommand_0(this_v)
+                jsetf_delay(CommandFormInputProcessor__uget_doubleClickTimeHelper(this_v), CommandFormInputProcessor__uget_DOUBLE_CLICK_DELAY(this_v))
+                jm_setStartTimeTNT_0(CommandFormInputProcessor__uget_doubleClickTimeHelper(this_v))
                 if (jexc != 0)
                     return 0
                 ok
             ok
-            jsetf_delay(CommandFormInputProcessor__uget_doubleClickTimeHelper(this_v), CommandFormInputProcessor__uget_DOUBLE_CLICK_DELAY(this_v))
-            jm_setStartTimeTNT_0(CommandFormInputProcessor__uget_doubleClickTimeHelper(this_v))
-            if (jexc != 0)
-                return 0
-            ok
+            CommandFormInputProcessor__uset_hasPressed(this_v, 0)
+        but ((l_motionGestureInput = jgetf_PRESSED(l_touchMotionGestureFactory)) != 0)
+            jsetf_delay(CommandFormInputProcessor__uget_doubleClickTimeHelper(this_v), 0)
+            CommandFormInputProcessor__uset_hasPressed(this_v, 1)
         ok
-        CommandFormInputProcessor__uset_hasPressed(this_v, 0)
-    but ((l_motionGestureInput = jgetf_PRESSED(l_touchMotionGestureFactory)) != 0)
-        jsetf_delay(CommandFormInputProcessor__uget_doubleClickTimeHelper(this_v), 0)
-        CommandFormInputProcessor__uset_hasPressed(this_v, 1)
-    ok
     return 0
     return 0
 func CommandFormInputProcessor__m_toString_0 this_v
-    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BasicMenuInputProcessor__m_toString_0(this_v)), CommandFormInputProcessor__uget_NAME_LABEL(this_v)), jm_toString_0(CommandFormInputProcessor__uget_form(this_v))))
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BasicMenuInputProcessor__m_toString_0(this_v)), CommandFormInputProcessor__uget_NAME_LABEL(this_v)), jm_toString_0(CommandFormInputProcessor__uget_form(this_v))))
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

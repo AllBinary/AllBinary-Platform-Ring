@@ -33,11 +33,11 @@ func AnalogLocationInput__init_1 this_v, p_playerId
         return 0
     ok
     AnalogLocationInput__initFields(this_v)
-    AnalogLocationInput__uset_playerId(this_v, l_playerId)
-    AnalogLocationInput__uset_customGPoint(this_v, CustomGPoint__new_3(0, 0, 0))
-    if (jexc != 0)
-        return 0
-    ok
+        AnalogLocationInput__uset_playerId(this_v, l_playerId)
+        AnalogLocationInput__uset_customGPoint(this_v, CustomGPoint__new_3(0, 0, 0))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func AnalogLocationInput__new_1 p_playerId
@@ -51,41 +51,41 @@ func AnalogLocationInput__new_1 p_playerId
     return this_v
     return 0
 func AnalogLocationInput__m_getPlayerId_0 this_v
-    return AnalogLocationInput__uget_playerId(this_v)
+        return AnalogLocationInput__uget_playerId(this_v)
     return 0
     return 0
 func AnalogLocationInput__m_getCustomGPoint_0 this_v
-    return AnalogLocationInput__uget_customGPoint(this_v)
+        return AnalogLocationInput__uget_customGPoint(this_v)
     return 0
     return 0
 func AnalogLocationInput__m_getRz_0 this_v
-    return AnalogLocationInput__uget_rz(this_v)
+        return AnalogLocationInput__uget_rz(this_v)
     return 0
     return 0
 func AnalogLocationInput__m_setRz_1__pI this_v, p_rz
     l_rz = 0
     l_rz = p_rz
-    AnalogLocationInput__uset_rz(this_v, l_rz)
+        AnalogLocationInput__uset_rz(this_v, l_rz)
     return 0
     return 0
 func AnalogLocationInput__m_getRightTrigger_0 this_v
-    return AnalogLocationInput__uget_rightTrigger(this_v)
+        return AnalogLocationInput__uget_rightTrigger(this_v)
     return 0
     return 0
 func AnalogLocationInput__m_setRightTrigger_1__pI this_v, p_rightTrigger
     l_rightTrigger = 0
     l_rightTrigger = p_rightTrigger
-    AnalogLocationInput__uset_rightTrigger(this_v, l_rightTrigger)
+        AnalogLocationInput__uset_rightTrigger(this_v, l_rightTrigger)
     return 0
     return 0
 func AnalogLocationInput__m_getLeftTrigger_0 this_v
-    return AnalogLocationInput__uget_leftTrigger(this_v)
+        return AnalogLocationInput__uget_leftTrigger(this_v)
     return 0
     return 0
 func AnalogLocationInput__m_setLeftTrigger_1__pI this_v, p_leftTrigger
     l_leftTrigger = 0
     l_leftTrigger = p_leftTrigger
-    AnalogLocationInput__uset_leftTrigger(this_v, l_leftTrigger)
+        AnalogLocationInput__uset_leftTrigger(this_v, l_leftTrigger)
     return 0
     return 0
 

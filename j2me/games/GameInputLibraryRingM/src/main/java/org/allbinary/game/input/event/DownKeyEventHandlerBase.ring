@@ -62,7 +62,7 @@ func DownKeyEventHandlerBase__init_0 this_v
     DownKeyEventHandlerBase__initFields(this_v)
     return 0
     return 0
-func DownKeyEventHandlerBase__new_0
+func DownKeyEventHandlerBase__new_0 
     this_v = 0
     DownKeyEventHandlerBase__clinit()
     this_v = jnew(jcid_DownKeyEventHandlerBase, jsize_DownKeyEventHandlerBase)
@@ -72,55 +72,55 @@ func DownKeyEventHandlerBase__new_0
     ok
     return this_v
     return 0
-func DownKeyEventHandlerBase__m_addListener_1__pO this_v, p_playerGameInput
+func DownKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput this_v, p_playerGameInput
     l_playerGameInput = 0
     l_playerGameInput = p_playerGameInput
-    if ((not (jm_contains_1__hO(DownKeyEventHandlerBase__uget_list(this_v), l_playerGameInput) != 0)) != 0)
-        jm_add_1__hO(DownKeyEventHandlerBase__uget_list(this_v), l_playerGameInput)
-        if (jexc != 0)
-            return 0
+        if ((not (jm_contains_1__hO__xPlayerGameInput(DownKeyEventHandlerBase__uget_list(this_v), l_playerGameInput) != 0)) != 0)
+            jm_add_1__hO__xPlayerGameInput(DownKeyEventHandlerBase__uget_list(this_v), l_playerGameInput)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 func DownKeyEventHandlerBase__m_removeAllListeners_0 this_v
-    jm_clear_0(DownKeyEventHandlerBase__uget_list(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicEventHandler__m_removeAllListeners_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_clear_0(DownKeyEventHandlerBase__uget_list(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        BasicEventHandler__m_removeAllListeners_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO this_v, p_eventListenerInterface
+func DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface this_v, p_eventListenerInterface
     l_eventListenerInterface = 0
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(DownKeyEventHandlerBase__uget_list(this_v), l_eventListenerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this_v, l_eventListenerInterface)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_remove_1__hO__xEventListenerInterface(DownKeyEventHandlerBase__uget_list(this_v), l_eventListenerInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this_v, l_eventListenerInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func DownKeyEventHandlerBase__m_removeListener_1__pO this_v, p_eventListenerInterface
+func DownKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface this_v, p_eventListenerInterface
     l_eventListenerInterface = 0
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(DownKeyEventHandlerBase__uget_list(this_v), l_eventListenerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    BasicEventHandler__m_removeListener_1__hO(this_v, l_eventListenerInterface)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_remove_1__hO__xEventListenerInterface(DownKeyEventHandlerBase__uget_list(this_v), l_eventListenerInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this_v, l_eventListenerInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func DownKeyEventHandlerBase__m_fireEventI_1__pO this_v, p_eventObject
+func DownKeyEventHandlerBase__m_fireEventI_1__pO__xInteger this_v, p_eventObject
     l_eventObject = 0
     l_index = 0
     jfirst_N68394 = 0
@@ -128,73 +128,73 @@ func DownKeyEventHandlerBase__m_fireEventI_1__pO this_v, p_eventObject
     l_e = 0
     l_eventListenerInterface = 0
     l_eventObject = p_eventObject
-    l_index = jm_size_0(DownKeyEventHandlerBase__uget_list(this_v))
-    jfirst_N68394 = 1
-    while 1
-        jfirst_N68394 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
+        l_index = jm_size_0(DownKeyEventHandlerBase__uget_list(this_v))
+        jfirst_N68394 = 1
         while 1
-            l_playerGameInput = jr_aget(jgetf_objectArray(DownKeyEventHandlerBase__uget_list(this_v)), l_index)
+            jfirst_N68394 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            while 1
+                l_playerGameInput = jr_aget(jgetf_objectArray(DownKeyEventHandlerBase__uget_list(this_v)), l_index)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_onDownKey_1__hO__xInteger(l_playerGameInput, l_eventObject)
+                if (jexc != 0)
+                    exit
+                ok
+                exit
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+                l_e = jexc
+                jexc = 0
+                jm_put_4__hSOSU(DownKeyEventHandlerBase__uget_logUtil(this_v), jgetf_EXCEPTION(DownKeyEventHandlerBase__uget_commonStrings(this_v)), this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
             if (jexc != 0)
                 exit
             ok
-            jm_onDownKey_1__hO(l_playerGameInput, l_eventObject)
-            if (jexc != 0)
-                exit
-            ok
-            exit
         end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-            l_e = jexc
-            jexc = 0
-            jm_put_4__hSOSU(DownKeyEventHandlerBase__uget_logUtil(this_v), jgetf_EXCEPTION(DownKeyEventHandlerBase__uget_commonStrings(this_v)), this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
-            if (jexc != 0)
-                exit
-            ok
-        ok
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    l_eventListenerInterface = 0
-    while ((l_index < jm_size_0(DownKeyEventHandlerBase__uget_eventListenerInterfaceList(this_v))) != 0)
-        while 1
-            l_eventListenerInterface = jm_get_1__hI(DownKeyEventHandlerBase__uget_eventListenerInterfaceList(this_v), l_index)
+        l_index = 0
+        l_eventListenerInterface = 0
+        while ((l_index < jm_size_0(DownKeyEventHandlerBase__uget_eventListenerInterfaceList(this_v))) != 0)
+            while 1
+                l_eventListenerInterface = jm_get_1__hI(DownKeyEventHandlerBase__uget_eventListenerInterfaceList(this_v), l_index)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_processI_2__hOO__xInteger_EventListenerInterface(this_v, l_eventObject, l_eventListenerInterface)
+                if (jexc != 0)
+                    exit
+                ok
+                exit
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+                l_e = jexc
+                jexc = 0
+                jm_put_4__hSOSU(DownKeyEventHandlerBase__uget_logUtil(this_v), jgetf_EXCEPTION(DownKeyEventHandlerBase__uget_commonStrings(this_v)), this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
             if (jexc != 0)
                 exit
             ok
-            jm_processI_2__hOO(this_v, l_eventObject, l_eventListenerInterface)
-            if (jexc != 0)
-                exit
-            ok
-            exit
+            l_index = ji((l_index + 1))
         end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-            l_e = jexc
-            jexc = 0
-            jm_put_4__hSOSU(DownKeyEventHandlerBase__uget_logUtil(this_v), jgetf_EXCEPTION(DownKeyEventHandlerBase__uget_commonStrings(this_v)), this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
-            if (jexc != 0)
-                exit
-            ok
-        ok
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_index = ji((l_index + 1))
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO this_v, p_eventObject
+func DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO__xGameKeyEvent this_v, p_eventObject
     l_eventObject = 0
     l_size = 0
     l_index = 0
@@ -203,100 +203,100 @@ func DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO this_v, p_eventOb
     l_e = 0
     l_eventListenerInterface = 0
     l_eventObject = p_eventObject
-    l_size = jm_size_0(DownKeyEventHandlerBase__uget_list(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = l_size
-    jfirst_N69144 = 1
-    while 1
-        jfirst_N69144 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        while 1
-            l_playerGameInput = jr_aget(jgetf_objectArray(DownKeyEventHandlerBase__uget_list(this_v)), l_index)
-            if (jexc != 0)
-                exit
-            ok
-            jm_onDownKeyEvent_1__hO(l_playerGameInput, l_eventObject)
-            if (jexc != 0)
-                exit
-            ok
-            exit
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-            l_e = jexc
-            jexc = 0
-            jm_put_4__hSOSU(DownKeyEventHandlerBase__uget_logUtil(this_v), jgetf_EXCEPTION(DownKeyEventHandlerBase__uget_commonStrings(this_v)), this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
-            if (jexc != 0)
-                exit
-            ok
-        ok
+        l_size = jm_size_0(DownKeyEventHandlerBase__uget_list(this_v))
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    l_eventListenerInterface = 0
-    while ((l_index < jm_size_0(DownKeyEventHandlerBase__uget_eventListenerInterfaceList(this_v))) != 0)
+        l_index = l_size
+        jfirst_N69144 = 1
         while 1
-            l_eventListenerInterface = jm_get_1__hI(DownKeyEventHandlerBase__uget_eventListenerInterfaceList(this_v), l_index)
+            jfirst_N69144 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            while 1
+                l_playerGameInput = jr_aget(jgetf_objectArray(DownKeyEventHandlerBase__uget_list(this_v)), l_index)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_onDownKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject)
+                if (jexc != 0)
+                    exit
+                ok
+                exit
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+                l_e = jexc
+                jexc = 0
+                jm_put_4__hSOSU(DownKeyEventHandlerBase__uget_logUtil(this_v), jgetf_EXCEPTION(DownKeyEventHandlerBase__uget_commonStrings(this_v)), this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
             if (jexc != 0)
                 exit
             ok
-            jm_processEvent_2__hOO(this_v, l_eventObject, l_eventListenerInterface)
-            if (jexc != 0)
-                exit
-            ok
-            exit
         end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-            l_e = jexc
-            jexc = 0
-            jm_put_4__hSOSU(DownKeyEventHandlerBase__uget_logUtil(this_v), jgetf_EXCEPTION(DownKeyEventHandlerBase__uget_commonStrings(this_v)), this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+        if (jexc != 0)
+            return 0
+        ok
+        l_index = 0
+        l_eventListenerInterface = 0
+        while ((l_index < jm_size_0(DownKeyEventHandlerBase__uget_eventListenerInterfaceList(this_v))) != 0)
+            while 1
+                l_eventListenerInterface = jm_get_1__hI(DownKeyEventHandlerBase__uget_eventListenerInterfaceList(this_v), l_index)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_processEvent_2__hOO__xGameKeyEvent_EventListenerInterface(this_v, l_eventObject, l_eventListenerInterface)
+                if (jexc != 0)
+                    exit
+                ok
+                exit
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+                l_e = jexc
+                jexc = 0
+                jm_put_4__hSOSU(DownKeyEventHandlerBase__uget_logUtil(this_v), jgetf_EXCEPTION(DownKeyEventHandlerBase__uget_commonStrings(this_v)), this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
             if (jexc != 0)
                 exit
             ok
-        ok
+            l_index = ji((l_index + 1))
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_index = ji((l_index + 1))
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func DownKeyEventHandlerBase__m_processI_2__pOO this_v, p_eventObject, p_eventListenerInterface
+func DownKeyEventHandlerBase__m_processI_2__pOO__xInteger_EventListenerInterface this_v, p_eventObject, p_eventListenerInterface
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_downKeyEventListenerInterface = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    l_downKeyEventListenerInterface = l_eventListenerInterface
-    jm_onDownKey_1__hO(l_downKeyEventListenerInterface, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        l_downKeyEventListenerInterface = l_eventListenerInterface
+        jm_onDownKey_1__hO__xInteger(l_downKeyEventListenerInterface, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func DownKeyEventHandlerBase__m_processEvent_2__pOO this_v, p_eventObject, p_eventListenerInterface
+func DownKeyEventHandlerBase__m_processEvent_2__pOO__xGameKeyEvent_EventListenerInterface this_v, p_eventObject, p_eventListenerInterface
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_downKeyEventListenerInterface = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    l_downKeyEventListenerInterface = l_eventListenerInterface
-    jm_onDownKeyEvent_1__hO(l_downKeyEventListenerInterface, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        l_downKeyEventListenerInterface = l_eventListenerInterface
+        jm_onDownKeyEvent_1__hO__xGameKeyEvent(l_downKeyEventListenerInterface, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DownKeyEventHandlerBase__m_toString_0 this_v
@@ -305,64 +305,64 @@ func DownKeyEventHandlerBase__m_toString_0 this_v
     l_index = 0
     jfirst_N70442 = 0
     l_e = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, BasicEventHandler__m_toString_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, DownKeyEventHandlerBase__sget_TOTAL_LISTENERS())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jm_size_0(DownKeyEventHandlerBase__uget_list(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_eventListenerInterface = 0
-    l_index = 0
-    jfirst_N70442 = 1
-    while 1
-        if (not (jfirst_N70442 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N70442 = 0
-        if (not ((l_index < jm_size_0(DownKeyEventHandlerBase__uget_list(this_v))) != 0))
-            exit
-        ok
-        while 1
-            l_eventListenerInterface = jm_get_1__hI(DownKeyEventHandlerBase__uget_list(this_v), l_index)
-            if (jexc != 0)
-                exit
-            ok
-            jm_append_1__hS(l_stringBuffer, DownKeyEventHandlerBase__sget_LISTENER_LABEL())
-            if (jexc != 0)
-                exit
-            ok
-            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_eventListenerInterface))
-            if (jexc != 0)
-                exit
-            ok
-            exit
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-            l_e = jexc
-            jexc = 0
-            jm_put_4__hSOSU(DownKeyEventHandlerBase__uget_logUtil(this_v), jgetf_EXCEPTION(DownKeyEventHandlerBase__uget_commonStrings(this_v)), this_v, jgetf_TOSTRING(DownKeyEventHandlerBase__uget_commonStrings(this_v)), l_e)
-            if (jexc != 0)
-                exit
-            ok
-        ok
+        l_stringBuffer = StringMaker__new_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        jm_append_1__hS(l_stringBuffer, BasicEventHandler__m_toString_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, DownKeyEventHandlerBase__sget_TOTAL_LISTENERS())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(DownKeyEventHandlerBase__uget_list(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_eventListenerInterface = 0
+        l_index = 0
+        jfirst_N70442 = 1
+        while 1
+            if (not (jfirst_N70442 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N70442 = 0
+            if (not ((l_index < jm_size_0(DownKeyEventHandlerBase__uget_list(this_v))) != 0))
+                exit
+            ok
+            while 1
+                l_eventListenerInterface = jm_get_1__hI(DownKeyEventHandlerBase__uget_list(this_v), l_index)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_append_1__hS(l_stringBuffer, DownKeyEventHandlerBase__sget_LISTENER_LABEL())
+                if (jexc != 0)
+                    exit
+                ok
+                jm_append_1__hS(l_stringBuffer, jm_toString_0(l_eventListenerInterface))
+                if (jexc != 0)
+                    exit
+                ok
+                exit
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+                l_e = jexc
+                jexc = 0
+                jm_put_4__hSOSU(DownKeyEventHandlerBase__uget_logUtil(this_v), jgetf_EXCEPTION(DownKeyEventHandlerBase__uget_commonStrings(this_v)), this_v, jgetf_TOSTRING(DownKeyEventHandlerBase__uget_commonStrings(this_v)), l_e)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

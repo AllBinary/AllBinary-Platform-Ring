@@ -42,12 +42,12 @@ func CustomTextBoxIndexedAnimationFactory__init_2 this_v, p_fontSize, p_maxLengt
         return 0
     ok
     CustomTextBoxIndexedAnimationFactory__initFields(this_v)
-    CustomTextBoxIndexedAnimationFactory__uset_scaleProperties(this_v, ScaleProperties__new_0())
-    if (jexc != 0)
-        return 0
-    ok
-    jsetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this_v), l_fontSize)
-    CustomTextBoxIndexedAnimationFactory__uset_maxLength(this_v, l_maxLength)
+        CustomTextBoxIndexedAnimationFactory__uset_scaleProperties(this_v, ScaleProperties__new_0())
+        if (jexc != 0)
+            return 0
+        ok
+        jsetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this_v), l_fontSize)
+        CustomTextBoxIndexedAnimationFactory__uset_maxLength(this_v, l_maxLength)
     return 0
     return 0
 func CustomTextBoxIndexedAnimationFactory__new_2 p_fontSize, p_maxLength
@@ -67,31 +67,31 @@ func CustomTextBoxIndexedAnimationFactory__m_getInstance_1__pI this_v, p_instanc
     l_font = 0
     l_customTextBox = 0
     l_instanceId = p_instanceId
-    l_abToGBUtil = ABToGBUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_abCanvas = jgetf_abCanvas(l_abToGBUtil)
-    l_font = Font__s_getFont_3__hIII(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_customTextBox = CustomTextBox2__new_8(jm_getCustomCommandListener_0(l_abCanvas), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), CustomTextBoxIndexedAnimationFactory__uget_maxLength(this_v), TextField__sget_ANY(), l_font, jm_getBackgroundBasicColor_0(jm_getLayerManager_0(l_abCanvas)), jm_getForegroundBasicColor_0(jm_getLayerManager_0(l_abCanvas)))
-    if (jexc != 0)
-        return 0
-    ok
-    return CustomTextBoxIndexedAnimation__new_1(l_customTextBox)
+        l_abToGBUtil = ABToGBUtil__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_abCanvas = jgetf_abCanvas(l_abToGBUtil)
+        l_font = Font__s_getFont_3__hIII(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_customTextBox = CustomTextBox2__new_8(jm_getCustomCommandListener_0(l_abCanvas), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), CustomTextBoxIndexedAnimationFactory__uget_maxLength(this_v), TextField__sget_ANY(), l_font, jm_getBackgroundBasicColor_0(jm_getLayerManager_0(l_abCanvas)), jm_getForegroundBasicColor_0(jm_getLayerManager_0(l_abCanvas)))
+        if (jexc != 0)
+            return 0
+        ok
+        return CustomTextBoxIndexedAnimation__new_1(l_customTextBox)
     return 0
     return 0
-func CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO this_v, p_scaleProperties
+func CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties this_v, p_scaleProperties
     l_scaleProperties = 0
     l_fontSize = 0
     l_scaleProperties = p_scaleProperties
-    l_fontSize = jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this_v))
-    CustomTextBoxIndexedAnimationFactory__uset_scaleProperties(this_v, l_scaleProperties)
-    if ((jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this_v)) < 6) != 0)
-        jsetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this_v), l_fontSize)
-    ok
+        l_fontSize = jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this_v))
+        CustomTextBoxIndexedAnimationFactory__uset_scaleProperties(this_v, l_scaleProperties)
+        if ((jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this_v)) < 6) != 0)
+            jsetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this_v), l_fontSize)
+        ok
     return 0
     return 0
 

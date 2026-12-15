@@ -31,12 +31,12 @@ func PointsLayer__initFields this_v
 func PointsLayer__init_1 this_v, p_points
     l_points = 0
     l_points = p_points
-    AllBinaryLayer__init_3(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0())
-    if (jexc != 0)
-        return 0
-    ok
-    PointsLayer__initFields(this_v)
-    PointsLayer__uset_points(this_v, l_points)
+        AllBinaryLayer__init_3(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0())
+        if (jexc != 0)
+            return 0
+        ok
+        PointsLayer__initFields(this_v)
+        PointsLayer__uset_points(this_v, l_points)
     return 0
     return 0
 func PointsLayer__new_1 p_points
@@ -49,18 +49,18 @@ func PointsLayer__new_1 p_points
     ok
     return this_v
     return 0
-func PointsLayer__m_paint_1__pO this_v, p_graphics
+func PointsLayer__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0
     return 0
-func PointsLayer__m_visit_1__pO this_v, p_scoreableInterface
+func PointsLayer__m_visit_1__pO__xScoreableInterface this_v, p_scoreableInterface
     l_scoreableInterface = 0
     l_scoreableInterface = p_scoreableInterface
-    jm_addPoints_1__hI(l_scoreableInterface, PointsLayer__uget_points(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_addPoints_1__hI(l_scoreableInterface, PointsLayer__uget_points(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

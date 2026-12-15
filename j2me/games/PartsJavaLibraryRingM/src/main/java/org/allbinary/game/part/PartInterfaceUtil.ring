@@ -45,7 +45,7 @@ func PartInterfaceUtil__init_0 this_v
     ok
     return PartInterfaceUtil__initFields(this_v)
     return 0
-func PartInterfaceUtil__new_0
+func PartInterfaceUtil__new_0 
     this_v = 0
     PartInterfaceUtil__clinit()
     this_v = jnew(jcid_PartInterfaceUtil, jsize_PartInterfaceUtil)
@@ -57,7 +57,7 @@ func PartInterfaceUtil__new_0
     return 0
 func PartInterfaceUtil__s_getZeroArray_0
     PartInterfaceUtil__clinit()
-    return PartInterfaceUtil__sget_SINGLETON()
+        return PartInterfaceUtil__sget_SINGLETON()
     return 0
     return 0
 

@@ -45,7 +45,7 @@ func SWTProcessor__initFields this_v
     return 0
 func SWTProcessor__s_getInstance_0
     SWTProcessor__clinit()
-    return SWTProcessor__sget_instance()
+        return SWTProcessor__sget_instance()
     return 0
     return 0
 func SWTProcessor__init_0 this_v
@@ -56,7 +56,7 @@ func SWTProcessor__init_0 this_v
     SWTProcessor__initFields(this_v)
     return 0
     return 0
-func SWTProcessor__new_0
+func SWTProcessor__new_0 
     this_v = 0
     SWTProcessor__clinit()
     this_v = jnew(jcid_SWTProcessor, jsize_SWTProcessor)
@@ -66,13 +66,13 @@ func SWTProcessor__new_0
     ok
     return this_v
     return 0
-func SWTProcessor__m_process_1__pO this_v, p_display
+func SWTProcessor__m_process_1__pO__xEclipseDisplay this_v, p_display
     l_display = 0
     l_display = p_display
-    jm_sleep_0(l_display)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_sleep_0(l_display)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

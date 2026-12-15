@@ -46,7 +46,7 @@ func PreLogUtil__init_0 this_v
     PreLogUtil__initFields(this_v)
     return 0
     return 0
-func PreLogUtil__new_0
+func PreLogUtil__new_0 
     this_v = 0
     PreLogUtil__clinit()
     this_v = jnew(jcid_PreLogUtil, jsize_PreLogUtil)
@@ -64,10 +64,10 @@ func PreLogUtil__s_put_3__pSOS p_specialMessage, p_anyType, p_functionName
     l_specialMessage = p_specialMessage
     l_anyType = p_anyType
     l_functionName = p_functionName
-    PreLogUtil__s_putOE_4__hSOSU(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
+        PreLogUtil__s_putOE_4__hSOSU(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PreLogUtil__s_putOE_4__pSOSO p_specialMessage, p_anyType, p_functionName, p_exception
@@ -82,28 +82,28 @@ func PreLogUtil__s_putOE_4__pSOSO p_specialMessage, p_anyType, p_functionName, p
     l_anyType = p_anyType
     l_functionName = p_functionName
     l_exception = p_exception
-    l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jr_classNameOf(l_anyType) != 0) != 0)
-        l_className = jr_newString1(jr_classNameOf(l_anyType))
+        l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0())
         if (jexc != 0)
             return 0
         ok
-    ok
-    l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
-    if (jexc != 0)
-        return 0
-    ok
-    jr_print(PreLogUtil__sget_LOG_SUCCESS())
-    if (jexc != 0)
-        return 0
-    ok
-    jr_println(l_message)
-    if (jexc != 0)
-        return 0
-    ok
+        if ((jr_classNameOf(l_anyType) != 0) != 0)
+            l_className = jr_newString1(jr_classNameOf(l_anyType))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+        if (jexc != 0)
+            return 0
+        ok
+        jr_print(PreLogUtil__sget_LOG_SUCCESS())
+        if (jexc != 0)
+            return 0
+        ok
+        jr_println(l_message)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PreLogUtil__s_putS_3__pSSS p_specialMessage, p_className, p_functionName
@@ -114,10 +114,10 @@ func PreLogUtil__s_putS_3__pSSS p_specialMessage, p_className, p_functionName
     l_specialMessage = p_specialMessage
     l_className = p_className
     l_functionName = p_functionName
-    PreLogUtil__s_putSE_4__hSSSU(l_specialMessage, l_className, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
+        PreLogUtil__s_putSE_4__hSSSU(l_specialMessage, l_className, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PreLogUtil__s_putSE_4__pSSSO p_specialMessage, p_className, p_functionName, p_exception
@@ -131,18 +131,18 @@ func PreLogUtil__s_putSE_4__pSSSO p_specialMessage, p_className, p_functionName,
     l_className = p_className
     l_functionName = p_functionName
     l_exception = p_exception
-    l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
-    if (jexc != 0)
-        return 0
-    ok
-    jr_print(PreLogUtil__sget_LOG_SUCCESS())
-    if (jexc != 0)
-        return 0
-    ok
-    jr_println(l_message)
-    if (jexc != 0)
-        return 0
-    ok
+        l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+        if (jexc != 0)
+            return 0
+        ok
+        jr_print(PreLogUtil__sget_LOG_SUCCESS())
+        if (jexc != 0)
+            return 0
+        ok
+        jr_println(l_message)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

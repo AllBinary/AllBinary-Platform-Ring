@@ -45,7 +45,7 @@ func TitleResource__init_0 this_v
     ok
     return TitleResource__initFields(this_v)
     return 0
-func TitleResource__new_0
+func TitleResource__new_0 
     this_v = 0
     TitleResource__clinit()
     this_v = jnew(jcid_TitleResource, jsize_TitleResource)

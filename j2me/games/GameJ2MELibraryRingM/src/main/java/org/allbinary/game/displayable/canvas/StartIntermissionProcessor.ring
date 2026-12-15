@@ -48,7 +48,7 @@ func StartIntermissionProcessor__init_1 this_v, p_gameCanvas
         return 0
     ok
     StartIntermissionProcessor__initFields(this_v)
-    StartIntermissionProcessor__uset_gameCanvas(this_v, l_gameCanvas)
+        StartIntermissionProcessor__uset_gameCanvas(this_v, l_gameCanvas)
     return 0
     return 0
 func StartIntermissionProcessor__new_1 p_gameCanvas
@@ -62,16 +62,16 @@ func StartIntermissionProcessor__new_1 p_gameCanvas
     return this_v
     return 0
 func StartIntermissionProcessor__m_process_0 this_v
-    if (jm_isElapsedTNT_1__hL(jm_getTimeDelayHelper_0(jm_getStartIntermissionInterface_0(StartIntermissionProcessor__uget_gameCanvas(this_v))), StartIntermissionProcessor__uget_WAIT(this_v)) != 0)
-        jm_putF_3__hSOS(StartIntermissionProcessor__uget_logUtil(this_v), jr_str(jr_lit("jls_2c1c1b752fb89f06")), this_v, jgetf_PROCESS(StartIntermissionProcessor__uget_commonStrings(this_v)))
-        if (jexc != 0)
-            return 0
+        if (jm_isElapsedTNT_1__hL(jm_getTimeDelayHelper_0(jm_getStartIntermissionInterface_0(StartIntermissionProcessor__uget_gameCanvas(this_v))), StartIntermissionProcessor__uget_WAIT(this_v)) != 0)
+            jm_putF_3__hSOS(StartIntermissionProcessor__uget_logUtil(this_v), jr_str(jr_lit("jls_2c1c1b752fb89f06")), this_v, jgetf_PROCESS(StartIntermissionProcessor__uget_commonStrings(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_setEnabled_1__hZ(jm_getStartIntermissionInterface_0(StartIntermissionProcessor__uget_gameCanvas(this_v)), 0)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_setEnabled_1__hZ(jm_getStartIntermissionInterface_0(StartIntermissionProcessor__uget_gameCanvas(this_v)), 0)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

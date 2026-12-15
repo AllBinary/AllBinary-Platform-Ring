@@ -48,9 +48,9 @@ func HighScores__init_3 this_v, p_name, p_heading, p_columnTwoHeading
         return 0
     ok
     HighScores__initFields(this_v)
-    HighScores__uset_name(this_v, l_name)
-    HighScores__uset_heading(this_v, l_heading)
-    HighScores__uset_columnTwoHeading(this_v, l_columnTwoHeading)
+        HighScores__uset_name(this_v, l_name)
+        HighScores__uset_heading(this_v, l_heading)
+        HighScores__uset_columnTwoHeading(this_v, l_columnTwoHeading)
     return 0
     return 0
 func HighScores__new_3 p_name, p_heading, p_columnTwoHeading
@@ -63,78 +63,78 @@ func HighScores__new_3 p_name, p_heading, p_columnTwoHeading
     ok
     return this_v
     return 0
-func HighScores__m_setList_1__pO this_v, p_orderedHighScoresList
+func HighScores__m_setList_1__pO__xBasicArrayList this_v, p_orderedHighScoresList
     l_orderedHighScoresList = 0
     l_orderedHighScoresList = p_orderedHighScoresList
-    HighScores__uset_orderedHighScoresList(this_v, l_orderedHighScoresList)
+        HighScores__uset_orderedHighScoresList(this_v, l_orderedHighScoresList)
     return 0
     return 0
 func HighScores__m_getList_0 this_v
-    return HighScores__uget_orderedHighScoresList(this_v)
+        return HighScores__uget_orderedHighScoresList(this_v)
     return 0
     return 0
 func HighScores__m_getName_0 this_v
-    return HighScores__uget_name(this_v)
+        return HighScores__uget_name(this_v)
     return 0
     return 0
 func HighScores__m_getTotal_0 this_v
-    return jm_size_0(jm_getList_0(this_v))
+        return jm_size_0(jm_getList_0(this_v))
     return 0
     return 0
-func HighScores__m_addHighScore_1__pO this_v, p_newHighScore
+func HighScores__m_addHighScore_1__pO__xHighScore this_v, p_newHighScore
     l_newHighScore = 0
     l_newHighScore = p_newHighScore
-    jm_add_1__hO(HighScores__uget_orderedHighScoresList(this_v), l_newHighScore)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this_v), l_newHighScore)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func HighScores__m_getHeading_0 this_v
-    return HighScores__uget_heading(this_v)
+        return HighScores__uget_heading(this_v)
     return 0
     return 0
 func HighScores__m_getColumnOneHeading_0 this_v
-    return HighScores__uget_columnOneHeading(this_v)
+        return HighScores__uget_columnOneHeading(this_v)
     return 0
     return 0
 func HighScores__m_getColumnTwoHeading_0 this_v
-    return HighScores__uget_columnTwoHeading(this_v)
+        return HighScores__uget_columnTwoHeading(this_v)
     return 0
     return 0
-func HighScores__m_isBestScore_1__pO this_v, p_newHighScore
+func HighScores__m_isBestScore_1__pO__xHighScore this_v, p_newHighScore
     l_newHighScore = 0
     l_newHighScore = p_newHighScore
-    return 0
+        return 0
     return 0
     return 0
 func HighScores__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_88a0a5d70e0fd4c0")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, HighScores__uget_heading(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jm_size_0(HighScores__uget_orderedHighScoresList(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_88a0a5d70e0fd4c0")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, HighScores__uget_heading(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(HighScores__uget_orderedHighScoresList(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -51,7 +51,7 @@ func DemoGameStartupRunnable__init_1 this_v, p_demoCanvas
         return 0
     ok
     DemoGameStartupRunnable__initFields(this_v)
-    DemoGameStartupRunnable__uset_demoCanvas(this_v, l_demoCanvas)
+        DemoGameStartupRunnable__uset_demoCanvas(this_v, l_demoCanvas)
     return 0
     return 0
 func DemoGameStartupRunnable__new_1 p_demoCanvas
@@ -67,52 +67,52 @@ func DemoGameStartupRunnable__new_1 p_demoCanvas
 func DemoGameStartupRunnable__m_run_0 this_v
     l_e = 0
     l_commonStrings = 0
-    while 1
-        jm_setRunning_1__hZ(this_v, 1)
-        if (jexc != 0)
+        while 1
+            jm_setRunning_1__hZ(this_v, 1)
+            if (jexc != 0)
+                exit
+            ok
+            jm_stopGameDemo_0(DemoGameStartupRunnable__uget_demoCanvas(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            jm_create_0(DemoGameStartupRunnable__uget_demoCanvas(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            jm_start_0(DemoGameStartupRunnable__uget_demoCanvas(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            jm_setRunning_1__hZ(this_v, 0)
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_setRunning_1__hZ(this_v, 0)
+            if (jexc != 0)
+                return 0
+            ok
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(DemoGameStartupRunnable__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_RUN(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_stopGameDemo_0(DemoGameStartupRunnable__uget_demoCanvas(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        jm_create_0(DemoGameStartupRunnable__uget_demoCanvas(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        jm_start_0(DemoGameStartupRunnable__uget_demoCanvas(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        jm_setRunning_1__hZ(this_v, 0)
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_setRunning_1__hZ(this_v, 0)
         if (jexc != 0)
             return 0
         ok
-        l_commonStrings = CommonStrings__s_getInstance_0()
-        if (jexc != 0)
-            return 0
-        ok
-        jm_put_4__hSOSU(DemoGameStartupRunnable__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_RUN(l_commonStrings), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func DemoGameStartupRunnable__m_getType_0 this_v
-    return DemoGameStartupRunnable__sget_TYPE()
+        return DemoGameStartupRunnable__sget_TYPE()
     return 0
     return 0
 

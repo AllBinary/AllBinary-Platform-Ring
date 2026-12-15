@@ -34,7 +34,7 @@ func OpenGLVUtilBase__init_0 this_v
     ok
     return OpenGLVUtilBase__initFields(this_v)
     return 0
-func OpenGLVUtilBase__new_0
+func OpenGLVUtilBase__new_0 
     this_v = 0
     OpenGLVUtilBase__clinit()
     this_v = jnew(jcid_OpenGLVUtilBase, jsize_OpenGLVUtilBase)
@@ -44,7 +44,7 @@ func OpenGLVUtilBase__new_0
     ok
     return this_v
     return 0
-func OpenGLVUtilBase__m_glTexEnvix_4__pOIII this_v, p_gl, p_target, p_pname, p_param
+func OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int this_v, p_gl, p_target, p_pname, p_param
     l_gl = 0
     l_target = 0
     l_pname = 0
@@ -55,7 +55,7 @@ func OpenGLVUtilBase__m_glTexEnvix_4__pOIII this_v, p_gl, p_target, p_pname, p_p
     l_param = p_param
     return 0
     return 0
-func OpenGLVUtilBase__m_glTexParameterix_4__pOIII this_v, p_gl, p_target, p_pname, p_param
+func OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int this_v, p_gl, p_target, p_pname, p_param
     l_gl = 0
     l_target = 0
     l_pname = 0
@@ -66,7 +66,7 @@ func OpenGLVUtilBase__m_glTexParameterix_4__pOIII this_v, p_gl, p_target, p_pnam
     l_param = p_param
     return 0
     return 0
-func OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ this_v, p_gl, p_textureId, p_target, p_generateMipMap
+func OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean this_v, p_gl, p_textureId, p_target, p_generateMipMap
     l_gl = 0
     l_textureId = 0
     l_target = 0

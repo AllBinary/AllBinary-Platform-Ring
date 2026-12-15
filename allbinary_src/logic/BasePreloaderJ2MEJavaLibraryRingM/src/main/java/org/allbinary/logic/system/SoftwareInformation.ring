@@ -40,12 +40,12 @@ func SoftwareInformation__init_3 this_v, p_name, p_version, p_shortName
         return 0
     ok
     SoftwareInformation__initFields(this_v)
-    SoftwareInformation__uset_name(this_v, l_name)
-    SoftwareInformation__uset_version(this_v, l_version)
-    SoftwareInformation__uset_shortName(this_v, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_shortName), KotlinUtil__s_getShortName_0())))
-    if (jexc != 0)
-        return 0
-    ok
+        SoftwareInformation__uset_name(this_v, l_name)
+        SoftwareInformation__uset_version(this_v, l_version)
+        SoftwareInformation__uset_shortName(this_v, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_shortName), KotlinUtil__s_getShortName_0())))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func SoftwareInformation__new_3 p_name, p_version, p_shortName
@@ -59,48 +59,48 @@ func SoftwareInformation__new_3 p_name, p_version, p_shortName
     return this_v
     return 0
 func SoftwareInformation__m_getName_0 this_v
-    return SoftwareInformation__uget_name(this_v)
+        return SoftwareInformation__uget_name(this_v)
     return 0
     return 0
 func SoftwareInformation__m_getVersion_0 this_v
-    return SoftwareInformation__uget_version(this_v)
+        return SoftwareInformation__uget_version(this_v)
     return 0
     return 0
 func SoftwareInformation__m_toShortString_0 this_v
-    return SoftwareInformation__uget_shortName(this_v)
+        return SoftwareInformation__uget_shortName(this_v)
     return 0
     return 0
 func SoftwareInformation__m_toString_0 this_v
     l_NAME = 0
     l_VERSION = 0
     l_stringBuffer = 0
-    l_NAME = jr_str(jr_lit("jls_5e76f9640107b2bb"))
-    l_VERSION = jr_str(jr_lit("jls_6984b40d515c75f5"))
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, l_NAME)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_getName_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, l_VERSION)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getVersion_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_NAME = jr_str(jr_lit("jls_5e76f9640107b2bb"))
+        l_VERSION = jr_str(jr_lit("jls_6984b40d515c75f5"))
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, l_NAME)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, l_VERSION)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1(l_stringBuffer, jr_strOf(jm_getVersion_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

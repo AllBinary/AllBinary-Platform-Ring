@@ -36,7 +36,7 @@ func RepaintRunnable__init_1 this_v, p_canvas
         return 0
     ok
     RepaintRunnable__initFields(this_v)
-    RepaintRunnable__uset_canvas(this_v, l_canvas)
+        RepaintRunnable__uset_canvas(this_v, l_canvas)
     return 0
     return 0
 func RepaintRunnable__new_1 p_canvas
@@ -53,36 +53,36 @@ func RepaintRunnable__m_run_0 this_v
     l_e = 0
     l_commonStrings = 0
     l_logUtil = 0
-    while 1
-        jm_repaint_0(RepaintRunnable__uget_canvas(this_v))
-        if (jexc != 0)
+        while 1
+            jm_repaint_0(RepaintRunnable__uget_canvas(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            jm_process_0(DisplayInfoSingleton__s_getInstance_0())
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            l_logUtil = LogUtil__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_RUN(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_process_0(DisplayInfoSingleton__s_getInstance_0())
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
-        if (jexc != 0)
-            return 0
-        ok
-        l_logUtil = LogUtil__s_getInstance_0()
-        if (jexc != 0)
-            return 0
-        ok
-        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_RUN(l_commonStrings), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 

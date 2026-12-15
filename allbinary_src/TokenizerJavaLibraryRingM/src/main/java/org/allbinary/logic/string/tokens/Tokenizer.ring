@@ -40,13 +40,13 @@ func Tokenizer__init_1 this_v, p_sep
         return 0
     ok
     Tokenizer__initFields(this_v)
-    if ((jm_compareTo_2__hSS(TsUtil__s_getInstance_0(), l_sep, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) = 0) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_746702c97fc49886"))))
-        if (jexc != 0)
-            return 0
+        if ((jm_compareTo_2__hSS(TsUtil__s_getInstance_0(), l_sep, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) = 0) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_746702c97fc49886"))))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    Tokenizer__uset_sep(this_v, l_sep)
+        Tokenizer__uset_sep(this_v, l_sep)
     return 0
     return 0
 func Tokenizer__new_1 p_sep
@@ -62,13 +62,13 @@ func Tokenizer__new_1 p_sep
 func Tokenizer__m_setSep_1__pS this_v, p_sep
     l_sep = 0
     l_sep = p_sep
-    Tokenizer__uset_sep(this_v, l_sep)
+        Tokenizer__uset_sep(this_v, l_sep)
     return 0
     return 0
 func Tokenizer__m_setEndSep_1__pS this_v, p_endSep
     l_endSep = 0
     l_endSep = p_endSep
-    Tokenizer__uset_endSep(this_v, l_endSep)
+        Tokenizer__uset_endSep(this_v, l_endSep)
     return 0
     return 0
 func Tokenizer__m_getInsideSep_1__pS this_v, p_string
@@ -78,134 +78,134 @@ func Tokenizer__m_getInsideSep_1__pS this_v, p_string
     l_size = 0
     l_end = 0
     l_string = p_string
-    l_tokenList = BasicArrayListD__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    l_size = jm_length_0(l_string)
-    if (jexc != 0)
-        return 0
-    ok
-    while ((l_index < l_size) != 0)
-        l_index = jm_indexOf_2__hSI(l_string, Tokenizer__uget_sep(this_v), l_index)
+        l_tokenList = BasicArrayListD__new_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if ((l_index != ((-1))) != 0)
-            l_end = jm_indexOf_2__hSI(l_string, Tokenizer__uget_endSep(this_v), ji((l_index + jm_length_0(Tokenizer__uget_sep(this_v)))))
+        l_index = 0
+        l_size = jm_length_0(l_string)
+        if (jexc != 0)
+            return 0
+        ok
+        while ((l_index < l_size) != 0)
+            l_index = jm_indexOf_2__hSI(l_string, Tokenizer__uget_sep(this_v), l_index)
             if (jexc != 0)
                 exit
             ok
-            if ((l_end != ((-1))) != 0)
-                jm_add_1__hS(l_tokenList, jm_substring_2__hII(l_string, ji((l_index + jm_length_0(Tokenizer__uget_sep(this_v)))), ji((l_end - (ji((jm_length_0(Tokenizer__uget_endSep(this_v)) - 1)))))))
+            if ((l_index != ((-1))) != 0)
+                l_end = jm_indexOf_2__hSI(l_string, Tokenizer__uget_endSep(this_v), ji((l_index + jm_length_0(Tokenizer__uget_sep(this_v)))))
                 if (jexc != 0)
                     exit
                 ok
-                l_index = ji((l_end + jm_length_0(Tokenizer__uget_endSep(this_v))))
-                if (jexc != 0)
-                    exit
+                if ((l_end != ((-1))) != 0)
+                    jm_add_1__hS(l_tokenList, jm_substring_2__hII(l_string, ji((l_index + jm_length_0(Tokenizer__uget_sep(this_v)))), ji((l_end - (ji((jm_length_0(Tokenizer__uget_endSep(this_v)) - 1)))))))
+                    if (jexc != 0)
+                        exit
+                    ok
+                    l_index = ji((l_end + jm_length_0(Tokenizer__uget_endSep(this_v))))
+                    if (jexc != 0)
+                        exit
+                    ok
+                else
                 ok
             else
+                exit
             ok
-        else
-            exit
+        end
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_tokenList
+        return l_tokenList
     return 0
     return 0
-func Tokenizer__m_getTokensFromString_2__pSO this_v, p_string, p_tokenVector
+func Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList this_v, p_string, p_tokenVector
     l_string = 0
     l_tokenVector = 0
     l_index = 0
     l_end = 0
     l_string = p_string
     l_tokenVector = p_tokenVector
-    l_index = 0
-    l_end = 0
-    while ((l_index < jm_length_0(l_string)) != 0)
-        l_end = jm_indexOf_2__hSI(l_string, Tokenizer__uget_sep(this_v), l_index)
+        l_index = 0
+        l_end = 0
+        while ((l_index < jm_length_0(l_string)) != 0)
+            l_end = jm_indexOf_2__hSI(l_string, Tokenizer__uget_sep(this_v), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_end != ((-1))) != 0)
+                jm_add_1__hS(l_tokenVector, jm_substring_2__hII(l_string, l_index, l_end))
+                if (jexc != 0)
+                    exit
+                ok
+                l_index = ji((l_end + jm_length_0(Tokenizer__uget_sep(this_v))))
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                jm_add_1__hS(l_tokenVector, jm_substring_2__hII(l_string, l_index, jm_length_0(l_string)))
+                if (jexc != 0)
+                    exit
+                ok
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if ((l_end != ((-1))) != 0)
-            jm_add_1__hS(l_tokenVector, jm_substring_2__hII(l_string, l_index, l_end))
-            if (jexc != 0)
-                exit
-            ok
-            l_index = ji((l_end + jm_length_0(Tokenizer__uget_sep(this_v))))
-            if (jexc != 0)
-                exit
-            ok
-        else
-            jm_add_1__hS(l_tokenVector, jm_substring_2__hII(l_string, l_index, jm_length_0(l_string)))
-            if (jexc != 0)
-                exit
-            ok
-            exit
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_tokenVector
+        return l_tokenVector
     return 0
     return 0
-func Tokenizer__m_getTokens_1__pO this_v, p_stringVector
+func Tokenizer__m_getTokens_1__pO__xBasicArrayList this_v, p_stringVector
     l_stringVector = 0
     l_tokenHashtable = 0
     l_string = 0
     l_end = 0
     l_size = 0
     l_index = 0
-    jfirst_N69647 = 0
+    jfirst_N70873 = 0
     l_stringVector = p_stringVector
-    l_tokenHashtable = jm_createHashtable_0(StdUtil__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_string = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_end = 0
-    l_size = jm_size_0(l_stringVector)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N69647 = 1
-    while 1
-        if (not (jfirst_N69647 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N69647 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_string = jr_aget(jgetf_objectArray(l_stringVector), l_index)
+        l_tokenHashtable = jm_createHashtable_0(StdUtil__s_getInstance_0())
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_end = jm_indexOf_1__hS(l_string, Tokenizer__uget_sep(this_v))
+        l_string = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if ((l_end >= 0) != 0)
-            jm_put_2__hSS(l_tokenHashtable, jm_substring_2__hII(l_string, 0, l_end), jm_substring_2__hII(l_string, ji((l_end + 1)), jm_length_0(l_string)))
+        l_end = 0
+        l_size = jm_size_0(l_stringVector)
+        if (jexc != 0)
+            return 0
+        ok
+        l_index = 0
+        jfirst_N70873 = 1
+        while 1
+            if (not (jfirst_N70873 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N70873 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_string = jr_aget(jgetf_objectArray(l_stringVector), l_index)
             if (jexc != 0)
                 exit
             ok
+            l_end = jm_indexOf_1__hS(l_string, Tokenizer__uget_sep(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_end >= 0) != 0)
+                jm_put_2__hSS(l_tokenHashtable, jm_substring_2__hII(l_string, 0, l_end), jm_substring_2__hII(l_string, ji((l_end + 1)), jm_length_0(l_string)))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_tokenHashtable
+        return l_tokenHashtable
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

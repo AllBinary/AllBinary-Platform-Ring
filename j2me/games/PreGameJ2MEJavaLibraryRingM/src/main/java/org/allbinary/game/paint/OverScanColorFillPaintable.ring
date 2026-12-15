@@ -30,11 +30,11 @@ func OverScanColorFillPaintable__initFields this_v
 func OverScanColorFillPaintable__init_1 this_v, p_basicColor
     l_basicColor = 0
     l_basicColor = p_basicColor
-    ColorFillPaintable__init_1(this_v, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    OverScanColorFillPaintable__initFields(this_v)
+        ColorFillPaintable__init_1(this_v, l_basicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        OverScanColorFillPaintable__initFields(this_v)
     return 0
     return 0
 func OverScanColorFillPaintable__new_1 p_basicColor
@@ -47,17 +47,17 @@ func OverScanColorFillPaintable__new_1 p_basicColor
     ok
     return this_v
     return 0
-func OverScanColorFillPaintable__m_paint_1__pO this_v, p_graphics
+func OverScanColorFillPaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_setColor_1__hU(l_graphics, OverScanColorFillPaintable__uget_colorP(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_fillRect_4__hIIII(l_graphics, ji((0 - jm_getClipX_0(l_graphics))), ji((0 - jm_getClipY_0(l_graphics))), ji((jm_getLastWidth_0(OverScanColorFillPaintable__uget_displayInfoSingleton(this_v)) + (ji(jr_imul(jm_getClipX_0(l_graphics), 2))))), ji((jm_getLastHeight_0(OverScanColorFillPaintable__uget_displayInfoSingleton(this_v)) + (ji(jr_imul(jm_getClipY_0(l_graphics), 2))))))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setColor_1__hU(l_graphics, OverScanColorFillPaintable__uget_colorP(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_fillRect_4__hIIII(l_graphics, ji((0 - jm_getClipX_0(l_graphics))), ji((0 - jm_getClipY_0(l_graphics))), ji((jm_getLastWidth_0(OverScanColorFillPaintable__uget_displayInfoSingleton(this_v)) + (ji(jr_imul(jm_getClipX_0(l_graphics), 2))))), ji((jm_getLastHeight_0(OverScanColorFillPaintable__uget_displayInfoSingleton(this_v)) + (ji(jr_imul(jm_getClipY_0(l_graphics), 2))))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

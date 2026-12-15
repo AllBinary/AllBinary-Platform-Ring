@@ -28,14 +28,14 @@ func CollidableInterfaceLayerManager__initFields this_v
     return 0
     return 0
 func CollidableInterfaceLayerManager__init_0 this_v
-    LayerManager__init_1(this_v, LayerManagerNoDebug__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    CollidableInterfaceLayerManager__initFields(this_v)
+        LayerManager__init_1(this_v, LayerManagerNoDebug__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        CollidableInterfaceLayerManager__initFields(this_v)
     return 0
     return 0
-func CollidableInterfaceLayerManager__new_0
+func CollidableInterfaceLayerManager__new_0 
     this_v = 0
     CollidableInterfaceLayerManager__clinit()
     this_v = jnew(jcid_CollidableInterfaceLayerManager, jsize_CollidableInterfaceLayerManager)

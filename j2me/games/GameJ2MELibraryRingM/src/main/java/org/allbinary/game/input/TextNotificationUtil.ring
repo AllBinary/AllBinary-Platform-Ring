@@ -58,7 +58,7 @@ func TextNotificationUtil__init_0 this_v
     ok
     return TextNotificationUtil__initFields(this_v)
     return 0
-func TextNotificationUtil__new_0
+func TextNotificationUtil__new_0 
     this_v = 0
     TextNotificationUtil__clinit()
     this_v = jnew(jcid_TextNotificationUtil, jsize_TextNotificationUtil)
@@ -70,60 +70,60 @@ func TextNotificationUtil__new_0
     return 0
 func TextNotificationUtil__s_getInstance_0
     TextNotificationUtil__clinit()
-    return TextNotificationUtil__sget_instance()
+        return TextNotificationUtil__sget_instance()
     return 0
     return 0
 func TextNotificationUtil__m_fireError_1__pS this_v, p_message
     l_message = 0
     l_message = p_message
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_fire_1__hS(this_v, l_message)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_fire_1__hS(this_v, l_message)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TextNotificationUtil__m_fireNew_1__pS this_v, p_message
     l_message = 0
     l_message = p_message
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_fire_1__hS(this_v, l_message)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_fire_1__hS(this_v, l_message)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TextNotificationUtil__m_fireSuccess_1__pS this_v, p_message
     l_message = 0
     l_message = p_message
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_fire_1__hS(this_v, l_message)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_fire_1__hS(this_v, l_message)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TextNotificationUtil__m_fire_1__pS this_v, p_message
     l_message = 0
     l_gameNotificationEvent = 0
     l_message = p_message
-    l_gameNotificationEvent = GameNotificationEvent__new_5(this_v, l_message, TextNotificationUtil__uget_TWO(this_v), jgetf_RED(BasicColorFactory__s_getInstance_0()), TextNotificationUtil__uget_FALSE(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_fireEvent_1__hO(TextNotificationUtil__uget_gameNotificationEventHandler(this_v), l_gameNotificationEvent)
-    if (jexc != 0)
-        return 0
-    ok
+        l_gameNotificationEvent = GameNotificationEvent__new_5(this_v, l_message, TextNotificationUtil__uget_TWO(this_v), jgetf_RED(BasicColorFactory__s_getInstance_0()), TextNotificationUtil__uget_FALSE(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_fireEvent_1__hO__xGameNotificationEvent(TextNotificationUtil__uget_gameNotificationEventHandler(this_v), l_gameNotificationEvent)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

@@ -40,24 +40,24 @@ func DiagonalDownRightTouchInputToGameKeyEventAction__initFields this_v
     return 0
 func DiagonalDownRightTouchInputToGameKeyEventAction__s_getInstance_0
     DiagonalDownRightTouchInputToGameKeyEventAction__clinit()
-    if ((DiagonalDownRightTouchInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        DiagonalDownRightTouchInputToGameKeyEventAction__sset_instance(DiagonalDownRightTouchInputToGameKeyEventAction__new_0())
-        if (jexc != 0)
-            return 0
+        if ((DiagonalDownRightTouchInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            DiagonalDownRightTouchInputToGameKeyEventAction__sset_instance(DiagonalDownRightTouchInputToGameKeyEventAction__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return DiagonalDownRightTouchInputToGameKeyEventAction__sget_instance()
+        return DiagonalDownRightTouchInputToGameKeyEventAction__sget_instance()
     return 0
     return 0
 func DiagonalDownRightTouchInputToGameKeyEventAction__init_0 this_v
-    GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_58a1effea84a65ad")), jgetf_DIAGONAL_DOWN_RIGHT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    DiagonalDownRightTouchInputToGameKeyEventAction__initFields(this_v)
+        GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_58a1effea84a65ad")), jgetf_DIAGONAL_DOWN_RIGHT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        DiagonalDownRightTouchInputToGameKeyEventAction__initFields(this_v)
     return 0
     return 0
-func DiagonalDownRightTouchInputToGameKeyEventAction__new_0
+func DiagonalDownRightTouchInputToGameKeyEventAction__new_0 
     this_v = 0
     DiagonalDownRightTouchInputToGameKeyEventAction__clinit()
     this_v = jnew(jcid_DiagonalDownRightTouchInputToGameKeyEventAction, jsize_DiagonalDownRightTouchInputToGameKeyEventAction)

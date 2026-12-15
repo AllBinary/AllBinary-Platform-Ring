@@ -78,7 +78,7 @@ func GraphicsStrings__init_0 this_v
     ok
     return GraphicsStrings__initFields(this_v)
     return 0
-func GraphicsStrings__new_0
+func GraphicsStrings__new_0 
     this_v = 0
     GraphicsStrings__clinit()
     this_v = jnew(jcid_GraphicsStrings, jsize_GraphicsStrings)
@@ -90,7 +90,7 @@ func GraphicsStrings__new_0
     return 0
 func GraphicsStrings__s_getInstance_0
     GraphicsStrings__clinit()
-    return GraphicsStrings__sget_instance()
+        return GraphicsStrings__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

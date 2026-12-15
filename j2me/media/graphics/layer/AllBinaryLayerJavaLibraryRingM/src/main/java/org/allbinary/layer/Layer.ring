@@ -61,14 +61,14 @@ func Layer__init_2 this_v, p_width, p_height
         return 0
     ok
     Layer__initFields(this_v)
-    jm_setLayerWidth_1__hI(this_v, l_width)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setLayerHeight_1__hI(this_v, l_height)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setLayerWidth_1__hI(this_v, l_width)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setLayerHeight_1__hI(this_v, l_height)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func Layer__new_2 p_width, p_height
@@ -88,9 +88,9 @@ func Layer__m_setPosition_3__pIII this_v, p_x, p_y, p_z
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    Layer__uset_x(this_v, l_x)
-    Layer__uset_y(this_v, l_y)
-    Layer__uset_z(this_v, l_z)
+        Layer__uset_x(this_v, l_x)
+        Layer__uset_y(this_v, l_y)
+        Layer__uset_z(this_v, l_z)
     return 0
     return 0
 func Layer__m_moveDXY_2__pII this_v, p_dx, p_dy
@@ -98,8 +98,8 @@ func Layer__m_moveDXY_2__pII this_v, p_dx, p_dy
     l_dy = 0
     l_dx = p_dx
     l_dy = p_dy
-    Layer__uset_x(this_v, ji((Layer__uget_x(this_v) + l_dx)))
-    Layer__uset_y(this_v, ji((Layer__uget_y(this_v) + l_dy)))
+        Layer__uset_x(this_v, ji((Layer__uget_x(this_v) + l_dx)))
+        Layer__uset_y(this_v, ji((Layer__uget_y(this_v) + l_dy)))
     return 0
     return 0
 func Layer__m_moveDXYZ_3__pIII this_v, p_dx, p_dy, p_dz
@@ -109,89 +109,89 @@ func Layer__m_moveDXYZ_3__pIII this_v, p_dx, p_dy, p_dz
     l_dx = p_dx
     l_dy = p_dy
     l_dz = p_dz
-    Layer__uset_x(this_v, ji((Layer__uget_x(this_v) + l_dx)))
-    Layer__uset_y(this_v, ji((Layer__uget_y(this_v) + l_dy)))
-    Layer__uset_z(this_v, ji((Layer__uget_z(this_v) + l_dz)))
+        Layer__uset_x(this_v, ji((Layer__uget_x(this_v) + l_dx)))
+        Layer__uset_y(this_v, ji((Layer__uget_y(this_v) + l_dy)))
+        Layer__uset_z(this_v, ji((Layer__uget_z(this_v) + l_dz)))
     return 0
     return 0
 func Layer__m_getXP_0 this_v
-    return Layer__uget_x(this_v)
+        return Layer__uget_x(this_v)
     return 0
     return 0
 func Layer__m_getYP_0 this_v
-    return Layer__uget_y(this_v)
+        return Layer__uget_y(this_v)
     return 0
     return 0
 func Layer__m_getZP_0 this_v
-    return Layer__uget_z(this_v)
+        return Layer__uget_z(this_v)
     return 0
     return 0
 func Layer__m_getWidth_0 this_v
-    return Layer__uget_width(this_v)
+        return Layer__uget_width(this_v)
     return 0
     return 0
 func Layer__m_getHeight_0 this_v
-    return Layer__uget_height(this_v)
+        return Layer__uget_height(this_v)
     return 0
     return 0
 func Layer__m_getDepth_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func Layer__m_setVisible_1__pZ this_v, p_visible
     l_visible = 0
     l_visible = p_visible
-    Layer__uset_visible(this_v, l_visible)
+        Layer__uset_visible(this_v, l_visible)
     return 0
     return 0
 func Layer__m_isVisible_0 this_v
-    return Layer__uget_visible(this_v)
+        return Layer__uget_visible(this_v)
     return 0
     return 0
-func Layer__m_paint_1__pO this_v, p_graphics
+func Layer__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_commonStrings = 0
     l_canvasStrings = 0
     l_graphics = p_graphics
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_canvasStrings = CanvasStrings__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(Layer__uget_logUtil(this_v), jgetf_NOT_IMPLEMENTED(l_commonStrings), this_v, jgetf_PAINT(l_canvasStrings))
-    if (jexc != 0)
-        return 0
-    ok
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_canvasStrings = CanvasStrings__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(Layer__uget_logUtil(this_v), jgetf_NOT_IMPLEMENTED(l_commonStrings), this_v, jgetf_PAINT(l_canvasStrings))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func Layer__m_setLayerWidth_1__pI this_v, p_width
     l_width = 0
     l_width = p_width
-    if ((l_width < 0) != 0)
-        jthrow(IllegalArgumentException__new_0())
-        if (jexc != 0)
-            return 0
+        if ((l_width < 0) != 0)
+            jthrow(IllegalArgumentException__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    Layer__uset_width(this_v, l_width)
+        Layer__uset_width(this_v, l_width)
     return 0
     return 0
 func Layer__m_setLayerHeight_1__pI this_v, p_height
     l_height = 0
     l_height = p_height
-    if ((l_height < 0) != 0)
-        jthrow(IllegalArgumentException__new_0())
-        if (jexc != 0)
-            return 0
+        if ((l_height < 0) != 0)
+            jthrow(IllegalArgumentException__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    Layer__uset_height(this_v, l_height)
+        Layer__uset_height(this_v, l_height)
     return 0
     return 0
-func Layer__m_toStringAppend_1__pO this_v, p_stringBuffer
+func Layer__m_toStringAppend_1__pO__xStringMaker this_v, p_stringBuffer
     l_stringBuffer = 0
     l_stringBuffer = p_stringBuffer
     return 0

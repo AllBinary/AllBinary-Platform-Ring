@@ -36,7 +36,7 @@ func ThreadObjectUtil__init_0 this_v
     ok
     return ThreadObjectUtil__initFields(this_v)
     return 0
-func ThreadObjectUtil__new_0
+func ThreadObjectUtil__new_0 
     this_v = 0
     ThreadObjectUtil__clinit()
     this_v = jnew(jcid_ThreadObjectUtil, jsize_ThreadObjectUtil)
@@ -48,50 +48,50 @@ func ThreadObjectUtil__new_0
     return 0
 func ThreadObjectUtil__s_getInstance_0
     ThreadObjectUtil__clinit()
-    return ThreadObjectUtil__sget_instance()
+        return ThreadObjectUtil__sget_instance()
     return 0
     return 0
-func ThreadObjectUtil__m_notifyObject_1__pO this_v, p_anyType
+func ThreadObjectUtil__m_notifyObject_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    jm_notify_0(l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_notify_0(l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ThreadObjectUtil__m_waitObject_1__pO this_v, p_anyType
+func ThreadObjectUtil__m_waitObject_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    jm_wait_0(l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_wait_0(l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ThreadObjectUtil__m_waitObjectFor_2__pOL this_v, p_anyType, p_delay
+func ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long this_v, p_anyType, p_delay
     l_anyType = 0
     l_delay = 0
     l_anyType = p_anyType
     l_delay = p_delay
-    jm_waitFor_2__hOL(TsUtil__s_getInstance_0(), l_anyType, l_delay)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_waitFor_2__hOL__xAny_long(TsUtil__s_getInstance_0(), l_anyType, l_delay)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ThreadObjectUtil__m_processThread_1__pO this_v, p_runnable
+func ThreadObjectUtil__m_processThread_1__pO__xRunnable this_v, p_runnable
     l_runnable = 0
     l_thread = 0
     l_runnable = p_runnable
-    l_thread = Thread__new_1(l_runnable)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_start_0(l_thread)
-    if (jexc != 0)
-        return 0
-    ok
+        l_thread = Thread__new_1(l_runnable)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_start_0(l_thread)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

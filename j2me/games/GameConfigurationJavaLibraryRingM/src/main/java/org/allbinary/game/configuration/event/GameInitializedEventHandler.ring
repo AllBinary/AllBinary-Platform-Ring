@@ -46,7 +46,7 @@ func GameInitializedEventHandler__init_0 this_v
     GameInitializedEventHandler__initFields(this_v)
     return 0
     return 0
-func GameInitializedEventHandler__new_0
+func GameInitializedEventHandler__new_0 
     this_v = 0
     GameInitializedEventHandler__clinit()
     this_v = jnew(jcid_GameInitializedEventHandler, jsize_GameInitializedEventHandler)
@@ -58,20 +58,20 @@ func GameInitializedEventHandler__new_0
     return 0
 func GameInitializedEventHandler__s_getInstance_0
     GameInitializedEventHandler__clinit()
-    return GameInitializedEventHandler__sget_gameKeyEventHandler()
+        return GameInitializedEventHandler__sget_gameKeyEventHandler()
     return 0
     return 0
-func GameInitializedEventHandler__m_process_2__pOO this_v, p_eventObject, p_eventListenerInterface
+func GameInitializedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface this_v, p_eventObject, p_eventListenerInterface
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_gameInitializedListenerInterface = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    l_gameInitializedListenerInterface = (l_eventListenerInterface)
-    jm_onGameInitialized_1__hO(l_gameInitializedListenerInterface, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        l_gameInitializedListenerInterface = (l_eventListenerInterface)
+        jm_onGameInitialized_1__hO__xGameInitializedEvent(l_gameInitializedListenerInterface, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

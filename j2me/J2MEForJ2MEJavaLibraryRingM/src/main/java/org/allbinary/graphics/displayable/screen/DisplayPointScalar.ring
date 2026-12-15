@@ -45,7 +45,7 @@ func DisplayPointScalar__init_0 this_v
     ok
     return DisplayPointScalar__initFields(this_v)
     return 0
-func DisplayPointScalar__new_0
+func DisplayPointScalar__new_0 
     this_v = 0
     DisplayPointScalar__clinit()
     this_v = jnew(jcid_DisplayPointScalar, jsize_DisplayPointScalar)
@@ -57,25 +57,25 @@ func DisplayPointScalar__new_0
     return 0
 func DisplayPointScalar__s_getInstance_0
     DisplayPointScalar__clinit()
-    return DisplayPointScalar__sget_instance()
+        return DisplayPointScalar__sget_instance()
     return 0
     return 0
 func DisplayPointScalar__m_processX_1__pI this_v, p_value
     l_value = 0
     l_value = p_value
-    return l_value
+        return l_value
     return 0
     return 0
 func DisplayPointScalar__m_processY_1__pI this_v, p_value
     l_value = 0
     l_value = p_value
-    return l_value
+        return l_value
     return 0
     return 0
-func DisplayPointScalar__m_process_1__pO this_v, p_point
+func DisplayPointScalar__m_process_1__pO__xGPoint this_v, p_point
     l_point = 0
     l_point = p_point
-    return l_point
+        return l_point
     return 0
     return 0
 

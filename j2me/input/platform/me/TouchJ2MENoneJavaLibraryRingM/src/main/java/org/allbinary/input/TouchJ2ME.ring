@@ -35,7 +35,7 @@ func TouchJ2ME__init_0 this_v
     TouchJ2ME__initFields(this_v)
     return 0
     return 0
-func TouchJ2ME__new_0
+func TouchJ2ME__new_0 
     this_v = 0
     TouchJ2ME__clinit()
     this_v = jnew(jcid_TouchJ2ME, jsize_TouchJ2ME)

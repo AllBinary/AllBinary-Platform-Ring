@@ -20,7 +20,7 @@ func TextFieldItemHelper__init_0 this_v
     ok
     return TextFieldItemHelper__initFields(this_v)
     return 0
-func TextFieldItemHelper__new_0
+func TextFieldItemHelper__new_0 
     this_v = 0
     TextFieldItemHelper__clinit()
     this_v = jnew(jcid_TextFieldItemHelper, jsize_TextFieldItemHelper)

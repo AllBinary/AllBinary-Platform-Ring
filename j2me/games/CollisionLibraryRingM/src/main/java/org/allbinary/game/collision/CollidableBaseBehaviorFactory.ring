@@ -34,7 +34,7 @@ func CollidableBaseBehaviorFactory__init_0 this_v
     ok
     return CollidableBaseBehaviorFactory__initFields(this_v)
     return 0
-func CollidableBaseBehaviorFactory__new_0
+func CollidableBaseBehaviorFactory__new_0 
     this_v = 0
     CollidableBaseBehaviorFactory__clinit()
     this_v = jnew(jcid_CollidableBaseBehaviorFactory, jsize_CollidableBaseBehaviorFactory)
@@ -45,10 +45,10 @@ func CollidableBaseBehaviorFactory__new_0
     return this_v
     return 0
 func CollidableBaseBehaviorFactory__m_createBehavior_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

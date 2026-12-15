@@ -50,7 +50,7 @@ func MidletStrings__init_0 this_v
     ok
     return MidletStrings__initFields(this_v)
     return 0
-func MidletStrings__new_0
+func MidletStrings__new_0 
     this_v = 0
     MidletStrings__clinit()
     this_v = jnew(jcid_MidletStrings, jsize_MidletStrings)
@@ -62,7 +62,7 @@ func MidletStrings__new_0
     return 0
 func MidletStrings__s_getInstance_0
     MidletStrings__clinit()
-    return MidletStrings__sget_instance()
+        return MidletStrings__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

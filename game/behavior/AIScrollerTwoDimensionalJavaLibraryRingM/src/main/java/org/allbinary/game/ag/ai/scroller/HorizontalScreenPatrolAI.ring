@@ -74,21 +74,21 @@ func HorizontalScreenPatrolAI__init_3 this_v, p_hashtable, p_ownerLayerInterface
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    BasicAI__init_2(this_v, l_ownerLayerInterface, l_gameInput)
-    if (jexc != 0)
-        return 0
-    ok
-    HorizontalScreenPatrolAI__initFields(this_v)
-    HorizontalScreenPatrolAI__uset_sound(this_v, jm_get_1__hO(l_hashtable, HorizontalScreenPatrolAI__sget_SOUND()))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((HorizontalScreenPatrolAI__uget_sound(this_v) = 0) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_3e8dddbdd4aaf737"))))
+        BasicAI__init_2(this_v, l_ownerLayerInterface, l_gameInput)
         if (jexc != 0)
             return 0
         ok
-    ok
+        HorizontalScreenPatrolAI__initFields(this_v)
+        HorizontalScreenPatrolAI__uset_sound(this_v, jm_get_1__hO(l_hashtable, HorizontalScreenPatrolAI__sget_SOUND()))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((HorizontalScreenPatrolAI__uget_sound(this_v) = 0) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_3e8dddbdd4aaf737"))))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func HorizontalScreenPatrolAI__new_3 p_hashtable, p_ownerLayerInterface, p_gameInput
@@ -101,7 +101,7 @@ func HorizontalScreenPatrolAI__new_3 p_hashtable, p_ownerLayerInterface, p_gameI
     ok
     return this_v
     return 0
-func HorizontalScreenPatrolAI__m_processAI_1__pO this_v, p_allBinaryLayerManager
+func HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_layerInterface = 0
     l_currentOwnerLayerX = 0
@@ -109,58 +109,58 @@ func HorizontalScreenPatrolAI__m_processAI_1__pO this_v, p_allBinaryLayerManager
     l_gameLayerManager = 0
     l_FIRE = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    BasicAI__m_processKeyAI_1__hI(this_v, HorizontalScreenPatrolAI__uget_keyDirection(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isTimeTNT_0(HorizontalScreenPatrolAI__uget_timeDelayHelper(this_v)) != 0)
-        l_layerInterface = jm_getOwnerLayerInterface_0(this_v)
+        BasicAI__m_processKeyAI_1__hI(this_v, HorizontalScreenPatrolAI__uget_keyDirection(this_v))
         if (jexc != 0)
             return 0
         ok
-        l_currentOwnerLayerX = jm_getXP_0(l_layerInterface)
-        if (jexc != 0)
-            return 0
-        ok
-        if ((l_currentOwnerLayerX < ji((0 - jm_getWidth_0(l_layerInterface)))) != 0)
-            l_y = jm_getAbsoluteNextIntAllowZero_1__hI(MyRandomFactory__s_getInstance_0(), 50)
+        if (jm_isTimeTNT_0(HorizontalScreenPatrolAI__uget_timeDelayHelper(this_v)) != 0)
+            l_layerInterface = jm_getOwnerLayerInterface_0(this_v)
             if (jexc != 0)
                 return 0
             ok
-            jm_setPosition_3__hIII(l_layerInterface, ji((ji((jm_getLastWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this_v)) + jm_getWidth_0(l_layerInterface))) + 50)), l_y, jm_getZP_0(l_layerInterface))
+            l_currentOwnerLayerX = jm_getXP_0(l_layerInterface)
             if (jexc != 0)
                 return 0
             ok
-            HorizontalScreenPatrolAI__uset_firedIndex(this_v, 0)
-            HorizontalScreenPatrolAI__uset_firingX(this_v, ji((jm_getLastHalfWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this_v)) + jm_getNextInt_1__hI(MyRandomFactory__s_getInstance_0(), jm_getLastHalfWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this_v))))))
-            if (jexc != 0)
-                return 0
-            ok
-            jm_add_1__hO(HorizontalScreenPatrolAI__uget_secondaryPlayerQueue(this_v), HorizontalScreenPatrolAI__uget_sound(this_v))
-            if (jexc != 0)
-                return 0
-            ok
-        ok
-        if ((((l_currentOwnerLayerX < HorizontalScreenPatrolAI__uget_firingX(this_v)) != 0) and ((l_currentOwnerLayerX > ji((0 - jm_getWidth_0(l_layerInterface)))) != 0)) != 0)
-            BasicAI__m_processKeyAI_1__hI(this_v, Canvas__sget_KEY_NUM1())
-            if (jexc != 0)
-                return 0
-            ok
-            l_gameLayerManager = l_allBinaryLayerManager
-            l_FIRE = jishr((ji((jm_getCurrentLevel_0(jm_getGameInfo_0(l_gameLayerManager)) + 12))), 2)
-            if (jexc != 0)
-                return 0
-            ok
-            if ((l_FIRE > HorizontalScreenPatrolAI__uget_MAX_FIRE(this_v)) != 0)
-                l_FIRE = HorizontalScreenPatrolAI__uget_MAX_FIRE(this_v)
-            ok
-            if ((HorizontalScreenPatrolAI__uget_firedIndex(this_v) > l_FIRE) != 0)
+            if ((l_currentOwnerLayerX < ji((0 - jm_getWidth_0(l_layerInterface)))) != 0)
+                l_y = jm_getAbsoluteNextIntAllowZero_1__hI(MyRandomFactory__s_getInstance_0(), 50)
+                if (jexc != 0)
+                    return 0
+                ok
+                jm_setPosition_3__hIII(l_layerInterface, ji((ji((jm_getLastWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this_v)) + jm_getWidth_0(l_layerInterface))) + 50)), l_y, jm_getZP_0(l_layerInterface))
+                if (jexc != 0)
+                    return 0
+                ok
                 HorizontalScreenPatrolAI__uset_firedIndex(this_v, 0)
-                HorizontalScreenPatrolAI__uset_firingX(this_v, Integer__sget_MIN_VALUE())
+                HorizontalScreenPatrolAI__uset_firingX(this_v, ji((jm_getLastHalfWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this_v)) + jm_getNextInt_1__hI(MyRandomFactory__s_getInstance_0(), jm_getLastHalfWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this_v))))))
+                if (jexc != 0)
+                    return 0
+                ok
+                jm_add_1__hO(HorizontalScreenPatrolAI__uget_secondaryPlayerQueue(this_v), HorizontalScreenPatrolAI__uget_sound(this_v))
+                if (jexc != 0)
+                    return 0
+                ok
             ok
-            HorizontalScreenPatrolAI__uset_firedIndex(this_v, ji((HorizontalScreenPatrolAI__uget_firedIndex(this_v) + 1)))
+            if ((((l_currentOwnerLayerX < HorizontalScreenPatrolAI__uget_firingX(this_v)) != 0) and ((l_currentOwnerLayerX > ji((0 - jm_getWidth_0(l_layerInterface)))) != 0)) != 0)
+                BasicAI__m_processKeyAI_1__hI(this_v, Canvas__sget_KEY_NUM1())
+                if (jexc != 0)
+                    return 0
+                ok
+                l_gameLayerManager = l_allBinaryLayerManager
+                l_FIRE = jishr((ji((jm_getCurrentLevel_0(jm_getGameInfo_0(l_gameLayerManager)) + 12))), 2)
+                if (jexc != 0)
+                    return 0
+                ok
+                if ((l_FIRE > HorizontalScreenPatrolAI__uget_MAX_FIRE(this_v)) != 0)
+                    l_FIRE = HorizontalScreenPatrolAI__uget_MAX_FIRE(this_v)
+                ok
+                if ((HorizontalScreenPatrolAI__uget_firedIndex(this_v) > l_FIRE) != 0)
+                    HorizontalScreenPatrolAI__uset_firedIndex(this_v, 0)
+                    HorizontalScreenPatrolAI__uset_firingX(this_v, Integer__sget_MIN_VALUE())
+                ok
+                HorizontalScreenPatrolAI__uset_firedIndex(this_v, ji((HorizontalScreenPatrolAI__uget_firedIndex(this_v) + 1)))
+            ok
         ok
-    ok
     return 0
     return 0
 func HorizontalScreenPatrolAI__m_nextDirection_0 this_v

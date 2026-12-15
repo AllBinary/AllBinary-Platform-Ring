@@ -50,7 +50,7 @@ func GameStatisticsFactory__init_0 this_v
     ok
     return GameStatisticsFactory__initFields(this_v)
     return 0
-func GameStatisticsFactory__new_0
+func GameStatisticsFactory__new_0 
     this_v = 0
     GameStatisticsFactory__clinit()
     this_v = jnew(jcid_GameStatisticsFactory, jsize_GameStatisticsFactory)
@@ -62,30 +62,30 @@ func GameStatisticsFactory__new_0
     return 0
 func GameStatisticsFactory__s_getInstance_0
     GameStatisticsFactory__clinit()
-    return GameStatisticsFactory__sget_instance()
+        return GameStatisticsFactory__sget_instance()
     return 0
     return 0
 func GameStatisticsFactory__m_add_1__pS this_v, p_string
     l_string = 0
     l_string = p_string
-    if ((jm_length_0(GameStatisticsFactory__uget_stringBuffer(this_v)) > 12000) != 0)
-        jm_delete_2__hII(GameStatisticsFactory__uget_stringBuffer(this_v), 0, jm_length_0(GameStatisticsFactory__uget_stringBuffer(this_v)))
+        if ((jm_length_0(GameStatisticsFactory__uget_stringBuffer(this_v)) > 12000) != 0)
+            jm_delete_2__hII(GameStatisticsFactory__uget_stringBuffer(this_v), 0, jm_length_0(GameStatisticsFactory__uget_stringBuffer(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this_v), jr_str(jr_lit("jls_6a41468944e46e4a")))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this_v), l_string)
         if (jexc != 0)
             return 0
         ok
-        jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this_v), jr_str(jr_lit("jls_6a41468944e46e4a")))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this_v), l_string)
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func GameStatisticsFactory__m_toString_0 this_v
-    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BaseGameStatistics__m_toString_0(this_v)), jm_toString_0(GameStatisticsFactory__uget_stringBuffer(this_v))))
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BaseGameStatistics__m_toString_0(this_v)), jm_toString_0(GameStatisticsFactory__uget_stringBuffer(this_v))))
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

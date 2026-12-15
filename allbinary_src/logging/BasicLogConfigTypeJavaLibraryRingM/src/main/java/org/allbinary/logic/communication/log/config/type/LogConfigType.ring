@@ -38,8 +38,8 @@ func LogConfigType__init_2 this_v, p_name, p_description
         return 0
     ok
     LogConfigType__initFields(this_v)
-    LogConfigType__uset_name(this_v, l_name)
-    LogConfigType__uset_description(this_v, l_description)
+        LogConfigType__uset_name(this_v, l_name)
+        LogConfigType__uset_description(this_v, l_description)
     return 0
     return 0
 func LogConfigType__new_2 p_name, p_description
@@ -53,23 +53,23 @@ func LogConfigType__new_2 p_name, p_description
     return this_v
     return 0
 func LogConfigType__m_getName_0 this_v
-    return LogConfigType__uget_name(this_v)
+        return LogConfigType__uget_name(this_v)
     return 0
     return 0
 func LogConfigType__m_getDescription_0 this_v
-    return LogConfigType__uget_description(this_v)
+        return LogConfigType__uget_description(this_v)
     return 0
     return 0
 func LogConfigType__m_setName_1__pS this_v, p_value
     l_value = 0
     l_value = p_value
-    LogConfigType__uset_name(this_v, l_value)
+        LogConfigType__uset_name(this_v, l_value)
     return 0
     return 0
 func LogConfigType__m_setDescription_1__pS this_v, p_value
     l_value = 0
     l_value = p_value
-    LogConfigType__uset_description(this_v, l_value)
+        LogConfigType__uset_description(this_v, l_value)
     return 0
     return 0
 

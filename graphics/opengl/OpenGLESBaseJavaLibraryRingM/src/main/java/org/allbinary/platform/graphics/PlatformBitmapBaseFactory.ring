@@ -45,7 +45,7 @@ func PlatformBitmapBaseFactory__init_0 this_v
     ok
     return PlatformBitmapBaseFactory__initFields(this_v)
     return 0
-func PlatformBitmapBaseFactory__new_0
+func PlatformBitmapBaseFactory__new_0 
     this_v = 0
     PlatformBitmapBaseFactory__clinit()
     this_v = jnew(jcid_PlatformBitmapBaseFactory, jsize_PlatformBitmapBaseFactory)
@@ -55,10 +55,10 @@ func PlatformBitmapBaseFactory__new_0
     ok
     return this_v
     return 0
-func PlatformBitmapBaseFactory__m_createBitmap_1__pO this_v, p_image
+func PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage this_v, p_image
     l_image = 0
     l_image = p_image
-    return PlatformBitmapBase__sget_NULL_PLATFORM_BITMAP_BASE()
+        return PlatformBitmapBase__sget_NULL_PLATFORM_BITMAP_BASE()
     return 0
     return 0
 

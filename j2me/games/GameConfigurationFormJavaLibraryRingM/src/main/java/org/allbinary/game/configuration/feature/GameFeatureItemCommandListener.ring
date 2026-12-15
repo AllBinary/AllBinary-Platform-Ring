@@ -40,7 +40,7 @@ func GameFeatureItemCommandListener__init_1 this_v, p_gameOptionsForm
         return 0
     ok
     GameFeatureItemCommandListener__initFields(this_v)
-    GameFeatureItemCommandListener__uset_gameOptionsForm(this_v, l_gameOptionsForm)
+        GameFeatureItemCommandListener__uset_gameOptionsForm(this_v, l_gameOptionsForm)
     return 0
     return 0
 func GameFeatureItemCommandListener__new_1 p_gameOptionsForm
@@ -53,7 +53,7 @@ func GameFeatureItemCommandListener__new_1 p_gameOptionsForm
     ok
     return this_v
     return 0
-func GameFeatureItemCommandListener__m_commandAction_2__pOO this_v, p_command, p_item
+func GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem this_v, p_command, p_item
     l_command = 0
     l_item = 0
     l_itemLabel = 0
@@ -61,38 +61,38 @@ func GameFeatureItemCommandListener__m_commandAction_2__pOO this_v, p_command, p
     l_commonStrings = 0
     l_command = p_command
     l_item = p_item
-    while 1
-        l_itemLabel = jm_getLabel_0(l_item)
-        if (jexc != 0)
-            exit
-        ok
-        jm_putF_3__hSOS(GameFeatureItemCommandListener__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this_v, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()))
-        if (jexc != 0)
-            exit
-        ok
-        if (jisa(jclass(l_item), jcid_GameConfigurationGauge) != 0)
-            jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemCommandListener__uget_gameOptionsForm(this_v), l_item)
+        while 1
+            l_itemLabel = jm_getLabel_0(l_item)
             if (jexc != 0)
                 exit
             ok
+            jm_putF_3__hSOS(GameFeatureItemCommandListener__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this_v, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()))
+            if (jexc != 0)
+                exit
+            ok
+            if (jisa(jclass(l_item), jcid_GameConfigurationGauge) != 0)
+                jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemCommandListener__uget_gameOptionsForm(this_v), l_item)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(GameFeatureItemCommandListener__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(GameFeatureItemCommandListener__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 

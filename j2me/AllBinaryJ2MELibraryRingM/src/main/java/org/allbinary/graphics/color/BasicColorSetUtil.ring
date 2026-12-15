@@ -40,7 +40,7 @@ func BasicColorSetUtil__initFields this_v
     return 0
 func BasicColorSetUtil__s_getInstance_0
     BasicColorSetUtil__clinit()
-    return BasicColorSetUtil__sget_instance()
+        return BasicColorSetUtil__sget_instance()
     return 0
     return 0
 func BasicColorSetUtil__init_0 this_v
@@ -51,7 +51,7 @@ func BasicColorSetUtil__init_0 this_v
     BasicColorSetUtil__initFields(this_v)
     return 0
     return 0
-func BasicColorSetUtil__new_0
+func BasicColorSetUtil__new_0 
     this_v = 0
     BasicColorSetUtil__clinit()
     this_v = jnew(jcid_BasicColorSetUtil, jsize_BasicColorSetUtil)
@@ -61,28 +61,28 @@ func BasicColorSetUtil__new_0
     ok
     return this_v
     return 0
-func BasicColorSetUtil__m_setBasicColorP_2__pOO this_v, p_graphics, p_basicColor
+func BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor this_v, p_graphics, p_basicColor
     l_graphics = 0
     l_basicColor = 0
     l_graphics = p_graphics
     l_basicColor = p_basicColor
-    jm_setColor_1__hI(l_graphics, jm_intValue_0(l_basicColor))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setColor_1__hI(l_graphics, jm_intValue_0(l_basicColor))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func BasicColorSetUtil__m_setBasicColorP3_3__pOOI this_v, p_graphics, p_basicColor, p_value
+func BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int this_v, p_graphics, p_basicColor, p_value
     l_graphics = 0
     l_basicColor = 0
     l_value = 0
     l_graphics = p_graphics
     l_basicColor = p_basicColor
     l_value = p_value
-    jm_setColor_1__hI(l_graphics, l_value)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setColor_1__hI(l_graphics, l_value)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

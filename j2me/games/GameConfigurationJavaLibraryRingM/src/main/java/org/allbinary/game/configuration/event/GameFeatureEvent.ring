@@ -33,12 +33,12 @@ func GameFeatureEvent__init_2 this_v, p_anyType, p_whatChanged
     l_whatChanged = 0
     l_anyType = p_anyType
     l_whatChanged = p_whatChanged
-    AllBinaryEventObject__init_1(this_v, l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
-    GameFeatureEvent__initFields(this_v)
-    GameFeatureEvent__uset_whatChanged(this_v, l_whatChanged)
+        AllBinaryEventObject__init_1(this_v, l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
+        GameFeatureEvent__initFields(this_v)
+        GameFeatureEvent__uset_whatChanged(this_v, l_whatChanged)
     return 0
     return 0
 func GameFeatureEvent__new_2 p_anyType, p_whatChanged
@@ -52,11 +52,11 @@ func GameFeatureEvent__new_2 p_anyType, p_whatChanged
     return this_v
     return 0
 func GameFeatureEvent__m_getWhatChanged_0 this_v
-    return GameFeatureEvent__uget_whatChanged(this_v)
+        return GameFeatureEvent__uget_whatChanged(this_v)
     return 0
     return 0
 func GameFeatureEvent__m_getGameOption_0 this_v
-    return jm_getSource_0(this_v)
+        return jm_getSource_0(this_v)
     return 0
     return 0
 

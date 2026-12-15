@@ -162,7 +162,7 @@ func BasicColorFactory__init_0 this_v
     ok
     return BasicColorFactory__initFields(this_v)
     return 0
-func BasicColorFactory__new_0
+func BasicColorFactory__new_0 
     this_v = 0
     BasicColorFactory__clinit()
     this_v = jnew(jcid_BasicColorFactory, jsize_BasicColorFactory)
@@ -174,13 +174,13 @@ func BasicColorFactory__new_0
     return 0
 func BasicColorFactory__s_getInstance_0
     BasicColorFactory__clinit()
-    return BasicColorFactory__sget_instance()
+        return BasicColorFactory__sget_instance()
     return 0
     return 0
 func BasicColorFactory__m_createInstance_1__pI this_v, p_value
     l_value = 0
     l_value = p_value
-    return BasicColor__new_3(jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), l_value, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+        return BasicColor__new_3(jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), l_value, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
     return 0
     return 0
 func BasicColorFactory__m_createInstanceA_2__pII this_v, p_alphaValue, p_value
@@ -188,7 +188,7 @@ func BasicColorFactory__m_createInstanceA_2__pII this_v, p_alphaValue, p_value
     l_value = 0
     l_alphaValue = p_alphaValue
     l_value = p_value
-    return BasicColor__new_3(l_alphaValue, l_value, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+        return BasicColor__new_3(l_alphaValue, l_value, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
     return 0
     return 0
 func BasicColorFactory__m_createInstanceAN_3__pIIS this_v, p_alphaValue, p_value, p_name
@@ -198,7 +198,7 @@ func BasicColorFactory__m_createInstanceAN_3__pIIS this_v, p_alphaValue, p_value
     l_alphaValue = p_alphaValue
     l_value = p_value
     l_name = p_name
-    return BasicColor__new_3(l_alphaValue, l_value, l_name)
+        return BasicColor__new_3(l_alphaValue, l_value, l_name)
     return 0
     return 0
 func BasicColorFactory__m_createInstanceARGB_5__pIIIIS this_v, p_alphaValue, p_r, p_g, p_b, p_name
@@ -213,8 +213,8 @@ func BasicColorFactory__m_createInstanceARGB_5__pIIIIS this_v, p_alphaValue, p_r
     l_g = p_g
     l_b = p_b
     l_name = p_name
-    l_ALPHA_MASK = ji(4278190080)
-    return BasicColor__new_3(l_alphaValue, ji((ji((ji((((jr_and((jishl(l_alphaValue, 24)), l_ALPHA_MASK))) + ((jr_and((jishl(l_r, 16)), 16711680))))) + ((jr_and((jishl(l_g, 8)), 65280))))) + ((jr_and(l_b, 255))))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+        l_ALPHA_MASK = ji(4278190080)
+        return BasicColor__new_3(l_alphaValue, ji((ji((ji((((jr_and((jishl(l_alphaValue, 24)), l_ALPHA_MASK))) + ((jr_and((jishl(l_r, 16)), 16711680))))) + ((jr_and((jishl(l_g, 8)), 65280))))) + ((jr_and(l_b, 255))))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

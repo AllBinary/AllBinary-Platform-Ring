@@ -69,19 +69,19 @@ func WeaponLayer__init_8 this_v, p_name, p_remoteInfo, p_multiPlayerType, p_move
     l_destroyedAnimationInterface = p_destroyedAnimationInterface
     l_rectangle = p_rectangle
     l_viewPosition = p_viewPosition
-    MultiPlayerGameLayer__init_5(this_v, l_remoteInfo, jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0()), l_name, l_rectangle, l_viewPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    WeaponLayer__initFields(this_v)
-    WeaponLayer__uset_initAnimationInterface(this_v, l_animationInterface)
-    jm_setAnimationInterface_1__hO(this_v, l_animationInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    WeaponLayer__uset_destroyedAnimationInterface(this_v, l_destroyedAnimationInterface)
-    WeaponLayer__uset_movement(this_v, l_movement)
-    WeaponLayer__uset_multiPlayerType(this_v, l_multiPlayerType)
+        MultiPlayerGameLayer__init_5(this_v, l_remoteInfo, jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0()), l_name, l_rectangle, l_viewPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        WeaponLayer__initFields(this_v)
+        WeaponLayer__uset_initAnimationInterface(this_v, l_animationInterface)
+        jm_setAnimationInterface_1__hO__xAnimation(this_v, l_animationInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        WeaponLayer__uset_destroyedAnimationInterface(this_v, l_destroyedAnimationInterface)
+        WeaponLayer__uset_movement(this_v, l_movement)
+        WeaponLayer__uset_multiPlayerType(this_v, l_multiPlayerType)
     return 0
     return 0
 func WeaponLayer__new_8 p_name, p_remoteInfo, p_multiPlayerType, p_movement, p_animationInterface, p_destroyedAnimationInterface, p_rectangle, p_viewPosition
@@ -94,17 +94,17 @@ func WeaponLayer__new_8 p_name, p_remoteInfo, p_multiPlayerType, p_movement, p_a
     ok
     return this_v
     return 0
-func WeaponLayer__m_setCollidableInferface_1__pO this_v, p_collidableInferface
+func WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior this_v, p_collidableInferface
     l_collidableInferface = 0
     l_collidableInferface = p_collidableInferface
-    MultiPlayerGameLayer__m_setCollidableInferface_1__hO(this_v, l_collidableInferface)
-    if (jexc != 0)
-        return 0
-    ok
-    WeaponLayer__uset_collidableWeaponBehavior(this_v, jm_getCollidableInferface_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior(this_v, l_collidableInferface)
+        if (jexc != 0)
+            return 0
+        ok
+        WeaponLayer__uset_collidableWeaponBehavior(this_v, jm_getCollidableInferface_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func WeaponLayer__m_initXYZ_3__pIII this_v, p_x, p_y, p_z
@@ -114,12 +114,12 @@ func WeaponLayer__m_initXYZ_3__pIII this_v, p_x, p_y, p_z
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    WeaponLayer__uset_x(this_v, l_x)
-    WeaponLayer__uset_y(this_v, l_y)
-    WeaponLayer__uset_z(this_v, l_z)
+        WeaponLayer__uset_x(this_v, l_x)
+        WeaponLayer__uset_y(this_v, l_y)
+        WeaponLayer__uset_z(this_v, l_z)
     return 0
     return 0
-func WeaponLayer__m_init_5__pOIIOO this_v, p_sourceLayerInterface, p_angle, p_otherAngle, p_weaponProperties, p_scoreable
+func WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface this_v, p_sourceLayerInterface, p_angle, p_otherAngle, p_weaponProperties, p_scoreable
     l_sourceLayerInterface = 0
     l_angle = 0
     l_otherAngle = 0
@@ -130,132 +130,132 @@ func WeaponLayer__m_init_5__pOIIOO this_v, p_sourceLayerInterface, p_angle, p_ot
     l_otherAngle = p_otherAngle
     l_weaponProperties = p_weaponProperties
     l_scoreable = p_scoreable
-    jm_setWeaponPropertiesP_1__hO(this_v, l_weaponProperties)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setReadyForExplosion_1__hZ(this_v, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setAnimationInterface_1__hO(this_v, jm_getInitAnimationInterfaceP_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setOwnerLayerInterface_1__hO(this_v, l_sourceLayerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_1__hO(WeaponLayer__uget_collidableWeaponBehavior(this_v), l_sourceLayerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setGroupInterfaces_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_scoreable != 0) != 0)
-        WeaponLayer__uset_scoreableInterface(this_v, l_scoreable)
-    ok
-    WeaponLayer__uset_totalDamage(this_v, 0)
-    WeaponLayer__uset_initDamage(this_v, jm_getDamage_0(l_weaponProperties))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setDestroyed_1__hZ(this_v, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_3__hUII(WeaponLayer__uget_movement(this_v), jm_getSpeed_0(l_weaponProperties), l_angle, l_otherAngle)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setWeaponPropertiesP_1__hO__xWeaponProperties(this_v, l_weaponProperties)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setReadyForExplosion_1__hZ(this_v, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setAnimationInterface_1__hO(this_v, jm_getInitAnimationInterfaceP_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(this_v, l_sourceLayerInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_init_1__hO__xAllBinaryLayer(WeaponLayer__uget_collidableWeaponBehavior(this_v), l_sourceLayerInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setGroupInterfaces_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_scoreable != 0) != 0)
+            WeaponLayer__uset_scoreableInterface(this_v, l_scoreable)
+        ok
+        WeaponLayer__uset_totalDamage(this_v, 0)
+        WeaponLayer__uset_initDamage(this_v, jm_getDamage_0(l_weaponProperties))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setDestroyed_1__hZ(this_v, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_init_3__hUII(WeaponLayer__uget_movement(this_v), jm_getSpeed_0(l_weaponProperties), l_angle, l_otherAngle)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func WeaponLayer__m_setGroupInterfaces_0 this_v
     l_basicGroupFactory = 0
-    l_basicGroupFactory = BasicGroupFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jr_aget(jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(this_v)), 0) = jgetf_ENEMY(l_basicGroupFactory)) != 0)
-        jm_setGroupInterface_1__hU(this_v, jgetf_ENEMY_ARRAY(l_basicGroupFactory))
+        l_basicGroupFactory = BasicGroupFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    else
-        jm_setGroupInterface_1__hU(this_v, jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(this_v)))
-        if (jexc != 0)
-            return 0
+        if ((jr_aget(jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(this_v)), 0) = jgetf_ENEMY(l_basicGroupFactory)) != 0)
+            jm_setGroupInterface_1__hU(this_v, jgetf_ENEMY_ARRAY(l_basicGroupFactory))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_setGroupInterface_1__hU(this_v, jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
-func WeaponLayer__m_processTick_1__pO this_v, p_allBinaryLayerManager
+func WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_indexedAnimationInterface = 0
     l_currentFrame = 0
     l_collidableWeaponBehavior = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    if (((jm_isExhausted_0(this_v) != 0) and ((not (jm_isDestroyed_0(this_v) != 0)) != 0)) != 0)
-        if (jm_isReadyForExplosion_0(this_v) != 0)
-            l_indexedAnimationInterface = jm_getAnimationInterface_0(this_v)
-            if (jexc != 0)
-                return 0
-            ok
-            l_currentFrame = jm_getFrame_0(l_indexedAnimationInterface)
-            if (jexc != 0)
-                return 0
-            ok
-            if ((l_currentFrame < ji((jm_getAnimationSize_0(l_indexedAnimationInterface) - 1))) != 0)
-                jm_nextFrame_0(l_indexedAnimationInterface)
+        if (((jm_isExhausted_0(this_v) != 0) and ((not (jm_isDestroyed_0(this_v) != 0)) != 0)) != 0)
+            if (jm_isReadyForExplosion_0(this_v) != 0)
+                l_indexedAnimationInterface = jm_getAnimationInterface_0(this_v)
                 if (jexc != 0)
                     return 0
+                ok
+                l_currentFrame = jm_getFrame_0(l_indexedAnimationInterface)
+                if (jexc != 0)
+                    return 0
+                ok
+                if ((l_currentFrame < ji((jm_getAnimationSize_0(l_indexedAnimationInterface) - 1))) != 0)
+                    jm_nextFrame_0(l_indexedAnimationInterface)
+                    if (jexc != 0)
+                        return 0
+                    ok
+                else
+                    jm_setDestroyed_1__hZ(this_v, 1)
+                    if (jexc != 0)
+                        return 0
+                    ok
                 ok
             else
-                jm_setDestroyed_1__hZ(this_v, 1)
+                l_collidableWeaponBehavior = jm_getCollidableInferface_0(this_v)
                 if (jexc != 0)
                     return 0
                 ok
-            ok
-        else
-            l_collidableWeaponBehavior = jm_getCollidableInferface_0(this_v)
-            if (jexc != 0)
-                return 0
-            ok
-            if (jm_isCollided_0(l_collidableWeaponBehavior) != 0)
-                jm_setAnimationInterface_1__hO(this_v, WeaponLayer__uget_destroyedAnimationInterface(this_v))
-                if (jexc != 0)
-                    return 0
-                ok
-                jm_stop_0(jm_getMovement_0(this_v))
-                if (jexc != 0)
-                    return 0
-                ok
-                jm_setReadyForExplosion_1__hZ(this_v, 1)
-                if (jexc != 0)
-                    return 0
-                ok
-            else
-                jm_setDestroyed_1__hZ(this_v, 1)
-                if (jexc != 0)
-                    return 0
+                if (jm_isCollided_0(l_collidableWeaponBehavior) != 0)
+                    jm_setAnimationInterface_1__hO(this_v, WeaponLayer__uget_destroyedAnimationInterface(this_v))
+                    if (jexc != 0)
+                        return 0
+                    ok
+                    jm_stop_0(jm_getMovement_0(this_v))
+                    if (jexc != 0)
+                        return 0
+                    ok
+                    jm_setReadyForExplosion_1__hZ(this_v, 1)
+                    if (jexc != 0)
+                        return 0
+                    ok
+                else
+                    jm_setDestroyed_1__hZ(this_v, 1)
+                    if (jexc != 0)
+                        return 0
+                    ok
                 ok
             ok
         ok
-    ok
-    jm_process_1__hO(WeaponLayer__uget_movement(this_v), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    WeaponLayer__uset_totalDamage(this_v, ji((WeaponLayer__uget_totalDamage(this_v) + jm_getDissipation_0(WeaponLayer__uget_weaponProperties(this_v)))))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_process_1__hO(WeaponLayer__uget_movement(this_v), this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        WeaponLayer__uset_totalDamage(this_v, ji((WeaponLayer__uget_totalDamage(this_v) + jm_getDissipation_0(WeaponLayer__uget_weaponProperties(this_v)))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func WeaponLayer__m_isDestroyed_0 this_v
-    return WeaponLayer__uget_destroyed(this_v)
+        return WeaponLayer__uget_destroyed(this_v)
     return 0
     return 0
 func WeaponLayer__m_damage_2__pII this_v, p_damage, p_damageType
@@ -263,170 +263,170 @@ func WeaponLayer__m_damage_2__pII this_v, p_damage, p_damageType
     l_damageType = 0
     l_damage = p_damage
     l_damageType = p_damageType
-    WeaponLayer__uset_totalDamage(this_v, ji((WeaponLayer__uget_totalDamage(this_v) + ji(jr_imul(l_damage, l_damage)))))
+        WeaponLayer__uset_totalDamage(this_v, ji((WeaponLayer__uget_totalDamage(this_v) + ji(jr_imul(l_damage, l_damage)))))
     return 0
     return 0
 func WeaponLayer__m_givePoints_1__pI this_v, p_total
     l_total = 0
     l_total = p_total
-    jm_addPoints_1__hI(WeaponLayer__uget_scoreableInterface(this_v), ji(jr_imul(jm_getCompetitionValue_0(GameConfigurationUtil__s_getInstance_0()), l_total)))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_addPoints_1__hI(WeaponLayer__uget_scoreableInterface(this_v), ji(jr_imul(jm_getCompetitionValue_0(GameConfigurationUtil__s_getInstance_0()), l_total)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func WeaponLayer__m_isExhausted_0 this_v
-    if ((((WeaponLayer__uget_totalDamage(this_v) > jm_getInitDamage_0(this_v)) != 0) or ((WeaponLayer__uget_totalDamage(this_v) < 0) != 0)) != 0)
-        return 1
-    else
-        return 0
-    ok
+        if ((((WeaponLayer__uget_totalDamage(this_v) > jm_getInitDamage_0(this_v)) != 0) or ((WeaponLayer__uget_totalDamage(this_v) < 0) != 0)) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
 func WeaponLayer__m_getDamage_1__pI this_v, p_damageType
     l_damageType = 0
     l_total = 0
     l_damageType = p_damageType
-    if ((not (jm_isExhausted_0(this_v) != 0)) != 0)
-        l_total = ji((jm_getInitDamage_0(this_v) - WeaponLayer__uget_totalDamage(this_v)))
-        if (jexc != 0)
-            return 0
+        if ((not (jm_isExhausted_0(this_v) != 0)) != 0)
+            l_total = ji((jm_getInitDamage_0(this_v) - WeaponLayer__uget_totalDamage(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_givePoints_1__hI(this_v, l_total)
+            if (jexc != 0)
+                return 0
+            ok
+            return l_total
         ok
-        jm_givePoints_1__hI(this_v, l_total)
-        if (jexc != 0)
-            return 0
-        ok
-        return l_total
-    ok
-    return 0
+        return 0
     return 0
     return 0
 func WeaponLayer__m_setDestroyed_1__pZ this_v, p_destroyed
     l_destroyed = 0
     l_destroyed = p_destroyed
-    WeaponLayer__uset_destroyed(this_v, l_destroyed)
-    if (jm_isDestroyed_0(this_v) != 0)
-        WeaponLayer__uset_scoreableInterface(this_v, NoScoreable__s_getInstance_0())
-        if (jexc != 0)
-            return 0
+        WeaponLayer__uset_destroyed(this_v, l_destroyed)
+        if (jm_isDestroyed_0(this_v) != 0)
+            WeaponLayer__uset_scoreableInterface(this_v, NoScoreable__s_getInstance_0())
+            if (jexc != 0)
+                return 0
+            ok
+            jm_add_1__hO(DestroyedLayerProcessor__s_getInstance_0(), this_v)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_add_1__hO(DestroyedLayerProcessor__s_getInstance_0(), this_v)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 func WeaponLayer__m_getInitDamage_0 this_v
-    return WeaponLayer__uget_initDamage(this_v)
+        return WeaponLayer__uget_initDamage(this_v)
     return 0
     return 0
-func WeaponLayer__m_setAnimationInterface_1__pO this_v, p_animationInterface
+func WeaponLayer__m_setAnimationInterface_1__pO__xAnimation this_v, p_animationInterface
     l_animationInterface = 0
     l_animationInterface = p_animationInterface
-    WeaponLayer__uset_animationInterface(this_v, l_animationInterface)
+        WeaponLayer__uset_animationInterface(this_v, l_animationInterface)
     return 0
     return 0
 func WeaponLayer__m_getAnimationInterface_0 this_v
-    return WeaponLayer__uget_animationInterface(this_v)
+        return WeaponLayer__uget_animationInterface(this_v)
     return 0
     return 0
 func WeaponLayer__m_getInitAnimationInterfaceP_0 this_v
-    return WeaponLayer__uget_initAnimationInterface(this_v)
+        return WeaponLayer__uget_initAnimationInterface(this_v)
     return 0
     return 0
-func WeaponLayer__m_setInitAnimationInterfaceP_1__pO this_v, p_initAnimationInterface
+func WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation this_v, p_initAnimationInterface
     l_initAnimationInterface = 0
     l_initAnimationInterface = p_initAnimationInterface
-    WeaponLayer__uset_initAnimationInterface(this_v, l_initAnimationInterface)
+        WeaponLayer__uset_initAnimationInterface(this_v, l_initAnimationInterface)
     return 0
     return 0
 func WeaponLayer__m_getDestroyedAnimationInterface_0 this_v
-    return WeaponLayer__uget_destroyedAnimationInterface(this_v)
+        return WeaponLayer__uget_destroyedAnimationInterface(this_v)
     return 0
     return 0
 func WeaponLayer__m_getOwnerLayerInterface_0 this_v
-    return WeaponLayer__uget_sourceLayerInterface(this_v)
+        return WeaponLayer__uget_sourceLayerInterface(this_v)
     return 0
     return 0
-func WeaponLayer__m_setOwnerLayerInterface_1__pO this_v, p_sourceLayerInterface
+func WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer this_v, p_sourceLayerInterface
     l_sourceLayerInterface = 0
     l_sourceLayerInterface = p_sourceLayerInterface
-    WeaponLayer__uset_sourceLayerInterface(this_v, l_sourceLayerInterface)
+        WeaponLayer__uset_sourceLayerInterface(this_v, l_sourceLayerInterface)
     return 0
     return 0
-func WeaponLayer__m_paint_1__pO this_v, p_graphics
+func WeaponLayer__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_viewPosition = 0
     l_graphics = p_graphics
-    l_viewPosition = jm_getViewPosition_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_paintXY_3__hOII(WeaponLayer__uget_animationInterface(this_v), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this_v))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        l_viewPosition = jm_getViewPosition_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_paintXY_3__hOII__xGraphics_int_int(WeaponLayer__uget_animationInterface(this_v), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this_v))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WeaponLayer__m_paintThreed_1__pO this_v, p_graphics
+func WeaponLayer__m_paintThreed_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_viewPosition = 0
     l_graphics = p_graphics
-    l_viewPosition = jm_getViewPosition_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_paintThreedXYZ_4__hOIII(WeaponLayer__uget_animationInterface(this_v), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this_v))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this_v))), ji((jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        l_viewPosition = jm_getViewPosition_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(WeaponLayer__uget_animationInterface(this_v), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this_v))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this_v))), ji((jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func WeaponLayer__m_getMovement_0 this_v
-    return WeaponLayer__uget_movement(this_v)
+        return WeaponLayer__uget_movement(this_v)
     return 0
     return 0
-func WeaponLayer__m_setMovement_1__pO this_v, p_movement
+func WeaponLayer__m_setMovement_1__pO__xMovement this_v, p_movement
     l_movement = 0
     l_movement = p_movement
-    WeaponLayer__uset_movement(this_v, l_movement)
+        WeaponLayer__uset_movement(this_v, l_movement)
     return 0
     return 0
 func WeaponLayer__m_getType_0 this_v
-    return WeaponLayer__s_getStaticType_0()
+        return WeaponLayer__s_getStaticType_0()
     return 0
     return 0
 func WeaponLayer__s_getStaticType_0
     WeaponLayer__clinit()
-    return 0
+        return 0
     return 0
     return 0
 func WeaponLayer__m_getMultiPlayerType_0 this_v
-    return WeaponLayer__uget_multiPlayerType(this_v)
+        return WeaponLayer__uget_multiPlayerType(this_v)
     return 0
     return 0
-func WeaponLayer__m_setWeaponPropertiesP_1__pO this_v, p_weaponProperties
+func WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties this_v, p_weaponProperties
     l_weaponProperties = 0
     l_weaponProperties = p_weaponProperties
-    WeaponLayer__uset_weaponProperties(this_v, l_weaponProperties)
+        WeaponLayer__uset_weaponProperties(this_v, l_weaponProperties)
     return 0
     return 0
 func WeaponLayer__m_getWeaponPropertiesP_0 this_v
-    return WeaponLayer__uget_weaponProperties(this_v)
+        return WeaponLayer__uget_weaponProperties(this_v)
     return 0
     return 0
 func WeaponLayer__m_implmentsTickableInterface_0 this_v
-    return 1
+        return 1
     return 0
     return 0
-func WeaponLayer__m_set_1__pO this_v, p_gl
+func WeaponLayer__m_set_1__pO__xGL this_v, p_gl
     l_gl = 0
     l_gl = p_gl
-    jm_set_1__hO(WeaponLayer__uget_initAnimationInterface(this_v), l_gl)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_set_1__hO__xGL(WeaponLayer__uget_initAnimationInterface(this_v), l_gl)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

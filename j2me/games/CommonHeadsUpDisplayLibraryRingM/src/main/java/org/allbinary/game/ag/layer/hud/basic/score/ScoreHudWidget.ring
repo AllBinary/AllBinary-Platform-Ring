@@ -35,7 +35,7 @@ func ScoreHudWidget__s_getInstance_3__pIII p_maxscore, p_location, p_direction
     l_maxscore = p_maxscore
     l_location = p_location
     l_direction = p_direction
-    return ScoreHudWidget__new_5(l_maxscore, l_location, l_direction, 2, jgetf_GREY(BasicColorFactory__s_getInstance_0()))
+        return ScoreHudWidget__new_5(l_maxscore, l_location, l_direction, 2, jgetf_GREY(BasicColorFactory__s_getInstance_0()))
     return 0
     return 0
 func ScoreHudWidget__init_5 this_v, p_maxscore, p_location, p_direction, p_bufferZone, p_basicColor
@@ -49,12 +49,12 @@ func ScoreHudWidget__init_5 this_v, p_maxscore, p_location, p_direction, p_buffe
     l_direction = p_direction
     l_bufferZone = p_bufferZone
     l_basicColor = p_basicColor
-    NumberStringHud__init_6(this_v, jr_str(jr_lit("jls_a2a7ced40dfebe48")), l_maxscore, l_location, l_direction, l_bufferZone, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    ScoreHudWidget__initFields(this_v)
-    ScoreHudWidget__uset_updateMaxHeight(this_v, 14)
+        NumberStringHud__init_6(this_v, jr_str(jr_lit("jls_a2a7ced40dfebe48")), l_maxscore, l_location, l_direction, l_bufferZone, l_basicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        ScoreHudWidget__initFields(this_v)
+        ScoreHudWidget__uset_updateMaxHeight(this_v, 14)
     return 0
     return 0
 func ScoreHudWidget__new_5 p_maxscore, p_location, p_direction, p_bufferZone, p_basicColor
@@ -67,22 +67,22 @@ func ScoreHudWidget__new_5 p_maxscore, p_location, p_direction, p_bufferZone, p_
     ok
     return this_v
     return 0
-func ScoreHudWidget__m_updateMeasurement_1__pO this_v, p_graphics
+func ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
-    l_font = jm_getFont_0(l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    ScoreHudWidget__uset_updateMaxWidth(this_v, ji(jr_imul(jm_getSize_0(l_font), 5)))
-    if (jexc != 0)
-        return 0
-    ok
-    NumberStringHud__m_updateMeasurement_1__hO(this_v, l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
+        l_font = jm_getFont_0(l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        ScoreHudWidget__uset_updateMaxWidth(this_v, ji(jr_imul(jm_getSize_0(l_font), 5)))
+        if (jexc != 0)
+            return 0
+        ok
+        NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this_v, l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

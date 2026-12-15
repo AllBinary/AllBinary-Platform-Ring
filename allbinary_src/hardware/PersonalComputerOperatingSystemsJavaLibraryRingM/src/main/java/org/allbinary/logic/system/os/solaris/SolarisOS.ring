@@ -33,10 +33,10 @@ func SolarisOS__init_0 this_v
         return 0
     ok
     SolarisOS__initFields(this_v)
-    SolarisOS__uset_scalable(this_v, 1)
+        SolarisOS__uset_scalable(this_v, 1)
     return 0
     return 0
-func SolarisOS__new_0
+func SolarisOS__new_0 
     this_v = 0
     SolarisOS__clinit()
     this_v = jnew(jcid_SolarisOS, jsize_SolarisOS)
@@ -47,7 +47,7 @@ func SolarisOS__new_0
     return this_v
     return 0
 func SolarisOS__m_isAutoHide_0 this_v
-    return 1
+        return 1
     return 0
     return 0
 

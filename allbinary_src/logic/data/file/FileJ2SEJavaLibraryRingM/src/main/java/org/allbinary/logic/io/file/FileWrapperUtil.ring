@@ -34,7 +34,7 @@ func FileWrapperUtil__init_0 this_v
     ok
     return FileWrapperUtil__initFields(this_v)
     return 0
-func FileWrapperUtil__new_0
+func FileWrapperUtil__new_0 
     this_v = 0
     FileWrapperUtil__clinit()
     this_v = jnew(jcid_FileWrapperUtil, jsize_FileWrapperUtil)
@@ -52,44 +52,44 @@ func FileWrapperUtil__s_wrapFiles_1__pA p_files
     l_e = 0
     FileWrapperUtil__clinit()
     l_files = p_files
-    while 1
-        l_abFileArray = jr_newArray(jr_alen(l_files))
-        if (jexc != 0)
-            exit
-        ok
-        l_index = ji((jr_alen(l_files) - 1))
-        jfirst_N67319 = 1
         while 1
-            if (not (jfirst_N67319 != 0))
-                l_index = ji((l_index - 1))
-            ok
-            jfirst_N67319 = 0
-            if (not ((l_index >= 0) != 0))
-                exit
-            ok
-            jr_aset(l_abFileArray, l_index, AbFile__new_1(jr_aget(l_files, l_index)))
+            l_abFileArray = jr_newArray(jr_alen(l_files))
             if (jexc != 0)
                 exit
             ok
-        end
-        if (jexc != 0)
+            l_index = ji((jr_alen(l_files) - 1))
+            jfirst_N67319 = 1
+            while 1
+                if (not (jfirst_N67319 != 0))
+                    l_index = ji((l_index - 1))
+                ok
+                jfirst_N67319 = 0
+                if (not ((l_index >= 0) != 0))
+                    exit
+                ok
+                jr_aset(l_abFileArray, l_index, AbFile__new_1(jr_aget(l_files, l_index)))
+                if (jexc != 0)
+                    exit
+                ok
+            end
+            if (jexc != 0)
+                exit
+            ok
+            return l_abFileArray
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            PreLogUtil__s_putSE_4__hSSSU(jr_str(jr_lit("jls_c2347ff44b71d25b")), jr_str(jr_lit("jls_3d34117a60fad45c")), jr_str(jr_lit("jls_411b19000369f497")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            return jr_newArray(0)
         ok
-        return l_abFileArray
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        PreLogUtil__s_putSE_4__hSSSU(jr_str(jr_lit("jls_c2347ff44b71d25b")), jr_str(jr_lit("jls_3d34117a60fad45c")), jr_str(jr_lit("jls_411b19000369f497")), l_e)
         if (jexc != 0)
             return 0
         ok
-        return jr_newArray(0)
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func FileWrapperUtil__s_wrapFile_1__pO p_file
@@ -97,22 +97,22 @@ func FileWrapperUtil__s_wrapFile_1__pO p_file
     l_e = 0
     FileWrapperUtil__clinit()
     l_file = p_file
-    while 1
-        return AbFile__new_1(l_file)
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        PreLogUtil__s_putSE_4__hSSSU(jr_str(jr_lit("jls_c5557e0e9ca2a75a")), jr_str(jr_lit("jls_3d34117a60fad45c")), jr_str(jr_lit("jls_c4cac1a7fb5a91fe")), l_e)
+        while 1
+            return AbFile__new_1(l_file)
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            PreLogUtil__s_putSE_4__hSSSU(jr_str(jr_lit("jls_c5557e0e9ca2a75a")), jr_str(jr_lit("jls_3d34117a60fad45c")), jr_str(jr_lit("jls_c4cac1a7fb5a91fe")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            return AbFile__sget_NULL_FILE()
+        ok
         if (jexc != 0)
             return 0
         ok
-        return AbFile__sget_NULL_FILE()
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -35,12 +35,12 @@ func TempExplosionWeaponLayer__init_6 this_v, p_name, p_movement, p_animationInt
     l_rectangle = p_rectangle
     l_viewPosition = p_viewPosition
     l_timeDelay = p_timeDelay
-    SimpleWeaponLayer__init_8(this_v, l_name, RemoteInfo__sget_REMOTE_INFO(), ((-1)), l_movement, l_animationInterface, SimpleWeaponLayer__s_createDestroyed_0(), l_rectangle, l_viewPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    TempExplosionWeaponLayer__initFields(this_v)
-    jsetf_delay(TempExplosionWeaponLayer__uget_timeDelayHelper(this_v), l_timeDelay)
+        SimpleWeaponLayer__init_8(this_v, l_name, RemoteInfo__sget_REMOTE_INFO(), ((-1)), l_movement, l_animationInterface, SimpleWeaponLayer__s_createDestroyed_0(), l_rectangle, l_viewPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        TempExplosionWeaponLayer__initFields(this_v)
+        jsetf_delay(TempExplosionWeaponLayer__uget_timeDelayHelper(this_v), l_timeDelay)
     return 0
     return 0
 func TempExplosionWeaponLayer__new_6 p_name, p_movement, p_animationInterface, p_rectangle, p_viewPosition, p_timeDelay
@@ -53,23 +53,23 @@ func TempExplosionWeaponLayer__new_6 p_name, p_movement, p_animationInterface, p
     ok
     return this_v
     return 0
-func TempExplosionWeaponLayer__m_processTick_1__pO this_v, p_allBinaryLayerManager
+func TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    if (jm_isTime_1__hL(TempExplosionWeaponLayer__uget_timeDelayHelper(this_v), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0)
-        jm_collide_2__hOO(jm_getCollidableInferface_0(this_v), this_v, this_v)
+        if (jm_isTime_1__hL(TempExplosionWeaponLayer__uget_timeDelayHelper(this_v), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0)
+            jm_collide_2__hOO(jm_getCollidableInferface_0(this_v), this_v, this_v)
+            if (jexc != 0)
+                return 0
+            ok
+            TempExplosionWeaponLayer__uset_totalDamage(this_v, ji((jm_getInitDamage_0(this_v) + 1)))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager(this_v, l_allBinaryLayerManager)
         if (jexc != 0)
             return 0
         ok
-        TempExplosionWeaponLayer__uset_totalDamage(this_v, ji((jm_getInitDamage_0(this_v) + 1)))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    SimpleWeaponLayer__m_processTick_1__hO(this_v, l_allBinaryLayerManager)
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 

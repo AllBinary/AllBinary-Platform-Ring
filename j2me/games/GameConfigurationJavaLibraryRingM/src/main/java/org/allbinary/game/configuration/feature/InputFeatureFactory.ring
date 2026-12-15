@@ -61,7 +61,7 @@ func InputFeatureFactory__initFields this_v
     return 0
 func InputFeatureFactory__s_getInstance_0
     InputFeatureFactory__clinit()
-    return InputFeatureFactory__sget_instance()
+        return InputFeatureFactory__sget_instance()
     return 0
     return 0
 func InputFeatureFactory__init_0 this_v
@@ -72,7 +72,7 @@ func InputFeatureFactory__init_0 this_v
     InputFeatureFactory__initFields(this_v)
     return 0
     return 0
-func InputFeatureFactory__new_0
+func InputFeatureFactory__new_0 
     this_v = 0
     InputFeatureFactory__clinit()
     this_v = jnew(jcid_InputFeatureFactory, jsize_InputFeatureFactory)
@@ -84,15 +84,15 @@ func InputFeatureFactory__new_0
     return 0
 func InputFeatureFactory__m_isSingleKeyProcessing_0 this_v
     l_features = 0
-    l_features = Features__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (((jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_REPEAT_PRESS(this_v)) != 0) or (jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_PRESS(this_v)) != 0)) != 0)
-        return 1
-    else
-        return 0
-    ok
+        l_features = Features__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        if (((jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_REPEAT_PRESS(this_v)) != 0) or (jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_PRESS(this_v)) != 0)) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

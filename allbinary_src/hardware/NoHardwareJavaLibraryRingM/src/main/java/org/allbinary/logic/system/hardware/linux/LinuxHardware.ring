@@ -35,7 +35,7 @@ func LinuxHardware__init_0 this_v
     LinuxHardware__initFields(this_v)
     return 0
     return 0
-func LinuxHardware__new_0
+func LinuxHardware__new_0 
     this_v = 0
     LinuxHardware__clinit()
     this_v = jnew(jcid_LinuxHardware, jsize_LinuxHardware)
@@ -48,131 +48,131 @@ func LinuxHardware__new_0
 func LinuxHardware__m_getMultimedia_1__pI this_v, p_index
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LinuxHardware__m_getBridge_1__pI this_v, p_index
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LinuxHardware__m_getCpu_1__pI this_v, p_index
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LinuxHardware__m_getEthernet_1__pI this_v, p_index
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LinuxHardware__m_getFireWire_1__pI this_v, p_index
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LinuxHardware__m_getHardDriveController_1__pI this_v, p_index
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LinuxHardware__m_getHardDrive_1__pI this_v, p_index
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LinuxHardware__m_getMachineAccessControlAddress_1__pI this_v, p_index
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LinuxHardware__m_getMonitor_1__pI this_v, p_index
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LinuxHardware__m_getUsb_1__pI this_v, p_index
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LinuxHardware__m_getVideo_1__pI this_v, p_index
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LinuxHardware__m_getComponent_1__pI this_v, p_index
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LinuxHardware__m_toString_0 this_v
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
-func LinuxHardware__m_compareTo_1__pO this_v, p_hardwareInterface
+func LinuxHardware__m_compareTo_1__pO__xHardwareInterface this_v, p_hardwareInterface
     l_hardwareInterface = 0
     l_hardwareInterface = p_hardwareInterface
-    return 1
+        return 1
     return 0
     return 0
-func LinuxHardware__m_difference_1__pO this_v, p_hardwareInterface
+func LinuxHardware__m_difference_1__pO__xHardwareInterface this_v, p_hardwareInterface
     l_hardwareInterface = 0
     l_hardwareInterface = p_hardwareInterface
-    return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
+        return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
     return 0
     return 0
 func LinuxHardware__m_isNextHardware_1__pS this_v, p_nextLine
     l_nextLine = 0
     l_nextLine = p_nextLine
-    return 0
+        return 0
     return 0
     return 0
 

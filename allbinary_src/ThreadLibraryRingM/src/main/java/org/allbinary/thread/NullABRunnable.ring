@@ -45,7 +45,7 @@ func NullABRunnable__init_0 this_v
     ok
     return NullABRunnable__initFields(this_v)
     return 0
-func NullABRunnable__new_0
+func NullABRunnable__new_0 
     this_v = 0
     NullABRunnable__clinit()
     this_v = jnew(jcid_NullABRunnable, jsize_NullABRunnable)
@@ -57,11 +57,11 @@ func NullABRunnable__new_0
     return 0
 func NullABRunnable__s_getInstance_0
     NullABRunnable__clinit()
-    return NullABRunnable__sget_instance()
+        return NullABRunnable__sget_instance()
     return 0
     return 0
 func NullABRunnable__m_isRunning_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 

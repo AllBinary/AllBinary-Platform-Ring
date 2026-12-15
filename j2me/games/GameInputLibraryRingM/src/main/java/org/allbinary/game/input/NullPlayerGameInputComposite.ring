@@ -45,7 +45,7 @@ func NullPlayerGameInputComposite__init_0 this_v
     ok
     return NullPlayerGameInputComposite__initFields(this_v)
     return 0
-func NullPlayerGameInputComposite__new_0
+func NullPlayerGameInputComposite__new_0 
     this_v = 0
     NullPlayerGameInputComposite__clinit()
     this_v = jnew(jcid_NullPlayerGameInputComposite, jsize_NullPlayerGameInputComposite)
@@ -56,10 +56,10 @@ func NullPlayerGameInputComposite__new_0
     return this_v
     return 0
 func NullPlayerGameInputComposite__m_getName_0 this_v
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
-func NullPlayerGameInputComposite__m_processInput_1__pO this_v, p_layerManager
+func NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager this_v, p_layerManager
     l_layerManager = 0
     l_layerManager = p_layerManager
     return 0
@@ -68,7 +68,7 @@ func NullPlayerGameInputComposite__m_initInputProcessors_0 this_v
     return 0
     return 0
 func NullPlayerGameInputComposite__m_getPlayerGameInput_0 this_v
-    return NoPlayerGameInput__s_getInstance_0()
+        return NoPlayerGameInput__s_getInstance_0()
     return 0
     return 0
 

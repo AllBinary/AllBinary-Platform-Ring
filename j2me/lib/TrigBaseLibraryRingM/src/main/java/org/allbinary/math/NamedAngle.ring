@@ -33,12 +33,12 @@ func NamedAngle__init_2 this_v, p_angle, p_name
     l_name = 0
     l_angle = p_angle
     l_name = p_name
-    Angle__init_1(this_v, l_angle)
-    if (jexc != 0)
-        return 0
-    ok
-    NamedAngle__initFields(this_v)
-    NamedAngle__uset_name(this_v, l_name)
+        Angle__init_1(this_v, l_angle)
+        if (jexc != 0)
+            return 0
+        ok
+        NamedAngle__initFields(this_v)
+        NamedAngle__uset_name(this_v, l_name)
     return 0
     return 0
 func NamedAngle__new_2 p_angle, p_name

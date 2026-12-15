@@ -35,17 +35,17 @@ func TrackingEvent__initFields this_v
 func TrackingEvent__init_1 this_v, p_allBinaryLayerInterface
     l_allBinaryLayerInterface = 0
     l_allBinaryLayerInterface = p_allBinaryLayerInterface
-    AllBinaryEventObject__init_1(this_v, l_allBinaryLayerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    TrackingEvent__initFields(this_v)
-    if ((l_allBinaryLayerInterface != TrackingEventHandler__s_getInstance_0()) != 0)
-        jm_setLayerInterface_1__hO(this_v, l_allBinaryLayerInterface)
+        AllBinaryEventObject__init_1(this_v, l_allBinaryLayerInterface)
         if (jexc != 0)
             return 0
         ok
-    ok
+        TrackingEvent__initFields(this_v)
+        if ((l_allBinaryLayerInterface != TrackingEventHandler__s_getInstance_0()) != 0)
+            jm_setLayerInterface_1__hO__xAllBinaryLayer(this_v, l_allBinaryLayerInterface)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func TrackingEvent__new_1 p_allBinaryLayerInterface
@@ -58,50 +58,50 @@ func TrackingEvent__new_1 p_allBinaryLayerInterface
     ok
     return this_v
     return 0
-func TrackingEvent__m_init_1__pO this_v, p_anyType
+func TrackingEvent__m_init_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    jm_setSource_1__hO(this_v, l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setSource_1__hO__xAny(this_v, l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TrackingEvent__m_getLayerInterface_0 this_v
-    return TrackingEvent__uget_layerInterface(this_v)
+        return TrackingEvent__uget_layerInterface(this_v)
     return 0
     return 0
-func TrackingEvent__m_setLayerInterface_1__pO this_v, p_layerInterface
+func TrackingEvent__m_setLayerInterface_1__pO__xAllBinaryLayer this_v, p_layerInterface
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    TrackingEvent__uset_layerInterface(this_v, l_layerInterface)
+        TrackingEvent__uset_layerInterface(this_v, l_layerInterface)
     return 0
     return 0
-func TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO this_v, p_layerInterface
+func TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer this_v, p_layerInterface
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    TrackingEvent__uset_layerInterface(this_v, l_layerInterface)
+        TrackingEvent__uset_layerInterface(this_v, l_layerInterface)
     return 0
     return 0
 func TrackingEvent__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_093ec59db846c7bc")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5b15767b3f1437dd")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_0(TrackingEvent__uget_layerInterface(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_093ec59db846c7bc")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5b15767b3f1437dd")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(TrackingEvent__uget_layerInterface(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

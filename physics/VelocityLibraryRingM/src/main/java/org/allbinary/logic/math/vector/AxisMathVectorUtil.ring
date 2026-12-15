@@ -50,7 +50,7 @@ func AxisMathVectorUtil__init_0 this_v
     ok
     return AxisMathVectorUtil__initFields(this_v)
     return 0
-func AxisMathVectorUtil__new_0
+func AxisMathVectorUtil__new_0 
     this_v = 0
     AxisMathVectorUtil__clinit()
     this_v = jnew(jcid_AxisMathVectorUtil, jsize_AxisMathVectorUtil)
@@ -62,7 +62,7 @@ func AxisMathVectorUtil__new_0
     return 0
 func AxisMathVectorUtil__s_getInstance_0
     AxisMathVectorUtil__clinit()
-    return AxisMathVectorUtil__sget_instance()
+        return AxisMathVectorUtil__sget_instance()
     return 0
     return 0
 func AxisMathVectorUtil__m_calculateX_2__pLI this_v, p_magnitude, p_angle
@@ -70,7 +70,7 @@ func AxisMathVectorUtil__m_calculateX_2__pLI this_v, p_magnitude, p_angle
     l_angle = 0
     l_magnitude = p_magnitude
     l_angle = p_angle
-    return jldiv(jlmul(l_magnitude, jm_cos_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this_v), l_angle)), 10)
+        return jldiv(jlmul(l_magnitude, jm_cos_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this_v), l_angle)), 10)
     return 0
     return 0
 func AxisMathVectorUtil__m_calculateY_2__pLI this_v, p_magnitude, p_angle
@@ -78,7 +78,7 @@ func AxisMathVectorUtil__m_calculateY_2__pLI this_v, p_magnitude, p_angle
     l_angle = 0
     l_magnitude = p_magnitude
     l_angle = p_angle
-    return jldiv(jlmul(l_magnitude, jm_sin_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this_v), l_angle)), 10)
+        return jldiv(jlmul(l_magnitude, jm_sin_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this_v), l_angle)), 10)
     return 0
     return 0
 func AxisMathVectorUtil__m_calculateZ_2__pLI this_v, p_magnitude, p_otherAngle
@@ -86,7 +86,7 @@ func AxisMathVectorUtil__m_calculateZ_2__pLI this_v, p_magnitude, p_otherAngle
     l_otherAngle = 0
     l_magnitude = p_magnitude
     l_otherAngle = p_otherAngle
-    return jldiv(jlmul(l_magnitude, jm_sin_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this_v), l_otherAngle)), 10)
+        return jldiv(jlmul(l_magnitude, jm_sin_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this_v), l_otherAngle)), 10)
     return 0
     return 0
 

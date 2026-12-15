@@ -802,7 +802,7 @@ func CommonDataFileStrings__init_0 this_v
     ok
     return CommonDataFileStrings__initFields(this_v)
     return 0
-func CommonDataFileStrings__new_0
+func CommonDataFileStrings__new_0 
     this_v = 0
     CommonDataFileStrings__clinit()
     this_v = jnew(jcid_CommonDataFileStrings, jsize_CommonDataFileStrings)
@@ -814,7 +814,7 @@ func CommonDataFileStrings__new_0
     return 0
 func CommonDataFileStrings__s_getInstance_0
     CommonDataFileStrings__clinit()
-    return CommonDataFileStrings__sget_instance()
+        return CommonDataFileStrings__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

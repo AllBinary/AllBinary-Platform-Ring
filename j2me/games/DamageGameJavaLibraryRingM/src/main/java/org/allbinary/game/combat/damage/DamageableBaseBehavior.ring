@@ -45,7 +45,7 @@ func DamageableBaseBehavior__init_0 this_v
     ok
     return DamageableBaseBehavior__initFields(this_v)
     return 0
-func DamageableBaseBehavior__new_0
+func DamageableBaseBehavior__new_0 
     this_v = 0
     DamageableBaseBehavior__clinit()
     this_v = jnew(jcid_DamageableBaseBehavior, jsize_DamageableBaseBehavior)
@@ -57,11 +57,11 @@ func DamageableBaseBehavior__new_0
     return 0
 func DamageableBaseBehavior__s_getInstance_0
     DamageableBaseBehavior__clinit()
-    return DamageableBaseBehavior__sget_instance()
+        return DamageableBaseBehavior__sget_instance()
     return 0
     return 0
 func DamageableBaseBehavior__m_getName_0 this_v
-    return jr_classNameOf(this_v)
+        return jr_classNameOf(this_v)
     return 0
     return 0
 func DamageableBaseBehavior__m_damage_2__pII this_v, p_damage, p_damageType
@@ -74,7 +74,7 @@ func DamageableBaseBehavior__m_damage_2__pII this_v, p_damage, p_damageType
 func DamageableBaseBehavior__m_getDamage_1__pI this_v, p_damageType
     l_damageType = 0
     l_damageType = p_damageType
-    return 6000
+        return 6000
     return 0
     return 0
 

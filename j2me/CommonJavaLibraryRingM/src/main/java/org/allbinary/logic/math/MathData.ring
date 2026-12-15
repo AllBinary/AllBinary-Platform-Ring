@@ -49,7 +49,7 @@ func MathData__initFields this_v
     return 0
 func MathData__s_getInstance_0
     MathData__clinit()
-    return MathData__sget_instance()
+        return MathData__sget_instance()
     return 0
     return 0
 func MathData__init_0 this_v
@@ -59,20 +59,20 @@ func MathData__init_0 this_v
         return 0
     ok
     MathData__initFields(this_v)
-    l_commonSeps = CommonSeps__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    MathData__uset_EQUALS(this_v, jgetf_EQUALS(l_commonSeps))
-    MathData__uset_MINUS(this_v, jgetf_DASH(l_commonSeps))
-    MathData__uset_DIVIDE(this_v, jgetf_FORWARD_SLASH(l_commonSeps))
-    MathData__uset_MULTIPLY(this_v, jgetf_STAR(CommonPhoneStrings__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
+        l_commonSeps = CommonSeps__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        MathData__uset_EQUALS(this_v, jgetf_EQUALS(l_commonSeps))
+        MathData__uset_MINUS(this_v, jgetf_DASH(l_commonSeps))
+        MathData__uset_DIVIDE(this_v, jgetf_FORWARD_SLASH(l_commonSeps))
+        MathData__uset_MULTIPLY(this_v, jgetf_STAR(CommonPhoneStrings__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func MathData__new_0
+func MathData__new_0 
     this_v = 0
     MathData__clinit()
     this_v = jnew(jcid_MathData, jsize_MathData)

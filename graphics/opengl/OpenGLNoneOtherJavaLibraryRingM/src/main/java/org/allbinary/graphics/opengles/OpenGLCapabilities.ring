@@ -89,7 +89,7 @@ func OpenGLCapabilities__initFields this_v
     return 0
 func OpenGLCapabilities__s_getInstance_0
     OpenGLCapabilities__clinit()
-    return OpenGLCapabilities__sget_instance()
+        return OpenGLCapabilities__sget_instance()
     return 0
     return 0
 func OpenGLCapabilities__init_0 this_v
@@ -100,7 +100,7 @@ func OpenGLCapabilities__init_0 this_v
     OpenGLCapabilities__initFields(this_v)
     return 0
     return 0
-func OpenGLCapabilities__new_0
+func OpenGLCapabilities__new_0 
     this_v = 0
     OpenGLCapabilities__clinit()
     this_v = jnew(jcid_OpenGLCapabilities, jsize_OpenGLCapabilities)
@@ -111,30 +111,30 @@ func OpenGLCapabilities__new_0
     return this_v
     return 0
 func OpenGLCapabilities__m_isInitialized_0 this_v
-    return 1
+        return 1
     return 0
     return 0
-func OpenGLCapabilities__m_initCapabilities_1__pO this_v, p_gl
+func OpenGLCapabilities__m_initCapabilities_1__pO__xAny this_v, p_gl
     l_gl = 0
     l_gl = p_gl
     return 0
     return 0
 func OpenGLCapabilities__m_isGlExtensionDrawTexture_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func OpenGLCapabilities__m_getGlVersion_0 this_v
-    return OpenGLCapabilities__uget_glVersion(this_v)
+        return OpenGLCapabilities__uget_glVersion(this_v)
     return 0
     return 0
 func OpenGLCapabilities__m_isVertexBufferObjectSupport_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func OpenGLCapabilities__m_isTextureSizeValid_1__pI this_v, p_widthAndHeight
     l_widthAndHeight = 0
     l_widthAndHeight = p_widthAndHeight
-    return 1
+        return 1
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

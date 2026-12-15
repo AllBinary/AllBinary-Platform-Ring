@@ -31,7 +31,7 @@ func OpenGLThreadUtil__init_0 this_v
     ok
     return OpenGLThreadUtil__initFields(this_v)
     return 0
-func OpenGLThreadUtil__new_0
+func OpenGLThreadUtil__new_0 
     this_v = 0
     OpenGLThreadUtil__clinit()
     this_v = jnew(jcid_OpenGLThreadUtil, jsize_OpenGLThreadUtil)
@@ -43,10 +43,10 @@ func OpenGLThreadUtil__new_0
     return 0
 func OpenGLThreadUtil__s_getInstance_0
     OpenGLThreadUtil__clinit()
-    return OpenGLThreadUtil__sget_instance()
+        return OpenGLThreadUtil__sget_instance()
     return 0
     return 0
-func OpenGLThreadUtil__m_set_1__pO this_v, p_glSurfaceView
+func OpenGLThreadUtil__m_set_1__pO__xAny this_v, p_glSurfaceView
     l_glSurfaceView = 0
     l_glSurfaceView = p_glSurfaceView
     return 0

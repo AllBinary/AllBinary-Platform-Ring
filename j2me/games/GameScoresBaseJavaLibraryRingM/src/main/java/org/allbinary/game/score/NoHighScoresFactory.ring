@@ -49,7 +49,7 @@ func NoHighScoresFactory__initFields this_v
     return 0
 func NoHighScoresFactory__s_getInstance_0
     NoHighScoresFactory__clinit()
-    return NoHighScoresFactory__sget_instance()
+        return NoHighScoresFactory__sget_instance()
     return 0
     return 0
 func NoHighScoresFactory__init_0 this_v
@@ -60,7 +60,7 @@ func NoHighScoresFactory__init_0 this_v
     NoHighScoresFactory__initFields(this_v)
     return 0
     return 0
-func NoHighScoresFactory__new_0
+func NoHighScoresFactory__new_0 
     this_v = 0
     NoHighScoresFactory__clinit()
     this_v = jnew(jcid_NoHighScoresFactory, jsize_NoHighScoresFactory)
@@ -70,23 +70,23 @@ func NoHighScoresFactory__new_0
     ok
     return this_v
     return 0
-func NoHighScoresFactory__m_fetchHighScores_2__pOO this_v, p_gameInfo, p_highScoresResultsListener
+func NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener this_v, p_gameInfo, p_highScoresResultsListener
     l_gameInfo = 0
     l_highScoresResultsListener = 0
     l_gameInfo = p_gameInfo
     l_highScoresResultsListener = p_highScoresResultsListener
-    jm_putF_3__hSOS(NoHighScoresFactory__uget_logUtil(this_v), jr_str(jr_lit("jls_59273918628ccec7")), this_v, jr_str(jr_lit("jls_62ed59126a358993")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setHighScoresArray_1__hA(l_highScoresResultsListener, NoHighScoresFactory__uget_NO_HIGH_SCORES(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(NoHighScoresFactory__uget_logUtil(this_v), jr_str(jr_lit("jls_59273918628ccec7")), this_v, jr_str(jr_lit("jls_62ed59126a358993")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setHighScoresArray_1__hA(l_highScoresResultsListener, NoHighScoresFactory__uget_NO_HIGH_SCORES(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func NoHighScoresFactory__m_createHighScoresHelper_0 this_v
-    return HighScoresHelperBase__new_0()
+        return HighScoresHelperBase__new_0()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

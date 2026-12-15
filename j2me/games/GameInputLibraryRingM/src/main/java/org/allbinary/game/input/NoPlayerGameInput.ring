@@ -40,18 +40,18 @@ func NoPlayerGameInput__initFields this_v
     return 0
 func NoPlayerGameInput__s_getInstance_0
     NoPlayerGameInput__clinit()
-    return NoPlayerGameInput__sget_SINGLETON()
+        return NoPlayerGameInput__sget_SINGLETON()
     return 0
     return 0
 func NoPlayerGameInput__init_0 this_v
-    PlayerGameInput__init_3(this_v, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)))
-    if (jexc != 0)
-        return 0
-    ok
-    NoPlayerGameInput__initFields(this_v)
+        PlayerGameInput__init_3(this_v, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)))
+        if (jexc != 0)
+            return 0
+        ok
+        NoPlayerGameInput__initFields(this_v)
     return 0
     return 0
-func NoPlayerGameInput__new_0
+func NoPlayerGameInput__new_0 
     this_v = 0
     NoPlayerGameInput__clinit()
     this_v = jnew(jcid_NoPlayerGameInput, jsize_NoPlayerGameInput)
@@ -61,12 +61,12 @@ func NoPlayerGameInput__new_0
     ok
     return this_v
     return 0
-func NoPlayerGameInput__m_onDownGameKeyEvent_1__pO this_v, p_gameKeyEvent
+func NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
-func NoPlayerGameInput__m_onUpGameKeyEvent_1__pO this_v, p_gameKeyEvent
+func NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
     return 0

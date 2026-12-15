@@ -50,7 +50,7 @@ func DistanceUtil__init_0 this_v
     ok
     return DistanceUtil__initFields(this_v)
     return 0
-func DistanceUtil__new_0
+func DistanceUtil__new_0 
     this_v = 0
     DistanceUtil__clinit()
     this_v = jnew(jcid_DistanceUtil, jsize_DistanceUtil)
@@ -62,7 +62,7 @@ func DistanceUtil__new_0
     return 0
 func DistanceUtil__s_getInstance_0
     DistanceUtil__clinit()
-    return DistanceUtil__sget_instance()
+        return DistanceUtil__sget_instance()
     return 0
     return 0
 func DistanceUtil__m_getDistance_4__pIIII this_v, p_x1, p_y1, p_x2, p_y2
@@ -76,9 +76,9 @@ func DistanceUtil__m_getDistance_4__pIIII this_v, p_x1, p_y1, p_x2, p_y2
     l_y1 = p_y1
     l_x2 = p_x2
     l_y2 = p_y2
-    l_dx = ji((l_x1 - l_x2))
-    l_dy = ji((l_y1 - l_y2))
-    return jm_sqrt_1__hI(DistanceUtil__uget_mathUtil(this_v), ji(((ji(jr_imul(l_dx, l_dx))) + (ji(jr_imul(l_dy, l_dy))))))
+        l_dx = ji((l_x1 - l_x2))
+        l_dy = ji((l_y1 - l_y2))
+        return jm_sqrt_1__hI(DistanceUtil__uget_mathUtil(this_v), ji(((ji(jr_imul(l_dx, l_dx))) + (ji(jr_imul(l_dy, l_dy))))))
     return 0
     return 0
 

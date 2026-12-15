@@ -41,13 +41,13 @@ func BoundBounceAI__init_4 this_v, p_ownerLayerInterface, p_gameInput, p_layerBo
     l_gameInput = p_gameInput
     l_layerBounds = p_layerBounds
     l_boundsVisitorInterface = p_boundsVisitorInterface
-    BasicAI__init_2(this_v, l_ownerLayerInterface, l_gameInput)
-    if (jexc != 0)
-        return 0
-    ok
-    BoundBounceAI__initFields(this_v)
-    BoundBounceAI__uset_layerBounds(this_v, l_layerBounds)
-    BoundBounceAI__uset_boundsVisitorInterface(this_v, l_boundsVisitorInterface)
+        BasicAI__init_2(this_v, l_ownerLayerInterface, l_gameInput)
+        if (jexc != 0)
+            return 0
+        ok
+        BoundBounceAI__initFields(this_v)
+        BoundBounceAI__uset_layerBounds(this_v, l_layerBounds)
+        BoundBounceAI__uset_boundsVisitorInterface(this_v, l_boundsVisitorInterface)
     return 0
     return 0
 func BoundBounceAI__new_4 p_ownerLayerInterface, p_gameInput, p_layerBounds, p_boundsVisitorInterface
@@ -60,27 +60,27 @@ func BoundBounceAI__new_4 p_ownerLayerInterface, p_gameInput, p_layerBounds, p_b
     ok
     return this_v
     return 0
-func BoundBounceAI__m_paint_1__pO this_v, p_graphics
+func BoundBounceAI__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_rectange = 0
     l_graphics = p_graphics
-    l_rectange = jm_getRectangleP_0(BoundBounceAI__uget_layerBounds(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawRect_4__hIIII(l_graphics, jm_getX_0(jm_getPoint_0(l_rectange)), jm_getY_0(jm_getPoint_0(l_rectange)), jm_getWidth_0(l_rectange), jm_getHeight_0(l_rectange))
-    if (jexc != 0)
-        return 0
-    ok
+        l_rectange = jm_getRectangleP_0(BoundBounceAI__uget_layerBounds(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawRect_4__hIIII(l_graphics, jm_getX_0(jm_getPoint_0(l_rectange)), jm_getY_0(jm_getPoint_0(l_rectange)), jm_getWidth_0(l_rectange), jm_getHeight_0(l_rectange))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func BoundBounceAI__m_processAI_1__pO this_v, p_allBinaryLayerManager
+func BoundBounceAI__m_processAI_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    jm_visit_1__hO(BoundBounceAI__uget_layerBounds(this_v), BoundBounceAI__uget_boundsVisitorInterface(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_visit_1__hO(BoundBounceAI__uget_layerBounds(this_v), BoundBounceAI__uget_boundsVisitorInterface(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

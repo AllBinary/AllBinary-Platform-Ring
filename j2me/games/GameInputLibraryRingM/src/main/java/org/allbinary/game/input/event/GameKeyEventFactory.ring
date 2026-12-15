@@ -61,13 +61,13 @@ func GameKeyEventFactory__initFields this_v
     return 0
 func GameKeyEventFactory__s_getInstance_0
     GameKeyEventFactory__clinit()
-    if ((GameKeyEventFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        GameKeyEventFactory__sset_instance(GameKeyEventFactory__new_0())
-        if (jexc != 0)
-            return 0
+        if ((GameKeyEventFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            GameKeyEventFactory__sset_instance(GameKeyEventFactory__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return GameKeyEventFactory__sget_instance()
+        return GameKeyEventFactory__sget_instance()
     return 0
     return 0
 func GameKeyEventFactory__init_0 this_v
@@ -78,7 +78,7 @@ func GameKeyEventFactory__init_0 this_v
     GameKeyEventFactory__initFields(this_v)
     return 0
     return 0
-func GameKeyEventFactory__new_0
+func GameKeyEventFactory__new_0 
     this_v = 0
     GameKeyEventFactory__clinit()
     this_v = jnew(jcid_GameKeyEventFactory, jsize_GameKeyEventFactory)
@@ -95,68 +95,68 @@ func GameKeyEventFactory__m_init_0 this_v
     jfirst_N68434 = 0
     l_index2 = 0
     jfirst_N68442 = 0
-    l_nullUtil = NullUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jgetf_MAX(InputFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = GameKeyEventFactory__uget_MAX_SOURCES(this_v)
-    jfirst_N68434 = 1
-    while 1
-        jfirst_N68434 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
+        l_nullUtil = NullUtil__s_getInstance_0()
+        if (jexc != 0)
+            return 0
         ok
-        l_index2 = l_size
-        jfirst_N68442 = 1
+        l_size = jgetf_MAX(InputFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        l_index = GameKeyEventFactory__uget_MAX_SOURCES(this_v)
+        jfirst_N68434 = 1
         while 1
-            jfirst_N68442 = 0
-            l_index2 = ji(l_index2 - 1)
-            if (not ((l_index2 >= 0) != 0))
+            jfirst_N68434 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
                 exit
             ok
-            jr_aset(jr_aget(GameKeyEventFactory__uget_ARRAY(this_v), l_index), l_index2, GameKeyEvent__s_createEvent_3__hUII(jgetf_NULL_OBJECT(l_nullUtil), l_index, l_index2))
+            l_index2 = l_size
+            jfirst_N68442 = 1
+            while 1
+                jfirst_N68442 = 0
+                l_index2 = ji(l_index2 - 1)
+                if (not ((l_index2 >= 0) != 0))
+                    exit
+                ok
+                jr_aset(jr_aget(GameKeyEventFactory__uget_ARRAY(this_v), l_index), l_index2, GameKeyEvent__s_createEvent_3__hUII(jgetf_NULL_OBJECT(l_nullUtil), l_index, l_index2))
+                if (jexc != 0)
+                    exit
+                ok
+            end
             if (jexc != 0)
                 exit
             ok
         end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func GameKeyEventFactory__m_getInstanceForKey_2__pOI this_v, p_anyType, p_key
+func GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int this_v, p_anyType, p_key
     l_anyType = 0
     l_key = 0
     l_gameKeyEvent = 0
     l_anyType = p_anyType
     l_key = p_key
-    l_gameKeyEvent = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this_v), jm_getSourceId_0(l_anyType)), l_key)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_gameKeyEvent
+        l_gameKeyEvent = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this_v), jm_getSourceId_0(l_anyType)), l_key)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_gameKeyEvent
     return 0
     return 0
-func GameKeyEventFactory__m_getInstanceForInput_2__pOO this_v, p_anyType, p_input
+func GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input this_v, p_anyType, p_input
     l_anyType = 0
     l_input = 0
     l_gameKeyEvent = 0
     l_anyType = p_anyType
     l_input = p_input
-    l_gameKeyEvent = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this_v), jm_getSourceId_0(l_anyType)), jm_getId_0(l_input))
-    if (jexc != 0)
-        return 0
-    ok
-    return l_gameKeyEvent
+        l_gameKeyEvent = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this_v), jm_getSourceId_0(l_anyType)), jm_getId_0(l_input))
+        if (jexc != 0)
+            return 0
+        ok
+        return l_gameKeyEvent
     return 0
     return 0
 

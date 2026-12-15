@@ -36,7 +36,7 @@ func FormPaintable__init_1 this_v, p_form
         return 0
     ok
     FormPaintable__initFields(this_v)
-    FormPaintable__uset_form(this_v, l_form)
+        FormPaintable__uset_form(this_v, l_form)
     return 0
     return 0
 func FormPaintable__new_1 p_form
@@ -49,17 +49,17 @@ func FormPaintable__new_1 p_form
     ok
     return this_v
     return 0
-func FormPaintable__m_paint_1__pO this_v, p_graphics
+func FormPaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paint_1__hO(FormPaintable__uget_form(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paint_1__hO__xGraphics(FormPaintable__uget_form(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func FormPaintable__m_getForm_0 this_v
-    return FormPaintable__uget_form(this_v)
+        return FormPaintable__uget_form(this_v)
     return 0
     return 0
 

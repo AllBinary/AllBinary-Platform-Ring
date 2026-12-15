@@ -50,7 +50,7 @@ func TerrainEventCircularStaticPool__init_0 this_v
     ok
     return TerrainEventCircularStaticPool__initFields(this_v)
     return 0
-func TerrainEventCircularStaticPool__new_0
+func TerrainEventCircularStaticPool__new_0 
     this_v = 0
     TerrainEventCircularStaticPool__clinit()
     this_v = jnew(jcid_TerrainEventCircularStaticPool, jsize_TerrainEventCircularStaticPool)
@@ -62,29 +62,29 @@ func TerrainEventCircularStaticPool__new_0
     return 0
 func TerrainEventCircularStaticPool__s_getInstance_0
     TerrainEventCircularStaticPool__clinit()
-    return TerrainEventCircularStaticPool__sget_instance()
+        return TerrainEventCircularStaticPool__sget_instance()
     return 0
     return 0
 func TerrainEventCircularStaticPool__m_init_0 this_v
-    jm_initAllBinaryEventCircularPool_1__hO(TerrainEventCircularStaticPool__uget_EVENT_POOL(this_v), TerrainEventFactory__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory(TerrainEventCircularStaticPool__uget_EVENT_POOL(this_v), TerrainEventFactory__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func TerrainEventCircularStaticPool__m_getNext_1__pO this_v, p_basicTerrainInfo
+func TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo this_v, p_basicTerrainInfo
     l_basicTerrainInfo = 0
     l_trackingEvent = 0
     l_basicTerrainInfo = p_basicTerrainInfo
-    l_trackingEvent = jm_getNextInstance_0(TerrainEventCircularStaticPool__uget_EVENT_POOL(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setBasicTerrainInfoForCircularStaticPool_1__hO(l_trackingEvent, l_basicTerrainInfo)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_trackingEvent
+        l_trackingEvent = jm_getNextInstance_0(TerrainEventCircularStaticPool__uget_EVENT_POOL(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo(l_trackingEvent, l_basicTerrainInfo)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_trackingEvent
     return 0
     return 0
 

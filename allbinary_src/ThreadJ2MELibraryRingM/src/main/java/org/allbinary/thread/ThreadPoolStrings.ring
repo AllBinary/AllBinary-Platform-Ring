@@ -58,7 +58,7 @@ func ThreadPoolStrings__init_0 this_v
     ok
     return ThreadPoolStrings__initFields(this_v)
     return 0
-func ThreadPoolStrings__new_0
+func ThreadPoolStrings__new_0 
     this_v = 0
     ThreadPoolStrings__clinit()
     this_v = jnew(jcid_ThreadPoolStrings, jsize_ThreadPoolStrings)
@@ -70,7 +70,7 @@ func ThreadPoolStrings__new_0
     return 0
 func ThreadPoolStrings__s_getInstance_0
     ThreadPoolStrings__clinit()
-    return ThreadPoolStrings__sget_instance()
+        return ThreadPoolStrings__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

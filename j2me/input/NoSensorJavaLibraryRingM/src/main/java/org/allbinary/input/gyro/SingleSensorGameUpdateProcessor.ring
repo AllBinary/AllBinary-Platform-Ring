@@ -34,7 +34,7 @@ func SingleSensorGameUpdateProcessor__init_0 this_v
     ok
     return SingleSensorGameUpdateProcessor__initFields(this_v)
     return 0
-func SingleSensorGameUpdateProcessor__new_0
+func SingleSensorGameUpdateProcessor__new_0 
     this_v = 0
     SingleSensorGameUpdateProcessor__clinit()
     this_v = jnew(jcid_SingleSensorGameUpdateProcessor, jsize_SingleSensorGameUpdateProcessor)
@@ -44,12 +44,12 @@ func SingleSensorGameUpdateProcessor__new_0
     ok
     return this_v
     return 0
-func SingleSensorGameUpdateProcessor__m_process_1__pO this_v, p_anyType
+func SingleSensorGameUpdateProcessor__m_process_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
     return 0
     return 0
-func SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO this_v, p_anyType
+func SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
     return 0

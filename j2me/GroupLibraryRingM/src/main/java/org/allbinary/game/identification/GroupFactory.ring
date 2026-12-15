@@ -62,7 +62,7 @@ func GroupFactory__init_0 this_v
     ok
     return GroupFactory__initFields(this_v)
     return 0
-func GroupFactory__new_0
+func GroupFactory__new_0 
     this_v = 0
     GroupFactory__clinit()
     this_v = jnew(jcid_GroupFactory, jsize_GroupFactory)
@@ -74,35 +74,35 @@ func GroupFactory__new_0
     return 0
 func GroupFactory__s_getInstance_0
     GroupFactory__clinit()
-    return GroupFactory__sget_instance()
+        return GroupFactory__sget_instance()
     return 0
     return 0
 func GroupFactory__m_getNextGroup_0 this_v
     l_group = 0
-    l_group = jr_aget(jgetf_objectArray(GroupFactory__uget_list(this_v)), GroupFactory__uget_index(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    GroupFactory__uset_index(this_v, ji((GroupFactory__uget_index(this_v) + 1)))
-    return l_group
+        l_group = jr_aget(jgetf_objectArray(GroupFactory__uget_list(this_v)), GroupFactory__uget_index(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        GroupFactory__uset_index(this_v, ji((GroupFactory__uget_index(this_v) + 1)))
+        return l_group
     return 0
     return 0
 func GroupFactory__m_getNextGroupByName_1__pS this_v, p_name
     l_name = 0
     l_group = 0
     l_name = p_name
-    l_group = jm_getNextGroup_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setName_1__hS(l_group, l_name)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_group
+        l_group = jm_getNextGroup_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setName_1__hS(l_group, l_name)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_group
     return 0
     return 0
-func GroupFactory__m_init_2__pIA this_v, p_groups, p_nameArray
+func GroupFactory__m_init_2__pIA__xshort_StringA this_v, p_groups, p_nameArray
     l_groups = 0
     l_nameArray = 0
     l_stringMaker = 0
@@ -112,51 +112,51 @@ func GroupFactory__m_init_2__pIA this_v, p_groups, p_nameArray
     l_name = 0
     l_groups = p_groups
     l_nameArray = p_nameArray
-    l_stringMaker = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_stringUtil = StringUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_TEAM = jr_str(jr_lit("jls_c421f4ced73caa42"))
-    jm_clear_0(GroupFactory__uget_list(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    GroupFactory__uset_index(this_v, 0)
-    l_size = jm_size_0(GroupFactory__uget_list(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_name = 0
-    while ((l_size < l_groups) != 0)
-        l_name = jgetf_EMPTY_STRING(l_stringUtil)
-        if ((l_size < jr_alen(l_nameArray)) != 0)
-            l_name = jr_aget(l_nameArray, l_size)
-            if (jexc != 0)
-                exit
-            ok
-        else
-            jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
-            if (jexc != 0)
-                exit
-            ok
-            l_name = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringMaker, l_TEAM), l_size))
-            if (jexc != 0)
-                exit
-            ok
-        ok
-        jm_add_1__hO(GroupFactory__uget_list(this_v), Group__new_2(l_name, jr_i16((ji((l_size + 3))))))
+        l_stringMaker = StringMaker__new_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_size = ji((l_size + 1))
-    end
-    if (jexc != 0)
-        return 0
-    ok
+        l_stringUtil = StringUtil__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_TEAM = jr_str(jr_lit("jls_c421f4ced73caa42"))
+        jm_clear_0(GroupFactory__uget_list(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        GroupFactory__uset_index(this_v, 0)
+        l_size = jm_size_0(GroupFactory__uget_list(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_name = 0
+        while ((l_size < l_groups) != 0)
+            l_name = jgetf_EMPTY_STRING(l_stringUtil)
+            if ((l_size < jr_alen(l_nameArray)) != 0)
+                l_name = jr_aget(l_nameArray, l_size)
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
+                if (jexc != 0)
+                    exit
+                ok
+                l_name = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringMaker, l_TEAM), l_size))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            jm_add_1__hO__xGroup(GroupFactory__uget_list(this_v), Group__new_2(l_name, jr_i16((ji((l_size + 3))))))
+            if (jexc != 0)
+                exit
+            ok
+            l_size = ji((l_size + 1))
+        end
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

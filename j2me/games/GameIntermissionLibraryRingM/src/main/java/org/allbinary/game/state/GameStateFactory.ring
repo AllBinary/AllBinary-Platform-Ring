@@ -61,13 +61,13 @@ func GameStateFactory__initFields this_v
     return 0
 func GameStateFactory__s_getInstance_0
     GameStateFactory__clinit()
-    if ((GameStateFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        GameStateFactory__sset_instance(GameStateFactory__new_0())
-        if (jexc != 0)
-            return 0
+        if ((GameStateFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            GameStateFactory__sset_instance(GameStateFactory__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return GameStateFactory__sget_instance()
+        return GameStateFactory__sget_instance()
     return 0
     return 0
 func GameStateFactory__init_0 this_v
@@ -78,7 +78,7 @@ func GameStateFactory__init_0 this_v
     GameStateFactory__initFields(this_v)
     return 0
     return 0
-func GameStateFactory__new_0
+func GameStateFactory__new_0 
     this_v = 0
     GameStateFactory__clinit()
     this_v = jnew(jcid_GameStateFactory, jsize_GameStateFactory)
@@ -91,7 +91,7 @@ func GameStateFactory__new_0
 func GameStateFactory__m_createGameState_1__pS this_v, p_name
     l_name = 0
     l_name = p_name
-    return GameState__new_2(l_name, ji((GameStateFactory__uset_index(this_v, ji((GameStateFactory__uget_index(this_v) + 1))) - 1)))
+        return GameState__new_2(l_name, ji((GameStateFactory__uset_index(this_v, ji((GameStateFactory__uget_index(this_v) + 1))) - 1)))
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

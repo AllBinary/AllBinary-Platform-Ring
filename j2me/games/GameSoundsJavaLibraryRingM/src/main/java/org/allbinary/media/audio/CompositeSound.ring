@@ -30,11 +30,11 @@ func CompositeSound__initFields this_v
 func CompositeSound__init_1 this_v, p_resource
     l_resource = 0
     l_resource = p_resource
-    Sound__init_1(this_v, l_resource)
-    if (jexc != 0)
-        return 0
-    ok
-    CompositeSound__initFields(this_v)
+        Sound__init_1(this_v, l_resource)
+        if (jexc != 0)
+            return 0
+        ok
+        CompositeSound__initFields(this_v)
     return 0
     return 0
 func CompositeSound__new_1 p_resource
@@ -48,10 +48,10 @@ func CompositeSound__new_1 p_resource
     return this_v
     return 0
 func CompositeSound__m_init_0 this_v
-    jm_setPlayerP_1__hO(this_v, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this_v)), 570))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setPlayerP_1__hO__xPlayerComposite(this_v, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this_v)), 570))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

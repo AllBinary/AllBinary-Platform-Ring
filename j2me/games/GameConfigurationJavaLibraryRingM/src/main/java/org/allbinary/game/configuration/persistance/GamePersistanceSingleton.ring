@@ -40,18 +40,18 @@ func GamePersistanceSingleton__initFields this_v
     return 0
 func GamePersistanceSingleton__s_getInstance_0
     GamePersistanceSingleton__clinit()
-    return GamePersistanceSingleton__sget_GAME_PERSISTANCE()
+        return GamePersistanceSingleton__sget_GAME_PERSISTANCE()
     return 0
     return 0
 func GamePersistanceSingleton__init_0 this_v
-    KeyValuePersistance__init_1(this_v, jgetf_SAVED_GAME_RECORD_ID(GamePersistanceStrings__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    GamePersistanceSingleton__initFields(this_v)
+        KeyValuePersistance__init_1(this_v, jgetf_SAVED_GAME_RECORD_ID(GamePersistanceStrings__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        GamePersistanceSingleton__initFields(this_v)
     return 0
     return 0
-func GamePersistanceSingleton__new_0
+func GamePersistanceSingleton__new_0 
     this_v = 0
     GamePersistanceSingleton__clinit()
     this_v = jnew(jcid_GamePersistanceSingleton, jsize_GamePersistanceSingleton)

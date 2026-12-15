@@ -40,7 +40,7 @@ func OpenGLFeatureUtil__initFields this_v
     return 0
 func OpenGLFeatureUtil__s_getInstance_0
     OpenGLFeatureUtil__clinit()
-    return OpenGLFeatureUtil__sget_instance()
+        return OpenGLFeatureUtil__sget_instance()
     return 0
     return 0
 func OpenGLFeatureUtil__init_0 this_v
@@ -51,7 +51,7 @@ func OpenGLFeatureUtil__init_0 this_v
     OpenGLFeatureUtil__initFields(this_v)
     return 0
     return 0
-func OpenGLFeatureUtil__new_0
+func OpenGLFeatureUtil__new_0 
     this_v = 0
     OpenGLFeatureUtil__clinit()
     this_v = jnew(jcid_OpenGLFeatureUtil, jsize_OpenGLFeatureUtil)
@@ -62,7 +62,7 @@ func OpenGLFeatureUtil__new_0
     return this_v
     return 0
 func OpenGLFeatureUtil__m_isAnyThreed_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 

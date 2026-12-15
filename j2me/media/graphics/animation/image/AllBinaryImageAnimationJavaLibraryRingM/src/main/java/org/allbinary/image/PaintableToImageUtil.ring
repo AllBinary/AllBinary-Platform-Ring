@@ -45,7 +45,7 @@ func PaintableToImageUtil__init_0 this_v
     ok
     return PaintableToImageUtil__initFields(this_v)
     return 0
-func PaintableToImageUtil__new_0
+func PaintableToImageUtil__new_0 
     this_v = 0
     PaintableToImageUtil__clinit()
     this_v = jnew(jcid_PaintableToImageUtil, jsize_PaintableToImageUtil)
@@ -65,19 +65,19 @@ func PaintableToImageUtil__s_getImage_3__pOII p_paintableInterface, p_width, p_h
     l_paintableInterface = p_paintableInterface
     l_width = p_width
     l_height = p_height
-    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(PaintableToImageUtil__sget_instance()), l_width, l_height)
-    if (jexc != 0)
-        return 0
-    ok
-    l_graphics = jm_getGraphics_0(l_image)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_paint_1__hO(l_paintableInterface, l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_image
+        l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(PaintableToImageUtil__sget_instance()), l_width, l_height)
+        if (jexc != 0)
+            return 0
+        ok
+        l_graphics = jm_getGraphics_0(l_image)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_paint_1__hO__xGraphics(l_paintableInterface, l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_image
     return 0
     return 0
 

@@ -90,27 +90,27 @@ func PlayerGameNotificationHud__init_4 this_v, p_location, p_direction, p_buffer
     l_direction = p_direction
     l_bufferZone = p_bufferZone
     l_basicColor = p_basicColor
-    GameNotificationHud__init_4(this_v, l_location, l_direction, l_bufferZone, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    PlayerGameNotificationHud__initFields(this_v)
-    PlayerGameNotificationHud__uset_circularIndexUtil(this_v, CircularIndexUtil__s_createInstance_1__hI(0))
-    if (jexc != 0)
-        return 0
-    ok
-    l_gameNotificationEventHandler = GameNotificationEventHandler__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_removeAllListeners_0(l_gameNotificationEventHandler)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addListenerInterface_1__hO(l_gameNotificationEventHandler, this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        GameNotificationHud__init_4(this_v, l_location, l_direction, l_bufferZone, l_basicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        PlayerGameNotificationHud__initFields(this_v)
+        PlayerGameNotificationHud__uset_circularIndexUtil(this_v, CircularIndexUtil__s_createInstance_1__hI(0))
+        if (jexc != 0)
+            return 0
+        ok
+        l_gameNotificationEventHandler = GameNotificationEventHandler__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_removeAllListeners_0(l_gameNotificationEventHandler)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addListenerInterface_1__hO(l_gameNotificationEventHandler, this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PlayerGameNotificationHud__new_4 p_location, p_direction, p_bufferZone, p_basicColor
@@ -123,55 +123,55 @@ func PlayerGameNotificationHud__new_4 p_location, p_direction, p_bufferZone, p_b
     ok
     return this_v
     return 0
-func PlayerGameNotificationHud__m_updateMeasurement_1__pO this_v, p_graphics
+func PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_font = 0
     l_e = 0
     l_logUtil = 0
     l_commonStrings = 0
     l_graphics = p_graphics
-    while 1
-        GameNotificationHud__m_updateMeasurement_1__hO(this_v, l_graphics)
-        if (jexc != 0)
+        while 1
+            GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(this_v, l_graphics)
+            if (jexc != 0)
+                exit
+            ok
+            l_font = jm_getFont_0(l_graphics)
+            if (jexc != 0)
+                exit
+            ok
+            PlayerGameNotificationHud__uset_width(this_v, jm_stringWidth_1__hS(l_font, PlayerGameNotificationHud__uget_string(this_v)))
+            if (jexc != 0)
+                exit
+            ok
+            jm_process_0(PlayerGameNotificationHud__uget_processor(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            PlayerGameNotificationHud__uset_processor(this_v, Processor__s_getInstance_0())
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_logUtil = LogUtil__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_UPDATE(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        l_font = jm_getFont_0(l_graphics)
-        if (jexc != 0)
-            exit
-        ok
-        PlayerGameNotificationHud__uset_width(this_v, jm_stringWidth_1__hS(l_font, PlayerGameNotificationHud__uget_string(this_v)))
-        if (jexc != 0)
-            exit
-        ok
-        jm_process_0(PlayerGameNotificationHud__uget_processor(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        PlayerGameNotificationHud__uset_processor(this_v, Processor__s_getInstance_0())
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_logUtil = LogUtil__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        l_commonStrings = CommonStrings__s_getInstance_0()
-        if (jexc != 0)
-            return 0
-        ok
-        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_UPDATE(l_commonStrings), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func PlayerGameNotificationHud__m_getPoint_2__pII this_v, p_x, p_y
@@ -179,22 +179,22 @@ func PlayerGameNotificationHud__m_getPoint_2__pII this_v, p_x, p_y
     l_y = 0
     l_x = p_x
     l_y = p_y
-    PlayerGameNotificationHud__uset_point(this_v, CustomGPoint__s_getInstance3_2__hII(0, 0))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setX_1__hI(PlayerGameNotificationHud__uget_point(this_v), l_x)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setY_1__hI(PlayerGameNotificationHud__uget_point(this_v), l_y)
-    if (jexc != 0)
-        return 0
-    ok
-    return PlayerGameNotificationHud__uget_point(this_v)
+        PlayerGameNotificationHud__uset_point(this_v, CustomGPoint__s_getInstance3_2__hII(0, 0))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setX_1__hI(PlayerGameNotificationHud__uget_point(this_v), l_x)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setY_1__hI(PlayerGameNotificationHud__uget_point(this_v), l_y)
+        if (jexc != 0)
+            return 0
+        ok
+        return PlayerGameNotificationHud__uget_point(this_v)
     return 0
     return 0
-func PlayerGameNotificationHud__m_add_4__pSOOO this_v, p_string, p_seconds, p_basicColor, p_permanent
+func PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean this_v, p_string, p_seconds, p_basicColor, p_permanent
     l_string = 0
     l_seconds = 0
     l_basicColor = 0
@@ -203,171 +203,171 @@ func PlayerGameNotificationHud__m_add_4__pSOOO this_v, p_string, p_seconds, p_ba
     l_seconds = p_seconds
     l_basicColor = p_basicColor
     l_permanent = p_permanent
-    if (jm_booleanValue_0(l_permanent) != 0)
-        if ((PlayerGameNotificationHud__uget_lastString(this_v) != l_string) != 0)
-            PlayerGameNotificationHud__uset_lastString(this_v, l_string)
-            jm_putF_3__hSOS(PlayerGameNotificationHud__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), PlayerGameNotificationHud__uget_PERMANENT_GAME_NOTIFICATION(this_v)), l_string)), this_v, jgetf_ADD(PlayerGameNotificationHud__uget_commonStrings(this_v)))
+        if (jm_booleanValue_0(l_permanent) != 0)
+            if ((PlayerGameNotificationHud__uget_lastString(this_v) != l_string) != 0)
+                PlayerGameNotificationHud__uset_lastString(this_v, l_string)
+                jm_putF_3__hSOS(PlayerGameNotificationHud__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), PlayerGameNotificationHud__uget_PERMANENT_GAME_NOTIFICATION(this_v)), l_string)), this_v, jgetf_ADD(PlayerGameNotificationHud__uget_commonStrings(this_v)))
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
+            jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_permanentGameNotification(this_v), l_string, l_seconds, l_basicColor)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_setSize_1__hI(PlayerGameNotificationHud__uget_circularIndexUtil(this_v), jm_getSize_0(PlayerGameNotificationHud__uget_permanentGameNotification(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_gameNotification(this_v), l_string, l_seconds, l_basicColor)
             if (jexc != 0)
                 return 0
             ok
         ok
-        jm_add_3__hSOO(PlayerGameNotificationHud__uget_permanentGameNotification(this_v), l_string, l_seconds, l_basicColor)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_setSize_1__hI(PlayerGameNotificationHud__uget_circularIndexUtil(this_v), jm_getSize_0(PlayerGameNotificationHud__uget_permanentGameNotification(this_v)))
-        if (jexc != 0)
-            return 0
-        ok
-    else
-        jm_add_3__hSOO(PlayerGameNotificationHud__uget_gameNotification(this_v), l_string, l_seconds, l_basicColor)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 func PlayerGameNotificationHud__m_processTick_0 this_v
     l_gameAdState = 0
-    if (jm_isTime_1__hL(PlayerGameNotificationHud__uget_timeDelayHelper(this_v), jgetf_startTime(PlayerGameNotificationHud__uget_gameTickTimeDelayHelper(this_v))) != 0)
-        l_gameAdState = jm_getCurrentInstance_0(GameAdStateFactory__s_getInstance_0())
-        if (jexc != 0)
-            return 0
-        ok
-        if (jm_isShowingAtLocation_1__hI(l_gameAdState, jm_getLocation_0(this_v)) != 0)
-            PlayerGameNotificationHud__uset_offsetY(this_v, ((-54)))
-        else
-            PlayerGameNotificationHud__uset_offsetY(this_v, 0)
-        ok
-        if ((jm_getSize_0(PlayerGameNotificationHud__uget_gameNotification(this_v)) > 0) != 0)
-            jm_setAndRemove_0(this_v)
+        if (jm_isTime_1__hL(PlayerGameNotificationHud__uget_timeDelayHelper(this_v), jgetf_startTime(PlayerGameNotificationHud__uget_gameTickTimeDelayHelper(this_v))) != 0)
+            l_gameAdState = jm_getCurrentInstance_0(GameAdStateFactory__s_getInstance_0())
             if (jexc != 0)
                 return 0
             ok
-        but ((jm_getSize_0(PlayerGameNotificationHud__uget_permanentGameNotification(this_v)) > 0) != 0)
-            jm_setNextUnremoveable_0(this_v)
-            if (jexc != 0)
-                return 0
+            if (jm_isShowingAtLocation_1__hI(l_gameAdState, jm_getLocation_0(this_v)) != 0)
+                PlayerGameNotificationHud__uset_offsetY(this_v, ((-54)))
+            else
+                PlayerGameNotificationHud__uset_offsetY(this_v, 0)
             ok
-        else
-            PlayerGameNotificationHud__uset_string(this_v, PlayerGameNotificationHud__uget_EMPTY_STRING(this_v))
+            if ((jm_getSize_0(PlayerGameNotificationHud__uget_gameNotification(this_v)) > 0) != 0)
+                jm_setAndRemove_0(this_v)
+                if (jexc != 0)
+                    return 0
+                ok
+            but ((jm_getSize_0(PlayerGameNotificationHud__uget_permanentGameNotification(this_v)) > 0) != 0)
+                jm_setNextUnremoveable_0(this_v)
+                if (jexc != 0)
+                    return 0
+                ok
+            else
+                PlayerGameNotificationHud__uset_string(this_v, PlayerGameNotificationHud__uget_EMPTY_STRING(this_v))
+            ok
         ok
-    ok
     return 0
     return 0
 func PlayerGameNotificationHud__m_setAndRemove_0 this_v
-    PlayerGameNotificationHud__uset_string(this_v, jm_removeAt_1__hI(jgetf_stringList(PlayerGameNotificationHud__uget_gameNotification(this_v)), 0))
-    if (jexc != 0)
-        return 0
-    ok
-    PlayerGameNotificationHud__uset_processor(this_v, PlayerGameNotificationHud__uget_setAndRemoveProcessor(this_v))
+        PlayerGameNotificationHud__uset_string(this_v, jm_removeAt_1__hI(jgetf_stringList(PlayerGameNotificationHud__uget_gameNotification(this_v)), 0))
+        if (jexc != 0)
+            return 0
+        ok
+        PlayerGameNotificationHud__uset_processor(this_v, PlayerGameNotificationHud__uget_setAndRemoveProcessor(this_v))
     return 0
     return 0
 func PlayerGameNotificationHud__m_setAndRemoveProcess_0 this_v
     l_time = 0
     l_iTime = 0
-    jm_setX_1__hI(this_v, jishr((ji((jm_getLastWidth_0(PlayerGameNotificationHud__uget_displayInfo(this_v)) - PlayerGameNotificationHud__uget_width(this_v)))), 1))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setX_1__hI(PlayerGameNotificationHud__uget_point(this_v), jm_getX_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setY_1__hI(PlayerGameNotificationHud__uget_point(this_v), jm_getY_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_time = jm_removeAt_1__hI(jgetf_timeList(PlayerGameNotificationHud__uget_gameNotification(this_v)), 0)
-    if (jexc != 0)
-        return 0
-    ok
-    l_iTime = ji(jr_imul(jm_intValue_0(l_time), 1000))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_iTime = 0) != 0)
-        l_iTime = 500
-    ok
-    jsetf_delay(PlayerGameNotificationHud__uget_timeDelayHelper(this_v), l_iTime)
-    jm_setBasicColorP_1__hO(this_v, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this_v)), 0))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setX_1__hI(this_v, jishr((ji((jm_getLastWidth_0(PlayerGameNotificationHud__uget_displayInfo(this_v)) - PlayerGameNotificationHud__uget_width(this_v)))), 1))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setX_1__hI(PlayerGameNotificationHud__uget_point(this_v), jm_getX_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setY_1__hI(PlayerGameNotificationHud__uget_point(this_v), jm_getY_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_time = jm_removeAt_1__hI(jgetf_timeList(PlayerGameNotificationHud__uget_gameNotification(this_v)), 0)
+        if (jexc != 0)
+            return 0
+        ok
+        l_iTime = ji(jr_imul(jm_intValue_0(l_time), 1000))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_iTime = 0) != 0)
+            l_iTime = 500
+        ok
+        jsetf_delay(PlayerGameNotificationHud__uget_timeDelayHelper(this_v), l_iTime)
+        jm_setBasicColorP_1__hO__xBasicColor(this_v, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this_v)), 0))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PlayerGameNotificationHud__m_setNextUnremoveable_0 this_v
     l_index = 0
-    l_index = jm_getIndex_0(PlayerGameNotificationHud__uget_circularIndexUtil(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    PlayerGameNotificationHud__uset_string(this_v, jr_aget(jgetf_objectArray(jgetf_stringList(PlayerGameNotificationHud__uget_permanentGameNotification(this_v))), l_index))
-    if (jexc != 0)
-        return 0
-    ok
-    PlayerGameNotificationHud__uset_processor(this_v, PlayerGameNotificationHud__uget_nextUnremoveableProcessor(this_v))
+        l_index = jm_getIndex_0(PlayerGameNotificationHud__uget_circularIndexUtil(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        PlayerGameNotificationHud__uset_string(this_v, jr_aget(jgetf_objectArray(jgetf_stringList(PlayerGameNotificationHud__uget_permanentGameNotification(this_v))), l_index))
+        if (jexc != 0)
+            return 0
+        ok
+        PlayerGameNotificationHud__uset_processor(this_v, PlayerGameNotificationHud__uget_nextUnremoveableProcessor(this_v))
     return 0
     return 0
 func PlayerGameNotificationHud__m_setNextUnremoveableProcess_0 this_v
     l_index = 0
     l_time = 0
-    l_index = jm_getIndex_0(PlayerGameNotificationHud__uget_circularIndexUtil(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setX_1__hI(this_v, jishr((ji((jm_getLastWidth_0(PlayerGameNotificationHud__uget_displayInfo(this_v)) - PlayerGameNotificationHud__uget_width(this_v)))), 1))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setX_1__hI(PlayerGameNotificationHud__uget_point(this_v), jm_getX_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setY_1__hI(PlayerGameNotificationHud__uget_point(this_v), jm_getY_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_time = jr_aget(jgetf_objectArray(jgetf_timeList(PlayerGameNotificationHud__uget_permanentGameNotification(this_v))), l_index)
-    if (jexc != 0)
-        return 0
-    ok
-    jsetf_delay(PlayerGameNotificationHud__uget_timeDelayHelper(this_v), ji(jr_imul(jm_intValue_0(l_time), 1000)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setBasicColorP_1__hO(this_v, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this_v))), l_index))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_next_0(PlayerGameNotificationHud__uget_circularIndexUtil(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        l_index = jm_getIndex_0(PlayerGameNotificationHud__uget_circularIndexUtil(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setX_1__hI(this_v, jishr((ji((jm_getLastWidth_0(PlayerGameNotificationHud__uget_displayInfo(this_v)) - PlayerGameNotificationHud__uget_width(this_v)))), 1))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setX_1__hI(PlayerGameNotificationHud__uget_point(this_v), jm_getX_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setY_1__hI(PlayerGameNotificationHud__uget_point(this_v), jm_getY_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_time = jr_aget(jgetf_objectArray(jgetf_timeList(PlayerGameNotificationHud__uget_permanentGameNotification(this_v))), l_index)
+        if (jexc != 0)
+            return 0
+        ok
+        jsetf_delay(PlayerGameNotificationHud__uget_timeDelayHelper(this_v), ji(jr_imul(jm_intValue_0(l_time), 1000)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setBasicColorP_1__hO__xBasicColor(this_v, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this_v))), l_index))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_next_0(PlayerGameNotificationHud__uget_circularIndexUtil(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PlayerGameNotificationHud__m_clear_0 this_v
-    jm_clear_0(PlayerGameNotificationHud__uget_gameNotification(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_clear_0(PlayerGameNotificationHud__uget_permanentGameNotification(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_clear_0(PlayerGameNotificationHud__uget_gameNotification(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_clear_0(PlayerGameNotificationHud__uget_permanentGameNotification(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PlayerGameNotificationHud__m_paint_1__pO this_v, p_graphics
+func PlayerGameNotificationHud__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_process_1__hO(PlayerGameNotificationHud__uget_myFontProcessor(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    GameNotificationHud__m_paintString_2__hOS(this_v, l_graphics, PlayerGameNotificationHud__uget_string(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        GameNotificationHud__m_paintString_2__hOS__xGraphics_String(this_v, l_graphics, PlayerGameNotificationHud__uget_string(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

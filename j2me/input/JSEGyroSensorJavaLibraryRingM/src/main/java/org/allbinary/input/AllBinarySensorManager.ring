@@ -53,13 +53,13 @@ func AllBinarySensorManager__initFields this_v
     return 0
 func AllBinarySensorManager__s_getInstance_0
     AllBinarySensorManager__clinit()
-    if ((AllBinarySensorManager__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        AllBinarySensorManager__sset_instance(AllBinarySensorManager__new_0())
-        if (jexc != 0)
-            return 0
+        if ((AllBinarySensorManager__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            AllBinarySensorManager__sset_instance(AllBinarySensorManager__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return AllBinarySensorManager__sget_instance()
+        return AllBinarySensorManager__sget_instance()
     return 0
     return 0
 func AllBinarySensorManager__init_0 this_v
@@ -70,7 +70,7 @@ func AllBinarySensorManager__init_0 this_v
     AllBinarySensorManager__initFields(this_v)
     return 0
     return 0
-func AllBinarySensorManager__new_0
+func AllBinarySensorManager__new_0 
     this_v = 0
     AllBinarySensorManager__clinit()
     this_v = jnew(jcid_AllBinarySensorManager, jsize_AllBinarySensorManager)
@@ -84,7 +84,7 @@ func AllBinarySensorManager__m_init_0 this_v
     return 0
     return 0
 func AllBinarySensorManager__m_getSensorNamesList_0 this_v
-    return AllBinarySensorManager__uget_list(this_v)
+        return AllBinarySensorManager__uget_list(this_v)
     return 0
     return 0
 func AllBinarySensorManager__m_shutdown_0 this_v

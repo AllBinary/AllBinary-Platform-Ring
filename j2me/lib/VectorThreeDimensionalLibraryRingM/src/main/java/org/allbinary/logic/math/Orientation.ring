@@ -70,19 +70,19 @@ func Orientation__s_getInstance_3__pIII p_yaw, p_pitch, p_roll
     l_yaw = p_yaw
     l_pitch = p_pitch
     l_roll = p_roll
-    jm_setint_1__hI(jgetf_yaw(Orientation__sget_SINGLETON()), l_yaw)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setint_1__hI(jgetf_pitch(Orientation__sget_SINGLETON()), l_pitch)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setint_1__hI(jgetf_roll(Orientation__sget_SINGLETON()), l_roll)
-    if (jexc != 0)
-        return 0
-    ok
-    return Orientation__sget_SINGLETON()
+        jm_setint_1__hI(jgetf_yaw(Orientation__sget_SINGLETON()), l_yaw)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setint_1__hI(jgetf_pitch(Orientation__sget_SINGLETON()), l_pitch)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setint_1__hI(jgetf_roll(Orientation__sget_SINGLETON()), l_roll)
+        if (jexc != 0)
+            return 0
+        ok
+        return Orientation__sget_SINGLETON()
     return 0
     return 0
 func Orientation__init_3 this_v, p_yaw, p_pitch, p_roll
@@ -97,18 +97,18 @@ func Orientation__init_3 this_v, p_yaw, p_pitch, p_roll
         return 0
     ok
     Orientation__initFields(this_v)
-    jm_setint_1__hI(Orientation__uget_yaw(this_v), l_yaw)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setint_1__hI(Orientation__uget_pitch(this_v), l_pitch)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setint_1__hI(Orientation__uget_roll(this_v), l_roll)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setint_1__hI(Orientation__uget_yaw(this_v), l_yaw)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setint_1__hI(Orientation__uget_pitch(this_v), l_pitch)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setint_1__hI(Orientation__uget_roll(this_v), l_roll)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func Orientation__new_3 p_yaw, p_pitch, p_roll
@@ -123,35 +123,35 @@ func Orientation__new_3 p_yaw, p_pitch, p_roll
     return 0
 func Orientation__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_dd5a19c51bdd02fd")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_0(Orientation__uget_yaw(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_ca73bb63edab88e5")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_0(Orientation__uget_pitch(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_9f2bcbbae71b9106")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_0(Orientation__uget_roll(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_dd5a19c51bdd02fd")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(Orientation__uget_yaw(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_ca73bb63edab88e5")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(Orientation__uget_pitch(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_9f2bcbbae71b9106")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(Orientation__uget_roll(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

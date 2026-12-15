@@ -35,7 +35,7 @@ func NoCacheableFactory__init_0 this_v
     NoCacheableFactory__initFields(this_v)
     return 0
     return 0
-func NoCacheableFactory__new_0
+func NoCacheableFactory__new_0 
     this_v = 0
     NoCacheableFactory__clinit()
     this_v = jnew(jcid_NoCacheableFactory, jsize_NoCacheableFactory)
@@ -45,13 +45,13 @@ func NoCacheableFactory__new_0
     ok
     return this_v
     return 0
-func NoCacheableFactory__m_getInstance_1__pO this_v, p_key
+func NoCacheableFactory__m_getInstance_1__pO__xAny this_v, p_key
     l_key = 0
     l_key = p_key
-    jthrow(Exception__new_1(jr_str(jr_lit("jls_f9f5b0c7570a42cd"))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jr_str(jr_lit("jls_f9f5b0c7570a42cd"))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

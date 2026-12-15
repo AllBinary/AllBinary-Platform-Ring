@@ -35,7 +35,7 @@ func TerrainEventFactory__init_0 this_v
     TerrainEventFactory__initFields(this_v)
     return 0
     return 0
-func TerrainEventFactory__new_0
+func TerrainEventFactory__new_0 
     this_v = 0
     TerrainEventFactory__clinit()
     this_v = jnew(jcid_TerrainEventFactory, jsize_TerrainEventFactory)
@@ -46,7 +46,7 @@ func TerrainEventFactory__new_0
     return this_v
     return 0
 func TerrainEventFactory__m_getInstance_0 this_v
-    return TerrainEvent__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
+        return TerrainEvent__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
     return 0
     return 0
 

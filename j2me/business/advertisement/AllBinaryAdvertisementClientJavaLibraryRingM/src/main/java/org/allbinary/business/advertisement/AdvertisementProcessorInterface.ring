@@ -34,7 +34,7 @@ func AdvertisementProcessorInterface__init_0 this_v
     ok
     return AdvertisementProcessorInterface__initFields(this_v)
     return 0
-func AdvertisementProcessorInterface__new_0
+func AdvertisementProcessorInterface__new_0 
     this_v = 0
     AdvertisementProcessorInterface__clinit()
     this_v = jnew(jcid_AdvertisementProcessorInterface, jsize_AdvertisementProcessorInterface)

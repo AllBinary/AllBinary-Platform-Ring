@@ -38,8 +38,8 @@ func CacheType__init_2 this_v, p_vendor, p_type
         return 0
     ok
     CacheType__initFields(this_v)
-    CacheType__uset_vendor(this_v, l_vendor)
-    CacheType__uset_type(this_v, l_type)
+        CacheType__uset_vendor(this_v, l_vendor)
+        CacheType__uset_type(this_v, l_type)
     return 0
     return 0
 func CacheType__new_2 p_vendor, p_type
@@ -53,36 +53,36 @@ func CacheType__new_2 p_vendor, p_type
     return this_v
     return 0
 func CacheType__m_getVendor_0 this_v
-    return CacheType__uget_vendor(this_v)
+        return CacheType__uget_vendor(this_v)
     return 0
     return 0
 func CacheType__m_getType_0 this_v
-    return CacheType__uget_type(this_v)
+        return CacheType__uget_type(this_v)
     return 0
     return 0
 func CacheType__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_fd3a0b9b387cdf1c")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getVendor_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0af29f8e15d2fad5")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getType_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_fd3a0b9b387cdf1c")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1(l_stringBuffer, jr_strOf(jm_getVendor_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0af29f8e15d2fad5")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1(l_stringBuffer, jr_strOf(jm_getType_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

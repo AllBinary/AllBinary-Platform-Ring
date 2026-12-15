@@ -28,14 +28,14 @@ func OptimizedAllBinaryCollisionLayerManager__initFields this_v
     return 0
     return 0
 func OptimizedAllBinaryCollisionLayerManager__init_0 this_v
-    LayerManager__init_1(this_v, LayerManagerNoDebug__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    OptimizedAllBinaryCollisionLayerManager__initFields(this_v)
+        LayerManager__init_1(this_v, LayerManagerNoDebug__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        OptimizedAllBinaryCollisionLayerManager__initFields(this_v)
     return 0
     return 0
-func OptimizedAllBinaryCollisionLayerManager__new_0
+func OptimizedAllBinaryCollisionLayerManager__new_0 
     this_v = 0
     OptimizedAllBinaryCollisionLayerManager__clinit()
     this_v = jnew(jcid_OptimizedAllBinaryCollisionLayerManager, jsize_OptimizedAllBinaryCollisionLayerManager)

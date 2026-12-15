@@ -129,7 +129,7 @@ func OpenGLFeatureFactory__initFields this_v
     return 0
 func OpenGLFeatureFactory__s_getInstance_0
     OpenGLFeatureFactory__clinit()
-    return OpenGLFeatureFactory__sget_instance()
+        return OpenGLFeatureFactory__sget_instance()
     return 0
     return 0
 func OpenGLFeatureFactory__init_0 this_v
@@ -140,7 +140,7 @@ func OpenGLFeatureFactory__init_0 this_v
     OpenGLFeatureFactory__initFields(this_v)
     return 0
     return 0
-func OpenGLFeatureFactory__new_0
+func OpenGLFeatureFactory__new_0 
     this_v = 0
     OpenGLFeatureFactory__clinit()
     this_v = jnew(jcid_OpenGLFeatureFactory, jsize_OpenGLFeatureFactory)

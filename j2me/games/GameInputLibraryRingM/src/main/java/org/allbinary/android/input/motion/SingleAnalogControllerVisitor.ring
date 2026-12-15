@@ -36,7 +36,7 @@ func SingleAnalogControllerVisitor__init_1 this_v, p_playerInputId
         return 0
     ok
     SingleAnalogControllerVisitor__initFields(this_v)
-    SingleAnalogControllerVisitor__uset_playerInputId(this_v, l_playerInputId)
+        SingleAnalogControllerVisitor__uset_playerInputId(this_v, l_playerInputId)
     return 0
     return 0
 func SingleAnalogControllerVisitor__new_1 p_playerInputId
@@ -49,20 +49,20 @@ func SingleAnalogControllerVisitor__new_1 p_playerInputId
     ok
     return this_v
     return 0
-func SingleAnalogControllerVisitor__m_process_2__pOO this_v, p_allbinaryLayerManager, p_analogLocationInputProcessor
+func SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor this_v, p_allbinaryLayerManager, p_analogLocationInputProcessor
     l_allbinaryLayerManager = 0
     l_analogLocationInputProcessor = 0
     l_analogLocationInput = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_analogLocationInputProcessor = p_analogLocationInputProcessor
-    l_analogLocationInput = jm_getInstanceForPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), SingleAnalogControllerVisitor__uget_playerInputId(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
-    if (jexc != 0)
-        return 0
-    ok
+        l_analogLocationInput = jm_getInstanceForPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), SingleAnalogControllerVisitor__uget_playerInputId(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

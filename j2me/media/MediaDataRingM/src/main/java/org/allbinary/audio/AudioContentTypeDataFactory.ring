@@ -65,7 +65,7 @@ func AudioContentTypeDataFactory__initFields this_v
     return 0
 func AudioContentTypeDataFactory__s_getInstance_0
     AudioContentTypeDataFactory__clinit()
-    return AudioContentTypeDataFactory__sget_instance()
+        return AudioContentTypeDataFactory__sget_instance()
     return 0
     return 0
 func AudioContentTypeDataFactory__init_0 this_v
@@ -76,7 +76,7 @@ func AudioContentTypeDataFactory__init_0 this_v
     AudioContentTypeDataFactory__initFields(this_v)
     return 0
     return 0
-func AudioContentTypeDataFactory__new_0
+func AudioContentTypeDataFactory__new_0 
     this_v = 0
     AudioContentTypeDataFactory__clinit()
     this_v = jnew(jcid_AudioContentTypeDataFactory, jsize_AudioContentTypeDataFactory)

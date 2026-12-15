@@ -46,7 +46,7 @@ func NoPlayer__init_0 this_v
     NoPlayer__initFields(this_v)
     return 0
     return 0
-func NoPlayer__new_0
+func NoPlayer__new_0 
     this_v = 0
     NoPlayer__clinit()
     this_v = jnew(jcid_NoPlayer, jsize_NoPlayer)
@@ -60,17 +60,17 @@ func NoPlayer__m_close_0 this_v
     return 0
     return 0
 func NoPlayer__m_getContentType_0 this_v
-    return jgetf_NULL_STRING(StringUtil__s_getInstance_0())
+        return jgetf_NULL_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 func NoPlayer__m_getControl_1__pS this_v, p_controlType
     l_controlType = 0
     l_controlType = p_controlType
-    return NullControl__new_0()
+        return NullControl__new_0()
     return 0
     return 0
 func NoPlayer__m_getControls_0 this_v
-    return jr_newArray(0)
+        return jr_newArray(0)
     return 0
     return 0
 

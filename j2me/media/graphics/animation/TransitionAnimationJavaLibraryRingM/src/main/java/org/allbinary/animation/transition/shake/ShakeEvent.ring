@@ -35,7 +35,7 @@ func ShakeEvent__init_0 this_v
     ShakeEvent__initFields(this_v)
     return 0
     return 0
-func ShakeEvent__new_0
+func ShakeEvent__new_0 
     this_v = 0
     ShakeEvent__clinit()
     this_v = jnew(jcid_ShakeEvent, jsize_ShakeEvent)

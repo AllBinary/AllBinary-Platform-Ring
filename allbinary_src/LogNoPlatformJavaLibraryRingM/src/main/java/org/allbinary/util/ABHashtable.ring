@@ -30,11 +30,11 @@ func ABHashtable__initFields this_v
 func ABHashtable__init_1 this_v, p_initialCapacity
     l_initialCapacity = 0
     l_initialCapacity = p_initialCapacity
-    Hashtable__init_1(this_v, l_initialCapacity)
-    if (jexc != 0)
-        return 0
-    ok
-    ABHashtable__initFields(this_v)
+        Hashtable__init_1(this_v, l_initialCapacity)
+        if (jexc != 0)
+            return 0
+        ok
+        ABHashtable__initFields(this_v)
     return 0
     return 0
 func ABHashtable__new_1 p_initialCapacity
@@ -48,14 +48,14 @@ func ABHashtable__new_1 p_initialCapacity
     return this_v
     return 0
 func ABHashtable__init_0 this_v
-    Hashtable__init_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    ABHashtable__initFields(this_v)
+        Hashtable__init_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        ABHashtable__initFields(this_v)
     return 0
     return 0
-func ABHashtable__new_0
+func ABHashtable__new_0 
     this_v = 0
     ABHashtable__clinit()
     this_v = jnew(jcid_ABHashtable, jsize_ABHashtable)

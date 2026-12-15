@@ -50,7 +50,7 @@ func LockedResources__init_0 this_v
     ok
     return LockedResources__initFields(this_v)
     return 0
-func LockedResources__new_0
+func LockedResources__new_0 
     this_v = 0
     LockedResources__clinit()
     this_v = jnew(jcid_LockedResources, jsize_LockedResources)
@@ -62,7 +62,7 @@ func LockedResources__new_0
     return 0
 func LockedResources__s_getInstance_0
     LockedResources__clinit()
-    return LockedResources__sget_instance()
+        return LockedResources__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

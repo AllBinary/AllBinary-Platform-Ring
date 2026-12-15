@@ -50,7 +50,7 @@ func ColorTemperatureUtil__init_0 this_v
     ok
     return ColorTemperatureUtil__initFields(this_v)
     return 0
-func ColorTemperatureUtil__new_0
+func ColorTemperatureUtil__new_0 
     this_v = 0
     ColorTemperatureUtil__clinit()
     this_v = jnew(jcid_ColorTemperatureUtil, jsize_ColorTemperatureUtil)
@@ -62,30 +62,30 @@ func ColorTemperatureUtil__new_0
     return 0
 func ColorTemperatureUtil__s_getInstance_0
     ColorTemperatureUtil__clinit()
-    return ColorTemperatureUtil__sget_instance()
+        return ColorTemperatureUtil__sget_instance()
     return 0
     return 0
 func ColorTemperatureUtil__m_getBasicColor_1__pI this_v, p_thirdTemp
     l_thirdTemp = 0
     l_basicColor = 0
     l_thirdTemp = p_thirdTemp
-    l_basicColor = jgetf_RED(ColorTemperatureUtil__uget_basicColorFactory(this_v))
-    if ((l_thirdTemp > 3700) != 0)
-        l_basicColor = jgetf_PURPLE(ColorTemperatureUtil__uget_basicColorFactory(this_v))
-    but ((l_thirdTemp > 3200) != 0)
-        l_basicColor = jgetf_BLUE(ColorTemperatureUtil__uget_basicColorFactory(this_v))
-    but ((l_thirdTemp > 2700) != 0)
-        l_basicColor = jgetf_PUCE(ColorTemperatureUtil__uget_basicColorFactory(this_v))
-    but ((l_thirdTemp > 2200) != 0)
-        l_basicColor = jgetf_WHITE(ColorTemperatureUtil__uget_basicColorFactory(this_v))
-    but ((l_thirdTemp > 1700) != 0)
-        l_basicColor = jgetf_GREEN(ColorTemperatureUtil__uget_basicColorFactory(this_v))
-    but ((l_thirdTemp > 1200) != 0)
-        l_basicColor = jgetf_YELLOW(ColorTemperatureUtil__uget_basicColorFactory(this_v))
-    but ((l_thirdTemp > 700) != 0)
-        l_basicColor = jgetf_ORANGE(ColorTemperatureUtil__uget_basicColorFactory(this_v))
-    ok
-    return l_basicColor
+        l_basicColor = jgetf_RED(ColorTemperatureUtil__uget_basicColorFactory(this_v))
+        if ((l_thirdTemp > 3700) != 0)
+            l_basicColor = jgetf_PURPLE(ColorTemperatureUtil__uget_basicColorFactory(this_v))
+        but ((l_thirdTemp > 3200) != 0)
+            l_basicColor = jgetf_BLUE(ColorTemperatureUtil__uget_basicColorFactory(this_v))
+        but ((l_thirdTemp > 2700) != 0)
+            l_basicColor = jgetf_PUCE(ColorTemperatureUtil__uget_basicColorFactory(this_v))
+        but ((l_thirdTemp > 2200) != 0)
+            l_basicColor = jgetf_WHITE(ColorTemperatureUtil__uget_basicColorFactory(this_v))
+        but ((l_thirdTemp > 1700) != 0)
+            l_basicColor = jgetf_GREEN(ColorTemperatureUtil__uget_basicColorFactory(this_v))
+        but ((l_thirdTemp > 1200) != 0)
+            l_basicColor = jgetf_YELLOW(ColorTemperatureUtil__uget_basicColorFactory(this_v))
+        but ((l_thirdTemp > 700) != 0)
+            l_basicColor = jgetf_ORANGE(ColorTemperatureUtil__uget_basicColorFactory(this_v))
+        ok
+        return l_basicColor
     return 0
     return 0
 

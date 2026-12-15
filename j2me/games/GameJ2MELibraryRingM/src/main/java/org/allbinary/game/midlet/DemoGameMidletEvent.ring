@@ -33,12 +33,12 @@ func DemoGameMidletEvent__init_2 this_v, p_anyType, p_demoGameMidletState
     l_demoGameMidletState = 0
     l_anyType = p_anyType
     l_demoGameMidletState = p_demoGameMidletState
-    AllBinaryEventObject__init_1(this_v, l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
-    DemoGameMidletEvent__initFields(this_v)
-    DemoGameMidletEvent__uset_demoGameMidletState(this_v, l_demoGameMidletState)
+        AllBinaryEventObject__init_1(this_v, l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
+        DemoGameMidletEvent__initFields(this_v)
+        DemoGameMidletEvent__uset_demoGameMidletState(this_v, l_demoGameMidletState)
     return 0
     return 0
 func DemoGameMidletEvent__new_2 p_anyType, p_demoGameMidletState
@@ -51,23 +51,23 @@ func DemoGameMidletEvent__new_2 p_anyType, p_demoGameMidletState
     ok
     return this_v
     return 0
-func DemoGameMidletEvent__m_init_1__pO this_v, p_anyType
+func DemoGameMidletEvent__m_init_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    jm_setSource_1__hO(this_v, l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setSource_1__hO__xAny(this_v, l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func DemoGameMidletEvent__m_setDemoGameMidletState_1__pO this_v, p_demoGameMidletState
+func DemoGameMidletEvent__m_setDemoGameMidletState_1__pO__xDemoGameMidletState this_v, p_demoGameMidletState
     l_demoGameMidletState = 0
     l_demoGameMidletState = p_demoGameMidletState
-    DemoGameMidletEvent__uset_demoGameMidletState(this_v, l_demoGameMidletState)
+        DemoGameMidletEvent__uset_demoGameMidletState(this_v, l_demoGameMidletState)
     return 0
     return 0
 func DemoGameMidletEvent__m_getDemoGameMidletState_0 this_v
-    return DemoGameMidletEvent__uget_demoGameMidletState(this_v)
+        return DemoGameMidletEvent__uget_demoGameMidletState(this_v)
     return 0
     return 0
 

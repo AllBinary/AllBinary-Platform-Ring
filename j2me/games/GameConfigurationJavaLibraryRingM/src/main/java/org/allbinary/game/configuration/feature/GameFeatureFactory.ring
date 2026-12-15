@@ -105,7 +105,7 @@ func GameFeatureFactory__initFields this_v
     return 0
 func GameFeatureFactory__s_getInstance_0
     GameFeatureFactory__clinit()
-    return GameFeatureFactory__sget_instance()
+        return GameFeatureFactory__sget_instance()
     return 0
     return 0
 func GameFeatureFactory__init_0 this_v
@@ -116,7 +116,7 @@ func GameFeatureFactory__init_0 this_v
     GameFeatureFactory__initFields(this_v)
     return 0
     return 0
-func GameFeatureFactory__new_0
+func GameFeatureFactory__new_0 
     this_v = 0
     GameFeatureFactory__clinit()
     this_v = jnew(jcid_GameFeatureFactory, jsize_GameFeatureFactory)

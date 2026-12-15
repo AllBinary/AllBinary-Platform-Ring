@@ -50,7 +50,7 @@ func AndroidInfoFactory__init_0 this_v
     ok
     return AndroidInfoFactory__initFields(this_v)
     return 0
-func AndroidInfoFactory__new_0
+func AndroidInfoFactory__new_0 
     this_v = 0
     AndroidInfoFactory__clinit()
     this_v = jnew(jcid_AndroidInfoFactory, jsize_AndroidInfoFactory)
@@ -62,11 +62,11 @@ func AndroidInfoFactory__new_0
     return 0
 func AndroidInfoFactory__s_getInstance_0
     AndroidInfoFactory__clinit()
-    return AndroidInfoFactory__sget_instance()
+        return AndroidInfoFactory__sget_instance()
     return 0
     return 0
 func AndroidInfoFactory__m_getVersion_0 this_v
-    return AndroidInfoFactory__uget_version(this_v)
+        return AndroidInfoFactory__uget_version(this_v)
     return 0
     return 0
 

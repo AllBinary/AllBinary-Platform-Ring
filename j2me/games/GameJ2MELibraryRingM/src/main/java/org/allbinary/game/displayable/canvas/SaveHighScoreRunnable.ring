@@ -42,8 +42,8 @@ func SaveHighScoreRunnable__init_2 this_v, p_isLast, p_textBox
         return 0
     ok
     SaveHighScoreRunnable__initFields(this_v)
-    SaveHighScoreRunnable__uset_isLast(this_v, l_isLast)
-    SaveHighScoreRunnable__uset_textBox(this_v, l_textBox)
+        SaveHighScoreRunnable__uset_isLast(this_v, l_isLast)
+        SaveHighScoreRunnable__uset_textBox(this_v, l_textBox)
     return 0
     return 0
 func SaveHighScoreRunnable__new_2 p_isLast, p_textBox
@@ -60,43 +60,43 @@ func SaveHighScoreRunnable__m_run_0 this_v
     l_logUtil = 0
     l_e = 0
     l_commonStrings = 0
-    l_logUtil = LogUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    while 1
-        if (SaveHighScoreRunnable__uget_isLast(this_v) != 0)
-            jm_submit_0(SaveHighScoreRunnable__uget_textBox(this_v))
-            if (jexc != 0)
-                exit
+        l_logUtil = LogUtil__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        while 1
+            if (SaveHighScoreRunnable__uget_isLast(this_v) != 0)
+                jm_submit_0(SaveHighScoreRunnable__uget_textBox(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                jm_saveHighScore_0(SaveHighScoreRunnable__uget_textBox(this_v))
+                if (jexc != 0)
+                    exit
+                ok
             ok
-        else
-            jm_saveHighScore_0(SaveHighScoreRunnable__uget_textBox(this_v))
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0)
-                exit
+                return 0
+            ok
+            jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_d972d20c69bbc75d")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_end_0(SaveHighScoreRunnable__uget_progressCanvas(this_v))
+            if (jexc != 0)
+                return 0
             ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_d972d20c69bbc75d")), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_end_0(SaveHighScoreRunnable__uget_progressCanvas(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

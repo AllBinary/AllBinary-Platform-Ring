@@ -50,7 +50,7 @@ func AbPathUtil__init_0 this_v
     ok
     return AbPathUtil__initFields(this_v)
     return 0
-func AbPathUtil__new_0
+func AbPathUtil__new_0 
     this_v = 0
     AbPathUtil__clinit()
     this_v = jnew(jcid_AbPathUtil, jsize_AbPathUtil)
@@ -62,7 +62,7 @@ func AbPathUtil__new_0
     return 0
 func AbPathUtil__s_getInstance_0
     AbPathUtil__clinit()
-    return AbPathUtil__sget_instance()
+        return AbPathUtil__sget_instance()
     return 0
     return 0
 

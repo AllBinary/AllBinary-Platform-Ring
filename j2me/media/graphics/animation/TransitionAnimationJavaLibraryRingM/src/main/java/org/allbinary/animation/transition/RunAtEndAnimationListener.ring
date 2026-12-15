@@ -36,7 +36,7 @@ func RunAtEndAnimationListener__init_1 this_v, p_runnable
         return 0
     ok
     RunAtEndAnimationListener__initFields(this_v)
-    RunAtEndAnimationListener__uset_runnable(this_v, l_runnable)
+        RunAtEndAnimationListener__uset_runnable(this_v, l_runnable)
     return 0
     return 0
 func RunAtEndAnimationListener__new_1 p_runnable

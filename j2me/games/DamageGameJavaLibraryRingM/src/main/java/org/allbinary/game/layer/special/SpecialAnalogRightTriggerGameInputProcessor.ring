@@ -30,11 +30,11 @@ func SpecialAnalogRightTriggerGameInputProcessor__initFields this_v
 func SpecialAnalogRightTriggerGameInputProcessor__init_1 this_v, p_collidableDestroyableDamageableLayer
     l_collidableDestroyableDamageableLayer = 0
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
-    SpecialGameInputProcessor__init_1(this_v, l_collidableDestroyableDamageableLayer)
-    if (jexc != 0)
-        return 0
-    ok
-    SpecialAnalogRightTriggerGameInputProcessor__initFields(this_v)
+        SpecialGameInputProcessor__init_1(this_v, l_collidableDestroyableDamageableLayer)
+        if (jexc != 0)
+            return 0
+        ok
+        SpecialAnalogRightTriggerGameInputProcessor__initFields(this_v)
     return 0
     return 0
 func SpecialAnalogRightTriggerGameInputProcessor__new_1 p_collidableDestroyableDamageableLayer
@@ -47,17 +47,17 @@ func SpecialAnalogRightTriggerGameInputProcessor__new_1 p_collidableDestroyableD
     ok
     return this_v
     return 0
-func SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI this_v, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue
+func SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int this_v, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue
     l_allbinaryLayerManager = 0
     l_gameKeyEvent = 0
     l_yAnalogValue = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     l_yAnalogValue = p_yAnalogValue
-    jm_rightTrigger_3__hOOI(SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this_v), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_rightTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int(SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this_v), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

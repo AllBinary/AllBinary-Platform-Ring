@@ -54,7 +54,7 @@ func DrawStringUtil__init_0 this_v
     ok
     return DrawStringUtil__initFields(this_v)
     return 0
-func DrawStringUtil__new_0
+func DrawStringUtil__new_0 
     this_v = 0
     DrawStringUtil__clinit()
     this_v = jnew(jcid_DrawStringUtil, jsize_DrawStringUtil)
@@ -66,10 +66,10 @@ func DrawStringUtil__new_0
     return 0
 func DrawStringUtil__s_getInstance_0
     DrawStringUtil__clinit()
-    return DrawStringUtil__sget_instance()
+        return DrawStringUtil__sget_instance()
     return 0
     return 0
-func DrawStringUtil__m_drawCenterString_6__pOSIIII this_v, p_graphics, p_string, p_offset, p_length, p_x, p_y
+func DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int this_v, p_graphics, p_string, p_offset, p_length, p_x, p_y
     l_graphics = 0
     l_string = 0
     l_offset = 0
@@ -84,31 +84,31 @@ func DrawStringUtil__m_drawCenterString_6__pOSIIII this_v, p_graphics, p_string,
     l_length = p_length
     l_x = p_x
     l_y = p_y
-    l_width = (jishr(jm_substringWidth_3__hSII(jm_getFont_0(l_graphics), l_string, l_offset, l_length), 1))
-    if (jexc != 0)
-        return 0
-    ok
-    while 1
-        jm_drawSubstring_6__hSIIIII(l_graphics, l_string, l_offset, l_length, ji((l_x - l_width)), l_y, DrawStringUtil__uget_anchor(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_3d7cb6d791ef2780"))), jm_length_0(l_string)), jr_str(jr_lit("jls_e3cfa42ac0496608"))), l_offset), jr_str(jr_lit("jls_f7085a9b10151385"))), l_length)), this_v, jr_str(jr_lit("jls_73dbe26990b33831")))
+        l_width = (jishr(jm_substringWidth_3__hSII(jm_getFont_0(l_graphics), l_string, l_offset, l_length), 1))
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
+        while 1
+            jm_drawSubstring_6__hSIIIII(l_graphics, l_string, l_offset, l_length, ji((l_x - l_width)), l_y, DrawStringUtil__uget_anchor(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_3d7cb6d791ef2780"))), jm_length_0(l_string)), jr_str(jr_lit("jls_e3cfa42ac0496608"))), l_offset), jr_str(jr_lit("jls_f7085a9b10151385"))), l_length)), this_v, jr_str(jr_lit("jls_73dbe26990b33831")))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func DrawStringUtil__m_drawCenterStrings_6__pOAIIII this_v, p_graphics, p_stringArray, p_maxWidth, p_charHeight, p_x, p_y
+func DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int this_v, p_graphics, p_stringArray, p_maxWidth, p_charHeight, p_x, p_y
     l_graphics = 0
     l_stringArray = 0
     l_maxWidth = 0
@@ -125,80 +125,80 @@ func DrawStringUtil__m_drawCenterStrings_6__pOAIIII this_v, p_graphics, p_string
     l_offset = 0
     l_currentLength = 0
     l_size = 0
-    jtmp_1 = 0
+    jtmp_N69927 = 0
     l_graphics = p_graphics
     l_stringArray = p_stringArray
     l_maxWidth = p_maxWidth
     l_charHeight = p_charHeight
     l_x = p_x
     l_y = p_y
-    l_extraLines = 0
-    l_index = 0
-    jfirst_N69122 = 1
-    while 1
-        if (not (jfirst_N69122 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N69122 = 0
-        if (not ((l_index < jr_alen(l_stringArray)) != 0))
-            exit
-        ok
-        l_string = jr_aget(l_stringArray, l_index)
-        if (jexc != 0)
-            exit
-        ok
-        if ((l_string != DrawStringUtil__uget_EMPTY_STRING(this_v)) != 0)
-            l_width = jm_stringWidth_1__hS(jm_getFont_0(l_graphics), l_string)
+        l_extraLines = 0
+        l_index = 0
+        jfirst_N69122 = 1
+        while 1
+            if (not (jfirst_N69122 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N69122 = 0
+            if (not ((l_index < jr_alen(l_stringArray)) != 0))
+                exit
+            ok
+            l_string = jr_aget(l_stringArray, l_index)
             if (jexc != 0)
                 exit
             ok
-            l_minTotalLines = 1
-            if ((l_width > l_maxWidth) != 0)
-                l_minTotalLines = ji(((jidiv(l_width, l_maxWidth)) + 1))
-            ok
-            l_linePortion = jidiv(jm_length_0(l_string), l_minTotalLines)
-            if (jexc != 0)
-                exit
-            ok
-            l_offset = 0
-            l_currentLength = l_linePortion
-            l_size = jm_length_0(l_string)
-            if (jexc != 0)
-                exit
-            ok
-            while ((l_offset < l_size) != 0)
-                if ((ji((l_offset + l_currentLength)) > l_size) != 0)
-                    l_currentLength = ji((l_size - l_offset))
-                ok
-                if ((ji((l_offset + l_currentLength)) != l_size) != 0)
-                    while ((((l_currentLength > 0) != 0) and ((jm_charAt_1__hI(jr_aget(l_stringArray, l_index), ji((l_offset + l_currentLength))) != 32) != 0)) != 0)
-                        l_currentLength = ji((l_currentLength - 1))
-                    end
-                    if (jexc != 0)
-                        exit
-                    ok
-                    if ((l_currentLength <= 4) != 0)
-                        l_currentLength = l_linePortion
-                    ok
-                ok
-                jtmp_1 = l_extraLines
-                l_extraLines = ji(l_extraLines + 1)
-                jm_drawCenterString_6__hOSIIII(this_v, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(jr_imul((ji((l_index + jtmp_1))), l_charHeight))))))
+            if ((l_string != DrawStringUtil__uget_EMPTY_STRING(this_v)) != 0)
+                l_width = jm_stringWidth_1__hS(jm_getFont_0(l_graphics), l_string)
                 if (jexc != 0)
                     exit
                 ok
-                l_offset = ji((l_offset + l_currentLength))
+                l_minTotalLines = 1
+                if ((l_width > l_maxWidth) != 0)
+                    l_minTotalLines = ji(((jidiv(l_width, l_maxWidth)) + 1))
+                ok
+                l_linePortion = jidiv(jm_length_0(l_string), l_minTotalLines)
+                if (jexc != 0)
+                    exit
+                ok
+                l_offset = 0
                 l_currentLength = l_linePortion
-            end
-            if (jexc != 0)
-                exit
+                l_size = jm_length_0(l_string)
+                if (jexc != 0)
+                    exit
+                ok
+                while ((l_offset < l_size) != 0)
+                    if ((ji((l_offset + l_currentLength)) > l_size) != 0)
+                        l_currentLength = ji((l_size - l_offset))
+                    ok
+                    if ((ji((l_offset + l_currentLength)) != l_size) != 0)
+                        while ((((l_currentLength > 0) != 0) and ((jm_charAt_1__hI(jr_aget(l_stringArray, l_index), ji((l_offset + l_currentLength))) != 32) != 0)) != 0)
+                            l_currentLength = ji((l_currentLength - 1))
+                        end
+                        if (jexc != 0)
+                            exit
+                        ok
+                        if ((l_currentLength <= 4) != 0)
+                            l_currentLength = l_linePortion
+                        ok
+                    ok
+                    jtmp_N69927 = l_extraLines
+                    l_extraLines = ji(l_extraLines + 1)
+                    jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(this_v, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(jr_imul((ji((l_index + jtmp_N69927))), l_charHeight))))))
+                    if (jexc != 0)
+                        exit
+                    ok
+                    l_offset = ji((l_offset + l_currentLength))
+                    l_currentLength = l_linePortion
+                end
+                if (jexc != 0)
+                    exit
+                ok
+                l_extraLines = ji((l_extraLines - 1))
             ok
-            l_extraLines = ji((l_extraLines - 1))
+        end
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

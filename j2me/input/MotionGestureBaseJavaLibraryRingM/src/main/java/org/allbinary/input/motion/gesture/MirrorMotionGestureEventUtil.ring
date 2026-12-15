@@ -45,13 +45,13 @@ func MirrorMotionGestureEventUtil__init_0 this_v
         return 0
     ok
     MirrorMotionGestureEventUtil__initFields(this_v)
-    MirrorMotionGestureEventUtil__uset_motionEventCircularPool(this_v, MotionEventCircularPool__s_createPool_1__hI(Integer__sget_MAX_VALUE()))
-    if (jexc != 0)
-        return 0
-    ok
+        MirrorMotionGestureEventUtil__uset_motionEventCircularPool(this_v, MotionEventCircularPool__s_createPool_1__hI(Integer__sget_MAX_VALUE()))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func MirrorMotionGestureEventUtil__new_0
+func MirrorMotionGestureEventUtil__new_0 
     this_v = 0
     MirrorMotionGestureEventUtil__clinit()
     this_v = jnew(jcid_MirrorMotionGestureEventUtil, jsize_MirrorMotionGestureEventUtil)
@@ -61,7 +61,7 @@ func MirrorMotionGestureEventUtil__new_0
     ok
     return this_v
     return 0
-func MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI this_v, p_motionGestureEvent, p_halfWidth
+func MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int this_v, p_motionGestureEvent, p_halfWidth
     l_motionGestureEvent = 0
     l_halfWidth = 0
     l_event = 0
@@ -72,39 +72,39 @@ func MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI this_v, p_motionGestu
     l_mirroredCurrentPoint = 0
     l_motionGestureEvent = p_motionGestureEvent
     l_halfWidth = p_halfWidth
-    l_event = jm_getInstance_1__hU(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this_v), jm_getMotionGesture_0(l_motionGestureEvent))
-    if (jexc != 0)
-        return 0
-    ok
-    l_previousNewX = jm_getNewX_2__hII(this_v, jm_getX_0(jm_getPreviousPoint_0(l_motionGestureEvent)), l_halfWidth)
-    if (jexc != 0)
-        return 0
-    ok
-    l_currentNewX = jm_getNewX_2__hII(this_v, jm_getX_0(jm_getCurrentPoint_0(l_motionGestureEvent)), l_halfWidth)
-    if (jexc != 0)
-        return 0
-    ok
-    l_pointFactory = PointFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_mirroredPreviousPoint = jm_createXY_2__hII(l_pointFactory, l_previousNewX, jm_getY_0(jm_getPreviousPoint_0(l_motionGestureEvent)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_mirroredCurrentPoint = jm_createXY_2__hII(l_pointFactory, l_currentNewX, jm_getY_0(jm_getCurrentPoint_0(l_motionGestureEvent)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setPreviousPoint_1__hO(l_event, l_mirroredPreviousPoint)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setCurrentPoint_1__hO(l_event, l_mirroredCurrentPoint)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_event
+        l_event = jm_getInstance_1__hU(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this_v), jm_getMotionGesture_0(l_motionGestureEvent))
+        if (jexc != 0)
+            return 0
+        ok
+        l_previousNewX = jm_getNewX_2__hII(this_v, jm_getX_0(jm_getPreviousPoint_0(l_motionGestureEvent)), l_halfWidth)
+        if (jexc != 0)
+            return 0
+        ok
+        l_currentNewX = jm_getNewX_2__hII(this_v, jm_getX_0(jm_getCurrentPoint_0(l_motionGestureEvent)), l_halfWidth)
+        if (jexc != 0)
+            return 0
+        ok
+        l_pointFactory = PointFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_mirroredPreviousPoint = jm_createXY_2__hII(l_pointFactory, l_previousNewX, jm_getY_0(jm_getPreviousPoint_0(l_motionGestureEvent)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_mirroredCurrentPoint = jm_createXY_2__hII(l_pointFactory, l_currentNewX, jm_getY_0(jm_getCurrentPoint_0(l_motionGestureEvent)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setPreviousPoint_1__hO__xGPoint(l_event, l_mirroredPreviousPoint)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setCurrentPoint_1__hO__xGPoint(l_event, l_mirroredCurrentPoint)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_event
     return 0
     return 0
 func MirrorMotionGestureEventUtil__m_getNewX_2__pII this_v, p_x, p_halfWidth
@@ -113,18 +113,18 @@ func MirrorMotionGestureEventUtil__m_getNewX_2__pII this_v, p_x, p_halfWidth
     l_newX = 0
     l_x = p_x
     l_halfWidth = p_halfWidth
-    l_newX = 0
-    if ((l_x > l_halfWidth) != 0)
-        l_newX = ji((l_halfWidth - (ji((l_x - l_halfWidth)))))
-    else
-        l_newX = ji((l_halfWidth + (ji((l_halfWidth - l_x)))))
-    ok
-    return l_newX
+        l_newX = 0
+        if ((l_x > l_halfWidth) != 0)
+            l_newX = ji((l_halfWidth - (ji((l_x - l_halfWidth)))))
+        else
+            l_newX = ji((l_halfWidth + (ji((l_halfWidth - l_x)))))
+        ok
+        return l_newX
     return 0
     return 0
 func MirrorMotionGestureEventUtil__s_getInstance_0
     MirrorMotionGestureEventUtil__clinit()
-    return MirrorMotionGestureEventUtil__sget_instance()
+        return MirrorMotionGestureEventUtil__sget_instance()
     return 0
     return 0
 

@@ -46,7 +46,7 @@ func FeaturedAnimationInterfaceFactoryInterfaceFactory__init_0 this_v
     FeaturedAnimationInterfaceFactoryInterfaceFactory__initFields(this_v)
     return 0
     return 0
-func FeaturedAnimationInterfaceFactoryInterfaceFactory__new_0
+func FeaturedAnimationInterfaceFactoryInterfaceFactory__new_0 
     this_v = 0
     FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit()
     this_v = jnew(jcid_FeaturedAnimationInterfaceFactoryInterfaceFactory, jsize_FeaturedAnimationInterfaceFactoryInterfaceFactory)
@@ -58,13 +58,13 @@ func FeaturedAnimationInterfaceFactoryInterfaceFactory__new_0
     return 0
 func FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0
     FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit()
-    return FeaturedAnimationInterfaceFactoryInterfaceFactory__sget_INSTANCE()
+        return FeaturedAnimationInterfaceFactoryInterfaceFactory__sget_INSTANCE()
     return 0
     return 0
 func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS this_v, p_resource
     l_resource = 0
     l_resource = p_resource
-    return jm_getRectangleXY_3__hSII(this_v, l_resource, 0, 0)
+        return jm_getRectangleXY_3__hSII(this_v, l_resource, 0, 0)
     return 0
     return 0
 func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII this_v, p_resource, p_x, p_y
@@ -76,71 +76,71 @@ func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII
     l_scale = 0
     l_size = 0
     l_index = 0
-    jfirst_N69182 = 0
+    jfirst_N69194 = 0
     l_featureInterface = 0
     l_rectangle = 0
     l_resource = p_resource
     l_x = p_x
     l_y = p_y
-    l_pointFactory = PointFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_list = jm_getList_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_scale = jm_intValue_0(jm_getValue_0(jgetf_SCALE(GameConfigurationCentral__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jm_size_0(jm_getList_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N69182 = 1
-    while 1
-        if (not (jfirst_N69182 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N69182 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index)
+        l_pointFactory = PointFactory__s_getInstance_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if (jm_isFeature_0(l_featureInterface) != 0)
-            l_rectangle = jm_getRectangle_1__hS(l_featureInterface, l_resource)
+        l_list = jm_getList_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        l_scale = jm_intValue_0(jm_getValue_0(jgetf_SCALE(GameConfigurationCentral__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        l_size = jm_size_0(jm_getList_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_index = 0
+        jfirst_N69194 = 1
+        while 1
+            if (not (jfirst_N69194 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N69194 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index)
             if (jexc != 0)
                 exit
             ok
-            if ((l_rectangle != RectangleFactory__sget_SINGLETON()) != 0)
-                return Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, l_x, l_y), (jishr((ji(jr_imul(jm_getWidth_0(l_rectangle), l_scale))), 1)), (jishr((ji(jr_imul(jm_getHeight_0(l_rectangle), l_scale))), 1)))
+            if (jm_isFeature_0(l_featureInterface) != 0)
+                l_rectangle = jm_getRectangle_1__hS(l_featureInterface, l_resource)
+                if (jexc != 0)
+                    exit
+                ok
+                if ((l_rectangle != RectangleFactory__sget_SINGLETON()) != 0)
+                    return Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, l_x, l_y), (jishr((ji(jr_imul(jm_getWidth_0(l_rectangle), l_scale))), 1)), (jishr((ji(jr_imul(jm_getHeight_0(l_rectangle), l_scale))), 1)))
+                ok
             ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_8215c40b63a9be63"))), l_resource))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_8215c40b63a9be63"))), l_resource))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getProcedural_1__pS this_v, p_resource
     l_resource = 0
     l_resource = p_resource
-    return jm_getBasicAnimationInterfaceFactoryInstance_1__hS(this_v, l_resource)
+        return jm_getBasicAnimationInterfaceFactoryInstance_1__hS(this_v, l_resource)
     return 0
     return 0
 func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_get_1__pS this_v, p_resource
     l_resource = 0
     l_resource = p_resource
-    return jm_getBasicAnimationInterfaceFactoryInstance_1__hS(this_v, l_resource)
+        return jm_getBasicAnimationInterfaceFactoryInstance_1__hS(this_v, l_resource)
     return 0
     return 0
 func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceFactoryInstance_1__pS this_v, p_resource
@@ -151,7 +151,7 @@ func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInter
     l_featureInterface = 0
     l_animationInterfaceFactoryInterface = 0
     l_index = 0
-    jfirst_N70174 = 0
+    jfirst_N70186 = 0
     l_NO_ANIMATION_AVAILABLE_FROM = 0
     l_FOR_FACTORIES = 0
     l_FOR_RESOURCE = 0
@@ -159,132 +159,33 @@ func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInter
     l_RESOURCES_LABEL = 0
     l_stringBuffer = 0
     l_size2 = 0
-    jfirst_N71419 = 0
-    jfirst_N71660 = 0
-    jfirst_N70538 = 0
+    jfirst_N71431 = 0
+    jfirst_N71672 = 0
+    jfirst_N70550 = 0
     l_result = 0
     l_resource = p_resource
-    l_list = jm_getList_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_resourceTypeAvailableList = BasicArrayListD__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jm_size_0(jm_getList_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_featureInterface = 0
-    l_animationInterfaceFactoryInterface = 0
-    l_index = 0
-    jfirst_N70174 = 1
-    while 1
-        if (not (jfirst_N70174 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N70174 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index)
-        if (jexc != 0)
-            exit
-        ok
-        if (jm_isFeature_0(l_featureInterface) != 0)
-            jm_add_1__hO(l_resourceTypeAvailableList, l_featureInterface)
-            if (jexc != 0)
-                exit
-            ok
-            l_animationInterfaceFactoryInterface = jm_getBasicAnimationInterfaceFactoryInstance_1__hS(l_featureInterface, l_resource)
-            if (jexc != 0)
-                exit
-            ok
-            if ((l_animationInterfaceFactoryInterface != NullAnimationFactory__sget_NULL_NOT_FOR_USE_ANIMATION_FACTORY()) != 0)
-                return l_animationInterfaceFactoryInterface
-            ok
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_size_0(l_resourceTypeAvailableList) > 0) != 0)
-        l_NO_ANIMATION_AVAILABLE_FROM = jr_str(jr_lit("jls_ab3e0d6712a3b14b"))
-        l_FOR_FACTORIES = jr_str(jr_lit("jls_95e7c45bdcb8a5db"))
-        l_FOR_RESOURCE = jr_str(jr_lit("jls_0894972ffb621a1c"))
-        l_HAS_KEY = jr_str(jr_lit("jls_c4ca70fb57ab5714"))
-        l_RESOURCES_LABEL = jr_str(jr_lit("jls_353f4abc1b5ca1ad"))
-        l_stringBuffer = StringMaker__new_0()
+        l_list = jm_getList_0(this_v)
         if (jexc != 0)
             return 0
         ok
-        jm_append_1__hS(l_stringBuffer, l_NO_ANIMATION_AVAILABLE_FROM)
+        l_resourceTypeAvailableList = BasicArrayListD__new_0()
         if (jexc != 0)
             return 0
         ok
-        jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_resourceTypeAvailableList))
+        l_size = jm_size_0(jm_getList_0(this_v))
         if (jexc != 0)
             return 0
         ok
-        jm_append_1__hS(l_stringBuffer, jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0()))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_appendint_1__hI(l_stringBuffer, l_size)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_append_1__hS(l_stringBuffer, l_FOR_FACTORIES)
-        if (jexc != 0)
-            return 0
-        ok
-        l_size2 = jm_size_0(l_resourceTypeAvailableList)
-        if (jexc != 0)
-            return 0
-        ok
+        l_featureInterface = 0
+        l_animationInterfaceFactoryInterface = 0
         l_index = 0
-        jfirst_N71419 = 1
+        jfirst_N70186 = 1
         while 1
-            if (not (jfirst_N71419 != 0))
+            if (not (jfirst_N70186 != 0))
                 l_index = ji((l_index + 1))
             ok
-            jfirst_N71419 = 0
-            if (not ((l_index < l_size2) != 0))
-                exit
-            ok
-            jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_get_1__hI(l_resourceTypeAvailableList, l_index)))
-            if (jexc != 0)
-                exit
-            ok
-            jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(CommonSeps__s_getInstance_0()))
-            if (jexc != 0)
-                exit
-            ok
-        end
-        if (jexc != 0)
-            return 0
-        ok
-        jm_append_1__hS(l_stringBuffer, l_FOR_RESOURCE)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_append_1__hS(l_stringBuffer, l_resource)
-        if (jexc != 0)
-            return 0
-        ok
-        l_index = 0
-        jfirst_N71660 = 1
-        while 1
-            if (not (jfirst_N71660 != 0))
-                l_index = ji((l_index + 1))
-            ok
-            jfirst_N71660 = 0
+            jfirst_N70186 = 0
             if (not ((l_index < l_size) != 0))
-                exit
-            ok
-            jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
-            if (jexc != 0)
                 exit
             ok
             l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -292,75 +193,174 @@ func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInter
                 exit
             ok
             if (jm_isFeature_0(l_featureInterface) != 0)
-                jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_featureInterface))
+                jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(l_resourceTypeAvailableList, l_featureInterface)
                 if (jexc != 0)
                     exit
                 ok
-                jm_append_1__hS(l_stringBuffer, l_HAS_KEY)
+                l_animationInterfaceFactoryInterface = jm_getBasicAnimationInterfaceFactoryInstance_1__hS(l_featureInterface, l_resource)
                 if (jexc != 0)
                     exit
                 ok
-                jm_appendint_1__hI(l_stringBuffer, jm_size_0(jm_getHashtable_0(l_featureInterface)))
-                if (jexc != 0)
-                    exit
-                ok
-                jm_append_1__hS(l_stringBuffer, l_RESOURCES_LABEL)
-                if (jexc != 0)
-                    exit
+                if ((l_animationInterfaceFactoryInterface != NullAnimationFactory__sget_NULL_NOT_FOR_USE_ANIMATION_FACTORY()) != 0)
+                    return l_animationInterfaceFactoryInterface
                 ok
             ok
         end
         if (jexc != 0)
             return 0
         ok
-        jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)))
-        if (jexc != 0)
-            return 0
-        ok
-    else
-        l_stringBuffer = StringMaker__new_0()
-        if (jexc != 0)
-            return 0
-        ok
-        l_index = 0
-        jfirst_N70538 = 1
-        while 1
-            if (not (jfirst_N70538 != 0))
-                l_index = ji((l_index + 1))
-            ok
-            jfirst_N70538 = 0
-            if (not ((l_index < l_size) != 0))
-                exit
-            ok
-            l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index)
+        if ((jm_size_0(l_resourceTypeAvailableList) > 0) != 0)
+            l_NO_ANIMATION_AVAILABLE_FROM = jr_str(jr_lit("jls_ab3e0d6712a3b14b"))
+            l_FOR_FACTORIES = jr_str(jr_lit("jls_95e7c45bdcb8a5db"))
+            l_FOR_RESOURCE = jr_str(jr_lit("jls_0894972ffb621a1c"))
+            l_HAS_KEY = jr_str(jr_lit("jls_c4ca70fb57ab5714"))
+            l_RESOURCES_LABEL = jr_str(jr_lit("jls_353f4abc1b5ca1ad"))
+            l_stringBuffer = StringMaker__new_0()
             if (jexc != 0)
-                exit
+                return 0
             ok
-            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_featureInterface))
+            jm_append_1__hS(l_stringBuffer, l_NO_ANIMATION_AVAILABLE_FROM)
             if (jexc != 0)
-                exit
+                return 0
             ok
-            jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+            jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_resourceTypeAvailableList))
             if (jexc != 0)
-                exit
+                return 0
             ok
-        end
-        if (jexc != 0)
-            return 0
+            jm_append_1__hS(l_stringBuffer, jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0()))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_appendint_1__hI(l_stringBuffer, l_size)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, l_FOR_FACTORIES)
+            if (jexc != 0)
+                return 0
+            ok
+            l_size2 = jm_size_0(l_resourceTypeAvailableList)
+            if (jexc != 0)
+                return 0
+            ok
+            l_index = 0
+            jfirst_N71431 = 1
+            while 1
+                if (not (jfirst_N71431 != 0))
+                    l_index = ji((l_index + 1))
+                ok
+                jfirst_N71431 = 0
+                if (not ((l_index < l_size2) != 0))
+                    exit
+                ok
+                jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_get_1__hI(l_resourceTypeAvailableList, l_index)))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(CommonSeps__s_getInstance_0()))
+                if (jexc != 0)
+                    exit
+                ok
+            end
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, l_FOR_RESOURCE)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, l_resource)
+            if (jexc != 0)
+                return 0
+            ok
+            l_index = 0
+            jfirst_N71672 = 1
+            while 1
+                if (not (jfirst_N71672 != 0))
+                    l_index = ji((l_index + 1))
+                ok
+                jfirst_N71672 = 0
+                if (not ((l_index < l_size) != 0))
+                    exit
+                ok
+                jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
+                if (jexc != 0)
+                    exit
+                ok
+                l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index)
+                if (jexc != 0)
+                    exit
+                ok
+                if (jm_isFeature_0(l_featureInterface) != 0)
+                    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(StringUtil__s_getInstance_0(), l_featureInterface))
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_append_1__hS(l_stringBuffer, l_HAS_KEY)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_appendint_1__hI(l_stringBuffer, jm_size_0(jm_getHashtable_0(l_featureInterface)))
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_append_1__hS(l_stringBuffer, l_RESOURCES_LABEL)
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+            end
+            if (jexc != 0)
+                return 0
+            ok
+            jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            l_stringBuffer = StringMaker__new_0()
+            if (jexc != 0)
+                return 0
+            ok
+            l_index = 0
+            jfirst_N70550 = 1
+            while 1
+                if (not (jfirst_N70550 != 0))
+                    l_index = ji((l_index + 1))
+                ok
+                jfirst_N70550 = 0
+                if (not ((l_index < l_size) != 0))
+                    exit
+                ok
+                l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_append_1__hS(l_stringBuffer, jm_toString_0(l_featureInterface))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+                if (jexc != 0)
+                    exit
+                ok
+            end
+            if (jexc != 0)
+                return 0
+            ok
+            l_result = jm_toString_0(l_stringBuffer)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+            if (jexc != 0)
+                return 0
+            ok
+            jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c349902d88999355"))), l_resource), jr_str(jr_lit("jls_7dfb4bb1c6ff70f2"))), l_result))))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        l_result = jm_toString_0(l_stringBuffer)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-        if (jexc != 0)
-            return 0
-        ok
-        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c349902d88999355"))), l_resource), jr_str(jr_lit("jls_7dfb4bb1c6ff70f2"))), l_result))))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

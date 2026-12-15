@@ -48,7 +48,7 @@ func ScreenInfo__init_0 this_v
     ok
     return ScreenInfo__initFields(this_v)
     return 0
-func ScreenInfo__new_0
+func ScreenInfo__new_0 
     this_v = 0
     ScreenInfo__clinit()
     this_v = jnew(jcid_ScreenInfo, jsize_ScreenInfo)
@@ -60,7 +60,7 @@ func ScreenInfo__new_0
     return 0
 func ScreenInfo__s_getInstance_0
     ScreenInfo__clinit()
-    return ScreenInfo__sget_instance()
+        return ScreenInfo__sget_instance()
     return 0
     return 0
 

@@ -86,7 +86,7 @@ func NullUtil__init_0 this_v
     ok
     return NullUtil__initFields(this_v)
     return 0
-func NullUtil__new_0
+func NullUtil__new_0 
     this_v = 0
     NullUtil__clinit()
     this_v = jnew(jcid_NullUtil, jsize_NullUtil)
@@ -98,7 +98,7 @@ func NullUtil__new_0
     return 0
 func NullUtil__s_getInstance_0
     NullUtil__clinit()
-    return NullUtil__sget_instance()
+        return NullUtil__sget_instance()
     return 0
     return 0
 

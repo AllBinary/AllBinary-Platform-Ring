@@ -45,52 +45,52 @@ func ReleaseTouchInputToGameKeyEventAction__initFields this_v
     return 0
 func ReleaseTouchInputToGameKeyEventAction__s_getInstance_0
     ReleaseTouchInputToGameKeyEventAction__clinit()
-    if ((ReleaseTouchInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        ReleaseTouchInputToGameKeyEventAction__sset_instance(ReleaseTouchInputToGameKeyEventAction__new_0())
-        if (jexc != 0)
-            return 0
+        if ((ReleaseTouchInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            ReleaseTouchInputToGameKeyEventAction__sset_instance(ReleaseTouchInputToGameKeyEventAction__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return ReleaseTouchInputToGameKeyEventAction__sget_instance()
+        return ReleaseTouchInputToGameKeyEventAction__sget_instance()
     return 0
     return 0
 func ReleaseTouchInputToGameKeyEventAction__init_0 this_v
     l_e = 0
     l_commonStrings = 0
-    GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_007a76cdfe3b4974")), jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    ReleaseTouchInputToGameKeyEventAction__initFields(this_v)
-    while 1
-        jm_setGameKey_1__hO(this_v, ReleaseTouchInputToGameKeyEventAction__uget_NONE(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        jm_setGameKeyEvent_1__hU(this_v, jm_getInstanceForInput_2__hOO(GameKeyEventFactory__s_getInstance_0(), this_v, ReleaseTouchInputToGameKeyEventAction__uget_NONE(this_v)))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
+        GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_007a76cdfe3b4974")), jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(ReleaseTouchInputToGameKeyEventAction__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
+        ReleaseTouchInputToGameKeyEventAction__initFields(this_v)
+        while 1
+            jm_setGameKey_1__hO(this_v, ReleaseTouchInputToGameKeyEventAction__uget_NONE(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            jm_setGameKeyEvent_1__hU(this_v, jm_getInstanceForInput_2__hOO(GameKeyEventFactory__s_getInstance_0(), this_v, ReleaseTouchInputToGameKeyEventAction__uget_NONE(this_v)))
+            if (jexc != 0)
+                exit
+            ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(ReleaseTouchInputToGameKeyEventAction__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func ReleaseTouchInputToGameKeyEventAction__new_0
+func ReleaseTouchInputToGameKeyEventAction__new_0 
     this_v = 0
     ReleaseTouchInputToGameKeyEventAction__clinit()
     this_v = jnew(jcid_ReleaseTouchInputToGameKeyEventAction, jsize_ReleaseTouchInputToGameKeyEventAction)

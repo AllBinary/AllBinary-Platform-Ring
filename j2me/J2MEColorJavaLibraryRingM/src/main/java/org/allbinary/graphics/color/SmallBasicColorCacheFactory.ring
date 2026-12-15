@@ -57,7 +57,7 @@ func SmallBasicColorCacheFactory__initFields this_v
     return 0
 func SmallBasicColorCacheFactory__s_getInstance_0
     SmallBasicColorCacheFactory__clinit()
-    return SmallBasicColorCacheFactory__sget_instance()
+        return SmallBasicColorCacheFactory__sget_instance()
     return 0
     return 0
 func SmallBasicColorCacheFactory__init_0 this_v
@@ -68,7 +68,7 @@ func SmallBasicColorCacheFactory__init_0 this_v
     SmallBasicColorCacheFactory__initFields(this_v)
     return 0
     return 0
-func SmallBasicColorCacheFactory__new_0
+func SmallBasicColorCacheFactory__new_0 
     this_v = 0
     SmallBasicColorCacheFactory__clinit()
     this_v = jnew(jcid_SmallBasicColorCacheFactory, jsize_SmallBasicColorCacheFactory)
@@ -78,18 +78,18 @@ func SmallBasicColorCacheFactory__new_0
     ok
     return this_v
     return 0
-func SmallBasicColorCacheFactory__m_add_1__pO this_v, p_basicDefaultColor
+func SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor this_v, p_basicDefaultColor
     l_basicDefaultColor = 0
     l_basicDefaultColor = p_basicDefaultColor
-    jr_aset(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this_v), SmallBasicColorCacheFactory__uget_colorIndex(this_v), l_basicDefaultColor)
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR(this_v), SmallBasicColorCacheFactory__uget_colorIndex(this_v), jm_intValue_0(l_basicDefaultColor))
-    if (jexc != 0)
-        return 0
-    ok
-    SmallBasicColorCacheFactory__uset_colorIndex(this_v, ji((SmallBasicColorCacheFactory__uget_colorIndex(this_v) + 1)))
+        jr_aset(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this_v), SmallBasicColorCacheFactory__uget_colorIndex(this_v), l_basicDefaultColor)
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR(this_v), SmallBasicColorCacheFactory__uget_colorIndex(this_v), jm_intValue_0(l_basicDefaultColor))
+        if (jexc != 0)
+            return 0
+        ok
+        SmallBasicColorCacheFactory__uset_colorIndex(this_v, ji((SmallBasicColorCacheFactory__uget_colorIndex(this_v) + 1)))
     return 0
     return 0
 func SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI this_v, p_colorAsInt
@@ -99,34 +99,34 @@ func SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI this_v, p_colorAsInt
     jfirst_N66862 = 0
     l_ALPHA_MASK = 0
     l_colorAsInt = p_colorAsInt
-    l_basicColor = 0
-    l_index = 0
-    jfirst_N66862 = 1
-    while 1
-        if (not (jfirst_N66862 != 0))
-            l_index = ji((l_index + 1))
+        l_basicColor = 0
+        l_index = 0
+        jfirst_N66862 = 1
+        while 1
+            if (not (jfirst_N66862 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N66862 = 0
+            if (not ((l_index < SmallBasicColorCacheFactory__uget_SIZE(this_v)) != 0))
+                exit
+            ok
+            if ((jr_aget(SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR(this_v), l_index) = l_colorAsInt) != 0)
+                return jr_aget(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this_v), l_index)
+            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-        jfirst_N66862 = 0
-        if (not ((l_index < SmallBasicColorCacheFactory__uget_SIZE(this_v)) != 0))
-            exit
+        l_ALPHA_MASK = ji(4278190080)
+        l_basicColor = jm_createInstanceAN_3__hIIS(BasicColorFactory__s_getInstance_0(), (jr_and(l_colorAsInt, l_ALPHA_MASK)), (jr_and(l_colorAsInt, 16777215)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
         ok
-        if ((jr_aget(SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR(this_v), l_index) = l_colorAsInt) != 0)
-            return jr_aget(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this_v), l_index)
+        jm_add_1__hO__xBasicColor(this_v, l_basicColor)
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    l_ALPHA_MASK = ji(4278190080)
-    l_basicColor = jm_createInstanceAN_3__hIIS(BasicColorFactory__s_getInstance_0(), (jr_and(l_colorAsInt, l_ALPHA_MASK)), (jr_and(l_colorAsInt, 16777215)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_1__hO(this_v, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_basicColor
+        return l_basicColor
     return 0
     return 0
 

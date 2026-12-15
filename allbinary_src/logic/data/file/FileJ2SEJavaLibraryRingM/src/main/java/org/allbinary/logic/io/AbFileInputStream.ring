@@ -30,11 +30,11 @@ func AbFileInputStream__initFields this_v
 func AbFileInputStream__init_1 this_v, p_name
     l_name = 0
     l_name = p_name
-    FileInputStream__init_1(this_v, l_name)
-    if (jexc != 0)
-        return 0
-    ok
-    AbFileInputStream__initFields(this_v)
+        FileInputStream__init_1(this_v, l_name)
+        if (jexc != 0)
+            return 0
+        ok
+        AbFileInputStream__initFields(this_v)
     return 0
     return 0
 func AbFileInputStream__new_1 p_name
@@ -51,14 +51,14 @@ func AbFileInputStream__s_createFromAbFile_1__pO p_file
     l_file = 0
     AbFileInputStream__clinit()
     l_file = p_file
-    return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)))
+        return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)))
     return 0
     return 0
 func AbFileInputStream__s_createFromFile_1__pO p_file
     l_file = 0
     AbFileInputStream__clinit()
     l_file = p_file
-    return AbFileInputStream__new_1(jm_getPath_0(l_file))
+        return AbFileInputStream__new_1(jm_getPath_0(l_file))
     return 0
     return 0
 

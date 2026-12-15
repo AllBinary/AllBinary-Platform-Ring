@@ -47,19 +47,19 @@ func TerrainPatrolAI__init_3 this_v, p_hashtable, p_ownerLayerInterface, p_gameI
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    PacePatrolAI__init_3(this_v, l_hashtable, l_ownerLayerInterface, l_gameInput)
-    if (jexc != 0)
-        return 0
-    ok
-    TerrainPatrolAI__initFields(this_v)
-    jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_onTerrainEvent_1__hU(TerrainPatrolAI__uget_terrainEventListener(this_v), jm_getNext_1__hO(TerrainEventCircularStaticPool__s_getInstance_0(), TerrainPatrolAI__uget_CLIFF(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        PacePatrolAI__init_3(this_v, l_hashtable, l_ownerLayerInterface, l_gameInput)
+        if (jexc != 0)
+            return 0
+        ok
+        TerrainPatrolAI__initFields(this_v)
+        jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_onTerrainEvent_1__hU(TerrainPatrolAI__uget_terrainEventListener(this_v), jm_getNext_1__hO(TerrainEventCircularStaticPool__s_getInstance_0(), TerrainPatrolAI__uget_CLIFF(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TerrainPatrolAI__new_3 p_hashtable, p_ownerLayerInterface, p_gameInput
@@ -73,71 +73,71 @@ func TerrainPatrolAI__new_3 p_hashtable, p_ownerLayerInterface, p_gameInput
     return this_v
     return 0
 func TerrainPatrolAI__m_update_0 this_v
-    PacePatrolAI__m_update_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_changeDirectionIfCliffReached_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        PacePatrolAI__m_update_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_changeDirectionIfCliffReached_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TerrainPatrolAI__m_changeDirectionIfCliffReached_0 this_v
     l_list = 0
     l_size = 0
     l_index = 0
-    jfirst_N71593 = 0
+    jfirst_N71651 = 0
     l_terrainEvent = 0
     l_basicTerrainInfo = 0
     l_angle = 0
-    l_list = jm_getList_0(TerrainPatrolAI__uget_terrainEventListener(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jm_size_0(l_list)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N71593 = 1
-    while 1
-        if (not (jfirst_N71593 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N71593 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_terrainEvent = jm_removeAt_1__hI(l_list, l_index)
+        l_list = jm_getList_0(TerrainPatrolAI__uget_terrainEventListener(this_v))
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_basicTerrainInfo = jm_getBasicTerrainInfo_0(l_terrainEvent)
+        l_size = jm_size_0(l_list)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_angle = jm_getAngle_0(l_basicTerrainInfo)
-        if (jexc != 0)
-            exit
-        ok
-        if ((l_angle = TerrainPatrolAI__uget_DOWN(this_v)) != 0)
-            jm_nextDirection_0(this_v)
+        l_index = 0
+        jfirst_N71651 = 1
+        while 1
+            if (not (jfirst_N71651 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N71651 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_terrainEvent = jm_removeAt_1__hI(l_list, l_index)
             if (jexc != 0)
                 exit
             ok
-            if ((not (TerrainPatrolAI__uget_isFollowLimitedByTerrain(this_v) != 0)) != 0)
-                jm_putF_3__hSOS(TerrainPatrolAI__uget_logUtil(this_v), jr_str(jr_lit("jls_40777b450ae52fc8")), this_v, jr_str(jr_lit("jls_30aacec03300e913")))
+            l_basicTerrainInfo = jm_getBasicTerrainInfo_0(l_terrainEvent)
+            if (jexc != 0)
+                exit
+            ok
+            l_angle = jm_getAngle_0(l_basicTerrainInfo)
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_angle = TerrainPatrolAI__uget_DOWN(this_v)) != 0)
+                jm_nextDirection_0(this_v)
                 if (jexc != 0)
                     exit
                 ok
-                TerrainPatrolAI__uset_isFollowLimitedByTerrain(this_v, 1)
+                if ((not (TerrainPatrolAI__uget_isFollowLimitedByTerrain(this_v) != 0)) != 0)
+                    jm_putF_3__hSOS(TerrainPatrolAI__uget_logUtil(this_v), jr_str(jr_lit("jls_40777b450ae52fc8")), this_v, jr_str(jr_lit("jls_30aacec03300e913")))
+                    if (jexc != 0)
+                        exit
+                    ok
+                    TerrainPatrolAI__uset_isFollowLimitedByTerrain(this_v, 1)
+                ok
             ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -30,21 +30,21 @@ func BasicArrayListS__initFields this_v
 func BasicArrayListS__init_1 this_v, p_size
     l_size = 0
     l_size = p_size
-    BasicArrayList__init_1(this_v, jgetf_NULL_OBJECT_ARRAY(NullUtil__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicArrayListS__initFields(this_v)
-    if ((l_size < 0) != 0)
-        jthrow(IllegalArgumentException__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_7c248a63701fb5c5"))), l_size))))
+        BasicArrayList__init_1(this_v, jgetf_NULL_OBJECT_ARRAY(NullUtil__s_getInstance_0()))
         if (jexc != 0)
             return 0
         ok
-    ok
-    BasicArrayListS__uset_objectArray(this_v, jr_newArray(l_size))
-    if (jexc != 0)
-        return 0
-    ok
+        BasicArrayListS__initFields(this_v)
+        if ((l_size < 0) != 0)
+            jthrow(IllegalArgumentException__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_7c248a63701fb5c5"))), l_size))))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        BasicArrayListS__uset_objectArray(this_v, jr_newArray(l_size))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicArrayListS__new_1 p_size

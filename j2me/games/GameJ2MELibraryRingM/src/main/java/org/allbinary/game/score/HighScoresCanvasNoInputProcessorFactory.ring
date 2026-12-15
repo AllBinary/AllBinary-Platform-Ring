@@ -34,7 +34,7 @@ func HighScoresCanvasNoInputProcessorFactory__init_0 this_v
     ok
     return HighScoresCanvasNoInputProcessorFactory__initFields(this_v)
     return 0
-func HighScoresCanvasNoInputProcessorFactory__new_0
+func HighScoresCanvasNoInputProcessorFactory__new_0 
     this_v = 0
     HighScoresCanvasNoInputProcessorFactory__clinit()
     this_v = jnew(jcid_HighScoresCanvasNoInputProcessorFactory, jsize_HighScoresCanvasNoInputProcessorFactory)
@@ -44,10 +44,10 @@ func HighScoresCanvasNoInputProcessorFactory__new_0
     ok
     return this_v
     return 0
-func HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO this_v, p_highScoresCanvas
+func HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas this_v, p_highScoresCanvas
     l_highScoresCanvas = 0
     l_highScoresCanvas = p_highScoresCanvas
-    return HighScoresCanvasInputProcessor__new_1(l_highScoresCanvas)
+        return HighScoresCanvasInputProcessor__new_1(l_highScoresCanvas)
     return 0
     return 0
 

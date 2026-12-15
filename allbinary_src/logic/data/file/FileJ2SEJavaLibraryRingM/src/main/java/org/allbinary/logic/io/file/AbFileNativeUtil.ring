@@ -34,7 +34,7 @@ func AbFileNativeUtil__init_0 this_v
     ok
     return AbFileNativeUtil__initFields(this_v)
     return 0
-func AbFileNativeUtil__new_0
+func AbFileNativeUtil__new_0 
     this_v = 0
     AbFileNativeUtil__clinit()
     this_v = jnew(jcid_AbFileNativeUtil, jsize_AbFileNativeUtil)
@@ -48,7 +48,7 @@ func AbFileNativeUtil__s_get_1__pO p_file
     l_file = 0
     AbFileNativeUtil__clinit()
     l_file = p_file
-    return jm_getFile_0(l_file)
+        return jm_getFile_0(l_file)
     return 0
     return 0
 

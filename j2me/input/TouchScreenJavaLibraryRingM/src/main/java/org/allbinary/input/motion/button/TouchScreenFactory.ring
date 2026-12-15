@@ -55,35 +55,35 @@ func TouchScreenFactory__init_0 this_v
         return 0
     ok
     TouchScreenFactory__initFields(this_v)
-    while 1
-        jm_setTouch_1__hZ(this_v, 1)
-        if (jexc != 0)
+        while 1
+            jm_setTouch_1__hZ(this_v, 1)
+            if (jexc != 0)
+                exit
+            ok
+            jm_setMultiTouch_1__hZ(this_v, 0)
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(TouchScreenFactory__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), TouchScreenFactory__sget_SINGLETON(), jgetf_GET_INSTANCE(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_setMultiTouch_1__hZ(this_v, 0)
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(TouchScreenFactory__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), TouchScreenFactory__sget_SINGLETON(), jgetf_GET_INSTANCE(l_commonStrings), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func TouchScreenFactory__new_0
+func TouchScreenFactory__new_0 
     this_v = 0
     TouchScreenFactory__clinit()
     this_v = jnew(jcid_TouchScreenFactory, jsize_TouchScreenFactory)
@@ -95,88 +95,88 @@ func TouchScreenFactory__new_0
     return 0
 func TouchScreenFactory__s_getInstance_0
     TouchScreenFactory__clinit()
-    return TouchScreenFactory__sget_SINGLETON()
+        return TouchScreenFactory__sget_SINGLETON()
     return 0
     return 0
 func TouchScreenFactory__m_setMultiTouch_1__pZ this_v, p_multiTouch
     l_multiTouch = 0
     l_multiTouch = p_multiTouch
-    TouchScreenFactory__uset_multiTouch(this_v, l_multiTouch)
+        TouchScreenFactory__uset_multiTouch(this_v, l_multiTouch)
     return 0
     return 0
 func TouchScreenFactory__m_isMultiTouch_0 this_v
-    return TouchScreenFactory__uget_multiTouch(this_v)
+        return TouchScreenFactory__uget_multiTouch(this_v)
     return 0
     return 0
 func TouchScreenFactory__m_setTouch_1__pZ this_v, p_touch
     l_touch = 0
     l_touch = p_touch
-    TouchScreenFactory__uset_touch(this_v, l_touch)
+        TouchScreenFactory__uset_touch(this_v, l_touch)
     return 0
     return 0
 func TouchScreenFactory__m_isTouch_0 this_v
-    return TouchScreenFactory__uget_touch(this_v)
+        return TouchScreenFactory__uget_touch(this_v)
     return 0
     return 0
 func TouchScreenFactory__m_setMultiTouchDistinct_1__pZ this_v, p_multiTouchDistinct
     l_multiTouchDistinct = 0
     l_multiTouchDistinct = p_multiTouchDistinct
-    TouchScreenFactory__uset_multiTouchDistinct(this_v, l_multiTouchDistinct)
+        TouchScreenFactory__uset_multiTouchDistinct(this_v, l_multiTouchDistinct)
     return 0
     return 0
 func TouchScreenFactory__m_isMultiTouchDistinct_0 this_v
-    return TouchScreenFactory__uget_multiTouchDistinct(this_v)
+        return TouchScreenFactory__uget_multiTouchDistinct(this_v)
     return 0
     return 0
-func TouchScreenFactory__m_setTouchScreenType_1__pO this_v, p_touchScreenType
+func TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType this_v, p_touchScreenType
     l_touchScreenType = 0
     l_touchScreenType = p_touchScreenType
-    TouchScreenFactory__uset_touchScreenType(this_v, l_touchScreenType)
+        TouchScreenFactory__uset_touchScreenType(this_v, l_touchScreenType)
     return 0
     return 0
 func TouchScreenFactory__m_getTouchScreenType_0 this_v
-    return TouchScreenFactory__uget_touchScreenType(this_v)
+        return TouchScreenFactory__uget_touchScreenType(this_v)
     return 0
     return 0
 func TouchScreenFactory__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_3a1313968b8e34e2")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendboolean_1__hZ(l_stringBuffer, jm_isTouch_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_b49d1faf02e9a31e")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendboolean_1__hZ(l_stringBuffer, jm_isMultiTouch_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_60ac442e4c4db524")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendboolean_1__hZ(l_stringBuffer, jm_isMultiTouchDistinct_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_f330ae9dcb0761c6")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getTouchScreenType_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_3a1313968b8e34e2")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendboolean_1__hZ(l_stringBuffer, jm_isTouch_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_b49d1faf02e9a31e")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendboolean_1__hZ(l_stringBuffer, jm_isMultiTouch_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_60ac442e4c4db524")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendboolean_1__hZ(l_stringBuffer, jm_isMultiTouchDistinct_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_f330ae9dcb0761c6")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getTouchScreenType_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

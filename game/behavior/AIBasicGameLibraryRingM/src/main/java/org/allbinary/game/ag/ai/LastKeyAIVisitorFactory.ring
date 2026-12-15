@@ -45,7 +45,7 @@ func LastKeyAIVisitorFactory__init_0 this_v
     ok
     return LastKeyAIVisitorFactory__initFields(this_v)
     return 0
-func LastKeyAIVisitorFactory__new_0
+func LastKeyAIVisitorFactory__new_0 
     this_v = 0
     LastKeyAIVisitorFactory__clinit()
     this_v = jnew(jcid_LastKeyAIVisitorFactory, jsize_LastKeyAIVisitorFactory)
@@ -57,7 +57,7 @@ func LastKeyAIVisitorFactory__new_0
     return 0
 func LastKeyAIVisitorFactory__s_getInstance_0
     LastKeyAIVisitorFactory__clinit()
-    return LastKeyAIVisitorFactory__sget_instance()
+        return LastKeyAIVisitorFactory__sget_instance()
     return 0
     return 0
 

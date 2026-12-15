@@ -46,11 +46,11 @@ func Group__init_2 this_v, p_teamName, p_teamId
         return 0
     ok
     Group__initFields(this_v)
-    Group__uset_teamId(this_v, l_teamId)
-    jm_setName_1__hS(this_v, l_teamName)
-    if (jexc != 0)
-        return 0
-    ok
+        Group__uset_teamId(this_v, l_teamId)
+        jm_setName_1__hS(this_v, l_teamName)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func Group__new_2 p_teamName, p_teamId
@@ -64,7 +64,7 @@ func Group__new_2 p_teamName, p_teamId
     return this_v
     return 0
 func Group__m_getGroupName_0 this_v
-    return Group__uget_name(this_v)
+        return Group__uget_name(this_v)
     return 0
     return 0
 func Group__m_setName_1__pS this_v, p_name
@@ -72,43 +72,43 @@ func Group__m_setName_1__pS this_v, p_name
     l_groupCommonFactory = 0
     l_stringBuffer = 0
     l_name = p_name
-    Group__uset_name(this_v, l_name)
-    l_groupCommonFactory = GroupCommonFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_GROUP_NAME_LABEL(l_groupCommonFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, Group__uget_name(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_ID_LABEL(l_groupCommonFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendshort_1__hI(l_stringBuffer, Group__uget_teamId(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    Group__uset_string(this_v, jm_toString_0(l_stringBuffer))
-    if (jexc != 0)
-        return 0
-    ok
+        Group__uset_name(this_v, l_name)
+        l_groupCommonFactory = GroupCommonFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_GROUP_NAME_LABEL(l_groupCommonFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, Group__uget_name(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_ID_LABEL(l_groupCommonFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendshort_1__hI(l_stringBuffer, Group__uget_teamId(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        Group__uset_string(this_v, jm_toString_0(l_stringBuffer))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func Group__m_getGroupId_0 this_v
-    return Group__uget_teamId(this_v)
+        return Group__uget_teamId(this_v)
     return 0
     return 0
 func Group__m_toString_0 this_v
-    return Group__uget_string(this_v)
+        return Group__uget_string(this_v)
     return 0
     return 0
 

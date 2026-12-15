@@ -30,11 +30,11 @@ func AbFileLocalInputStream__initFields this_v
 func AbFileLocalInputStream__init_1 this_v, p_file
     l_file = 0
     l_file = p_file
-    AbFileInputStream__init_1(this_v, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)))
-    if (jexc != 0)
-        return 0
-    ok
-    AbFileLocalInputStream__initFields(this_v)
+        AbFileInputStream__init_1(this_v, jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)))
+        if (jexc != 0)
+            return 0
+        ok
+        AbFileLocalInputStream__initFields(this_v)
     return 0
     return 0
 func AbFileLocalInputStream__new_1 p_file

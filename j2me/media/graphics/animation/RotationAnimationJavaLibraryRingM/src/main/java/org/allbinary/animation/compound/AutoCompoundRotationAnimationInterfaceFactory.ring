@@ -32,11 +32,11 @@ func AutoCompoundRotationAnimationInterfaceFactory__init_2 this_v, p_basicAnimat
     l_animationBehaviorFactory = 0
     l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    CompoundAnimationInterfaceFactory__init_2(this_v, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory)
-    if (jexc != 0)
-        return 0
-    ok
-    AutoCompoundRotationAnimationInterfaceFactory__initFields(this_v)
+        CompoundAnimationInterfaceFactory__init_2(this_v, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory)
+        if (jexc != 0)
+            return 0
+        ok
+        AutoCompoundRotationAnimationInterfaceFactory__initFields(this_v)
     return 0
     return 0
 func AutoCompoundRotationAnimationInterfaceFactory__new_2 p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory
@@ -52,13 +52,13 @@ func AutoCompoundRotationAnimationInterfaceFactory__new_2 p_basicAnimationInterf
 func AutoCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI this_v, p_size
     l_size = 0
     l_size = p_size
-    return jr_newArray(l_size)
+        return jr_newArray(l_size)
     return 0
     return 0
-func AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA this_v, p_animationInterfaceArray
+func AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA this_v, p_animationInterfaceArray
     l_animationInterfaceArray = 0
     l_animationInterfaceArray = p_animationInterfaceArray
-    return AutoCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(AutoCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this_v)))
+        return AutoCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(AutoCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this_v)))
     return 0
     return 0
 

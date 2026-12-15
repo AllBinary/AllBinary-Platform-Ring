@@ -44,7 +44,7 @@ func Intermission__init_0 this_v
     Intermission__initFields(this_v)
     return 0
     return 0
-func Intermission__new_0
+func Intermission__new_0 
     this_v = 0
     Intermission__clinit()
     this_v = jnew(jcid_Intermission, jsize_Intermission)
@@ -54,34 +54,34 @@ func Intermission__new_0
     ok
     return this_v
     return 0
-func Intermission__m_setListener_1__pO this_v, p_enableListener
+func Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface this_v, p_enableListener
     l_enableListener = 0
     l_enableListener = p_enableListener
-    Intermission__uset_intermissionEnableListener(this_v, l_enableListener)
+        Intermission__uset_intermissionEnableListener(this_v, l_enableListener)
     return 0
     return 0
 func Intermission__m_getTimeDelayHelper_0 this_v
-    return Intermission__uget_timeElapsedHelper(this_v)
+        return Intermission__uget_timeElapsedHelper(this_v)
     return 0
     return 0
 func Intermission__m_setEnabled_1__pZ this_v, p_enabled
     l_enabled = 0
     l_enabled = p_enabled
-    Intermission__uset_enabled(this_v, l_enabled)
-    if (jm_isEnabled_0(this_v) != 0)
-        jm_setStartTimeTNT_0(jm_getTimeDelayHelper_0(this_v))
+        Intermission__uset_enabled(this_v, l_enabled)
+        if (jm_isEnabled_0(this_v) != 0)
+            jm_setStartTimeTNT_0(jm_getTimeDelayHelper_0(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jm_notifyIntermission_1__hZ(Intermission__uget_intermissionEnableListener(this_v), l_enabled)
         if (jexc != 0)
             return 0
         ok
-    ok
-    jm_notifyIntermission_1__hZ(Intermission__uget_intermissionEnableListener(this_v), l_enabled)
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func Intermission__m_isEnabled_0 this_v
-    return Intermission__uget_enabled(this_v)
+        return Intermission__uget_enabled(this_v)
     return 0
     return 0
 

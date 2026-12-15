@@ -54,7 +54,7 @@ func RandomRotationFactory__init_0 this_v
     ok
     return RandomRotationFactory__initFields(this_v)
     return 0
-func RandomRotationFactory__new_0
+func RandomRotationFactory__new_0 
     this_v = 0
     RandomRotationFactory__clinit()
     this_v = jnew(jcid_RandomRotationFactory, jsize_RandomRotationFactory)
@@ -66,34 +66,34 @@ func RandomRotationFactory__new_0
     return 0
 func RandomRotationFactory__s_getInstance_0
     RandomRotationFactory__clinit()
-    return RandomRotationFactory__sget_instance()
+        return RandomRotationFactory__sget_instance()
     return 0
     return 0
-func RandomRotationFactory__m_getInstanceList_2__pOI this_v, p_vector, p_howMuch
+func RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int this_v, p_vector, p_howMuch
     l_vector = 0
     l_howMuch = 0
     l_graphicsPipe = 0
     l_vector = p_vector
     l_howMuch = p_howMuch
-    l_graphicsPipe = BasicGraphicsPipeline__new_1(l_vector)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_createMatrix_0(l_graphicsPipe)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_rotateToAngle_1__hU(l_graphicsPipe, jm_getAt_1__hI(RandomRotationFactory__uget_angleFactory(this_v), jm_getNextRandomAngle_1__hI(this_v, l_howMuch)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_getMatrix_0(l_graphicsPipe)
+        l_graphicsPipe = BasicGraphicsPipeline__new_1(l_vector)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_createMatrix_0(l_graphicsPipe)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_rotateToAngle_1__hU(l_graphicsPipe, jm_getAt_1__hI(RandomRotationFactory__uget_angleFactory(this_v), jm_getNextRandomAngle_1__hI(this_v, l_howMuch)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_getMatrix_0(l_graphicsPipe)
     return 0
     return 0
 func RandomRotationFactory__m_getNextRandomAngle_1__pI this_v, p_howMuch
     l_howMuch = 0
     l_howMuch = p_howMuch
-    return jm_getNextInt_1__hI(RandomRotationFactory__uget_myRandomFactory(this_v), ji(jr_imul(l_howMuch, 10)))
+        return jm_getNextInt_1__hI(RandomRotationFactory__uget_myRandomFactory(this_v), ji(jr_imul(l_howMuch, 10)))
     return 0
     return 0
 

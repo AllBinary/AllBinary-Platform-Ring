@@ -212,55 +212,55 @@ func DemoCanvas__init_7 this_v, p_abeClientInformation, p_commandListener, p_hig
     l_overlayPaintable = p_overlayPaintable
     l_gameInitializationInterfaceFactoryInterface = p_gameInitializationInterfaceFactoryInterface
     l_isContinue = p_isContinue
-    RunnableCanvas__init_3(this_v, l_commandListener, jgetf_DEFAULT_CHILD_NAME_LIST(CurrentDisplayableFactory__s_getInstance_0()), 1)
-    if (jexc != 0)
-        return 0
-    ok
-    DemoCanvas__initFields(this_v)
-    DemoCanvas__uset_abeClientInformation(this_v, l_abeClientInformation)
-    jm_setWait_1__hI(this_v, jgetf_WAIT(NullWaitGameRunnable__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    DemoCanvas__uset_gameInitializationInterfaceFactoryInterface(this_v, l_gameInitializationInterfaceFactoryInterface)
-    jm_initDemo_3__hOOO(GameInitializationUtil__s_getInstance_0(), l_abeClientInformation, this_v, l_gameInitializationInterfaceFactoryInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_fireEvent_1__hZ(ResizableListenerHandler__s_getInstance_0(), 0)
-    if (jexc != 0)
-        return 0
-    ok
-    DemoCanvas__uset_overlayPaintable(this_v, l_overlayPaintable)
-    DemoCanvas__uset_highScoresFactoryInterface(this_v, l_highScoresFactoryInterface)
-    jm_setDefaultPaintableInterface_1__hO(this_v, l_paintable)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setPaintableInterface_1__hO(this_v, jm_getDefaultPaintableInterface_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if (l_isContinue != 0)
-        jm_addCommand_1__hU(this_v, jgetf_CONTINUE_COMMAND(GameCommandsFactory__s_getInstance_0()))
+        RunnableCanvas__init_3(this_v, l_commandListener, jgetf_DEFAULT_CHILD_NAME_LIST(CurrentDisplayableFactory__s_getInstance_0()), 1)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0())) != 0)
-        jm_mediaInit_0(this_v)
+        DemoCanvas__initFields(this_v)
+        DemoCanvas__uset_abeClientInformation(this_v, l_abeClientInformation)
+        jm_setWait_1__hI(this_v, jgetf_WAIT(NullWaitGameRunnable__s_getInstance_0()))
         if (jexc != 0)
             return 0
         ok
-    ok
-    DemoCanvas__uset_demoGameRunnable(this_v, DemoGameStartupRunnable__new_1(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        DemoCanvas__uset_gameInitializationInterfaceFactoryInterface(this_v, l_gameInitializationInterfaceFactoryInterface)
+        jm_initDemo_3__hOOO(GameInitializationUtil__s_getInstance_0(), l_abeClientInformation, this_v, l_gameInitializationInterfaceFactoryInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_fireEvent_1__hZ(ResizableListenerHandler__s_getInstance_0(), 0)
+        if (jexc != 0)
+            return 0
+        ok
+        DemoCanvas__uset_overlayPaintable(this_v, l_overlayPaintable)
+        DemoCanvas__uset_highScoresFactoryInterface(this_v, l_highScoresFactoryInterface)
+        jm_setDefaultPaintableInterface_1__hO__xPaintable(this_v, l_paintable)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setPaintableInterface_1__hO(this_v, jm_getDefaultPaintableInterface_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        if (l_isContinue != 0)
+            jm_addCommand_1__hU(this_v, jgetf_CONTINUE_COMMAND(GameCommandsFactory__s_getInstance_0()))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if (jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0())) != 0)
+            jm_mediaInit_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        DemoCanvas__uset_demoGameRunnable(this_v, DemoGameStartupRunnable__new_1(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__new_7 p_abeClientInformation, p_commandListener, p_highScoresFactoryInterface, p_paintable, p_overlayPaintable, p_gameInitializationInterfaceFactoryInterface, p_isContinue
@@ -273,62 +273,62 @@ func DemoCanvas__new_7 p_abeClientInformation, p_commandListener, p_highScoresFa
     ok
     return this_v
     return 0
-func DemoCanvas__m_onEvent_1__pO this_v, p_eventObject
+func DemoCanvas__m_onEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
     l_eventObject = 0
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func DemoCanvas__m_onDisplayChangeEvent_1__pO this_v, p_displayChangeEvent
+func DemoCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent this_v, p_displayChangeEvent
     l_displayChangeEvent = 0
     l_scrollSelectionForm = 0
     l_formType = 0
     l_rectangle = 0
     l_e = 0
     l_displayChangeEvent = p_displayChangeEvent
-    while 1
-        jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(DemoCanvas__uget_commonLabels(this_v))), jm_toString_0(DemoCanvas__uget_displayInfo(this_v)))), this_v, jgetf_ON_DISPLAY_CHANGE_EVENT(DemoCanvas__uget_canvasStrings(this_v)))
-        if (jexc != 0)
-            exit
-        ok
-        l_scrollSelectionForm = jm_getMenuForm_0(this_v)
-        if (jexc != 0)
-            exit
-        ok
-        if ((l_scrollSelectionForm != 0) != 0)
-            l_formType = jm_getFormType_0(FormTypeFactory__s_getInstance_0())
+        while 1
+            jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(DemoCanvas__uget_commonLabels(this_v))), jm_toString_0(DemoCanvas__uget_displayInfo(this_v)))), this_v, jgetf_ON_DISPLAY_CHANGE_EVENT(DemoCanvas__uget_canvasStrings(this_v)))
             if (jexc != 0)
                 exit
             ok
-            l_rectangle = jm_createFormRectangle_0(DemoCanvas__uget_formUtil(this_v))
+            l_scrollSelectionForm = jm_getMenuForm_0(this_v)
             if (jexc != 0)
                 exit
             ok
-            jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+            if ((l_scrollSelectionForm != 0) != 0)
+                l_formType = jm_getFormType_0(FormTypeFactory__s_getInstance_0())
+                if (jexc != 0)
+                    exit
+                ok
+                l_rectangle = jm_createFormRectangle_0(DemoCanvas__uget_formUtil(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            jm_init_0(DemoCanvas__uget_overlayPaintable(this_v))
             if (jexc != 0)
                 exit
             ok
-        ok
-        jm_init_0(DemoCanvas__uget_overlayPaintable(this_v))
-        if (jexc != 0)
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(DemoCanvas__uget_logUtil(this_v), jgetf_EXCEPTION(DemoCanvas__uget_commonStrings(this_v)), this_v, jgetf_ON_DISPLAY_CHANGE_EVENT(DemoCanvas__uget_canvasStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(DemoCanvas__uget_logUtil(this_v), jgetf_EXCEPTION(DemoCanvas__uget_commonStrings(this_v)), this_v, jgetf_ON_DISPLAY_CHANGE_EVENT(DemoCanvas__uget_canvasStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func DemoCanvas__m_getCustomCommands_0 this_v
@@ -339,151 +339,151 @@ func DemoCanvas__m_getCustomCommands_0 this_v
     l_list = 0
     l_isOverScan = 0
     l_e = 0
-    l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (J2MEUtil__s_isHTML_0() != 0)
-        l_commandArray = jr_arrayOfL([jgetf_START_COMMAND(l_gameCommandsFactory), jgetf_DISPLAY(HighScoreCommands__s_getInstance_0()), GameInputMappingCanvas__sget_DISPLAY(), jgetf_DISPLAY_ABOUT(l_gameCommandsFactory)])
+        l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        return l_commandArray
-    else
-        l_commandList = BasicArrayListD__new_0()
-        if (jexc != 0)
-            return 0
-        ok
-        jm_add_1__hU(l_commandList, jgetf_START_COMMAND(l_gameCommandsFactory))
-        if (jexc != 0)
-            return 0
-        ok
-        l_inApplicationPurchaseFactory = InApplicationPurchaseFactory__s_getInstance_0()
-        if (jexc != 0)
-            return 0
-        ok
-        if (jm_isEnabled_0(l_inApplicationPurchaseFactory) != 0)
-            l_list = jm_getList_0(LockableFeatureFactory__s_getInstance_0())
+        if (J2MEUtil__s_isHTML_0() != 0)
+            l_commandArray = jr_arrayOfL([jgetf_START_COMMAND(l_gameCommandsFactory), jgetf_DISPLAY(HighScoreCommands__s_getInstance_0()), GameInputMappingCanvas__sget_DISPLAY(), jgetf_DISPLAY_ABOUT(l_gameCommandsFactory)])
             if (jexc != 0)
                 return 0
             ok
-            if ((((jm_size_0(l_list) > 0) != 0) and ((not (jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0)) != 0)) != 0)) != 0)
-                jm_add_1__hU(l_commandList, jgetf_BUY_COMMAND(l_gameCommandsFactory))
+            return l_commandArray
+        else
+            l_commandList = BasicArrayListD__new_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_add_1__hU(l_commandList, jgetf_START_COMMAND(l_gameCommandsFactory))
+            if (jexc != 0)
+                return 0
+            ok
+            l_inApplicationPurchaseFactory = InApplicationPurchaseFactory__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            if (jm_isEnabled_0(l_inApplicationPurchaseFactory) != 0)
+                l_list = jm_getList_0(LockableFeatureFactory__s_getInstance_0())
                 if (jexc != 0)
                     return 0
                 ok
+                if ((((jm_size_0(l_list) > 0) != 0) and ((not (jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0)) != 0)) != 0)) != 0)
+                    jm_add_1__hU(l_commandList, jgetf_BUY_COMMAND(l_gameCommandsFactory))
+                    if (jexc != 0)
+                        return 0
+                    ok
+                ok
             ok
-        ok
-        jm_add_1__hU(l_commandList, jgetf_DISPLAY(HighScoreCommands__s_getInstance_0()))
-        if (jexc != 0)
-            return 0
-        ok
-        while 1
-            l_isOverScan = jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()))
+            jm_add_1__hU(l_commandList, jgetf_DISPLAY(HighScoreCommands__s_getInstance_0()))
             if (jexc != 0)
+                return 0
+            ok
+            while 1
+                l_isOverScan = jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()))
+                if (jexc != 0)
+                    exit
+                ok
+                if (SWTUtil__sget_isSWT() != 0)
+                    jm_add_1__hU(l_commandList, GameInputMappingCanvas__sget_DISPLAY())
+                    if (jexc != 0)
+                        exit
+                    ok
+                but ((not (l_isOverScan != 0)) != 0)
+                    jm_add_1__hU(l_commandList, jgetf_DISPLAY_OPTIONS(l_gameCommandsFactory))
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_add_1__hU(l_commandList, jgetf_DISPLAY_LOAD_FORM(l_gameCommandsFactory))
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_add_1__hU(l_commandList, GameInputMappingCanvas__sget_DISPLAY())
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
                 exit
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+                l_e = jexc
+                jexc = 0
             ok
-            if (SWTUtil__sget_isSWT() != 0)
-                jm_add_1__hU(l_commandList, GameInputMappingCanvas__sget_DISPLAY())
-                if (jexc != 0)
-                    exit
-                ok
-            but ((not (l_isOverScan != 0)) != 0)
-                jm_add_1__hU(l_commandList, jgetf_DISPLAY_OPTIONS(l_gameCommandsFactory))
-                if (jexc != 0)
-                    exit
-                ok
-                jm_add_1__hU(l_commandList, jgetf_DISPLAY_LOAD_FORM(l_gameCommandsFactory))
-                if (jexc != 0)
-                    exit
-                ok
-                jm_add_1__hU(l_commandList, GameInputMappingCanvas__sget_DISPLAY())
-                if (jexc != 0)
-                    exit
-                ok
+            if (jexc != 0)
+                return 0
             ok
-            exit
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-            l_e = jexc
-            jexc = 0
+            jm_add_1__hU(l_commandList, jgetf_DISPLAY_ABOUT(l_gameCommandsFactory))
+            if (jexc != 0)
+                return 0
+            ok
+            l_commandArray = jm_toArray_0(l_commandList)
+            if (jexc != 0)
+                return 0
+            ok
+            return l_commandArray
         ok
-        if (jexc != 0)
-            return 0
-        ok
-        jm_add_1__hU(l_commandList, jgetf_DISPLAY_ABOUT(l_gameCommandsFactory))
-        if (jexc != 0)
-            return 0
-        ok
-        l_commandArray = jm_toArray_0(l_commandList)
-        if (jexc != 0)
-            return 0
-        ok
-        return l_commandArray
-    ok
     return 0
     return 0
-func DemoCanvas__m_initCommands_1__pO this_v, p_cmdListener
+func DemoCanvas__m_initCommands_1__pO__xCommandListener this_v, p_cmdListener
     l_cmdListener = 0
     l_commandArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N106225 = 0
+    jfirst_N106765 = 0
     l_cmdListener = p_cmdListener
-    jm_removeAllCommands_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_commandArray = jm_getCustomCommands_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jr_alen(l_commandArray)
-    l_index = 0
-    jfirst_N106225 = 1
-    while 1
-        if (not (jfirst_N106225 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N106225 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        jm_addCommand_1__hO(this_v, jr_aget(l_commandArray, l_index))
+        jm_removeAllCommands_0(this_v)
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    CustomGameMenuUtil__s_add_1__hO(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setCommandListener_1__hO(this_v, l_cmdListener)
-    if (jexc != 0)
-        return 0
-    ok
+        l_commandArray = jm_getCustomCommands_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        l_size = jr_alen(l_commandArray)
+        l_index = 0
+        jfirst_N106765 = 1
+        while 1
+            if (not (jfirst_N106765 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N106765 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            jm_addCommand_1__hO__xCommand(this_v, jr_aget(l_commandArray, l_index))
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        CustomGameMenuUtil__s_add_1__hO(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setCommandListener_1__hO__xCommandListener(this_v, l_cmdListener)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_initPostPaint_0 this_v
     return 0
     return 0
 func DemoCanvas__m_mediaInit_0 this_v
-    AllBinaryMediaManager__s_init_1__hU(EarlySoundsFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        AllBinaryMediaManager__s_init_1__hU(EarlySoundsFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func DemoCanvas__m_itemStateChanged_1__pO this_v, p_item
+func DemoCanvas__m_itemStateChanged_1__pO__xLcduiItem this_v, p_item
     l_item = 0
     l_item = p_item
-    ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(DemoCanvas__uget_commonStrings(this_v)), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(DemoCanvas__uget_commonStrings(this_v)), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_initMenu_0 this_v
@@ -494,113 +494,113 @@ func DemoCanvas__m_initMenu_0 this_v
     l_scrollSelectionForm = 0
     l_formType2 = 0
     l_rectangle2 = 0
-    jm_close_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_commandTextItemArrayFactory = jm_getCommandTextItemArrayFactory_0(DemoLimitedCommandTextItemArrayFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_items = jm_getInstance_3__hUUU(l_commandTextItemArrayFactory, jm_getCommandStack_0(this_v), jgetf_BLACK(DemoCanvas__uget_basicColorFactory(this_v)), jgetf_WHITE(DemoCanvas__uget_basicColorFactory(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_formType = jm_getFormType_0(FormTypeFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_rectangle = jm_createFormRectangle_0(DemoCanvas__uget_formUtil(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(DemoCanvas__uget_commonLabels(this_v))), jm_toString_0(DemoCanvas__uget_displayInfo(this_v)))), this_v, jr_str(jr_lit("jls_9a9b3a98085ee1ca")))
-    if (jexc != 0)
-        return 0
-    ok
-    l_scrollSelectionForm = CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_items, l_rectangle, l_formType, 15, 1, jgetf_BLACK(DemoCanvas__uget_basicColorFactory(this_v)), jgetf_WHITE(DemoCanvas__uget_basicColorFactory(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setMenuForm_1__hO(this_v, l_scrollSelectionForm)
-    if (jexc != 0)
-        return 0
-    ok
-    l_formType2 = jm_getFormType_0(FormTypeFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_rectangle2 = jm_createFormRectangle_0(DemoCanvas__uget_formUtil(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_2__hOO(l_scrollSelectionForm, l_rectangle2, l_formType2)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_getMenuForm_0(this_v) != ScrollSelectionFormNoneFactory__s_getInstance_0()) != 0)
-        jm_setMenuInputProcessor_1__hO(this_v, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), ((-1)), this_v, jm_getMenuForm_0(this_v)))
+        jm_close_0(this_v)
         if (jexc != 0)
             return 0
         ok
-    ok
-    jm_open_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        l_commandTextItemArrayFactory = jm_getCommandTextItemArrayFactory_0(DemoLimitedCommandTextItemArrayFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        l_items = jm_getInstance_3__hUUU(l_commandTextItemArrayFactory, jm_getCommandStack_0(this_v), jgetf_BLACK(DemoCanvas__uget_basicColorFactory(this_v)), jgetf_WHITE(DemoCanvas__uget_basicColorFactory(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_formType = jm_getFormType_0(FormTypeFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        l_rectangle = jm_createFormRectangle_0(DemoCanvas__uget_formUtil(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(DemoCanvas__uget_commonLabels(this_v))), jm_toString_0(DemoCanvas__uget_displayInfo(this_v)))), this_v, jr_str(jr_lit("jls_9a9b3a98085ee1ca")))
+        if (jexc != 0)
+            return 0
+        ok
+        l_scrollSelectionForm = CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_items, l_rectangle, l_formType, 15, 1, jgetf_BLACK(DemoCanvas__uget_basicColorFactory(this_v)), jgetf_WHITE(DemoCanvas__uget_basicColorFactory(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setMenuForm_1__hO__xScrollSelectionForm(this_v, l_scrollSelectionForm)
+        if (jexc != 0)
+            return 0
+        ok
+        l_formType2 = jm_getFormType_0(FormTypeFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        l_rectangle2 = jm_createFormRectangle_0(DemoCanvas__uget_formUtil(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle2, l_formType2)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((jm_getMenuForm_0(this_v) != ScrollSelectionFormNoneFactory__s_getInstance_0()) != 0)
+            jm_setMenuInputProcessor_1__hO__xCommandFormInputProcessor(this_v, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), ((-1)), this_v, jm_getMenuForm_0(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jm_open_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_open_0 this_v
-    jm_addListenerInterface_1__hO(BasicMotionGesturesHandler__s_getInstance_0(), jm_getMenuInputProcessor_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addListener_1__hO(GameKeyEventHandler__s_getInstance_0(), jm_getMenuInputProcessor_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_addListenerInterface_1__hO(BasicMotionGesturesHandler__s_getInstance_0(), jm_getMenuInputProcessor_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addListener_1__hO(GameKeyEventHandler__s_getInstance_0(), jm_getMenuInputProcessor_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_close_0 this_v
-    jm_removeListener_1__hO(BasicMotionGesturesHandler__s_getInstance_0(), jm_getMenuInputProcessor_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_removeListener_1__hO(GameKeyEventHandler__s_getInstance_0(), jm_getMenuInputProcessor_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_removeListener_1__hO(BasicMotionGesturesHandler__s_getInstance_0(), jm_getMenuInputProcessor_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_removeListener_1__hO(GameKeyEventHandler__s_getInstance_0(), jm_getMenuInputProcessor_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_getSourceId_0 this_v
-    return DemoCanvas__sget_id()
+        return DemoCanvas__sget_id()
     return 0
     return 0
 func DemoCanvas__m_keyPressed_1__pI this_v, p_keyCode
     l_keyCode = 0
     l_keyCode = p_keyCode
-    jm_keyPressedByDevice_2__hII(this_v, l_keyCode, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_keyPressedByDevice_2__hII(this_v, l_keyCode, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_keyReleased_1__pI this_v, p_keyCode
     l_keyCode = 0
     l_keyCode = p_keyCode
-    jm_keyReleasedByDevice_2__hII(this_v, l_keyCode, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_keyReleasedByDevice_2__hII(this_v, l_keyCode, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_keyRepeated_1__pI this_v, p_keyCode
     l_keyCode = 0
     l_keyCode = p_keyCode
-    jm_keyRepeatedByDevice_2__hII(this_v, l_keyCode, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_keyRepeatedByDevice_2__hII(this_v, l_keyCode, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_keyPressedByDevice_2__pII this_v, p_keyCode, p_deviceId
@@ -608,10 +608,10 @@ func DemoCanvas__m_keyPressedByDevice_2__pII this_v, p_keyCode, p_deviceId
     l_deviceId = 0
     l_keyCode = p_keyCode
     l_deviceId = p_deviceId
-    jm_addGameKeyEvent_2__hIZ(this_v, l_keyCode, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_addGameKeyEvent_2__hIZ(this_v, l_keyCode, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_keyReleasedByDevice_2__pII this_v, p_keyCode, p_deviceId
@@ -619,10 +619,10 @@ func DemoCanvas__m_keyReleasedByDevice_2__pII this_v, p_keyCode, p_deviceId
     l_deviceId = 0
     l_keyCode = p_keyCode
     l_deviceId = p_deviceId
-    jm_removeGameKeyEvent_2__hIZ(this_v, l_keyCode, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_removeGameKeyEvent_2__hIZ(this_v, l_keyCode, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_keyRepeatedByDevice_2__pII this_v, p_keyCode, p_deviceId
@@ -630,12 +630,12 @@ func DemoCanvas__m_keyRepeatedByDevice_2__pII this_v, p_keyCode, p_deviceId
     l_deviceId = 0
     l_keyCode = p_keyCode
     l_deviceId = p_deviceId
-    if (DemoCanvas__uget_isSingleKeyRepeatableProcessing(this_v) != 0)
-        jm_addGameKeyEvent_2__hIZ(this_v, l_keyCode, 1)
-        if (jexc != 0)
-            return 0
+        if (DemoCanvas__uget_isSingleKeyRepeatableProcessing(this_v) != 0)
+            jm_addGameKeyEvent_2__hIZ(this_v, l_keyCode, 1)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 func DemoCanvas__m_addGameKeyEvent_2__pIZ this_v, p_keyCode, p_repeated
@@ -646,42 +646,42 @@ func DemoCanvas__m_addGameKeyEvent_2__pIZ this_v, p_keyCode, p_repeated
     l_e = 0
     l_keyCode = p_keyCode
     l_repeated = p_repeated
-    while 1
-        l_gameKey = jm_getInstanceForCanvas_2__hOI(DemoCanvas__uget_inputToGameKeyMapping(this_v), this_v, l_keyCode)
-        if (jexc != 0)
-            exit
-        ok
-        if ((l_gameKey != DemoCanvas__uget_NONE(this_v)) != 0)
-            l_gameKeyEvent = jm_getInstanceForInput_2__hOO(DemoCanvas__uget_gameKeyEventFactory(this_v), this_v, l_gameKey)
+        while 1
+            l_gameKey = jm_getInstanceForCanvas_2__hOI(DemoCanvas__uget_inputToGameKeyMapping(this_v), this_v, l_keyCode)
             if (jexc != 0)
                 exit
             ok
-            jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
-            if (jexc != 0)
-                exit
-            ok
-        else
-            if ((DemoCanvas__uget_lastKeyNotMapped(this_v) != l_keyCode) != 0)
-                DemoCanvas__uset_lastKeyNotMapped(this_v, l_keyCode)
-                jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(DemoCanvas__uget_gameInputStrings(this_v))), l_keyCode)), this_v, jgetf_ADD_KEY_EVENT(DemoCanvas__uget_gameInputStrings(this_v)))
+            if ((l_gameKey != DemoCanvas__uget_NONE(this_v)) != 0)
+                l_gameKeyEvent = jm_getInstanceForInput_2__hOO(DemoCanvas__uget_gameKeyEventFactory(this_v), this_v, l_gameKey)
                 if (jexc != 0)
                     exit
                 ok
+                jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                if ((DemoCanvas__uget_lastKeyNotMapped(this_v) != l_keyCode) != 0)
+                    DemoCanvas__uset_lastKeyNotMapped(this_v, l_keyCode)
+                    jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(DemoCanvas__uget_gameInputStrings(this_v))), l_keyCode)), this_v, jgetf_ADD_KEY_EVENT(DemoCanvas__uget_gameInputStrings(this_v)))
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+            ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_4b5a67fa7649aa92")), this_v, jgetf_ADD_KEY_EVENT(DemoCanvas__uget_gameInputStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
             ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_4b5a67fa7649aa92")), this_v, jgetf_ADD_KEY_EVENT(DemoCanvas__uget_gameInputStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func DemoCanvas__m_removeGameKeyEvent_2__pIZ this_v, p_keyCode, p_repeated
@@ -692,115 +692,115 @@ func DemoCanvas__m_removeGameKeyEvent_2__pIZ this_v, p_keyCode, p_repeated
     l_e = 0
     l_keyCode = p_keyCode
     l_repeated = p_repeated
-    while 1
-        l_gameKey = jm_getInstanceForCanvas_2__hOI(DemoCanvas__uget_inputToGameKeyMapping(this_v), this_v, l_keyCode)
-        if (jexc != 0)
+        while 1
+            l_gameKey = jm_getInstanceForCanvas_2__hOI(DemoCanvas__uget_inputToGameKeyMapping(this_v), this_v, l_keyCode)
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_gameKey != DemoCanvas__uget_NONE(this_v)) != 0)
+                l_gameKeyEvent = jm_getInstanceForInput_2__hOO(DemoCanvas__uget_gameKeyEventFactory(this_v), this_v, l_gameKey)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_fireEvent_1__hO__xGameKeyEvent(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(DemoCanvas__uget_gameInputStrings(this_v))), l_keyCode)), this_v, jgetf_REMOVE_KEY_EVENT(DemoCanvas__uget_gameInputStrings(this_v)))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
             exit
-        ok
-        if ((l_gameKey != DemoCanvas__uget_NONE(this_v)) != 0)
-            l_gameKeyEvent = jm_getInstanceForInput_2__hOO(DemoCanvas__uget_gameKeyEventFactory(this_v), this_v, l_gameKey)
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_4b5a67fa7649aa92")), this_v, jgetf_REMOVE_KEY_EVENT(DemoCanvas__uget_gameInputStrings(this_v)), l_e)
             if (jexc != 0)
-                exit
-            ok
-            jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
-            if (jexc != 0)
-                exit
-            ok
-        else
-            jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(DemoCanvas__uget_gameInputStrings(this_v))), l_keyCode)), this_v, jgetf_REMOVE_KEY_EVENT(DemoCanvas__uget_gameInputStrings(this_v)))
-            if (jexc != 0)
-                exit
+                return 0
             ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_4b5a67fa7649aa92")), this_v, jgetf_REMOVE_KEY_EVENT(DemoCanvas__uget_gameInputStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func DemoCanvas__m_pause_0 this_v
-    jm_close_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setPaused_1__hZ(this_v, 1)
-    if (jexc != 0)
-        return 0
-    ok
-    DemoCanvas__uset_gameRunnable(this_v, NullWaitGameRunnable__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_pause_0(DemoCanvas__uget_gameCanvas(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_close_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setPaused_1__hZ(this_v, 1)
+        if (jexc != 0)
+            return 0
+        ok
+        DemoCanvas__uset_gameRunnable(this_v, NullWaitGameRunnable__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_pause_0(DemoCanvas__uget_gameCanvas(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_unPause_0 this_v
-    jm_open_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_unPause_0(DemoCanvas__uget_gameCanvas(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    DemoCanvas__uset_gameRunnable(this_v, jgetf_gameRunnable(DemoCanvas__uget_gameCanvas(this_v)))
-    jm_setPaused_1__hZ(this_v, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_open_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_unPause_0(DemoCanvas__uget_gameCanvas(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        DemoCanvas__uset_gameRunnable(this_v, jgetf_gameRunnable(DemoCanvas__uget_gameCanvas(this_v)))
+        jm_setPaused_1__hZ(this_v, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_isPausable_0 this_v
-    if ((jm_getUsedRunnable_0(CurrentDisplayableFactory__s_getInstance_0()) = NullWaitGameRunnable__s_getInstance_0()) != 0)
-        return 1
-    else
-        return 0
-    ok
+        if ((jm_getUsedRunnable_0(CurrentDisplayableFactory__s_getInstance_0()) = NullWaitGameRunnable__s_getInstance_0()) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_isGameOver_0 this_v
-    jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(DemoCanvas__uget_commonStrings(this_v))), jr_str(jr_lit("jls_fb11d9d68d15b301")))), this_v, jr_str(jr_lit("jls_45f83f636e903e2c")))
-    if (jexc != 0)
+        jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(DemoCanvas__uget_commonStrings(this_v))), jr_str(jr_lit("jls_fb11d9d68d15b301")))), this_v, jr_str(jr_lit("jls_45f83f636e903e2c")))
+        if (jexc != 0)
+            return 0
+        ok
         return 0
-    ok
     return 0
     return 0
-    return 0
-func DemoCanvas__m_setLoadStateHashtable_1__pO this_v, p_hashtable
+func DemoCanvas__m_setLoadStateHashtable_1__pO__xABHashtable this_v, p_hashtable
     l_hashtable = 0
     l_hashtable = p_hashtable
-    jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_df99f27a4cd8c76a")), this_v, jr_str(jr_lit("jls_e48f269ad7358895")))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_df99f27a4cd8c76a")), this_v, jr_str(jr_lit("jls_e48f269ad7358895")))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_getLoadStateHashtable_0 this_v
-    jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_df99f27a4cd8c76a")), this_v, jr_str(jr_lit("jls_e6aa585d5c4896c6")))
-    if (jexc != 0)
-        return 0
-    ok
-    return jgetf_NULL_TABLE(DemoCanvas__uget_stdUtil(this_v))
+        jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_df99f27a4cd8c76a")), this_v, jr_str(jr_lit("jls_e6aa585d5c4896c6")))
+        if (jexc != 0)
+            return 0
+        ok
+        return jgetf_NULL_TABLE(DemoCanvas__uget_stdUtil(this_v))
     return 0
     return 0
 func DemoCanvas__m_getCurrentStateHashtable_0 this_v
-    jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_87c555cf3fdc82ab")), this_v, jr_str(jr_lit("jls_c945a774a27a7f75")))
-    if (jexc != 0)
-        return 0
-    ok
-    return jgetf_NULL_TABLE(DemoCanvas__uget_stdUtil(this_v))
+        jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_87c555cf3fdc82ab")), this_v, jr_str(jr_lit("jls_c945a774a27a7f75")))
+        if (jexc != 0)
+            return 0
+        ok
+        return jgetf_NULL_TABLE(DemoCanvas__uget_stdUtil(this_v))
     return 0
     return 0
 func DemoCanvas__m_setHighScoreSubmitted_1__pZ this_v, p_isNotUsed
@@ -808,247 +808,247 @@ func DemoCanvas__m_setHighScoreSubmitted_1__pZ this_v, p_isNotUsed
     l_isNotUsed = p_isNotUsed
     return 0
     return 0
-func DemoCanvas__m_paint_1__pO this_v, p_graphics
+func DemoCanvas__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paint_1__hO(DemoCanvas__uget_paintableInterface(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_paintXY_3__hOII(DemoCanvas__uget_paintedSpecialAnimationInterface(this_v), l_graphics, 0, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_paint_1__hO(DemoCanvas__uget_highScoresPaintable(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_paint_1__hO(jm_getBasicGameDemoPaintable_0(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_paint_1__hO(DemoCanvas__uget_overlayPaintable(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_paint_1__hO(DemoCanvas__uget_fullscreenPaintable(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_paint_1__hO(DemoCanvas__uget_progressPaintable(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paint_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_paintXY_3__hOII__xGraphics_int_int(DemoCanvas__uget_paintedSpecialAnimationInterface(this_v), l_graphics, 0, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_paint_1__hO__xGraphics(DemoCanvas__uget_highScoresPaintable(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_paint_1__hO__xGraphics(jm_getBasicGameDemoPaintable_0(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_paint_1__hO__xGraphics(DemoCanvas__uget_overlayPaintable(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_paint_1__hO__xGraphics(DemoCanvas__uget_fullscreenPaintable(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_paint_1__hO__xGraphics(DemoCanvas__uget_progressPaintable(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func DemoCanvas__m_paintThreed_1__pO this_v, p_graphics
+func DemoCanvas__m_paintThreed_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paintThreed_1__hO(DemoCanvas__uget_paintableInterface(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_paintThreedXYZ_4__hOIII(DemoCanvas__uget_paintedSpecialAnimationInterface(this_v), l_graphics, 0, 0, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paintThreed_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(DemoCanvas__uget_paintedSpecialAnimationInterface(this_v), l_graphics, 0, 0, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_processGameOver_0 this_v
-    jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_de2783b1b188139b")), this_v, jr_str(jr_lit("jls_5d33235d935bfb90")))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_de2783b1b188139b")), this_v, jr_str(jr_lit("jls_5d33235d935bfb90")))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_demoStateChange_0 this_v
     l_newState = 0
     l_highScores = 0
-    l_newState = ji((DemoCanvas__uget_state(this_v) + 1))
-    if ((l_newState > 2) != 0)
-        l_newState = 0
-    but ((l_newState = 2) != 0)
-        if ((not (jm_isAnyHighScores_0(DemoCanvas__uget_highScoresHelper(this_v)) != 0)) != 0)
+        l_newState = ji((DemoCanvas__uget_state(this_v) + 1))
+        if ((l_newState > 2) != 0)
             l_newState = 0
-        else
-            l_highScores = jm_getNextHighScores_0(DemoCanvas__uget_highScoresHelper(this_v))
-            if (jexc != 0)
-                return 0
-            ok
-            if ((l_highScores = NullHighScoresSingletonFactory__s_getInstance_0()) != 0)
+        but ((l_newState = 2) != 0)
+            if ((not (jm_isAnyHighScores_0(DemoCanvas__uget_highScoresHelper(this_v)) != 0)) != 0)
                 l_newState = 0
             else
-                jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(this_v), l_highScores)
+                l_highScores = jm_getNextHighScores_0(DemoCanvas__uget_highScoresHelper(this_v))
                 if (jexc != 0)
                     return 0
                 ok
+                if ((l_highScores = NullHighScoresSingletonFactory__s_getInstance_0()) != 0)
+                    l_newState = 0
+                else
+                    jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(this_v), l_highScores)
+                    if (jexc != 0)
+                        return 0
+                    ok
+                ok
             ok
         ok
-    ok
-    jm_setState_1__hI(this_v, l_newState)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_updateDemoState_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setState_1__hI(this_v, l_newState)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_updateDemoState_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_updateDemoState_0 this_v
     l_gameAdState = 0
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_createInstance_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), DemoCanvas__uget_state(this_v))), this_v, DemoCanvas__uget_SET_STATE(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setState_1__hI(jm_getBasicGameDemoPaintable_0(this_v), DemoCanvas__uget_state(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((DemoCanvas__uget_state(this_v) = 0) != 0)
-        DemoCanvas__uset_highScoresPaintable(this_v, NullPaintable__s_getInstance_0())
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_createInstance_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), DemoCanvas__uget_state(this_v))), this_v, DemoCanvas__uget_SET_STATE(this_v))
         if (jexc != 0)
             return 0
         ok
-        DemoCanvas__uset_paintedSpecialAnimationInterface(this_v, jm_getSpecialAnimationInterface_0(this_v))
+        jm_setState_1__hI(jm_getBasicGameDemoPaintable_0(this_v), DemoCanvas__uget_state(this_v))
         if (jexc != 0)
             return 0
         ok
-        if ((((not (jm_isRunning_0(DemoCanvas__uget_demoGameRunnable(this_v)) != 0)) != 0) and (jm_isInitialized_0(DemoCanvas__uget_gameCanvas(this_v)) != 0)) != 0)
-            jm_reset_0(jm_getSpecialAnimationInterface_0(this_v))
+        if ((DemoCanvas__uget_state(this_v) = 0) != 0)
+            DemoCanvas__uset_highScoresPaintable(this_v, NullPaintable__s_getInstance_0())
+            if (jexc != 0)
+                return 0
+            ok
+            DemoCanvas__uset_paintedSpecialAnimationInterface(this_v, jm_getSpecialAnimationInterface_0(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            if ((((not (jm_isRunning_0(DemoCanvas__uget_demoGameRunnable(this_v)) != 0)) != 0) and (jm_isInitialized_0(DemoCanvas__uget_gameCanvas(this_v)) != 0)) != 0)
+                jm_reset_0(jm_getSpecialAnimationInterface_0(this_v))
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
+        but ((DemoCanvas__uget_state(this_v) = 1) != 0)
+            DemoCanvas__uset_paintedSpecialAnimationInterface(this_v, SpecialAnimation__s_getInstance_0())
+            if (jexc != 0)
+                return 0
+            ok
+        but ((DemoCanvas__uget_state(this_v) = 2) != 0)
+            DemoCanvas__uset_highScoresPaintable(this_v, jm_getRealHighScoresPaintable_0(this_v))
             if (jexc != 0)
                 return 0
             ok
         ok
-    but ((DemoCanvas__uget_state(this_v) = 1) != 0)
-        DemoCanvas__uset_paintedSpecialAnimationInterface(this_v, SpecialAnimation__s_getInstance_0())
+        l_gameAdState = jm_getCurrentInstance_0(DemoCanvas__uget_gameAdStateFactory(this_v))
         if (jexc != 0)
             return 0
         ok
-    but ((DemoCanvas__uget_state(this_v) = 2) != 0)
-        DemoCanvas__uset_highScoresPaintable(this_v, jm_getRealHighScoresPaintable_0(this_v))
+        jm_processPageAdState_0(l_gameAdState)
         if (jexc != 0)
             return 0
         ok
-    ok
-    l_gameAdState = jm_getCurrentInstance_0(DemoCanvas__uget_gameAdStateFactory(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_processPageAdState_0(l_gameAdState)
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func DemoCanvas__m_getNextRandom_0 this_v
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(DemoCanvas__uget_commonStrings(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(DemoCanvas__uget_commonStrings(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_createGameLayerManager_1__pI this_v, p_randomValue
     l_randomValue = 0
     l_randomValue = p_randomValue
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(DemoCanvas__uget_commonStrings(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(DemoCanvas__uget_commonStrings(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_createRunnable_1__pI this_v, p_randomLevel
     l_randomLevel = 0
     l_randomLevel = p_randomLevel
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(DemoCanvas__uget_commonStrings(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(DemoCanvas__uget_commonStrings(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_create_0 this_v
     l_randomLevel = 0
     l_gameInfo = 0
-    PreLogUtil__s_put_3__hSOS(jgetf_START(DemoCanvas__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_5063fe67fa58a8c7")))
-    if (jexc != 0)
-        return 0
-    ok
-    DemoCanvas__uset_highScoresPaintable(this_v, NullPaintable__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_randomLevel = jm_getNextRandom_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    DemoCanvas__uset_gameCanvas(this_v, jm_createRunnable_1__hI(this_v, l_randomLevel))
-    if (jexc != 0)
-        return 0
-    ok
-    DemoCanvas__uset_basicColor(this_v, jm_getForegroundBasicColor_0(jm_getLayerManager_0(DemoCanvas__uget_gameCanvas(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setBasicColorP_1__hO(jm_getRealHighScoresPaintable_0(this_v), DemoCanvas__uget_basicColor(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setGameCanvasStartListener_1__hO(DemoCanvas__uget_gameCanvas(this_v), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_gameInfo = jm_getGameInfo_0(jm_getLayerManager_0(DemoCanvas__uget_gameCanvas(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_fetchHighScores_2__hOO(jm_getHighScoresFactoryInterface_0(this_v), l_gameInfo, DemoCanvas__uget_highScoresHelper(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        PreLogUtil__s_put_3__hSOS(jgetf_START(DemoCanvas__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_5063fe67fa58a8c7")))
+        if (jexc != 0)
+            return 0
+        ok
+        DemoCanvas__uset_highScoresPaintable(this_v, NullPaintable__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        l_randomLevel = jm_getNextRandom_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        DemoCanvas__uset_gameCanvas(this_v, jm_createRunnable_1__hI(this_v, l_randomLevel))
+        if (jexc != 0)
+            return 0
+        ok
+        DemoCanvas__uset_basicColor(this_v, jm_getForegroundBasicColor_0(jm_getLayerManager_0(DemoCanvas__uget_gameCanvas(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setBasicColorP_1__hO(jm_getRealHighScoresPaintable_0(this_v), DemoCanvas__uget_basicColor(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setGameCanvasStartListener_1__hO(DemoCanvas__uget_gameCanvas(this_v), this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        l_gameInfo = jm_getGameInfo_0(jm_getLayerManager_0(DemoCanvas__uget_gameCanvas(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_fetchHighScores_2__hOO(jm_getHighScoresFactoryInterface_0(this_v), l_gameInfo, DemoCanvas__uget_highScoresHelper(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_start_0 this_v
     l_gameCanvas = 0
-    l_gameCanvas = DemoCanvas__uget_gameCanvas(this_v)
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_08db6608c310a9f8"))), jm_toString_1__hO(DemoCanvas__uget_stringUtil(this_v), l_gameCanvas))), this_v, jgetf_START(DemoCanvas__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    DemoCanvas__uset_canvasThread(this_v, jm_getInstanceGameCanvasRunnable_1__hO(DemoCanvas__uget_threadFactoryUtil(this_v), l_gameCanvas))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setThread_1__hO(DemoCanvas__uget_gameCanvas(this_v), DemoCanvas__uget_canvasThread(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_start_1__hO(DemoCanvas__uget_threadFactoryUtil(this_v), DemoCanvas__uget_canvasThread(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_getWait_0(this_v) = jgetf_WAIT(NullWaitGameRunnable__s_getInstance_0())) != 0)
-        jm_setWait_1__hI(this_v, jm_getTempWait_0(this_v))
+        l_gameCanvas = DemoCanvas__uget_gameCanvas(this_v)
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_08db6608c310a9f8"))), jm_toString_1__hO__xAllBinaryGameCanvas(DemoCanvas__uget_stringUtil(this_v), l_gameCanvas))), this_v, jgetf_START(DemoCanvas__uget_commonStrings(this_v)))
         if (jexc != 0)
             return 0
         ok
-    ok
+        DemoCanvas__uset_canvasThread(this_v, jm_getInstanceGameCanvasRunnable_1__hO__xAllBinaryGameCanvas(DemoCanvas__uget_threadFactoryUtil(this_v), l_gameCanvas))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setThread_1__hO(DemoCanvas__uget_gameCanvas(this_v), DemoCanvas__uget_canvasThread(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_start_1__hO(DemoCanvas__uget_threadFactoryUtil(this_v), DemoCanvas__uget_canvasThread(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((jm_getWait_0(this_v) = jgetf_WAIT(NullWaitGameRunnable__s_getInstance_0())) != 0)
+            jm_setWait_1__hI(this_v, jm_getTempWait_0(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func DemoCanvas__m_preDemoProcess_0 this_v
-    if ((((not (jm_isInitialized_0(DemoCanvas__uget_gameCanvas(this_v)) != 0)) != 0) or ((jm_getTitle_0(DemoCanvas__uget_gameCanvas(this_v)) = NullGameCanvas__sget_NO_GAME()) != 0)) != 0)
-        if (AllBinaryMediaManager__s_update_0() != 0)
-            if ((not (jm_process_0(PrimaryPlayerQueueFactory__s_getInstance_0()) != 0)) != 0)
-                jm_process_0(SecondaryPlayerQueueFactory__s_getInstance_0())
-                if (jexc != 0)
-                    return 0
+        if ((((not (jm_isInitialized_0(DemoCanvas__uget_gameCanvas(this_v)) != 0)) != 0) or ((jm_getTitle_0(DemoCanvas__uget_gameCanvas(this_v)) = NullGameCanvas__sget_NO_GAME()) != 0)) != 0)
+            if (AllBinaryMediaManager__s_update_0() != 0)
+                if ((not (jm_process_0(PrimaryPlayerQueueFactory__s_getInstance_0()) != 0)) != 0)
+                    jm_process_0(SecondaryPlayerQueueFactory__s_getInstance_0())
+                    if (jexc != 0)
+                        return 0
+                    ok
                 ok
             ok
         ok
-    ok
-    jm_update_0(DemoCanvas__uget_overlayPaintable(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_update_0(DemoCanvas__uget_overlayPaintable(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_process_0 this_v
@@ -1057,173 +1057,173 @@ func DemoCanvas__m_process_0 this_v
     l_randomLevel = 0
     l_gameInfo = 0
     l_thread = 0
-    RunnableCanvas__m_process_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_processInputList_0(jm_getMenuInputProcessor_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_preDemoProcess_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((DemoCanvas__uget_state(this_v) = 0) != 0)
-        l_indexedAnimationBehavior = (jm_getAnimationBehavior_0(jm_getSpecialAnimationInterface_0(this_v)))
+        RunnableCanvas__m_process_0(this_v)
         if (jexc != 0)
             return 0
         ok
-        if ((jgetf_loopIndex(l_indexedAnimationBehavior) < 1) != 0)
-            jm_setStartTimeTNT_0(DemoCanvas__uget_timeDelayHelper(this_v))
-            if (jexc != 0)
-                return 0
-            ok
-        ok
-        l_demoGameMidlet = jm_getCustomCommandListener_0(this_v)
+        jm_processInputList_0(jm_getMenuInputProcessor_0(this_v))
         if (jexc != 0)
             return 0
         ok
-        if ((((DemoCanvas__uget_gameCanvas(this_v) != NullGameCanvas__s_getInstance_0()) != 0) and (jm_isGameOver_0(DemoCanvas__uget_gameCanvas(this_v)) != 0)) != 0)
-            jm_stopGameDemo_0(this_v)
+        jm_preDemoProcess_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((DemoCanvas__uget_state(this_v) = 0) != 0)
+            l_indexedAnimationBehavior = (jm_getAnimationBehavior_0(jm_getSpecialAnimationInterface_0(this_v)))
             if (jexc != 0)
                 return 0
             ok
-            l_randomLevel = jm_getNextRandom_0(this_v)
-            if (jexc != 0)
-                return 0
-            ok
-            l_gameInfo = jm_getGameInfo_0(jm_getLayerManager_0(DemoCanvas__uget_gameCanvas(this_v)))
-            if (jexc != 0)
-                return 0
-            ok
-            jm_setCurrentLevel_1__hI(l_gameInfo, l_randomLevel)
-            if (jexc != 0)
-                return 0
-            ok
-            jm_setGameOver_1__hZ(DemoCanvas__uget_gameCanvas(this_v), 0)
-            if (jexc != 0)
-                return 0
-            ok
-            jm_start_0(this_v)
-            if (jexc != 0)
-                return 0
-            ok
-        but ((((DemoCanvas__uget_gameCanvas(this_v) = NullGameCanvas__s_getInstance_0()) != 0) and (jm_isReady_0(l_demoGameMidlet) != 0)) != 0)
-            if ((not (jm_isRunning_0(DemoCanvas__uget_demoGameRunnable(this_v)) != 0)) != 0)
-                jm_startDemoGame_0(this_v)
+            if ((jgetf_loopIndex(l_indexedAnimationBehavior) < 1) != 0)
+                jm_setStartTimeTNT_0(DemoCanvas__uget_timeDelayHelper(this_v))
                 if (jexc != 0)
                     return 0
                 ok
-                jm_setRunning_1__hZ(DemoCanvas__uget_demoGameRunnable(this_v), 1)
+            ok
+            l_demoGameMidlet = jm_getCustomCommandListener_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
+            if ((((DemoCanvas__uget_gameCanvas(this_v) != NullGameCanvas__s_getInstance_0()) != 0) and (jm_isGameOver_0(DemoCanvas__uget_gameCanvas(this_v)) != 0)) != 0)
+                jm_stopGameDemo_0(this_v)
                 if (jexc != 0)
                     return 0
                 ok
-                l_thread = jm_getInstanceForRunnable_1__hO(DemoCanvas__uget_threadFactoryUtil(this_v), DemoCanvas__uget_demoGameRunnable(this_v))
+                l_randomLevel = jm_getNextRandom_0(this_v)
                 if (jexc != 0)
                     return 0
                 ok
-                jm_setThread_1__hO(DemoCanvas__uget_demoGameRunnable(this_v), l_thread)
+                l_gameInfo = jm_getGameInfo_0(jm_getLayerManager_0(DemoCanvas__uget_gameCanvas(this_v)))
                 if (jexc != 0)
                     return 0
                 ok
-                jm_start_1__hO(DemoCanvas__uget_threadFactoryUtil(this_v), l_thread)
+                jm_setCurrentLevel_1__hI(l_gameInfo, l_randomLevel)
                 if (jexc != 0)
                     return 0
+                ok
+                jm_setGameOver_1__hZ(DemoCanvas__uget_gameCanvas(this_v), 0)
+                if (jexc != 0)
+                    return 0
+                ok
+                jm_start_0(this_v)
+                if (jexc != 0)
+                    return 0
+                ok
+            but ((((DemoCanvas__uget_gameCanvas(this_v) = NullGameCanvas__s_getInstance_0()) != 0) and (jm_isReady_0(l_demoGameMidlet) != 0)) != 0)
+                if ((not (jm_isRunning_0(DemoCanvas__uget_demoGameRunnable(this_v)) != 0)) != 0)
+                    jm_startDemoGame_0(this_v)
+                    if (jexc != 0)
+                        return 0
+                    ok
+                    jm_setRunning_1__hZ(DemoCanvas__uget_demoGameRunnable(this_v), 1)
+                    if (jexc != 0)
+                        return 0
+                    ok
+                    l_thread = jm_getInstanceForRunnable_1__hO(DemoCanvas__uget_threadFactoryUtil(this_v), DemoCanvas__uget_demoGameRunnable(this_v))
+                    if (jexc != 0)
+                        return 0
+                    ok
+                    jm_setThread_1__hO__xThread(DemoCanvas__uget_demoGameRunnable(this_v), l_thread)
+                    if (jexc != 0)
+                        return 0
+                    ok
+                    jm_start_1__hO__xThread(DemoCanvas__uget_threadFactoryUtil(this_v), l_thread)
+                    if (jexc != 0)
+                        return 0
+                    ok
                 ok
             ok
         ok
-    ok
     return 0
     return 0
 func DemoCanvas__m_startDemoGame_0 this_v
-    DemoCanvasProgressUtil__s_showProgress_1__hO(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        DemoCanvasProgressUtil__s_showProgress_1__hO(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_stopGameDemo_0 this_v
-    if ((DemoCanvas__uget_gameCanvas(this_v) != NullGameCanvas__s_getInstance_0()) != 0)
-        jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_84020375e7c4d5a5")), this_v, jr_str(jr_lit("jls_4492f4dd951c9424")))
+        if ((DemoCanvas__uget_gameCanvas(this_v) != NullGameCanvas__s_getInstance_0()) != 0)
+            jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_84020375e7c4d5a5")), this_v, jr_str(jr_lit("jls_4492f4dd951c9424")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_setRunning_1__hZ(DemoCanvas__uget_gameCanvas(this_v), 0)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jm_join_1__hO(ThreadUtil__s_getInstance_0(), DemoCanvas__uget_canvasThread(this_v))
         if (jexc != 0)
             return 0
         ok
-        jm_setRunning_1__hZ(DemoCanvas__uget_gameCanvas(this_v), 0)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    jm_join_1__hO(ThreadUtil__s_getInstance_0(), DemoCanvas__uget_canvasThread(this_v))
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func DemoCanvas__m_showGamePaintable_0 this_v
     l_METHOD_NAME = 0
     l_isDefault = 0
-    l_METHOD_NAME = jr_str(jr_lit("jls_056f0ccadc56bedd"))
-    PreLogUtil__s_put_3__hSOS(jgetf_START(DemoCanvas__uget_commonStrings(this_v)), this_v, l_METHOD_NAME)
-    if (jexc != 0)
-        return 0
-    ok
-    l_isDefault = J2MEUtil__s_isHTML_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if ((((((DemoCanvas__uget_gameCanvas(this_v) != NullGameCanvas__s_getInstance_0()) != 0) and ((((((jm_isRunning_0(DemoCanvas__uget_gameCanvas(this_v)) != 0) or (l_isDefault != 0)) != 0) or (SWTUtil__sget_isSWT() != 0))) != 0)) != 0) and ((not (((jm_getType_0(DemoCanvas__uget_gameCanvas(this_v)) = NullGameCanvas__sget_TYPE())) != 0)) != 0)) != 0)
-        DemoCanvas__uset_gameRunnable(this_v, jgetf_gameRunnable(DemoCanvas__uget_gameCanvas(this_v)))
-        PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_7cb9b38f79ae59fc")), this_v, l_METHOD_NAME)
+        l_METHOD_NAME = jr_str(jr_lit("jls_056f0ccadc56bedd"))
+        PreLogUtil__s_put_3__hSOS(jgetf_START(DemoCanvas__uget_commonStrings(this_v)), this_v, l_METHOD_NAME)
         if (jexc != 0)
             return 0
         ok
-        jm_setPaintableInterface_1__hO(this_v, DemoCanvas__uget_gameCanvas(this_v))
+        l_isDefault = J2MEUtil__s_isHTML_0()
         if (jexc != 0)
             return 0
         ok
-    else
-        DemoCanvas__uset_gameRunnable(this_v, NullWaitGameRunnable__s_getInstance_0())
-        if (jexc != 0)
-            return 0
+        if ((((((DemoCanvas__uget_gameCanvas(this_v) != NullGameCanvas__s_getInstance_0()) != 0) and ((((((jm_isRunning_0(DemoCanvas__uget_gameCanvas(this_v)) != 0) or (l_isDefault != 0)) != 0) or (SWTUtil__sget_isSWT() != 0))) != 0)) != 0) and ((not (((jm_getType_0(DemoCanvas__uget_gameCanvas(this_v)) = NullGameCanvas__sget_TYPE())) != 0)) != 0)) != 0)
+            DemoCanvas__uset_gameRunnable(this_v, jgetf_gameRunnable(DemoCanvas__uget_gameCanvas(this_v)))
+            PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_7cb9b38f79ae59fc")), this_v, l_METHOD_NAME)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_setPaintableInterface_1__hO(this_v, DemoCanvas__uget_gameCanvas(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            DemoCanvas__uset_gameRunnable(this_v, NullWaitGameRunnable__s_getInstance_0())
+            if (jexc != 0)
+                return 0
+            ok
+            PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_5aacd5235ca67097")), this_v, l_METHOD_NAME)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_setPaintableInterface_1__hO(this_v, jm_getDefaultPaintableInterface_0(this_v))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_5aacd5235ca67097")), this_v, l_METHOD_NAME)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_setPaintableInterface_1__hO(this_v, jm_getDefaultPaintableInterface_0(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 func DemoCanvas__m_isReadyForStateChange_0 this_v
-    return (((not (jm_isRunning_0(DemoCanvas__uget_demoGameRunnable(this_v)) != 0)) != 0) and (jm_isInitialized_0(DemoCanvas__uget_gameCanvas(this_v)) != 0))
+        return (((not (jm_isRunning_0(DemoCanvas__uget_demoGameRunnable(this_v)) != 0)) != 0) and (jm_isInitialized_0(DemoCanvas__uget_gameCanvas(this_v)) != 0))
     return 0
     return 0
 func DemoCanvas__m_processGame_0 this_v
-    jm_run_0(DemoCanvas__uget_gameRunnable(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((((not (jm_isComplete_0(DemoCanvas__uget_specialAnimationInterface(this_v)) != 0)) != 0) and (jm_isReadyForStateChange_0(this_v) != 0)) != 0)
-        jm_nextFrame_0(DemoCanvas__uget_specialAnimationInterface(this_v))
+        jm_run_0(DemoCanvas__uget_gameRunnable(this_v))
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (((jm_isTimeTNT_0(DemoCanvas__uget_timeDelayHelper(this_v)) != 0) and (jm_isReadyForStateChange_0(this_v) != 0)) != 0)
-        jm_demoStateChange_0(this_v)
-        if (jexc != 0)
-            return 0
+        if ((((not (jm_isComplete_0(DemoCanvas__uget_specialAnimationInterface(this_v)) != 0)) != 0) and (jm_isReadyForStateChange_0(this_v) != 0)) != 0)
+            jm_nextFrame_0(DemoCanvas__uget_specialAnimationInterface(this_v))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    else
-        jm_process_0(this_v)
-        if (jexc != 0)
-            return 0
+        if (((jm_isTimeTNT_0(DemoCanvas__uget_timeDelayHelper(this_v)) != 0) and (jm_isReadyForStateChange_0(this_v) != 0)) != 0)
+            jm_demoStateChange_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_process_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 func DemoCanvas__m_run_0 this_v
@@ -1233,165 +1233,172 @@ func DemoCanvas__m_run_0 this_v
     l_demoGameRunnable = 0
     l_currentDisplayableFactory = 0
     l_e = 0
-    jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jgetf_START_RUNNABLE(DemoCanvas__uget_commonStrings(this_v)), this_v, jgetf_RUN(DemoCanvas__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    while 1
-        l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        l_features = Features__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit("jls_28d1d9f011e5cf49")))
-        if (jexc != 0)
-            exit
-        ok
-        jm_setCurrentThread_0(this_v)
-        if (jexc != 0)
-            exit
-        ok
-        jm_setRunning_1__hZ(this_v, 1)
-        if (jexc != 0)
-            exit
-        ok
-        if (jm_isFeature_1__hU(l_features, jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0())) != 0)
-            jm_end_0(l_progressCanvas)
-            if (jexc != 0)
-                exit
-            ok
-        else
-            jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit("jls_1ca40ed1d4754ec1")))
-            if (jexc != 0)
-                exit
-            ok
-        ok
-        jm_initOnRun_2__hOU(DemoCanvas__uget_fullScreenUtil(this_v), this_v, jm_getCustomCommandListener_0(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        jm_initMenu_0(this_v)
-        if (jexc != 0)
-            exit
-        ok
-        jm_initPostPaint_0(this_v)
-        if (jexc != 0)
-            exit
-        ok
-        jm_updateDemoState_0(this_v)
-        if (jexc != 0)
-            exit
-        ok
-        if (jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory)) != 0)
-            while ((((DemoCanvas__uget_gameCanvas(this_v) = NullGameCanvas__s_getInstance_0()) != 0) or ((not (jm_isInitialized_0(DemoCanvas__uget_gameCanvas(this_v)) != 0)) != 0)) != 0)
-                jm_setStartTimeTNT_0(DemoCanvas__uget_loopTimeHelper(this_v))
-                if (jexc != 0)
-                    exit
-                ok
-                jm_processGame_0(this_v)
-                if (jexc != 0)
-                    exit
-                ok
-                jm_processLoopSleep_0(this_v)
-                if (jexc != 0)
-                    exit
-                ok
-            end
-            if (jexc != 0)
-                exit
-            ok
-            l_demoGameRunnable = DemoGameRunnable__new_1(this_v)
-            if (jexc != 0)
-                exit
-            ok
-            l_currentDisplayableFactory = CurrentDisplayableFactory__s_getInstance_0()
-            if (jexc != 0)
-                exit
-            ok
-            jm_setRunnable_1__hO(l_currentDisplayableFactory, l_demoGameRunnable)
-            if (jexc != 0)
-                exit
-            ok
-            jm_setMyCanvas_1__hO(l_currentDisplayableFactory, this_v)
-            if (jexc != 0)
-                exit
-            ok
-            jm_onResume_0(OpenGLThreadUtil__s_getInstance_0())
-            if (jexc != 0)
-                exit
-            ok
-        ok
-        if (((jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory)) != 0) or (J2MEUtil__s_isHTML_0() != 0)) != 0)
-            l_demoGameRunnable = DemoGameRunnable__new_1(this_v)
-            if (jexc != 0)
-                exit
-            ok
-            l_currentDisplayableFactory = CurrentDisplayableFactory__s_getInstance_0()
-            if (jexc != 0)
-                exit
-            ok
-            jm_setRunnable_1__hO(l_currentDisplayableFactory, l_demoGameRunnable)
-            if (jexc != 0)
-                exit
-            ok
-            jm_setMyCanvas_1__hO(l_currentDisplayableFactory, this_v)
-            if (jexc != 0)
-                exit
-            ok
-        else
-            while (jm_isRunning_0(this_v) != 0)
-                jm_run3_0(this_v)
-                if (jexc != 0)
-                    exit
-                ok
-            end
-            if (jexc != 0)
-                exit
-            ok
-            jm_end_0(this_v)
-            if (jexc != 0)
-                exit
-            ok
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(DemoCanvas__uget_logUtil(this_v), jgetf_EXCEPTION(DemoCanvas__uget_commonStrings(this_v)), this_v, jgetf_RUN(DemoCanvas__uget_commonStrings(this_v)), l_e)
+        jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jgetf_START_RUNNABLE(DemoCanvas__uget_commonStrings(this_v)), this_v, jgetf_RUN(DemoCanvas__uget_commonStrings(this_v)))
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jgetf_END_RUNNABLE(DemoCanvas__uget_commonStrings(this_v)), this_v, jgetf_RUN(DemoCanvas__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        while 1
+            l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
+            if (jexc != 0)
+                exit
+            ok
+            l_features = Features__s_getInstance_0()
+            if (jexc != 0)
+                exit
+            ok
+            l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
+            if (jexc != 0)
+                exit
+            ok
+            jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit("jls_28d1d9f011e5cf49")))
+            if (jexc != 0)
+                exit
+            ok
+            jm_setCurrentThread_0(this_v)
+            if (jexc != 0)
+                exit
+            ok
+            jm_setRunning_1__hZ(this_v, 1)
+            if (jexc != 0)
+                exit
+            ok
+            if (jm_isFeature_1__hU(l_features, jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0())) != 0)
+                jm_end_0(l_progressCanvas)
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit("jls_1ca40ed1d4754ec1")))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            jm_initOnRun_2__hOU(DemoCanvas__uget_fullScreenUtil(this_v), this_v, jm_getCustomCommandListener_0(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            jm_initMenu_0(this_v)
+            if (jexc != 0)
+                exit
+            ok
+            jm_initPostPaint_0(this_v)
+            if (jexc != 0)
+                exit
+            ok
+            jm_updateDemoState_0(this_v)
+            if (jexc != 0)
+                exit
+            ok
+            if (jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory)) != 0)
+                while ((((DemoCanvas__uget_gameCanvas(this_v) = NullGameCanvas__s_getInstance_0()) != 0) or ((not (jm_isInitialized_0(DemoCanvas__uget_gameCanvas(this_v)) != 0)) != 0)) != 0)
+                    jm_setStartTimeTNT_0(DemoCanvas__uget_loopTimeHelper(this_v))
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_processGame_0(this_v)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_processLoopSleep_0(this_v)
+                    if (jexc != 0)
+                        exit
+                    ok
+                end
+                if (jexc != 0)
+                    exit
+                ok
+                l_demoGameRunnable = DemoGameRunnable__new_1(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+                l_currentDisplayableFactory = CurrentDisplayableFactory__s_getInstance_0()
+                if (jexc != 0)
+                    exit
+                ok
+                jm_setRunnable_1__hO__xDemoGameRunnable(l_currentDisplayableFactory, l_demoGameRunnable)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_setMyCanvas_1__hO(l_currentDisplayableFactory, this_v)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_onResume_0(OpenGLThreadUtil__s_getInstance_0())
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            if (((jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory)) != 0) or (J2MEUtil__s_isHTML_0() != 0)) != 0)
+                l_demoGameRunnable = DemoGameRunnable__new_1(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+                l_currentDisplayableFactory = CurrentDisplayableFactory__s_getInstance_0()
+                if (jexc != 0)
+                    exit
+                ok
+                jm_setRunnable_1__hO__xDemoGameRunnable(l_currentDisplayableFactory, l_demoGameRunnable)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_setMyCanvas_1__hO(l_currentDisplayableFactory, this_v)
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                jm_runCanvasLoop_0(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(DemoCanvas__uget_logUtil(this_v), jgetf_EXCEPTION(DemoCanvas__uget_commonStrings(this_v)), this_v, jgetf_RUN(DemoCanvas__uget_commonStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jgetf_END_RUNNABLE(DemoCanvas__uget_commonStrings(this_v)), this_v, jgetf_RUN(DemoCanvas__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+    return 0
+    return 0
+func DemoCanvas__m_runCanvasLoop_0 this_v
+        while (jm_isRunning_0(this_v) != 0)
+            jm_run3_0(this_v)
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        jm_end_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_run3_0 this_v
-    jm_setStartTimeTNT_0(DemoCanvas__uget_loopTimeHelper(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_processGame_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_processLoopSleep_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setStartTimeTNT_0(DemoCanvas__uget_loopTimeHelper(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_processGame_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_processLoopSleep_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_setRunning_1__pZ this_v, p_running
@@ -1401,262 +1408,262 @@ func DemoCanvas__m_setRunning_1__pZ this_v, p_running
     l_currentDisplayableFactory = 0
     l_e = 0
     l_running = p_running
-    RunnableCanvas__m_setRunning_1__hZ(this_v, l_running)
-    if (jexc != 0)
-        return 0
-    ok
-    while 1
-        l_features = Features__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        if (l_running != 0)
-        else
-            if ((((((jm_isDefault_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)) != 0) or (J2MEUtil__s_isHTML_0() != 0))) != 0) or (SWTUtil__sget_isSWT() != 0)) != 0)
-                l_currentDisplayableFactory = CurrentDisplayableFactory__s_getInstance_0()
-                if (jexc != 0)
-                    exit
-                ok
-                jm_clearRunnable_0(l_currentDisplayableFactory)
-                if (jexc != 0)
-                    exit
-                ok
-                jm_end_0(this_v)
-                if (jexc != 0)
-                    exit
-                ok
-            ok
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOUU(DemoCanvas__uget_logUtil(this_v), jgetf_EXCEPTION(DemoCanvas__uget_commonStrings(this_v)), this_v, DemoCanvas__uget_SET_RUNNING(this_v), l_e)
+        RunnableCanvas__m_setRunning_1__hZ(this_v, l_running)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
+        while 1
+            l_features = Features__s_getInstance_0()
+            if (jexc != 0)
+                exit
+            ok
+            l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
+            if (jexc != 0)
+                exit
+            ok
+            if (l_running != 0)
+            else
+                if ((((((jm_isDefault_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)) != 0) or (J2MEUtil__s_isHTML_0() != 0))) != 0) or (SWTUtil__sget_isSWT() != 0)) != 0)
+                    l_currentDisplayableFactory = CurrentDisplayableFactory__s_getInstance_0()
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_clearRunnable_0(l_currentDisplayableFactory)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_end_0(this_v)
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+            ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOUU(DemoCanvas__uget_logUtil(this_v), jgetf_EXCEPTION(DemoCanvas__uget_commonStrings(this_v)), this_v, DemoCanvas__uget_SET_RUNNING(this_v), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DemoCanvas__m_end_0 this_v
     l_progressCanvas = 0
     l_features = 0
-    l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_features = Features__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_1__hS(DemoCanvas__uget_baseGameStatistics(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), DemoCanvas__sget_BOT_GAME_STATS()), jm_toString_0(DemoCanvas__uget_baseGameStatistics(this_v))), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_0(DemoCanvas__uget_baseGameStatistics(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isFeature_1__hU(l_features, jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0())) != 0)
-        jm_start_0(l_progressCanvas)
+        l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    ok
-    jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_d7f234e1a0885c80")), this_v, jgetf_RUN(DemoCanvas__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_close_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_removeListener_1__hO(DisplayChangeEventHandler__s_getInstance_0(), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_stopGameDemo_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        l_features = Features__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_1__hS(DemoCanvas__uget_baseGameStatistics(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), DemoCanvas__sget_BOT_GAME_STATS()), jm_toString_0(DemoCanvas__uget_baseGameStatistics(this_v))), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_init_0(DemoCanvas__uget_baseGameStatistics(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        if (jm_isFeature_1__hU(l_features, jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0())) != 0)
+            jm_start_0(l_progressCanvas)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_d7f234e1a0885c80")), this_v, jgetf_RUN(DemoCanvas__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_close_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_removeListener_1__hO(DisplayChangeEventHandler__s_getInstance_0(), this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_stopGameDemo_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func DemoCanvas__m_setGameState_1__pO this_v, p_gameState
+func DemoCanvas__m_setGameState_1__pO__xGameState this_v, p_gameState
     l_gameState = 0
     l_gameState = p_gameState
     return 0
     return 0
 func DemoCanvas__m_getGameState_0 this_v
-    return jgetf_PLAYING_GAME_STATE(DemoCanvas__uget_gameStateFactory(this_v))
+        return jgetf_PLAYING_GAME_STATE(DemoCanvas__uget_gameStateFactory(this_v))
     return 0
     return 0
 func DemoCanvas__m_getGameCanvasRunnableInterface_0 this_v
-    return DemoCanvas__uget_gameCanvas(this_v)
+        return DemoCanvas__uget_gameCanvas(this_v)
     return 0
     return 0
 func DemoCanvas__m_isDemoLoading_0 this_v
     l_gameCanvas = 0
-    l_gameCanvas = DemoCanvas__uget_gameCanvas(this_v)
-    if ((l_gameCanvas = NullGameCanvas__s_getInstance_0()) != 0)
+        l_gameCanvas = DemoCanvas__uget_gameCanvas(this_v)
+        if ((l_gameCanvas = NullGameCanvas__s_getInstance_0()) != 0)
+            return 1
+        but (jm_isInitialized_0(l_gameCanvas) != 0)
+            return 0
+        ok
         return 1
-    but (jm_isInitialized_0(l_gameCanvas) != 0)
-        return 0
-    ok
-    return 1
     return 0
     return 0
 func DemoCanvas__m_getState_0 this_v
-    return DemoCanvas__uget_state(this_v)
+        return DemoCanvas__uget_state(this_v)
     return 0
     return 0
 func DemoCanvas__m_setState_1__pI this_v, p_state
     l_state = 0
     l_state = p_state
-    DemoCanvas__uset_state(this_v, l_state)
+        DemoCanvas__uset_state(this_v, l_state)
     return 0
     return 0
 func DemoCanvas__m_isHighScoreSubmitted_0 this_v
-    jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_fe5151836e3d56d0")), this_v, jr_str(jr_lit("jls_fdd85b7976108e70")))
-    if (jexc != 0)
+        jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this_v), jr_str(jr_lit("jls_fe5151836e3d56d0")), this_v, jr_str(jr_lit("jls_fdd85b7976108e70")))
+        if (jexc != 0)
+            return 0
+        ok
         return 0
-    ok
-    return 0
     return 0
     return 0
 func DemoCanvas__m_getRealHighScoresPaintable_0 this_v
-    return DemoCanvas__uget_realHighScoresPaintable(this_v)
+        return DemoCanvas__uget_realHighScoresPaintable(this_v)
     return 0
     return 0
-func DemoCanvas__m_setSpecialAnimationInterface_1__pO this_v, p_specialAnimationInterface
+func DemoCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation this_v, p_specialAnimationInterface
     l_specialAnimationInterface = 0
     l_specialAnimationInterface = p_specialAnimationInterface
-    jm_setFrame_1__hI(l_specialAnimationInterface, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    DemoCanvas__uset_specialAnimationInterface(this_v, l_specialAnimationInterface)
+        jm_setFrame_1__hI(l_specialAnimationInterface, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        DemoCanvas__uset_specialAnimationInterface(this_v, l_specialAnimationInterface)
     return 0
     return 0
 func DemoCanvas__m_getSpecialAnimationInterface_0 this_v
-    return DemoCanvas__uget_specialAnimationInterface(this_v)
+        return DemoCanvas__uget_specialAnimationInterface(this_v)
     return 0
     return 0
-func DemoCanvas__m_setPaintableInterface_1__pO this_v, p_paintableInterface
+func DemoCanvas__m_setPaintableInterface_1__pO__xPaintableInterface this_v, p_paintableInterface
     l_paintableInterface = 0
     l_paintableInterface = p_paintableInterface
-    DemoCanvas__uset_paintableInterface(this_v, l_paintableInterface)
+        DemoCanvas__uset_paintableInterface(this_v, l_paintableInterface)
     return 0
     return 0
 func DemoCanvas__m_getPaintableInterface_0 this_v
-    return DemoCanvas__uget_paintableInterface(this_v)
+        return DemoCanvas__uget_paintableInterface(this_v)
     return 0
     return 0
-func DemoCanvas__m_setDefaultPaintableInterface_1__pO this_v, p_defaultPaintableInterface
+func DemoCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable this_v, p_defaultPaintableInterface
     l_defaultPaintableInterface = 0
     l_defaultPaintableInterface = p_defaultPaintableInterface
-    DemoCanvas__uset_defaultPaintableInterface(this_v, l_defaultPaintableInterface)
+        DemoCanvas__uset_defaultPaintableInterface(this_v, l_defaultPaintableInterface)
     return 0
     return 0
 func DemoCanvas__m_getDefaultPaintableInterface_0 this_v
-    return DemoCanvas__uget_defaultPaintableInterface(this_v)
+        return DemoCanvas__uget_defaultPaintableInterface(this_v)
     return 0
     return 0
 func DemoCanvas__m_getHighScoresFactoryInterface_0 this_v
-    return DemoCanvas__uget_highScoresFactoryInterface(this_v)
+        return DemoCanvas__uget_highScoresFactoryInterface(this_v)
     return 0
     return 0
-func DemoCanvas__m_setMenuInputProcessor_1__pO this_v, p_menuInputProcessor
+func DemoCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor this_v, p_menuInputProcessor
     l_menuInputProcessor = 0
     l_menuInputProcessor = p_menuInputProcessor
-    DemoCanvas__uset_menuInputProcessor(this_v, l_menuInputProcessor)
+        DemoCanvas__uset_menuInputProcessor(this_v, l_menuInputProcessor)
     return 0
     return 0
 func DemoCanvas__m_getMenuInputProcessor_0 this_v
-    return DemoCanvas__uget_menuInputProcessor(this_v)
+        return DemoCanvas__uget_menuInputProcessor(this_v)
     return 0
     return 0
 func DemoCanvas__m_getMenuForm_0 this_v
-    return DemoCanvas__uget_menuForm(this_v)
+        return DemoCanvas__uget_menuForm(this_v)
     return 0
     return 0
-func DemoCanvas__m_setMenuForm_1__pO this_v, p_menuForm
+func DemoCanvas__m_setMenuForm_1__pO__xScrollSelectionForm this_v, p_menuForm
     l_menuForm = 0
     l_menuForm = p_menuForm
-    DemoCanvas__uset_menuForm(this_v, l_menuForm)
+        DemoCanvas__uset_menuForm(this_v, l_menuForm)
     return 0
     return 0
 func DemoCanvas__m_isInitialized_0 this_v
-    return DemoCanvas__uget_initialized(this_v)
+        return DemoCanvas__uget_initialized(this_v)
     return 0
     return 0
 func DemoCanvas__m_getOverlayPaintable_0 this_v
-    return DemoCanvas__uget_overlayPaintable(this_v)
+        return DemoCanvas__uget_overlayPaintable(this_v)
     return 0
     return 0
-func DemoCanvas__m_setBasicGameDemoPaintable_1__pO this_v, p_basicGameDemoPaintable
+func DemoCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable this_v, p_basicGameDemoPaintable
     l_basicGameDemoPaintable = 0
     l_basicGameDemoPaintable = p_basicGameDemoPaintable
-    DemoCanvas__uset_basicGameDemoPaintable(this_v, l_basicGameDemoPaintable)
+        DemoCanvas__uset_basicGameDemoPaintable(this_v, l_basicGameDemoPaintable)
     return 0
     return 0
 func DemoCanvas__m_getBasicGameDemoPaintable_0 this_v
-    return DemoCanvas__uget_basicGameDemoPaintable(this_v)
+        return DemoCanvas__uget_basicGameDemoPaintable(this_v)
     return 0
     return 0
 func DemoCanvas__m_setTempWait_1__pI this_v, p_tempWait
     l_tempWait = 0
     l_tempWait = p_tempWait
-    DemoCanvas__uset_tempWait(this_v, l_tempWait)
+        DemoCanvas__uset_tempWait(this_v, l_tempWait)
     return 0
     return 0
 func DemoCanvas__m_getTempWait_0 this_v
-    return DemoCanvas__uget_tempWait(this_v)
+        return DemoCanvas__uget_tempWait(this_v)
     return 0
     return 0
 func DemoCanvas__m_isSingleThread_0 this_v
-    return ((jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0()) != 0) or (SWTUtil__sget_isSWT() != 0))
+        return ((jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0()) != 0) or (SWTUtil__sget_isSWT() != 0))
     return 0
     return 0
 func DemoCanvas__m_isRunningInAnotherThread_0 this_v
     l_features = 0
     l_openGLFeatureFactory = 0
-    l_features = Features__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory)) != 0)
-        return 1
-    else
-        return jm_isRunning_0(this_v)
-    ok
+        l_features = Features__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        if (jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory)) != 0)
+            return 1
+        else
+            return jm_isRunning_0(this_v)
+        ok
     return 0
     return 0
 func DemoCanvas__m_getGameInitializationInterfaceFactoryInterface_0 this_v
-    return DemoCanvas__uget_gameInitializationInterfaceFactoryInterface(this_v)
+        return DemoCanvas__uget_gameInitializationInterfaceFactoryInterface(this_v)
     return 0
     return 0
 func DemoCanvas__m_getType_0 this_v
-    return DemoCanvas__sget_TYPE()
+        return DemoCanvas__sget_TYPE()
     return 0
     return 0
 func DemoCanvas__m_getTitle_0 this_v
-    return RunnableCanvas__m_getTitle_0(this_v)
+        return RunnableCanvas__m_getTitle_0(this_v)
     return 0
     return 0
 func DemoCanvas__m_isPaused_0 this_v
-    return RunnableCanvas__m_isPaused_0(this_v)
+        return RunnableCanvas__m_isPaused_0(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

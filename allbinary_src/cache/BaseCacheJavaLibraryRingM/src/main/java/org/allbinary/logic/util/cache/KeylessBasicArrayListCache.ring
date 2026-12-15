@@ -44,7 +44,7 @@ func KeylessBasicArrayListCache__init_0 this_v
     KeylessBasicArrayListCache__initFields(this_v)
     return 0
     return 0
-func KeylessBasicArrayListCache__new_0
+func KeylessBasicArrayListCache__new_0 
     this_v = 0
     KeylessBasicArrayListCache__clinit()
     this_v = jnew(jcid_KeylessBasicArrayListCache, jsize_KeylessBasicArrayListCache)
@@ -57,65 +57,65 @@ func KeylessBasicArrayListCache__new_0
 func KeylessBasicArrayListCache__m_get_0 this_v
     l_list = 0
     l_e = 0
-    while 1
-        if ((KeylessBasicArrayListCache__uget_index(this_v) >= jm_size_0(KeylessBasicArrayListCache__uget_list(this_v))) != 0)
-            jm_addDefault_0(this_v)
+        while 1
+            if ((KeylessBasicArrayListCache__uget_index(this_v) >= jm_size_0(KeylessBasicArrayListCache__uget_list(this_v))) != 0)
+                jm_addDefault_0(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            l_list = jm_getAt_1__hU(this_v, ji((KeylessBasicArrayListCache__uset_index(this_v, ji((KeylessBasicArrayListCache__uget_index(this_v) + 1))) - 1)))
             if (jexc != 0)
                 exit
             ok
-        ok
-        l_list = jm_getAt_1__hU(this_v, ji((KeylessBasicArrayListCache__uset_index(this_v, ji((KeylessBasicArrayListCache__uget_index(this_v) + 1))) - 1)))
-        if (jexc != 0)
+            return l_list
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(KeylessBasicArrayListCache__uget_logUtil(this_v), jgetf_EXCEPTION(KeylessBasicArrayListCache__uget_commonStrings(this_v)), this_v, jgetf_GET(KeylessBasicArrayListCache__uget_commonStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            return jm_getImmutableInstance_0(KeylessBasicArrayListCache__uget_basicArrayListUtil(this_v))
         ok
-        return l_list
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(KeylessBasicArrayListCache__uget_logUtil(this_v), jgetf_EXCEPTION(KeylessBasicArrayListCache__uget_commonStrings(this_v)), this_v, jgetf_GET(KeylessBasicArrayListCache__uget_commonStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-        return jm_getImmutableInstance_0(KeylessBasicArrayListCache__uget_basicArrayListUtil(this_v))
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func KeylessBasicArrayListCache__m_clear_0 this_v
     l_basicArrayList = 0
     l_index = 0
     jfirst_N68422 = 0
-    IndexedBasicArrayListCache__m_clear_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_basicArrayList = 0
-    l_index = ji((jm_size_0(KeylessBasicArrayListCache__uget_list(this_v)) - 1))
-    jfirst_N68422 = 1
-    while 1
-        if (not (jfirst_N68422 != 0))
-            l_index = ji((l_index - 1))
-        ok
-        jfirst_N68422 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_basicArrayList = (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this_v)), l_index))
+        IndexedBasicArrayListCache__m_clear_0(this_v)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_clear_0(l_basicArrayList)
+        l_basicArrayList = 0
+        l_index = ji((jm_size_0(KeylessBasicArrayListCache__uget_list(this_v)) - 1))
+        jfirst_N68422 = 1
+        while 1
+            if (not (jfirst_N68422 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N68422 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_basicArrayList = (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this_v)), l_index))
+            if (jexc != 0)
+                exit
+            ok
+            jm_clear_0(l_basicArrayList)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func KeylessBasicArrayListCache__m_log_0 this_v
@@ -124,47 +124,47 @@ func KeylessBasicArrayListCache__m_log_0 this_v
     l_basicArrayList = 0
     l_index = 0
     jfirst_N68816 = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5f90652d7918cc61")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jm_size_0(KeylessBasicArrayListCache__uget_list(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_S_LABEL = jr_str(jr_lit("jls_fff68f98414677f1"))
-    l_basicArrayList = 0
-    l_index = ji((jm_size_0(KeylessBasicArrayListCache__uget_list(this_v)) - 1))
-    jfirst_N68816 = 1
-    while 1
-        if (not (jfirst_N68816 != 0))
-            l_index = ji((l_index - 1))
-        ok
-        jfirst_N68816 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        jm_append_1__hS(l_stringBuffer, l_S_LABEL)
+        l_stringBuffer = StringMaker__new_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_basicArrayList = (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this_v)), l_index))
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5f90652d7918cc61")))
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_basicArrayList))
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(KeylessBasicArrayListCache__uget_list(this_v)))
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_S_LABEL = jr_str(jr_lit("jls_fff68f98414677f1"))
+        l_basicArrayList = 0
+        l_index = ji((jm_size_0(KeylessBasicArrayListCache__uget_list(this_v)) - 1))
+        jfirst_N68816 = 1
+        while 1
+            if (not (jfirst_N68816 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N68816 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            jm_append_1__hS(l_stringBuffer, l_S_LABEL)
+            if (jexc != 0)
+                exit
+            ok
+            l_basicArrayList = (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this_v)), l_index))
+            if (jexc != 0)
+                exit
+            ok
+            jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_basicArrayList))
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

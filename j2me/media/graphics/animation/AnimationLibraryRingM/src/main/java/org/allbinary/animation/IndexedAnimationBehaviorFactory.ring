@@ -38,8 +38,8 @@ func IndexedAnimationBehaviorFactory__init_2 this_v, p_loopTotal, p_frameDelayTi
         return 0
     ok
     IndexedAnimationBehaviorFactory__initFields(this_v)
-    IndexedAnimationBehaviorFactory__uset_loopTotal(this_v, l_loopTotal)
-    IndexedAnimationBehaviorFactory__uset_frameDelayTime(this_v, l_frameDelayTime)
+        IndexedAnimationBehaviorFactory__uset_loopTotal(this_v, l_loopTotal)
+        IndexedAnimationBehaviorFactory__uset_frameDelayTime(this_v, l_frameDelayTime)
     return 0
     return 0
 func IndexedAnimationBehaviorFactory__new_2 p_loopTotal, p_frameDelayTime
@@ -53,7 +53,7 @@ func IndexedAnimationBehaviorFactory__new_2 p_loopTotal, p_frameDelayTime
     return this_v
     return 0
 func IndexedAnimationBehaviorFactory__m_getOrCreateInstance_0 this_v
-    return IndexedAnimationBehavior__new_2(IndexedAnimationBehaviorFactory__uget_loopTotal(this_v), IndexedAnimationBehaviorFactory__uget_frameDelayTime(this_v))
+        return IndexedAnimationBehavior__new_2(IndexedAnimationBehaviorFactory__uget_loopTotal(this_v), IndexedAnimationBehaviorFactory__uget_frameDelayTime(this_v))
     return 0
     return 0
 

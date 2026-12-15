@@ -45,7 +45,7 @@ func BaseSecretComposite__init_0 this_v
     ok
     return BaseSecretComposite__initFields(this_v)
     return 0
-func BaseSecretComposite__new_0
+func BaseSecretComposite__new_0 
     this_v = 0
     BaseSecretComposite__clinit()
     this_v = jnew(jcid_BaseSecretComposite, jsize_BaseSecretComposite)
@@ -55,16 +55,16 @@ func BaseSecretComposite__new_0
     ok
     return this_v
     return 0
-func BaseSecretComposite__m_encrypt_1__pA this_v, p_array
+func BaseSecretComposite__m_encrypt_1__pA__xbyteA this_v, p_array
     l_array = 0
     l_array = p_array
-    return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
+        return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
     return 0
     return 0
-func BaseSecretComposite__m_decrypt_1__pA this_v, p_array
+func BaseSecretComposite__m_decrypt_1__pA__xbyteA this_v, p_array
     l_array = 0
     l_array = p_array
-    return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
+        return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
     return 0
     return 0
 

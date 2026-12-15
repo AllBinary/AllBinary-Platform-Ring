@@ -40,10 +40,10 @@ func ColorFillBasePaintable__init_1 this_v, p_basicColor
         return 0
     ok
     ColorFillBasePaintable__initFields(this_v)
-    jm_setBasicColorP_1__hO(this_v, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setBasicColorP_1__hO__xBasicColor(this_v, l_basicColor)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func ColorFillBasePaintable__new_1 p_basicColor
@@ -56,31 +56,31 @@ func ColorFillBasePaintable__new_1 p_basicColor
     ok
     return this_v
     return 0
-func ColorFillBasePaintable__m_setBasicColorP_1__pO this_v, p_basicColor
+func ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor this_v, p_basicColor
     l_basicColor = 0
     l_basicColor = p_basicColor
-    ColorFillBasePaintable__uset_basicColor(this_v, l_basicColor)
-    jm_setColor_1__hI(this_v, jm_intValue_0(jm_getBasicColorP_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        ColorFillBasePaintable__uset_basicColor(this_v, l_basicColor)
+        jm_setColor_1__hI(this_v, jm_intValue_0(jm_getBasicColorP_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func ColorFillBasePaintable__m_getBasicColorP_0 this_v
-    return ColorFillBasePaintable__uget_basicColor(this_v)
+        return ColorFillBasePaintable__uget_basicColor(this_v)
     return 0
     return 0
 func ColorFillBasePaintable__m_getColor_0 this_v
-    return ColorFillBasePaintable__uget_colorP(this_v)
+        return ColorFillBasePaintable__uget_colorP(this_v)
     return 0
     return 0
 func ColorFillBasePaintable__m_setColor_1__pI this_v, p_color
     l_color = 0
     l_color = p_color
-    ColorFillBasePaintable__uset_colorP(this_v, l_color)
+        ColorFillBasePaintable__uset_colorP(this_v, l_color)
     return 0
     return 0
-func ColorFillBasePaintable__m_paint_1__pO this_v, p_graphics
+func ColorFillBasePaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0

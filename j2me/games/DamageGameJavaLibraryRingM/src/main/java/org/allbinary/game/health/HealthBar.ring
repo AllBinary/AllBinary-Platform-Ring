@@ -42,17 +42,17 @@ func HealthBar__init_4 this_v, p_layerInterface, p_healthInterface, p_animationI
         return 0
     ok
     HealthBar__initFields(this_v)
-    HealthBar__uset_allbinaryLayer(this_v, l_layerInterface)
-    HealthBar__uset_animationInterface(this_v, l_animationInterface)
-    HealthBar__uset_healthInterface(this_v, l_healthInterface)
-    jm_addListener_1__hO(HealthBar__uget_healthInterface(this_v), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_onHealthChange_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        HealthBar__uset_allbinaryLayer(this_v, l_layerInterface)
+        HealthBar__uset_animationInterface(this_v, l_animationInterface)
+        HealthBar__uset_healthInterface(this_v, l_healthInterface)
+        jm_addListener_1__hO(HealthBar__uget_healthInterface(this_v), this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_onHealthChange_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func HealthBar__new_4 p_layerInterface, p_healthInterface, p_animationInterface, p_direction
@@ -66,28 +66,28 @@ func HealthBar__new_4 p_layerInterface, p_healthInterface, p_animationInterface,
     return this_v
     return 0
 func HealthBar__m_onHealthChange_0 this_v
-    jm_onHealthChange_1__hI(HealthBar__uget_animationInterface(this_v), jidiv(ji(jr_imul(jm_getHealth_0(HealthBar__uget_healthInterface(this_v)), jm_getWidth_0(HealthBar__uget_allbinaryLayer(this_v)))), jm_getMaxHealth_0(HealthBar__uget_healthInterface(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_onHealthChange_1__hI(HealthBar__uget_animationInterface(this_v), jidiv(ji(jr_imul(jm_getHealth_0(HealthBar__uget_healthInterface(this_v)), jm_getWidth_0(HealthBar__uget_allbinaryLayer(this_v)))), jm_getMaxHealth_0(HealthBar__uget_healthInterface(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func HealthBar__m_paint_1__pO this_v, p_graphics
+func HealthBar__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paintXY_3__hOII(HealthBar__uget_animationInterface(this_v), l_graphics, 0, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paintXY_3__hOII__xGraphics_int_int(HealthBar__uget_animationInterface(this_v), l_graphics, 0, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func HealthBar__m_paintThreed_1__pO this_v, p_graphics
+func HealthBar__m_paintThreed_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paintThreedXYZ_4__hOIII(HealthBar__uget_animationInterface(this_v), l_graphics, 0, 0, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(HealthBar__uget_animationInterface(this_v), l_graphics, 0, 0, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

@@ -34,7 +34,7 @@ func NoCrypt__init_0 this_v
     ok
     return NoCrypt__initFields(this_v)
     return 0
-func NoCrypt__new_0
+func NoCrypt__new_0 
     this_v = 0
     NoCrypt__clinit()
     this_v = jnew(jcid_NoCrypt, jsize_NoCrypt)
@@ -44,16 +44,16 @@ func NoCrypt__new_0
     ok
     return this_v
     return 0
-func NoCrypt__m_encrypt_1__pA this_v, p_array
+func NoCrypt__m_encrypt_1__pA__xbyteA this_v, p_array
     l_array = 0
     l_array = p_array
-    return l_array
+        return l_array
     return 0
     return 0
-func NoCrypt__m_decrypt_1__pA this_v, p_array
+func NoCrypt__m_decrypt_1__pA__xbyteA this_v, p_array
     l_array = 0
     l_array = p_array
-    return l_array
+        return l_array
     return 0
     return 0
 

@@ -30,11 +30,11 @@ func BoundsChangeEvent__initFields this_v
 func BoundsChangeEvent__init_1 this_v, p_rectangle
     l_rectangle = 0
     l_rectangle = p_rectangle
-    AllBinaryEventObject__init_1(this_v, l_rectangle)
-    if (jexc != 0)
-        return 0
-    ok
-    BoundsChangeEvent__initFields(this_v)
+        AllBinaryEventObject__init_1(this_v, l_rectangle)
+        if (jexc != 0)
+            return 0
+        ok
+        BoundsChangeEvent__initFields(this_v)
     return 0
     return 0
 func BoundsChangeEvent__new_1 p_rectangle
@@ -48,7 +48,7 @@ func BoundsChangeEvent__new_1 p_rectangle
     return this_v
     return 0
 func BoundsChangeEvent__m_getRectangle_0 this_v
-    return jm_getSource_0(this_v)
+        return jm_getSource_0(this_v)
     return 0
     return 0
 

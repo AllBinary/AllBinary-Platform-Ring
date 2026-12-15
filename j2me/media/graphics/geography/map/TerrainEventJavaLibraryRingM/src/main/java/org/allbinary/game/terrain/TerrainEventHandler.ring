@@ -45,10 +45,10 @@ func TerrainEventHandler__initFields this_v
     return 0
 func TerrainEventHandler__s_init_0
     TerrainEventHandler__clinit()
-    TerrainEventHandler__sset_hashtable(jm_createHashtable_0(StdUtil__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
+        TerrainEventHandler__sset_hashtable(jm_createHashtable_0(StdUtil__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TerrainEventHandler__s_getInstance_1__pO p_anyType
@@ -56,21 +56,21 @@ func TerrainEventHandler__s_getInstance_1__pO p_anyType
     l_eventHandlerCanBeNull = 0
     TerrainEventHandler__clinit()
     l_anyType = p_anyType
-    l_eventHandlerCanBeNull = jm_get_1__hO(TerrainEventHandler__sget_hashtable(), l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_eventHandlerCanBeNull = 0) != 0)
-        l_eventHandlerCanBeNull = TerrainEventHandler__new_0()
+        l_eventHandlerCanBeNull = jm_get_1__hO__xAny(TerrainEventHandler__sget_hashtable(), l_anyType)
         if (jexc != 0)
             return 0
         ok
-        jm_put_2__hOO(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull)
-        if (jexc != 0)
-            return 0
+        if ((l_eventHandlerCanBeNull = 0) != 0)
+            l_eventHandlerCanBeNull = TerrainEventHandler__new_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_2__hOO__xAny_Any(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return l_eventHandlerCanBeNull
+        return l_eventHandlerCanBeNull
     return 0
     return 0
 func TerrainEventHandler__init_0 this_v
@@ -81,7 +81,7 @@ func TerrainEventHandler__init_0 this_v
     TerrainEventHandler__initFields(this_v)
     return 0
     return 0
-func TerrainEventHandler__new_0
+func TerrainEventHandler__new_0 
     this_v = 0
     TerrainEventHandler__clinit()
     this_v = jnew(jcid_TerrainEventHandler, jsize_TerrainEventHandler)
@@ -91,99 +91,99 @@ func TerrainEventHandler__new_0
     ok
     return this_v
     return 0
-func TerrainEventHandler__m_addListener_1__pO this_v, p_terrainEventListener
+func TerrainEventHandler__m_addListener_1__pO__xTerrainEventListener this_v, p_terrainEventListener
     l_terrainEventListener = 0
     l_terrainEventListener = p_terrainEventListener
-    if ((not (jm_contains_1__hO(TerrainEventHandler__uget_list(this_v), l_terrainEventListener) != 0)) != 0)
-        jm_add_1__hO(TerrainEventHandler__uget_list(this_v), l_terrainEventListener)
-        if (jexc != 0)
-            return 0
+        if ((not (jm_contains_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this_v), l_terrainEventListener) != 0)) != 0)
+            jm_add_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this_v), l_terrainEventListener)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 func TerrainEventHandler__m_removeAllListeners_0 this_v
-    jm_clear_0(TerrainEventHandler__uget_list(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicEventHandler__m_removeAllListeners_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_clear_0(TerrainEventHandler__uget_list(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        BasicEventHandler__m_removeAllListeners_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func TerrainEventHandler__m_removeListener_1__pO this_v, p_eventListenerInterface
+func TerrainEventHandler__m_removeListener_1__pO__xEventListenerInterface this_v, p_eventListenerInterface
     l_eventListenerInterface = 0
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(TerrainEventHandler__uget_list(this_v), l_eventListenerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    BasicEventHandler__m_removeListener_1__hO(this_v, l_eventListenerInterface)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_remove_1__hO__xEventListenerInterface(TerrainEventHandler__uget_list(this_v), l_eventListenerInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this_v, l_eventListenerInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func TerrainEventHandler__m_fireEvent_1__pO this_v, p_eventObject
+func TerrainEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
     l_eventObject = 0
     l_index = 0
-    jfirst_N69420 = 0
+    jfirst_N69463 = 0
     l_terrainEventListener = 0
     l_e = 0
     l_eventObject = p_eventObject
-    l_index = jm_size_0(TerrainEventHandler__uget_list(this_v))
-    jfirst_N69420 = 1
-    while 1
-        jfirst_N69420 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
+        l_index = jm_size_0(TerrainEventHandler__uget_list(this_v))
+        jfirst_N69463 = 1
         while 1
-            l_terrainEventListener = jm_get_1__hI(TerrainEventHandler__uget_list(this_v), l_index)
+            jfirst_N69463 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            while 1
+                l_terrainEventListener = jm_get_1__hI(TerrainEventHandler__uget_list(this_v), l_index)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListener, l_eventObject)
+                if (jexc != 0)
+                    exit
+                ok
+                exit
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+                l_e = jexc
+                jexc = 0
+                jm_put_4__hSOSU(TerrainEventHandler__uget_logUtil(this_v), jgetf_EXCEPTION(TerrainEventHandler__uget_commonStrings(this_v)), this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
             if (jexc != 0)
                 exit
             ok
-            jm_onTerrainEvent_1__hO(l_terrainEventListener, l_eventObject)
-            if (jexc != 0)
-                exit
-            ok
-            exit
         end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-            l_e = jexc
-            jexc = 0
-            jm_put_4__hSOSU(TerrainEventHandler__uget_logUtil(this_v), jgetf_EXCEPTION(TerrainEventHandler__uget_commonStrings(this_v)), this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
-            if (jexc != 0)
-                exit
-            ok
-        ok
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    BasicEventHandler__m_fireEvent_1__hO(this_v, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this_v, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func TerrainEventHandler__m_process_2__pOO this_v, p_eventObject, p_eventListenerInterface
+func TerrainEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface this_v, p_eventObject, p_eventListenerInterface
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_terrainEventListenerInterface = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    l_terrainEventListenerInterface = l_eventListenerInterface
-    jm_onTerrainEvent_1__hO(l_terrainEventListenerInterface, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        l_terrainEventListenerInterface = l_eventListenerInterface
+        jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListenerInterface, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

@@ -45,7 +45,7 @@ func AllBinaryRenderer__init_0 this_v
     ok
     return AllBinaryRenderer__initFields(this_v)
     return 0
-func AllBinaryRenderer__new_0
+func AllBinaryRenderer__new_0 
     this_v = 0
     AllBinaryRenderer__clinit()
     this_v = jnew(jcid_AllBinaryRenderer, jsize_AllBinaryRenderer)
@@ -57,10 +57,10 @@ func AllBinaryRenderer__new_0
     return 0
 func AllBinaryRenderer__s_getInstance_0
     AllBinaryRenderer__clinit()
-    return AllBinaryRenderer__sget_instance()
+        return AllBinaryRenderer__sget_instance()
     return 0
     return 0
-func AllBinaryRenderer__m_setRunnable_1__pO this_v, p_runnable
+func AllBinaryRenderer__m_setRunnable_1__pO__xRunnable this_v, p_runnable
     l_runnable = 0
     l_runnable = p_runnable
     return 0

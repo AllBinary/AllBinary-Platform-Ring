@@ -35,7 +35,7 @@ func InitUpdatePaintable__init_0 this_v
     InitUpdatePaintable__initFields(this_v)
     return 0
     return 0
-func InitUpdatePaintable__new_0
+func InitUpdatePaintable__new_0 
     this_v = 0
     InitUpdatePaintable__clinit()
     this_v = jnew(jcid_InitUpdatePaintable, jsize_InitUpdatePaintable)

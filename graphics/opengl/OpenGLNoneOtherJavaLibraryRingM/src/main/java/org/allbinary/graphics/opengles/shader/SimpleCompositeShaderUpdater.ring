@@ -36,11 +36,11 @@ func SimpleCompositeShaderUpdater__init_4 this_v, p_uniformBlockArray, p_uniform
     l_uniformArray = p_uniformArray
     l_attributeArray = p_attributeArray
     l_attributeHandleArray = p_attributeHandleArray
-    CompositeShaderUpdater__init_4(this_v, l_uniformBlockArray, l_uniformArray, l_attributeArray, l_attributeHandleArray)
-    if (jexc != 0)
-        return 0
-    ok
-    SimpleCompositeShaderUpdater__initFields(this_v)
+        CompositeShaderUpdater__init_4(this_v, l_uniformBlockArray, l_uniformArray, l_attributeArray, l_attributeHandleArray)
+        if (jexc != 0)
+            return 0
+        ok
+        SimpleCompositeShaderUpdater__initFields(this_v)
     return 0
     return 0
 func SimpleCompositeShaderUpdater__new_4 p_uniformBlockArray, p_uniformArray, p_attributeArray, p_attributeHandleArray

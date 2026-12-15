@@ -34,7 +34,7 @@ func Memory__init_0 this_v
     ok
     return Memory__initFields(this_v)
     return 0
-func Memory__new_0
+func Memory__new_0 
     this_v = 0
     Memory__clinit()
     this_v = jnew(jcid_Memory, jsize_Memory)
@@ -46,7 +46,7 @@ func Memory__new_0
     return 0
 func Memory__s_getInfo_0
     Memory__clinit()
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 

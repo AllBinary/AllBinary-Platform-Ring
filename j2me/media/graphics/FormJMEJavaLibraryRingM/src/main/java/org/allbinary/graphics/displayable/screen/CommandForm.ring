@@ -53,13 +53,13 @@ func CommandForm__initFields this_v
     return 0
 func CommandForm__s_getNullCommandForm_0
     CommandForm__clinit()
-    if ((CommandForm__sget_NULL_COMMAND_FORM() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        CommandForm__sset_NULL_COMMAND_FORM(CommandForm__new_4(NullCommandListener__sget_NULL_COMMAND_LISTENER(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
-        if (jexc != 0)
-            return 0
+        if ((CommandForm__sget_NULL_COMMAND_FORM() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            CommandForm__sset_NULL_COMMAND_FORM(CommandForm__new_4(NullCommandListener__sget_NULL_COMMAND_LISTENER(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return CommandForm__sget_NULL_COMMAND_FORM()
+        return CommandForm__sget_NULL_COMMAND_FORM()
     return 0
     return 0
 func CommandForm__init_4 this_v, p_commandListener, p_formTitle, p_backgrounBasicColor, p_foregroundBasicColor
@@ -72,33 +72,33 @@ func CommandForm__init_4 this_v, p_commandListener, p_formTitle, p_backgrounBasi
     l_formTitle = p_formTitle
     l_backgrounBasicColor = p_backgrounBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-    Form__init_1(this_v, l_formTitle)
-    if (jexc != 0)
-        return 0
-    ok
-    CommandForm__initFields(this_v)
-    CommandForm__uset_commandStack(this_v, jm_createStack_0(StdUtil__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    while 1
-        jm_process_0(CommandForm__uget_repaintProcessor(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(CommandForm__uget_logUtil(this_v), jgetf_EXCEPTION(CommandForm__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(CommandForm__uget_commonStrings(this_v)), l_e)
+        Form__init_1(this_v, l_formTitle)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
+        CommandForm__initFields(this_v)
+        CommandForm__uset_commandStack(this_v, jm_createStack_0(StdUtil__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        while 1
+            jm_process_0(CommandForm__uget_repaintProcessor(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(CommandForm__uget_logUtil(this_v), jgetf_EXCEPTION(CommandForm__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(CommandForm__uget_commonStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func CommandForm__new_4 p_commandListener, p_formTitle, p_backgrounBasicColor, p_foregroundBasicColor
@@ -111,75 +111,75 @@ func CommandForm__new_4 p_commandListener, p_formTitle, p_backgrounBasicColor, p
     ok
     return this_v
     return 0
-func CommandForm__m_initCommands_1__pO this_v, p_cmdListener
+func CommandForm__m_initCommands_1__pO__xCommandListener this_v, p_cmdListener
     l_cmdListener = 0
     l_cmdListener = p_cmdListener
     return 0
     return 0
 func CommandForm__m_open_0 this_v
-    jm_putF_3__hSOS(CommandForm__uget_logUtil(this_v), jgetf_START(CommandForm__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_1c1d7a6e7ed6109b")))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(CommandForm__uget_logUtil(this_v), jgetf_START(CommandForm__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_1c1d7a6e7ed6109b")))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func CommandForm__m_close_0 this_v
-    jm_putF_3__hSOS(CommandForm__uget_logUtil(this_v), jgetf_START(CommandForm__uget_commonStrings(this_v)), this_v, jgetf_CLOSE(CommandForm__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(CommandForm__uget_logUtil(this_v), jgetf_START(CommandForm__uget_commonStrings(this_v)), this_v, jgetf_CLOSE(CommandForm__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func CommandForm__m_update_0 this_v
-    jm_process_0(CommandForm__uget_repaintProcessor(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_process_0(CommandForm__uget_repaintProcessor(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func CommandForm__m_getSourceId_0 this_v
+        return 0
     return 0
     return 0
-    return 0
-func CommandForm__m_addCommand_1__pO this_v, p_command
+func CommandForm__m_addCommand_1__pO__xCommand this_v, p_command
     l_command = 0
     l_command = p_command
-    jm_push_1__hO(CommandForm__uget_commandStack(this_v), l_command)
-    if (jexc != 0)
-        return 0
-    ok
-    Form__m_addCommand_1__hO(this_v, l_command)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this_v), l_command)
+        if (jexc != 0)
+            return 0
+        ok
+        Form__m_addCommand_1__hO__xCommand(this_v, l_command)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func CommandForm__m_removeAllCommands_0 this_v
     l_size = 0
     l_index = 0
-    jfirst_N77903 = 0
-    l_size = jm_size_0(CommandForm__uget_commandStack(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N77903 = 1
-    while 1
-        if (not (jfirst_N77903 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N77903 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        Form__m_removeCommand_1__hO(this_v, jm_pop_0(CommandForm__uget_commandStack(this_v)))
+    jfirst_N78666 = 0
+        l_size = jm_size_0(CommandForm__uget_commandStack(this_v))
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
+        l_index = 0
+        jfirst_N78666 = 1
+        while 1
+            if (not (jfirst_N78666 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N78666 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            Form__m_removeCommand_1__hO__xCommand(this_v, jm_pop_0(CommandForm__uget_commandStack(this_v)))
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

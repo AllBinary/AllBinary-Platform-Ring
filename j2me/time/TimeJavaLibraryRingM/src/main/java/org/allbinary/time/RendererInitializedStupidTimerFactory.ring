@@ -45,7 +45,7 @@ func RendererInitializedStupidTimerFactory__init_0 this_v
     ok
     return RendererInitializedStupidTimerFactory__initFields(this_v)
     return 0
-func RendererInitializedStupidTimerFactory__new_0
+func RendererInitializedStupidTimerFactory__new_0 
     this_v = 0
     RendererInitializedStupidTimerFactory__clinit()
     this_v = jnew(jcid_RendererInitializedStupidTimerFactory, jsize_RendererInitializedStupidTimerFactory)
@@ -57,7 +57,7 @@ func RendererInitializedStupidTimerFactory__new_0
     return 0
 func RendererInitializedStupidTimerFactory__s_getInstance_0
     RendererInitializedStupidTimerFactory__clinit()
-    return RendererInitializedStupidTimerFactory__sget_instance()
+        return RendererInitializedStupidTimerFactory__sget_instance()
     return 0
     return 0
 

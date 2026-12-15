@@ -50,13 +50,13 @@ func TrueTypeFontUtilBase__new_1 p_scale
 func TrueTypeFontUtilBase__m_getAsTextureSize_1__pI this_v, p_textureSize
     l_textureSize = 0
     l_textureSize = p_textureSize
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 func TrueTypeFontUtilBase__m_getCellSize_1__pI this_v, p_cellSize
     l_cellSize = 0
     l_cellSize = p_cellSize
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 

@@ -45,7 +45,7 @@ func VectorUtil__init_0 this_v
     ok
     return VectorUtil__initFields(this_v)
     return 0
-func VectorUtil__new_0
+func VectorUtil__new_0 
     this_v = 0
     VectorUtil__clinit()
     this_v = jnew(jcid_VectorUtil, jsize_VectorUtil)
@@ -57,25 +57,25 @@ func VectorUtil__new_0
     return 0
 func VectorUtil__s_getInstance_0
     VectorUtil__clinit()
-    return VectorUtil__sget_instance()
+        return VectorUtil__sget_instance()
     return 0
     return 0
-func VectorUtil__m_getSize_1__pO this_v, p_anyType
+func VectorUtil__m_getSize_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_vector = 0
     l_anyType = p_anyType
-    l_vector = l_anyType
-    return jm_size_0(l_vector)
+        l_vector = l_anyType
+        return jm_size_0(l_vector)
     return 0
     return 0
-func VectorUtil__m_elementAt_2__pOI this_v, p_anyType, p_index
+func VectorUtil__m_elementAt_2__pOI__xAny_int this_v, p_anyType, p_index
     l_anyType = 0
     l_index = 0
     l_vector = 0
     l_anyType = p_anyType
     l_index = p_index
-    l_vector = l_anyType
-    return jm_elementAt_1__hI(l_vector, l_index)
+        l_vector = l_anyType
+        return jm_elementAt_1__hI(l_vector, l_index)
     return 0
     return 0
 

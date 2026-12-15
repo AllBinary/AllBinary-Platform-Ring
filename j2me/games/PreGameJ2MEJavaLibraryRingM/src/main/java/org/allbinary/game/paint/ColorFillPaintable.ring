@@ -35,11 +35,11 @@ func ColorFillPaintable__initFields this_v
 func ColorFillPaintable__init_1 this_v, p_basicColor
     l_basicColor = 0
     l_basicColor = p_basicColor
-    ColorFillBasePaintable__init_1(this_v, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    ColorFillPaintable__initFields(this_v)
+        ColorFillBasePaintable__init_1(this_v, l_basicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        ColorFillPaintable__initFields(this_v)
     return 0
     return 0
 func ColorFillPaintable__new_1 p_basicColor
@@ -52,17 +52,17 @@ func ColorFillPaintable__new_1 p_basicColor
     ok
     return this_v
     return 0
-func ColorFillPaintable__m_paint_1__pO this_v, p_graphics
+func ColorFillPaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_setColor_1__hU(l_graphics, ColorFillPaintable__uget_colorP(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_fillRect_4__hIIII(l_graphics, 0, 0, jm_getLastWidth_0(ColorFillPaintable__uget_displayInfoSingleton(this_v)), jm_getLastHeight_0(ColorFillPaintable__uget_displayInfoSingleton(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setColor_1__hU(l_graphics, ColorFillPaintable__uget_colorP(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_fillRect_4__hIIII(l_graphics, 0, 0, jm_getLastWidth_0(ColorFillPaintable__uget_displayInfoSingleton(this_v)), jm_getLastHeight_0(ColorFillPaintable__uget_displayInfoSingleton(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

@@ -28,14 +28,14 @@ func OptimizedTickableLayerManager__initFields this_v
     return 0
     return 0
 func OptimizedTickableLayerManager__init_0 this_v
-    LayerManager__init_1(this_v, LayerManagerNoDebug__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    OptimizedTickableLayerManager__initFields(this_v)
+        LayerManager__init_1(this_v, LayerManagerNoDebug__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        OptimizedTickableLayerManager__initFields(this_v)
     return 0
     return 0
-func OptimizedTickableLayerManager__new_0
+func OptimizedTickableLayerManager__new_0 
     this_v = 0
     OptimizedTickableLayerManager__clinit()
     this_v = jnew(jcid_OptimizedTickableLayerManager, jsize_OptimizedTickableLayerManager)

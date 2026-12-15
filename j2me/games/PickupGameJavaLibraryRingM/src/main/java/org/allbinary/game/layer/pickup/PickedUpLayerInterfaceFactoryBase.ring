@@ -45,7 +45,7 @@ func PickedUpLayerInterfaceFactoryBase__init_0 this_v
     ok
     return PickedUpLayerInterfaceFactoryBase__initFields(this_v)
     return 0
-func PickedUpLayerInterfaceFactoryBase__new_0
+func PickedUpLayerInterfaceFactoryBase__new_0 
     this_v = 0
     PickedUpLayerInterfaceFactoryBase__clinit()
     this_v = jnew(jcid_PickedUpLayerInterfaceFactoryBase, jsize_PickedUpLayerInterfaceFactoryBase)
@@ -56,24 +56,24 @@ func PickedUpLayerInterfaceFactoryBase__new_0
     return this_v
     return 0
 func PickedUpLayerInterfaceFactoryBase__m_getIconLayer_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PickedUpLayerInterfaceFactoryBase__m_getAnimationInterface_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PickedUpLayerInterfaceFactoryBase__m_getPickedUpLayerType_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

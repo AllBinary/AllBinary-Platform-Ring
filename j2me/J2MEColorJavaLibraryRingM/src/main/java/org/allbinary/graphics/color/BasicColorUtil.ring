@@ -62,7 +62,7 @@ func BasicColorUtil__init_0 this_v
     ok
     return BasicColorUtil__initFields(this_v)
     return 0
-func BasicColorUtil__new_0
+func BasicColorUtil__new_0 
     this_v = 0
     BasicColorUtil__clinit()
     this_v = jnew(jcid_BasicColorUtil, jsize_BasicColorUtil)
@@ -74,7 +74,7 @@ func BasicColorUtil__new_0
     return 0
 func BasicColorUtil__s_getInstance_0
     BasicColorUtil__clinit()
-    return BasicColorUtil__sget_instance()
+        return BasicColorUtil__sget_instance()
     return 0
     return 0
 func BasicColorUtil__m_getRGB_3__pIII this_v, p_red, p_green, p_blue
@@ -85,16 +85,16 @@ func BasicColorUtil__m_getRGB_3__pIII this_v, p_red, p_green, p_blue
     l_red = p_red
     l_green = p_green
     l_blue = p_blue
-    l_value = 0
-    if (BasicColorUtil__uget_isAlpha(this_v) != 0)
-        if (BasicColorUtil__uget_ffOpaque(this_v) != 0)
-            l_value = BasicColorUtil__uget_ALPHA(this_v)
+        l_value = 0
+        if (BasicColorUtil__uget_isAlpha(this_v) != 0)
+            if (BasicColorUtil__uget_ffOpaque(this_v) != 0)
+                l_value = BasicColorUtil__uget_ALPHA(this_v)
+            ok
         ok
-    ok
-    l_value = (jr_or((jishl(l_red, 16)), l_value))
-    l_value = (jr_or((jishl(l_green, 8)), l_value))
-    l_value = (jr_or(l_blue, l_value))
-    return l_value
+        l_value = (jr_or((jishl(l_red, 16)), l_value))
+        l_value = (jr_or((jishl(l_green, 8)), l_value))
+        l_value = (jr_or(l_blue, l_value))
+        return l_value
     return 0
     return 0
 func BasicColorUtil__m_getARGB_4__pIIII this_v, p_alphaValue, p_r, p_g, p_b
@@ -106,7 +106,7 @@ func BasicColorUtil__m_getARGB_4__pIIII this_v, p_alphaValue, p_r, p_g, p_b
     l_r = p_r
     l_g = p_g
     l_b = p_b
-    return ji((ji((ji((((jr_and((jishl(l_alphaValue, 24)), BasicColorUtil__uget_ALPHA(this_v)))) + ((jr_and((jishl(l_r, 16)), 16711680))))) + ((jr_and((jishl(l_g, 8)), 65280))))) + ((jr_and(l_b, 255)))))
+        return ji((ji((ji((((jr_and((jishl(l_alphaValue, 24)), BasicColorUtil__uget_ALPHA(this_v)))) + ((jr_and((jishl(l_r, 16)), 16711680))))) + ((jr_and((jishl(l_g, 8)), 65280))))) + ((jr_and(l_b, 255)))))
     return 0
     return 0
 func BasicColorUtil__m_get_2__pII this_v, p_alphaValue, p_color
@@ -114,13 +114,13 @@ func BasicColorUtil__m_get_2__pII this_v, p_alphaValue, p_color
     l_color = 0
     l_alphaValue = p_alphaValue
     l_color = p_color
-    return ji((((jr_and((jishl(l_alphaValue, 24)), BasicColorUtil__uget_ALPHA(this_v)))) + l_color))
+        return ji((((jr_and((jishl(l_alphaValue, 24)), BasicColorUtil__uget_ALPHA(this_v)))) + l_color))
     return 0
     return 0
 func BasicColorUtil__m_invert_1__pI this_v, p_color
     l_color = 0
     l_color = p_color
-    return (jr_or((ji((16777215 - l_color))), BasicColorUtil__uget_ALPHA(this_v)))
+        return (jr_or((ji((16777215 - l_color))), BasicColorUtil__uget_ALPHA(this_v)))
     return 0
     return 0
 

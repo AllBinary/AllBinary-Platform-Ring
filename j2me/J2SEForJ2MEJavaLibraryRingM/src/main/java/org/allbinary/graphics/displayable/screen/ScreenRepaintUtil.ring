@@ -34,7 +34,7 @@ func ScreenRepaintUtil__init_0 this_v
     ok
     return ScreenRepaintUtil__initFields(this_v)
     return 0
-func ScreenRepaintUtil__new_0
+func ScreenRepaintUtil__new_0 
     this_v = 0
     ScreenRepaintUtil__clinit()
     this_v = jnew(jcid_ScreenRepaintUtil, jsize_ScreenRepaintUtil)

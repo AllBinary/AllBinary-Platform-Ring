@@ -50,7 +50,7 @@ func LockableFeatureFactory__init_0 this_v
     ok
     return LockableFeatureFactory__initFields(this_v)
     return 0
-func LockableFeatureFactory__new_0
+func LockableFeatureFactory__new_0 
     this_v = 0
     LockableFeatureFactory__clinit()
     this_v = jnew(jcid_LockableFeatureFactory, jsize_LockableFeatureFactory)
@@ -62,11 +62,11 @@ func LockableFeatureFactory__new_0
     return 0
 func LockableFeatureFactory__s_getInstance_0
     LockableFeatureFactory__clinit()
-    return LockableFeatureFactory__sget_instance()
+        return LockableFeatureFactory__sget_instance()
     return 0
     return 0
 func LockableFeatureFactory__m_getList_0 this_v
-    return LockableFeatureFactory__uget_list(this_v)
+        return LockableFeatureFactory__uget_list(this_v)
     return 0
     return 0
 

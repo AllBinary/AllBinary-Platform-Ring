@@ -28,14 +28,14 @@ func SingleLayerLayerProcessor__initFields this_v
     return 0
     return 0
 func SingleLayerLayerProcessor__init_0 this_v
-    LayerProcessor__init_1(this_v, SingleLayerLayerManager__new_0())
-    if (jexc != 0)
-        return 0
-    ok
-    SingleLayerLayerProcessor__initFields(this_v)
+        LayerProcessor__init_1(this_v, SingleLayerLayerManager__new_0())
+        if (jexc != 0)
+            return 0
+        ok
+        SingleLayerLayerProcessor__initFields(this_v)
     return 0
     return 0
-func SingleLayerLayerProcessor__new_0
+func SingleLayerLayerProcessor__new_0 
     this_v = 0
     SingleLayerLayerProcessor__clinit()
     this_v = jnew(jcid_SingleLayerLayerProcessor, jsize_SingleLayerLayerProcessor)
@@ -45,18 +45,18 @@ func SingleLayerLayerProcessor__new_0
     ok
     return this_v
     return 0
-func SingleLayerLayerProcessor__m_process_1__pO this_v, p_allBinaryLayerManager
+func SingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_layerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    l_layerManager = jm_getLayerManager_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_processAt_3__hOOI(this_v, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0), 0)
-    if (jexc != 0)
-        return 0
-    ok
+        l_layerManager = jm_getLayerManager_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this_v, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0), 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

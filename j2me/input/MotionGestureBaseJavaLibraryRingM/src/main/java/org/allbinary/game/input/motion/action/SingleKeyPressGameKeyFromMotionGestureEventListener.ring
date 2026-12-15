@@ -39,7 +39,7 @@ func SingleKeyPressGameKeyFromMotionGestureEventListener__init_0 this_v
     ok
     return SingleKeyPressGameKeyFromMotionGestureEventListener__initFields(this_v)
     return 0
-func SingleKeyPressGameKeyFromMotionGestureEventListener__new_0
+func SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 
     this_v = 0
     SingleKeyPressGameKeyFromMotionGestureEventListener__clinit()
     this_v = jnew(jcid_SingleKeyPressGameKeyFromMotionGestureEventListener, jsize_SingleKeyPressGameKeyFromMotionGestureEventListener)
@@ -49,49 +49,49 @@ func SingleKeyPressGameKeyFromMotionGestureEventListener__new_0
     ok
     return this_v
     return 0
-func SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO this_v, p_eventObject
+func SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
     l_eventObject = 0
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO this_v, p_completeMotionGestureInputEvent
+func SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent this_v, p_completeMotionGestureInputEvent
     l_completeMotionGestureInputEvent = 0
     l_gameKeyCompleteMotionGestureInputEvent = 0
     l_gameKeyEvent = 0
     l_e = 0
     l_commonStrings = 0
     l_completeMotionGestureInputEvent = p_completeMotionGestureInputEvent
-    while 1
-        l_gameKeyCompleteMotionGestureInputEvent = l_completeMotionGestureInputEvent
-        l_gameKeyEvent = jm_getGameKeyEvent_0(l_gameKeyCompleteMotionGestureInputEvent)
-        if (jexc != 0)
+        while 1
+            l_gameKeyCompleteMotionGestureInputEvent = l_completeMotionGestureInputEvent
+            l_gameKeyEvent = jm_getGameKeyEvent_0(l_gameKeyCompleteMotionGestureInputEvent)
+            if (jexc != 0)
+                exit
+            ok
+            jm_fireEvent_1__hO__xGameKeyEvent(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(SingleKeyPressGameKeyFromMotionGestureEventListener__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_0dc656ae0e2d8f4c")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_fireEvent_1__hO(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(SingleKeyPressGameKeyFromMotionGestureEventListener__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_0dc656ae0e2d8f4c")), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

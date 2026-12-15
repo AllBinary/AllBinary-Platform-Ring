@@ -53,7 +53,7 @@ func SystemHardwareFactory__initFields this_v
     return 0
 func SystemHardwareFactory__s_getInstance_0
     SystemHardwareFactory__clinit()
-    return SystemHardwareFactory__sget_instance()
+        return SystemHardwareFactory__sget_instance()
     return 0
     return 0
 func SystemHardwareFactory__init_0 this_v
@@ -64,7 +64,7 @@ func SystemHardwareFactory__init_0 this_v
     SystemHardwareFactory__initFields(this_v)
     return 0
     return 0
-func SystemHardwareFactory__new_0
+func SystemHardwareFactory__new_0 
     this_v = 0
     SystemHardwareFactory__clinit()
     this_v = jnew(jcid_SystemHardwareFactory, jsize_SystemHardwareFactory)
@@ -74,65 +74,65 @@ func SystemHardwareFactory__new_0
     ok
     return this_v
     return 0
-func SystemHardwareFactory__m_getInstance_1__pO this_v, p_operatingSystemInterface
+func SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem this_v, p_operatingSystemInterface
     l_operatingSystemInterface = 0
     l_e = 0
     l_operatingSystemInterface = p_operatingSystemInterface
-    while 1
-        if ((SystemHardwareFactory__uget_hardwareInterface(this_v) = NoHardware__s_getInstance_0()) != 0)
-            SystemHardwareFactory__uset_hardwareInterface(this_v, jm_getInstance_1__hO(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface))
+        while 1
+            if ((SystemHardwareFactory__uget_hardwareInterface(this_v) = NoHardware__s_getInstance_0()) != 0)
+                SystemHardwareFactory__uset_hardwareInterface(this_v, jm_getInstance_1__hO__xGenericOperatingSystem(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            jm_putF_3__hSOS(SystemHardwareFactory__uget_logUtil(this_v), jr_str(jr_lit("jls_fb46311bf1eba9f7")), this_v, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this_v)))
             if (jexc != 0)
                 exit
             ok
-        ok
-        jm_putF_3__hSOS(SystemHardwareFactory__uget_logUtil(this_v), jr_str(jr_lit("jls_fb46311bf1eba9f7")), this_v, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this_v)))
-        if (jexc != 0)
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(SystemHardwareFactory__uget_logUtil(this_v), jgetf_EXCEPTION(SystemHardwareFactory__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(SystemHardwareFactory__uget_logUtil(this_v), jgetf_EXCEPTION(SystemHardwareFactory__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
-    return SystemHardwareFactory__uget_hardwareInterface(this_v)
+        return SystemHardwareFactory__uget_hardwareInterface(this_v)
     return 0
     return 0
 func SystemHardwareFactory__s_static_toString_0
     l_systemHardwareFactory = 0
     l_osBuffer = 0
     SystemHardwareFactory__clinit()
-    l_systemHardwareFactory = SystemHardwareFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_osBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_osBuffer, jr_str(jr_lit("jls_cbf2e5d32408be18")))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jgetf_hardwareInterface(l_systemHardwareFactory) != 0) != 0)
-        jm_append_1__hS(l_osBuffer, jm_toString_0(jgetf_hardwareInterface(l_systemHardwareFactory)))
+        l_systemHardwareFactory = SystemHardwareFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    else
-        jm_append_1__hS(l_osBuffer, jgetf_NULL_STRING(StringUtil__s_getInstance_0()))
+        l_osBuffer = StringMaker__new_0()
         if (jexc != 0)
             return 0
         ok
-    ok
-    return jm_toString_0(l_osBuffer)
+        jm_append_1__hS(l_osBuffer, jr_str(jr_lit("jls_cbf2e5d32408be18")))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((jgetf_hardwareInterface(l_systemHardwareFactory) != 0) != 0)
+            jm_append_1__hS(l_osBuffer, jm_toString_0(jgetf_hardwareInterface(l_systemHardwareFactory)))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_append_1__hS(l_osBuffer, jgetf_NULL_STRING(StringUtil__s_getInstance_0()))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        return jm_toString_0(l_osBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

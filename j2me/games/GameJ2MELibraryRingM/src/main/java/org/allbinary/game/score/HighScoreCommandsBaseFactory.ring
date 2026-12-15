@@ -40,7 +40,7 @@ func HighScoreCommandsBaseFactory__init_1 this_v, p_HIGH_SCORE_COMMANDS
         return 0
     ok
     HighScoreCommandsBaseFactory__initFields(this_v)
-    HighScoreCommandsBaseFactory__uset_HIGH_SCORE_COMMANDS(this_v, l_HIGH_SCORE_COMMANDS)
+        HighScoreCommandsBaseFactory__uset_HIGH_SCORE_COMMANDS(this_v, l_HIGH_SCORE_COMMANDS)
     return 0
     return 0
 func HighScoreCommandsBaseFactory__new_1 p_HIGH_SCORE_COMMANDS
@@ -53,57 +53,57 @@ func HighScoreCommandsBaseFactory__new_1 p_HIGH_SCORE_COMMANDS
     ok
     return this_v
     return 0
-func HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO this_v, p_command
+func HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand this_v, p_command
     l_command = 0
     l_index = 0
-    jfirst_N69092 = 0
+    jfirst_N69178 = 0
     l_command = p_command
-    l_index = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this_v)) - 1))
-    jfirst_N69092 = 1
-    while 1
-        if (not (jfirst_N69092 != 0))
-            l_index = ji((l_index - 1))
+        l_index = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this_v)) - 1))
+        jfirst_N69178 = 1
+        while 1
+            if (not (jfirst_N69178 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N69178 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            if ((l_command = jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this_v), l_index)) != 0)
+                return 1
+            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-        jfirst_N69092 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        if ((l_command = jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this_v), l_index)) != 0)
-            return 1
-        ok
-    end
-    if (jexc != 0)
         return 0
-    ok
     return 0
     return 0
-    return 0
-func HighScoreCommandsBaseFactory__m_getIndex_1__pO this_v, p_command
+func HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand this_v, p_command
     l_command = 0
     l_index = 0
-    jfirst_N69295 = 0
+    jfirst_N69381 = 0
     l_command = p_command
-    l_index = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this_v)) - 1))
-    jfirst_N69295 = 1
-    while 1
-        if (not (jfirst_N69295 != 0))
-            l_index = ji((l_index - 1))
+        l_index = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this_v)) - 1))
+        jfirst_N69381 = 1
+        while 1
+            if (not (jfirst_N69381 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N69381 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            if ((l_command = jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this_v), l_index)) != 0)
+                return l_index
+            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-        jfirst_N69295 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
+        jthrow(Exception__new_1(jr_str(jr_lit("jls_1b097334114c46bf"))))
+        if (jexc != 0)
+            return 0
         ok
-        if ((l_command = jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this_v), l_index)) != 0)
-            return l_index
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    jthrow(Exception__new_1(jr_str(jr_lit("jls_1b097334114c46bf"))))
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -45,7 +45,7 @@ func LocationPaintable__init_0 this_v
     ok
     return LocationPaintable__initFields(this_v)
     return 0
-func LocationPaintable__new_0
+func LocationPaintable__new_0 
     this_v = 0
     LocationPaintable__clinit()
     this_v = jnew(jcid_LocationPaintable, jsize_LocationPaintable)
@@ -57,10 +57,10 @@ func LocationPaintable__new_0
     return 0
 func LocationPaintable__s_getInstance_0
     LocationPaintable__clinit()
-    return LocationPaintable__sget_instance()
+        return LocationPaintable__sget_instance()
     return 0
     return 0
-func LocationPaintable__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
+func LocationPaintable__m_paintXY_3__pOII__xGraphics_int_int this_v, p_graphics, p_x, p_y
     l_graphics = 0
     l_x = 0
     l_y = 0

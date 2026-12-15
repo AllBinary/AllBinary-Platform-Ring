@@ -28,14 +28,14 @@ func NullIndexedAnimationInner__initFields this_v
     return 0
     return 0
 func NullIndexedAnimationInner__init_0 this_v
-    NullIndexedAnimation__init_1(this_v, IndexedAnimationBehavior__new_2(1, 250))
-    if (jexc != 0)
-        return 0
-    ok
-    NullIndexedAnimationInner__initFields(this_v)
+        NullIndexedAnimation__init_1(this_v, IndexedAnimationBehavior__new_2(1, 250))
+        if (jexc != 0)
+            return 0
+        ok
+        NullIndexedAnimationInner__initFields(this_v)
     return 0
     return 0
-func NullIndexedAnimationInner__new_0
+func NullIndexedAnimationInner__new_0 
     this_v = 0
     NullIndexedAnimationInner__clinit()
     this_v = jnew(jcid_NullIndexedAnimationInner, jsize_NullIndexedAnimationInner)
@@ -45,7 +45,7 @@ func NullIndexedAnimationInner__new_0
     ok
     return this_v
     return 0
-func NullIndexedAnimationInner__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
+func NullIndexedAnimationInner__m_paintXY_3__pOII__xGraphics_int_int this_v, p_graphics, p_x, p_y
     l_graphics = 0
     l_x = 0
     l_y = 0

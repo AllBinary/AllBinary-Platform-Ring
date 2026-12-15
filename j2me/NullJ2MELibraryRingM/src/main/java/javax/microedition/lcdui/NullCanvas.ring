@@ -32,7 +32,7 @@ func NullCanvas__init_0 this_v
     NullCanvas__initFields(this_v)
     return 0
     return 0
-func NullCanvas__new_0
+func NullCanvas__new_0 
     this_v = 0
     NullCanvas__clinit()
     this_v = jnew(jcid_NullCanvas, jsize_NullCanvas)
@@ -55,27 +55,27 @@ func NullCanvas__m_sizeChanged_2__pII this_v, p_w, p_h
     return 0
     return 0
 func NullCanvas__m_getCommandStack_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func NullCanvas__m_isCommand_1__pO this_v, p_command
+func NullCanvas__m_isCommand_1__pO__xCommand this_v, p_command
     l_command = 0
     l_command = p_command
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func NullCanvas__m_addCommand_1__pO this_v, p_command
+func NullCanvas__m_addCommand_1__pO__xCommand this_v, p_command
     l_command = 0
     l_command = p_command
     return 0
     return 0
-func NullCanvas__m_removeCommand_1__pO this_v, p_command
+func NullCanvas__m_removeCommand_1__pO__xCommand this_v, p_command
     l_command = 0
     l_command = p_command
     return 0
@@ -83,23 +83,23 @@ func NullCanvas__m_removeCommand_1__pO this_v, p_command
 func NullCanvas__m_removeAllCommands_0 this_v
     return 0
     return 0
-func NullCanvas__m_setCommandListener_1__pO this_v, p_l
+func NullCanvas__m_setCommandListener_1__pO__xCommandListener this_v, p_l
     l_l = 0
     l_l = p_l
     return 0
     return 0
 func NullCanvas__m_getCustomCommandListener_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func NullCanvas__m_isPaused_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func NullCanvas__m_removePauseCommand_0 this_v
@@ -114,7 +114,7 @@ func NullCanvas__m_unPause_0 this_v
 func NullCanvas__m_process_0 this_v
     return 0
     return 0
-func NullCanvas__m_paint_1__pO this_v, p_graphics
+func NullCanvas__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0
@@ -125,10 +125,10 @@ func NullCanvas__m_destroy_0 this_v
 func NullCanvas__m_setPaused_1__pZ this_v, p_isPaused
     l_isPaused = 0
     l_isPaused = p_isPaused
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func NullCanvas__m_pointerDragged_2__pII this_v, p_x, p_y

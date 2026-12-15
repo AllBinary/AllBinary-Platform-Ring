@@ -38,8 +38,8 @@ func SimultaneousCompoundIndexAnimationInterfaceFactory__init_2 this_v, p_basicA
         return 0
     ok
     SimultaneousCompoundIndexAnimationInterfaceFactory__initFields(this_v)
-    SimultaneousCompoundIndexAnimationInterfaceFactory__uset_basicAnimationInterfaceFactoryInterfaceArray(this_v, l_basicAnimationInterfaceFactoryInterfaceArray)
-    SimultaneousCompoundIndexAnimationInterfaceFactory__uset_animationBehaviorFactory(this_v, l_animationBehaviorFactory)
+        SimultaneousCompoundIndexAnimationInterfaceFactory__uset_basicAnimationInterfaceFactoryInterfaceArray(this_v, l_basicAnimationInterfaceFactoryInterfaceArray)
+        SimultaneousCompoundIndexAnimationInterfaceFactory__uset_animationBehaviorFactory(this_v, l_animationBehaviorFactory)
     return 0
     return 0
 func SimultaneousCompoundIndexAnimationInterfaceFactory__new_2 p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory
@@ -59,43 +59,43 @@ func SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI thi
     l_index = 0
     jfirst_N67747 = 0
     l_instanceId = p_instanceId
-    l_size = jr_alen(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this_v))
-    l_animationInterfaceArray = jr_newArray(l_size)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N67747 = 1
-    while 1
-        if (not (jfirst_N67747 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N67747 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        jr_aset(l_animationInterfaceArray, l_index, jm_getInstance_1__hI(jr_aget(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this_v), l_index), l_instanceId))
+        l_size = jr_alen(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this_v))
+        l_animationInterfaceArray = jr_newArray(l_size)
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_getOrCreate_1__hA(this_v, l_animationInterfaceArray)
+        l_index = 0
+        jfirst_N67747 = 1
+        while 1
+            if (not (jfirst_N67747 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N67747 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            jr_aset(l_animationInterfaceArray, l_index, jm_getInstance_1__hI(jr_aget(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this_v), l_index), l_instanceId))
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_getOrCreate_1__hA(this_v, l_animationInterfaceArray)
     return 0
     return 0
-func SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA this_v, p_animationInterfaceArray
+func SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA this_v, p_animationInterfaceArray
     l_animationInterfaceArray = 0
     l_animationInterfaceArray = p_animationInterfaceArray
-    return SimultaneousCompoundIndexAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_animationBehaviorFactory(this_v)))
+        return SimultaneousCompoundIndexAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_animationBehaviorFactory(this_v)))
     return 0
     return 0
 func SimultaneousCompoundIndexAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfaceArray_0 this_v
-    return SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this_v)
+        return SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this_v)
     return 0
     return 0
-func SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO this_v, p_scaleProperties
+func SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties this_v, p_scaleProperties
     l_scaleProperties = 0
     l_scaleProperties = p_scaleProperties
     return 0

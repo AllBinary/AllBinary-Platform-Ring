@@ -38,19 +38,19 @@ func Line__init_2 this_v, p_p1, p_p2
         return 0
     ok
     Line__initFields(this_v)
-    Line__uset_p1(this_v, jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    Line__uset_p2(this_v, Line__uget_p1(this_v))
-    jm_setP1_1__hO(this_v, l_p1)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setP2_1__hO(this_v, l_p2)
-    if (jexc != 0)
-        return 0
-    ok
+        Line__uset_p1(this_v, jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        Line__uset_p2(this_v, Line__uget_p1(this_v))
+        jm_setP1_1__hO__xGPoint(this_v, l_p1)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setP2_1__hO__xGPoint(this_v, l_p2)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func Line__new_2 p_p1, p_p2
@@ -64,54 +64,54 @@ func Line__new_2 p_p1, p_p2
     return this_v
     return 0
 func Line__m_getGradient_0 this_v
-    return jr_ddiv(jm_getDeltaY_0(this_v), jm_getDeltaX_0(this_v))
+        return jr_ddiv(jm_getDeltaY_0(this_v), jm_getDeltaX_0(this_v))
     return 0
     return 0
 func Line__m_update_0 this_v
-    Line__uset_deltaX(this_v, (jm_getX_0(jm_getP1_0(this_v)) - jm_getX_0(jm_getP2_0(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
-    Line__uset_deltaY(this_v, (jm_getY_0(jm_getP1_0(this_v)) - jm_getY_0(jm_getP2_0(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        Line__uset_deltaX(this_v, (jm_getX_0(jm_getP1_0(this_v)) - jm_getX_0(jm_getP2_0(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
+        Line__uset_deltaY(this_v, (jm_getY_0(jm_getP1_0(this_v)) - jm_getY_0(jm_getP2_0(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func Line__m_getDeltaX_0 this_v
-    return Line__uget_deltaX(this_v)
+        return Line__uget_deltaX(this_v)
     return 0
     return 0
 func Line__m_getDeltaY_0 this_v
-    return Line__uget_deltaY(this_v)
+        return Line__uget_deltaY(this_v)
     return 0
     return 0
 func Line__m_getP1_0 this_v
-    return Line__uget_p1(this_v)
+        return Line__uget_p1(this_v)
     return 0
     return 0
 func Line__m_getP2_0 this_v
-    return Line__uget_p2(this_v)
+        return Line__uget_p2(this_v)
     return 0
     return 0
-func Line__m_setP1_1__pO this_v, p_p1
+func Line__m_setP1_1__pO__xGPoint this_v, p_p1
     l_p1 = 0
     l_p1 = p_p1
-    Line__uset_p1(this_v, l_p1)
-    jm_update_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        Line__uset_p1(this_v, l_p1)
+        jm_update_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func Line__m_setP2_1__pO this_v, p_p2
+func Line__m_setP2_1__pO__xGPoint this_v, p_p2
     l_p2 = 0
     l_p2 = p_p2
-    Line__uset_p2(this_v, l_p2)
-    jm_update_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        Line__uset_p2(this_v, l_p2)
+        jm_update_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

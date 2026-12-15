@@ -45,7 +45,7 @@ func PostLoadPlatformImage__init_0 this_v
     ok
     return PostLoadPlatformImage__initFields(this_v)
     return 0
-func PostLoadPlatformImage__new_0
+func PostLoadPlatformImage__new_0 
     this_v = 0
     PostLoadPlatformImage__clinit()
     this_v = jnew(jcid_PostLoadPlatformImage, jsize_PostLoadPlatformImage)
@@ -57,7 +57,7 @@ func PostLoadPlatformImage__new_0
     return 0
 func PostLoadPlatformImage__s_getInstance_0
     PostLoadPlatformImage__clinit()
-    return PostLoadPlatformImage__sget_instance()
+        return PostLoadPlatformImage__sget_instance()
     return 0
     return 0
 

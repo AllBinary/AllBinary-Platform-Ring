@@ -39,11 +39,11 @@ func TimedVectorAnimation__init_3 this_v, p_currentPoints, p_basicColor, p_anima
     l_currentPoints = p_currentPoints
     l_basicColor = p_basicColor
     l_animationBehavior = p_animationBehavior
-    VectorAnimation__init_3(this_v, l_currentPoints, l_basicColor, l_animationBehavior)
-    if (jexc != 0)
-        return 0
-    ok
-    TimedVectorAnimation__initFields(this_v)
+        VectorAnimation__init_3(this_v, l_currentPoints, l_basicColor, l_animationBehavior)
+        if (jexc != 0)
+            return 0
+        ok
+        TimedVectorAnimation__initFields(this_v)
     return 0
     return 0
 func TimedVectorAnimation__new_3 p_currentPoints, p_basicColor, p_animationBehavior
@@ -57,12 +57,12 @@ func TimedVectorAnimation__new_3 p_currentPoints, p_basicColor, p_animationBehav
     return this_v
     return 0
 func TimedVectorAnimation__m_nextFrame_0 this_v
-    if (jm_isTime_1__hL(TimedVectorAnimation__uget_timeElapsedHelper(this_v), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0)
-        VectorAnimation__m_nextFrame_0(this_v)
-        if (jexc != 0)
-            return 0
+        if (jm_isTime_1__hL(TimedVectorAnimation__uget_timeElapsedHelper(this_v), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0)
+            VectorAnimation__m_nextFrame_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 

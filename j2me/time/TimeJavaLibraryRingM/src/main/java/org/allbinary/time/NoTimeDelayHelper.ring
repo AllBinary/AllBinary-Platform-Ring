@@ -39,14 +39,14 @@ func NoTimeDelayHelper__initFields this_v
     return 0
     return 0
 func NoTimeDelayHelper__init_0 this_v
-    TimeDelayHelper__init_1(this_v, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    NoTimeDelayHelper__initFields(this_v)
+        TimeDelayHelper__init_1(this_v, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        NoTimeDelayHelper__initFields(this_v)
     return 0
     return 0
-func NoTimeDelayHelper__new_0
+func NoTimeDelayHelper__new_0 
     this_v = 0
     NoTimeDelayHelper__clinit()
     this_v = jnew(jcid_NoTimeDelayHelper, jsize_NoTimeDelayHelper)
@@ -57,19 +57,19 @@ func NoTimeDelayHelper__new_0
     return this_v
     return 0
 func NoTimeDelayHelper__m_isTimeTNT_0 this_v
-    return 1
+        return 1
     return 0
     return 0
 func NoTimeDelayHelper__m_isTimeSinceTNT_1__pI this_v, p_delay
     l_delay = 0
     l_delay = p_delay
-    return 1
+        return 1
     return 0
     return 0
 func NoTimeDelayHelper__m_isTime_1__pL this_v, p_currentTime
     l_currentTime = 0
     l_currentTime = p_currentTime
-    return 1
+        return 1
     return 0
     return 0
 func NoTimeDelayHelper__m_isTimeSince_2__pIL this_v, p_delay, p_currentTime
@@ -77,7 +77,7 @@ func NoTimeDelayHelper__m_isTimeSince_2__pIL this_v, p_delay, p_currentTime
     l_currentTime = 0
     l_delay = p_delay
     l_currentTime = p_currentTime
-    return 1
+        return 1
     return 0
     return 0
 

@@ -57,13 +57,13 @@ func InputToGameKeyMapping__initFields this_v
     return 0
 func InputToGameKeyMapping__s_getNullInstance_0
     InputToGameKeyMapping__clinit()
-    if ((InputToGameKeyMapping__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        InputToGameKeyMapping__sset_instance(InputToGameKeyMapping__new_0())
-        if (jexc != 0)
-            return 0
+        if ((InputToGameKeyMapping__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            InputToGameKeyMapping__sset_instance(InputToGameKeyMapping__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return InputToGameKeyMapping__sget_instance()
+        return InputToGameKeyMapping__sget_instance()
     return 0
     return 0
 func InputToGameKeyMapping__init_0 this_v
@@ -72,17 +72,17 @@ func InputToGameKeyMapping__init_0 this_v
         return 0
     ok
     InputToGameKeyMapping__initFields(this_v)
-    jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this_v), jgetf_START(InputToGameKeyMapping__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(InputToGameKeyMapping__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_clear_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this_v), jgetf_START(InputToGameKeyMapping__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(InputToGameKeyMapping__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_clear_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func InputToGameKeyMapping__new_0
+func InputToGameKeyMapping__new_0 
     this_v = 0
     InputToGameKeyMapping__clinit()
     this_v = jnew(jcid_InputToGameKeyMapping, jsize_InputToGameKeyMapping)
@@ -94,156 +94,156 @@ func InputToGameKeyMapping__new_0
     return 0
 func InputToGameKeyMapping__m_clear_0 this_v
     l_index = 0
-    jfirst_N75509 = 0
-    l_index = ji((jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v)) - 1))
-    jfirst_N75509 = 1
-    while 1
-        if (not (jfirst_N75509 != 0))
-            l_index = ji((l_index - 1))
-        ok
-        jfirst_N75509 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        jr_aset(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v), l_index, jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this_v)))
-        if (jexc != 0)
-            exit
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func InputToGameKeyMapping__m_removeAll_0 this_v
-    InputMapping__m_removeAll_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_clear_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func InputToGameKeyMapping__m_addMapping_1__pO this_v, p_inputToGameKeyMapping
-    l_inputToGameKeyMapping = 0
-    l_index = 0
-    jfirst_N75745 = 0
-    l_input = 0
-    l_inputToGameKeyMapping = p_inputToGameKeyMapping
-    l_index = ji((jm_getMaxMappable_0(l_inputToGameKeyMapping) - 1))
-    jfirst_N75745 = 1
-    while 1
-        if (not (jfirst_N75745 != 0))
-            l_index = ji((l_index - 1))
-        ok
-        jfirst_N75745 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_input = jm_getInstance_1__hI(l_inputToGameKeyMapping, l_index)
-        if (jexc != 0)
-            exit
-        ok
-        if ((l_input != jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this_v))) != 0)
-            jm_addAll_2__hOU(this_v, l_input, jm_getMappedInput_1__hO(l_inputToGameKeyMapping, l_input))
+    jfirst_N75587 = 0
+        l_index = ji((jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v)) - 1))
+        jfirst_N75587 = 1
+        while 1
+            if (not (jfirst_N75587 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N75587 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            jr_aset(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v), l_index, jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this_v)))
             if (jexc != 0)
                 exit
             ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func InputToGameKeyMapping__m_addAll_2__pOO this_v, p_input, p_list
+func InputToGameKeyMapping__m_removeAll_0 this_v
+        InputMapping__m_removeAll_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_clear_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+    return 0
+    return 0
+func InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping this_v, p_inputToGameKeyMapping
+    l_inputToGameKeyMapping = 0
+    l_index = 0
+    jfirst_N75823 = 0
+    l_input = 0
+    l_inputToGameKeyMapping = p_inputToGameKeyMapping
+        l_index = ji((jm_getMaxMappable_0(l_inputToGameKeyMapping) - 1))
+        jfirst_N75823 = 1
+        while 1
+            if (not (jfirst_N75823 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N75823 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_input = jm_getInstance_1__hI(l_inputToGameKeyMapping, l_index)
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_input != jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this_v))) != 0)
+                jm_addAll_2__hOU(this_v, l_input, jm_getMappedInput_1__hO__xInput(l_inputToGameKeyMapping, l_input))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+    return 0
+    return 0
+func InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList this_v, p_input, p_list
     l_input = 0
     l_list = 0
     l_index = 0
-    jfirst_N76064 = 0
+    jfirst_N76142 = 0
     l_mappedToInput = 0
     l_input = p_input
     l_list = p_list
-    l_index = ji((jm_size_0(l_list) - 1))
-    jfirst_N76064 = 1
-    while 1
-        if (not (jfirst_N76064 != 0))
-            l_index = ji((l_index - 1))
-        ok
-        jfirst_N76064 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_mappedToInput = jr_aget(jgetf_objectArray(l_list), l_index)
+        l_index = ji((jm_size_0(l_list) - 1))
+        jfirst_N76142 = 1
+        while 1
+            if (not (jfirst_N76142 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N76142 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_mappedToInput = jr_aget(jgetf_objectArray(l_list), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            jm_add_2__hOO__xInput_Input(this_v, l_input, l_mappedToInput)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_add_2__hOO(this_v, l_input, l_mappedToInput)
-        if (jexc != 0)
-            exit
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func InputToGameKeyMapping__m_add_2__pOO this_v, p_input, p_mappedToInput
+func InputToGameKeyMapping__m_add_2__pOO__xInput_Input this_v, p_input, p_mappedToInput
     l_input = 0
     l_mappedToInput = 0
     l_input = p_input
     l_mappedToInput = p_mappedToInput
-    InputMapping__m_add_2__hOO(this_v, l_input, l_mappedToInput)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_set_2__hOO(this_v, l_input, l_mappedToInput)
-    if (jexc != 0)
-        return 0
-    ok
+        InputMapping__m_add_2__hOO__xInput_Input(this_v, l_input, l_mappedToInput)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_set_2__hOO__xInput_Input(this_v, l_input, l_mappedToInput)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func InputToGameKeyMapping__m_remove_2__pOO this_v, p_input, p_mappedToInput
+func InputToGameKeyMapping__m_remove_2__pOO__xInput_Input this_v, p_input, p_mappedToInput
     l_input = 0
     l_mappedToInput = 0
     l_input = p_input
     l_mappedToInput = p_mappedToInput
-    jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_input)), jr_str(jr_lit("jls_b94c0891000282f6"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_mappedToInput))), this_v, jr_str(jr_lit("jls_bd716ea559e27a2a")))
-    if (jexc != 0)
-        return 0
-    ok
-    InputMapping__m_remove_2__hOO(this_v, l_input, l_mappedToInput)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_set_2__hOU(this_v, l_input, jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_input)), jr_str(jr_lit("jls_b94c0891000282f6"))), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_mappedToInput))), this_v, jr_str(jr_lit("jls_bd716ea559e27a2a")))
+        if (jexc != 0)
+            return 0
+        ok
+        InputMapping__m_remove_2__hOO__xInput_Input(this_v, l_input, l_mappedToInput)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_set_2__hOU(this_v, l_input, jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func InputToGameKeyMapping__m_set_2__pOO this_v, p_input, p_mappedToInput
+func InputToGameKeyMapping__m_set_2__pOO__xInput_Input this_v, p_input, p_mappedToInput
     l_input = 0
     l_mappedToInput = 0
     l_id = 0
     l_input = p_input
     l_mappedToInput = p_mappedToInput
-    l_id = jm_getId_0(l_mappedToInput)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((((l_id >= 0) != 0) and ((l_id < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v))) != 0)) != 0)
-        jr_aset(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v), l_id, l_input)
+        l_id = jm_getId_0(l_mappedToInput)
         if (jexc != 0)
             return 0
         ok
-    ok
+        if ((((l_id >= 0) != 0) and ((l_id < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v))) != 0)) != 0)
+            jr_aset(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v), l_id, l_input)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func InputToGameKeyMapping__m_getMaxMappable_0 this_v
-    return jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v))
+        return jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v))
     return 0
     return 0
 func InputToGameKeyMapping__m_getReverseInstance_1__pI this_v, p_id
@@ -251,143 +251,161 @@ func InputToGameKeyMapping__m_getReverseInstance_1__pI this_v, p_id
     l_list = 0
     l_inputFactory = 0
     l_index = 0
-    jfirst_N77178 = 0
+    jfirst_N77256 = 0
     l_input = 0
     l_id = p_id
-    l_list = BasicArrayListD__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_inputFactory = InputFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N77178 = 1
-    while 1
-        if (not (jfirst_N77178 != 0))
-            l_index = ji((l_index + 1))
+        l_list = BasicArrayListD__new_0()
+        if (jexc != 0)
+            return 0
         ok
-        jfirst_N77178 = 0
-        if (not ((l_index < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v))) != 0))
-            exit
+        l_inputFactory = InputFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
         ok
-        if ((jm_getId_0(jr_aget(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v), l_index)) = l_id) != 0)
-            l_input = jm_getInstanceById_1__hI(l_inputFactory, l_index)
-            if (jexc != 0)
+        l_index = 0
+        jfirst_N77256 = 1
+        while 1
+            if (not (jfirst_N77256 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N77256 = 0
+            if (not ((l_index < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v))) != 0))
                 exit
             ok
-            if ((l_input != 0) != 0)
-                jm_add_1__hO(l_list, l_input)
+            if ((jm_getId_0(jr_aget(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v), l_index)) = l_id) != 0)
+                l_input = jm_getInstanceById_1__hI(l_inputFactory, l_index)
                 if (jexc != 0)
                     exit
                 ok
+                if ((l_input != 0) != 0)
+                    jm_add_1__hO__xInput(l_list, l_input)
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
             ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_list
+        return l_list
     return 0
     return 0
-func InputToGameKeyMapping__m_initGameKey_2__pOO this_v, p_canvas, p_gameKey
+func InputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey this_v, p_canvas, p_gameKey
     l_canvas = 0
     l_gameKey = 0
     l_key = 0
     l_canvas = p_canvas
     l_gameKey = p_gameKey
-    l_key = jm_getKeyCode_1__hI(l_canvas, jm_getId_0(l_gameKey))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((((l_key < 0) != 0) and ((ji((0 - l_key)) < jr_alen(InputToGameKeyMapping__uget_negativePlatformToGameKeyMapping(this_v))) != 0)) != 0)
-        jr_aset(InputToGameKeyMapping__uget_negativePlatformToGameKeyMapping(this_v), ji((0 - l_key)), l_gameKey)
+        l_key = jm_getKeyCode_1__hI(l_canvas, jm_getId_0(l_gameKey))
         if (jexc != 0)
             return 0
         ok
-    but ((l_key > 0) != 0)
-        if ((jr_aget(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v), l_key) = jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this_v))) != 0)
-            jr_aset(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v), l_key, l_gameKey)
+        if ((((l_key < 0) != 0) and ((ji((0 - l_key)) < jr_alen(InputToGameKeyMapping__uget_negativePlatformToGameKeyMapping(this_v))) != 0)) != 0)
+            jr_aset(InputToGameKeyMapping__uget_negativePlatformToGameKeyMapping(this_v), ji((0 - l_key)), l_gameKey)
+            if (jexc != 0)
+                return 0
+            ok
+        but ((l_key > 0) != 0)
+            if ((jr_aget(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v), l_key) = jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this_v))) != 0)
+                jr_aset(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v), l_key, l_gameKey)
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
+        else
+            PreLogUtil__s_putOE_4__hSOSO(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_0(l_gameKey)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), l_key)), this_v, jgetf_INIT(InputToGameKeyMapping__uget_commonStrings(this_v)), Exception__new_0())
             if (jexc != 0)
                 return 0
             ok
         ok
-    else
-        PreLogUtil__s_putOE_4__hSOSO(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_0(l_gameKey)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), l_key)), this_v, jgetf_INIT(InputToGameKeyMapping__uget_commonStrings(this_v)), Exception__new_0())
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
-func InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO this_v, p_canvas
+func InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas this_v, p_canvas
     l_canvas = 0
     l_nextKey = 0
     l_smallestKey = 0
     l_index = 0
-    jfirst_N78087 = 0
+    jfirst_N78165 = 0
     l_canvas = p_canvas
-    l_nextKey = 0
-    l_smallestKey = 0
-    l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this_v))
-    jfirst_N78087 = 1
-    while 1
-        jfirst_N78087 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_nextKey = jm_getKeyCode_1__hI(l_canvas, jm_getId_0(jr_aget(InputToGameKeyMapping__uget_mappedGameKeys(this_v), l_index)))
+        l_nextKey = 0
+        l_smallestKey = 0
+        l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this_v))
+        jfirst_N78165 = 1
+        while 1
+            jfirst_N78165 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_nextKey = jm_getKeyCode_1__hI(l_canvas, jm_getId_0(jr_aget(InputToGameKeyMapping__uget_mappedGameKeys(this_v), l_index)))
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_nextKey < l_smallestKey) != 0)
+                l_smallestKey = l_nextKey
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if ((l_nextKey < l_smallestKey) != 0)
-            l_smallestKey = l_nextKey
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_smallestKey
+        return l_smallestKey
     return 0
     return 0
-func InputToGameKeyMapping__m_init_1__pO this_v, p_canvas
+func InputToGameKeyMapping__m_init_1__pO__xCanvas this_v, p_canvas
     l_canvas = 0
     l_negativePlatformToGameKeyMapping = 0
     l_smallestKey = 0
     l_index = 0
-    jfirst_N78612 = 0
-    jfirst_N78762 = 0
+    jfirst_N78690 = 0
+    jfirst_N78840 = 0
     l_t = 0
     l_canvas = p_canvas
-    while 1
-        l_negativePlatformToGameKeyMapping = jr_newArray(0)
-        if (jexc != 0)
-            exit
-        ok
-        l_smallestKey = jm_getSmallestCanvasGameKeyCode_1__hO(this_v, l_canvas)
-        if (jexc != 0)
-            exit
-        ok
-        if ((l_smallestKey < 0) != 0)
-            l_smallestKey = ji((l_smallestKey - 1))
-            if ((l_smallestKey < ((-256))) != 0)
-                l_smallestKey = ((-256))
-            ok
-            l_negativePlatformToGameKeyMapping = jr_newArray(ji((0 - l_smallestKey)))
+        while 1
+            l_negativePlatformToGameKeyMapping = jr_newArray(0)
             if (jexc != 0)
                 exit
             ok
-            l_index = jr_alen(l_negativePlatformToGameKeyMapping)
-            jfirst_N78612 = 1
+            l_smallestKey = jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas(this_v, l_canvas)
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_smallestKey < 0) != 0)
+                l_smallestKey = ji((l_smallestKey - 1))
+                if ((l_smallestKey < ((-256))) != 0)
+                    l_smallestKey = ((-256))
+                ok
+                l_negativePlatformToGameKeyMapping = jr_newArray(ji((0 - l_smallestKey)))
+                if (jexc != 0)
+                    exit
+                ok
+                l_index = jr_alen(l_negativePlatformToGameKeyMapping)
+                jfirst_N78690 = 1
+                while 1
+                    jfirst_N78690 = 0
+                    l_index = ji(l_index - 1)
+                    if (not ((l_index >= 0) != 0))
+                        exit
+                    ok
+                    jr_aset(l_negativePlatformToGameKeyMapping, l_index, jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this_v)))
+                    if (jexc != 0)
+                        exit
+                    ok
+                end
+                if (jexc != 0)
+                    exit
+                ok
+                InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping(this_v, l_negativePlatformToGameKeyMapping)
+            ok
+            l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this_v))
+            jfirst_N78840 = 1
             while 1
-                jfirst_N78612 = 0
+                jfirst_N78840 = 0
                 l_index = ji(l_index - 1)
                 if (not ((l_index >= 0) != 0))
                     exit
                 ok
-                jr_aset(l_negativePlatformToGameKeyMapping, l_index, jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this_v)))
+                jm_initGameKey_2__hOO(this_v, l_canvas, jr_aget(InputToGameKeyMapping__uget_mappedGameKeys(this_v), l_index))
                 if (jexc != 0)
                     exit
                 ok
@@ -395,63 +413,45 @@ func InputToGameKeyMapping__m_init_1__pO this_v, p_canvas
             if (jexc != 0)
                 exit
             ok
-            InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping(this_v, l_negativePlatformToGameKeyMapping)
-        ok
-        l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this_v))
-        jfirst_N78762 = 1
-        while 1
-            jfirst_N78762 = 0
-            l_index = ji(l_index - 1)
-            if (not ((l_index >= 0) != 0))
-                exit
-            ok
-            jm_initGameKey_2__hOO(this_v, l_canvas, jr_aget(InputToGameKeyMapping__uget_mappedGameKeys(this_v), l_index))
-            if (jexc != 0)
-                exit
-            ok
-        end
-        if (jexc != 0)
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Throwable)) != 0))
+            l_t = jexc
+            jexc = 0
+            jm_put_4__hSOSU(InputToGameKeyMapping__uget_logUtil(this_v), jgetf_EXCEPTION(InputToGameKeyMapping__uget_commonStrings(this_v)), this_v, jgetf_INIT(InputToGameKeyMapping__uget_commonStrings(this_v)), l_t)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Throwable)) != 0))
-        l_t = jexc
-        jexc = 0
-        jm_put_4__hSOSU(InputToGameKeyMapping__uget_logUtil(this_v), jgetf_EXCEPTION(InputToGameKeyMapping__uget_commonStrings(this_v)), this_v, jgetf_INIT(InputToGameKeyMapping__uget_commonStrings(this_v)), l_t)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI this_v, p_canvas, p_id
+func InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI__xCanvas_int this_v, p_canvas, p_id
     l_canvas = 0
     l_id = 0
     l_canvas = p_canvas
     l_id = p_id
-    if ((((l_id >= 0) != 0) and ((l_id < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v))) != 0)) != 0)
-        return jr_aget(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v), l_id)
-    but ((((l_id < 0) != 0) and ((ji((0 - l_id)) < jr_alen(InputToGameKeyMapping__uget_negativePlatformToGameKeyMapping(this_v))) != 0)) != 0)
-        return jr_aget(InputToGameKeyMapping__uget_negativePlatformToGameKeyMapping(this_v), ji((0 - l_id)))
-    else
-        return jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this_v))
-    ok
+        if ((((l_id >= 0) != 0) and ((l_id < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v))) != 0)) != 0)
+            return jr_aget(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v), l_id)
+        but ((((l_id < 0) != 0) and ((ji((0 - l_id)) < jr_alen(InputToGameKeyMapping__uget_negativePlatformToGameKeyMapping(this_v))) != 0)) != 0)
+            return jr_aget(InputToGameKeyMapping__uget_negativePlatformToGameKeyMapping(this_v), ji((0 - l_id)))
+        else
+            return jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this_v))
+        ok
     return 0
     return 0
 func InputToGameKeyMapping__m_getInstance_1__pI this_v, p_id
     l_id = 0
     l_id = p_id
-    if ((((l_id >= 0) != 0) and ((l_id < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v))) != 0)) != 0)
-        return jr_aget(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v), l_id)
-    but ((((l_id < 0) != 0) and ((ji((0 - l_id)) < jr_alen(InputToGameKeyMapping__uget_negativePlatformToGameKeyMapping(this_v))) != 0)) != 0)
-        return jr_aget(InputToGameKeyMapping__uget_negativePlatformToGameKeyMapping(this_v), ji((0 - l_id)))
-    else
-        return jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this_v))
-    ok
+        if ((((l_id >= 0) != 0) and ((l_id < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v))) != 0)) != 0)
+            return jr_aget(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_v), l_id)
+        but ((((l_id < 0) != 0) and ((ji((0 - l_id)) < jr_alen(InputToGameKeyMapping__uget_negativePlatformToGameKeyMapping(this_v))) != 0)) != 0)
+            return jr_aget(InputToGameKeyMapping__uget_negativePlatformToGameKeyMapping(this_v), ji((0 - l_id)))
+        else
+            return jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this_v))
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -35,7 +35,7 @@ func Movement__init_0 this_v
     Movement__initFields(this_v)
     return 0
     return 0
-func Movement__new_0
+func Movement__new_0 
     this_v = 0
     Movement__clinit()
     this_v = jnew(jcid_Movement, jsize_Movement)
@@ -45,7 +45,7 @@ func Movement__new_0
     ok
     return this_v
     return 0
-func Movement__m_init_3__pOII this_v, p_speedBasicDecimal, p_angle, p_otherAngle
+func Movement__m_init_3__pOII__xBasicDecimal_int_int this_v, p_speedBasicDecimal, p_angle, p_otherAngle
     l_speedBasicDecimal = 0
     l_angle = 0
     l_otherAngle = 0
@@ -54,7 +54,7 @@ func Movement__m_init_3__pOII this_v, p_speedBasicDecimal, p_angle, p_otherAngle
     l_otherAngle = p_otherAngle
     return 0
     return 0
-func Movement__m_process_1__pO this_v, p_layer
+func Movement__m_process_1__pO__xAllBinaryGameLayer this_v, p_layer
     l_layer = 0
     l_layer = p_layer
     return 0

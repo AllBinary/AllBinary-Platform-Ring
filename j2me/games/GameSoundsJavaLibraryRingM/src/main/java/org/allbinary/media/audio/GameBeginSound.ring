@@ -39,14 +39,14 @@ func GameBeginSound__initFields this_v
     return 0
     return 0
 func GameBeginSound__init_0 this_v
-    CompositeSound__init_1(this_v, jr_str(jr_lit("jls_98661dbe91e09830")))
-    if (jexc != 0)
-        return 0
-    ok
-    GameBeginSound__initFields(this_v)
+        CompositeSound__init_1(this_v, jr_str(jr_lit("jls_98661dbe91e09830")))
+        if (jexc != 0)
+            return 0
+        ok
+        GameBeginSound__initFields(this_v)
     return 0
     return 0
-func GameBeginSound__new_0
+func GameBeginSound__new_0 
     this_v = 0
     GameBeginSound__clinit()
     this_v = jnew(jcid_GameBeginSound, jsize_GameBeginSound)
@@ -58,7 +58,7 @@ func GameBeginSound__new_0
     return 0
 func GameBeginSound__s_getInstance_0
     GameBeginSound__clinit()
-    return GameBeginSound__sget_soundInterface()
+        return GameBeginSound__sget_soundInterface()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

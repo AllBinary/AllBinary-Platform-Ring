@@ -40,24 +40,24 @@ func UpOrientationInputToGameKeyEventAction__initFields this_v
     return 0
 func UpOrientationInputToGameKeyEventAction__s_getInstance_0
     UpOrientationInputToGameKeyEventAction__clinit()
-    if ((UpOrientationInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        UpOrientationInputToGameKeyEventAction__sset_instance(UpOrientationInputToGameKeyEventAction__new_0())
-        if (jexc != 0)
-            return 0
+        if ((UpOrientationInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            UpOrientationInputToGameKeyEventAction__sset_instance(UpOrientationInputToGameKeyEventAction__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return UpOrientationInputToGameKeyEventAction__sget_instance()
+        return UpOrientationInputToGameKeyEventAction__sget_instance()
     return 0
     return 0
 func UpOrientationInputToGameKeyEventAction__init_0 this_v
-    GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_dc52097b99d8314e")), jgetf_UP(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    UpOrientationInputToGameKeyEventAction__initFields(this_v)
+        GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_dc52097b99d8314e")), jgetf_UP(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        UpOrientationInputToGameKeyEventAction__initFields(this_v)
     return 0
     return 0
-func UpOrientationInputToGameKeyEventAction__new_0
+func UpOrientationInputToGameKeyEventAction__new_0 
     this_v = 0
     UpOrientationInputToGameKeyEventAction__clinit()
     this_v = jnew(jcid_UpOrientationInputToGameKeyEventAction, jsize_UpOrientationInputToGameKeyEventAction)

@@ -49,19 +49,19 @@ func RelativeRelationship__init_2 this_v, p_point, p_typesAllowedList
         return 0
     ok
     RelativeRelationship__initFields(this_v)
-    RelativeRelationship__uset_x(this_v, jm_getX_0(l_point))
-    if (jexc != 0)
-        return 0
-    ok
-    RelativeRelationship__uset_y(this_v, jm_getY_0(l_point))
-    if (jexc != 0)
-        return 0
-    ok
-    RelativeRelationship__uset_z(this_v, jm_getZ_0(l_point))
-    if (jexc != 0)
-        return 0
-    ok
-    RelativeRelationship__uset_typesAllowedList(this_v, l_typesAllowedList)
+        RelativeRelationship__uset_x(this_v, jm_getX_0(l_point))
+        if (jexc != 0)
+            return 0
+        ok
+        RelativeRelationship__uset_y(this_v, jm_getY_0(l_point))
+        if (jexc != 0)
+            return 0
+        ok
+        RelativeRelationship__uset_z(this_v, jm_getZ_0(l_point))
+        if (jexc != 0)
+            return 0
+        ok
+        RelativeRelationship__uset_typesAllowedList(this_v, l_typesAllowedList)
     return 0
     return 0
 func RelativeRelationship__new_2 p_point, p_typesAllowedList
@@ -75,25 +75,25 @@ func RelativeRelationship__new_2 p_point, p_typesAllowedList
     return this_v
     return 0
 func RelativeRelationship__m_getX_0 this_v
-    return RelativeRelationship__uget_x(this_v)
+        return RelativeRelationship__uget_x(this_v)
     return 0
     return 0
 func RelativeRelationship__m_getY_0 this_v
-    return RelativeRelationship__uget_y(this_v)
+        return RelativeRelationship__uget_y(this_v)
     return 0
     return 0
 func RelativeRelationship__m_getZ_0 this_v
-    return RelativeRelationship__uget_z(this_v)
+        return RelativeRelationship__uget_z(this_v)
     return 0
     return 0
 func RelativeRelationship__m_getTypesAllowedList_0 this_v
-    return RelativeRelationship__uget_typesAllowedList(this_v)
+        return RelativeRelationship__uget_typesAllowedList(this_v)
     return 0
     return 0
-func RelativeRelationship__m_setTypesAllowedList_1__pO this_v, p_typesAllowedList
+func RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList this_v, p_typesAllowedList
     l_typesAllowedList = 0
     l_typesAllowedList = p_typesAllowedList
-    RelativeRelationship__uset_typesAllowedList(this_v, l_typesAllowedList)
+        RelativeRelationship__uset_typesAllowedList(this_v, l_typesAllowedList)
     return 0
     return 0
 

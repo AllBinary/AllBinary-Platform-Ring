@@ -34,7 +34,7 @@ func LifeLayerFactory__init_0 this_v
     ok
     return LifeLayerFactory__initFields(this_v)
     return 0
-func LifeLayerFactory__new_0
+func LifeLayerFactory__new_0 
     this_v = 0
     LifeLayerFactory__clinit()
     this_v = jnew(jcid_LifeLayerFactory, jsize_LifeLayerFactory)
@@ -45,7 +45,7 @@ func LifeLayerFactory__new_0
     return this_v
     return 0
 func LifeLayerFactory__m_getInstance_0 this_v
-    return LifeLayer__new_0()
+        return LifeLayer__new_0()
     return 0
     return 0
 

@@ -34,11 +34,11 @@ func ImageAnimationSingletonInterfaceFactory__init_3 this_v, p_animationInterfac
     l_animationInterface = p_animationInterface
     l_width = p_width
     l_height = p_height
-    SingletonAnimationInterfaceFactory__init_1(this_v, ImageAnimation__new_2(jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_animationInterface), AnimationBehavior__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    ImageAnimationSingletonInterfaceFactory__initFields(this_v)
+        SingletonAnimationInterfaceFactory__init_1(this_v, ImageAnimation__new_2(jm_getInstanceWH_3__hIIO__xint_int_Animation(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_animationInterface), AnimationBehavior__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        ImageAnimationSingletonInterfaceFactory__initFields(this_v)
     return 0
     return 0
 func ImageAnimationSingletonInterfaceFactory__new_3 p_animationInterface, p_width, p_height

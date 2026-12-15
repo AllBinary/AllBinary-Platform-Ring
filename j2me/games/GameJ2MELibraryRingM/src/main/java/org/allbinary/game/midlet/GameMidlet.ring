@@ -128,43 +128,43 @@ func GameMidlet__init_1 this_v, p_clientInformationFactory
     l_clientInformationFactory = 0
     l_progressCanvas = 0
     l_clientInformationFactory = p_clientInformationFactory
-    ProgressMidlet__init_1(this_v, l_clientInformationFactory)
-    if (jexc != 0)
-        return 0
-    ok
-    GameMidlet__initFields(this_v)
-    jm_initWithRange_2__hII(SmallIntegerSingletonFactory__s_getInstance_0(), 657, 6)
-    if (jexc != 0)
-        return 0
-    ok
-    GameMidlet__uset_loadGameForm(this_v, CommandForm__s_getNullCommandForm_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_1__hO(l_progressCanvas, this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addListenerInterface_1__hU(GameFeatureEventHandler__s_getInstance_0(), ChangedGameFeatureListener__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_clear_0(GamePersistanceSingleton__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    GameMidlet__uset_debugInterface(this_v, DebugFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        ProgressMidlet__init_1(this_v, l_clientInformationFactory)
+        if (jexc != 0)
+            return 0
+        ok
+        GameMidlet__initFields(this_v)
+        jm_initWithRange_2__hII(SmallIntegerSingletonFactory__s_getInstance_0(), 657, 6)
+        if (jexc != 0)
+            return 0
+        ok
+        GameMidlet__uset_loadGameForm(this_v, CommandForm__s_getNullCommandForm_0())
+        if (jexc != 0)
+            return 0
+        ok
+        l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_init_1__hO(l_progressCanvas, this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addListenerInterface_1__hU(GameFeatureEventHandler__s_getInstance_0(), ChangedGameFeatureListener__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_clear_0(GamePersistanceSingleton__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        GameMidlet__uset_debugInterface(this_v, DebugFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_init_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameMidlet__new_1 p_clientInformationFactory
@@ -181,24 +181,24 @@ func GameMidlet__m_init_0 this_v
     return 0
     return 0
 func GameMidlet__m_setDemo_0 this_v
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(GameMidlet__uget_commonStrings(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(GameMidlet__uget_commonStrings(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameMidlet__m_createGame_0 this_v
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(GameMidlet__uget_commonStrings(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(GameMidlet__uget_commonStrings(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameMidlet__m_mediaShutdown_0 this_v
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(GameMidlet__uget_commonStrings(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(GameMidlet__uget_commonStrings(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameMidlet__m_stopAll_0 this_v
@@ -206,84 +206,84 @@ func GameMidlet__m_stopAll_0 this_v
     return 0
 func GameMidlet__m_pauseApp_0 this_v
     l_gameAdState = 0
-    jm_pauseAppBackground_1__hZ(this_v, 1)
-    if (jexc != 0)
-        return 0
-    ok
-    l_gameAdState = jm_getCurrentInstance_0(GameMidlet__uget_gameAdStateFactory(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_stopAll_0(jm_getAdvertisements_0(l_gameAdState))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_pauseAppBackground_1__hZ(this_v, 1)
+        if (jexc != 0)
+            return 0
+        ok
+        l_gameAdState = jm_getCurrentInstance_0(GameMidlet__uget_gameAdStateFactory(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_stopAll_0(jm_getAdvertisements_0(l_gameAdState))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameMidlet__m_pauseAppBackground_1__pZ this_v, p_background
     l_background = 0
     l_background = p_background
-    jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jgetf_START(GameMidlet__uget_commonStrings(this_v)), this_v, GameMidlet__uget_PAUSE_APP_BACKGROUND(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v) != NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()) != 0)
-        jm_pause_0(GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v))
+        jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jgetf_START(GameMidlet__uget_commonStrings(this_v)), this_v, GameMidlet__uget_PAUSE_APP_BACKGROUND(this_v))
         if (jexc != 0)
             return 0
         ok
-    else
-        jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_9d6c169ef193e531")), this_v, GameMidlet__uget_PAUSE_APP_BACKGROUND(this_v))
+        if ((GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v) != NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()) != 0)
+            jm_pause_0(GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_9d6c169ef193e531")), this_v, GameMidlet__uget_PAUSE_APP_BACKGROUND(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jm_shutdown_0(AllBinarySensorManager__s_getInstance_0())
         if (jexc != 0)
             return 0
         ok
-    ok
-    jm_shutdown_0(AllBinarySensorManager__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func GameMidlet__m_unPauseApp_0 this_v
     l_gameAdState = 0
-    jm_unPauseAppBackground_1__hZ(this_v, 1)
-    if (jexc != 0)
-        return 0
-    ok
-    l_gameAdState = jm_getCurrentInstance_0(GameMidlet__uget_gameAdStateFactory(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_startAll_0(jm_getAdvertisements_0(l_gameAdState))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_unPauseAppBackground_1__hZ(this_v, 1)
+        if (jexc != 0)
+            return 0
+        ok
+        l_gameAdState = jm_getCurrentInstance_0(GameMidlet__uget_gameAdStateFactory(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_startAll_0(jm_getAdvertisements_0(l_gameAdState))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameMidlet__m_unPauseAppBackground_1__pZ this_v, p_background
     l_background = 0
     l_gameCanvasRunnableInterface = 0
     l_background = p_background
-    jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jgetf_START(GameMidlet__uget_commonStrings(this_v)), this_v, GameMidlet__uget_UN_PAUSE_APP_BACKGROUND(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_0(AllBinarySensorManager__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_gameCanvasRunnableInterface = GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v)
-    if ((l_gameCanvasRunnableInterface != NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()) != 0)
-        jm_unPause_0(l_gameCanvasRunnableInterface)
+        jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jgetf_START(GameMidlet__uget_commonStrings(this_v)), this_v, GameMidlet__uget_UN_PAUSE_APP_BACKGROUND(this_v))
         if (jexc != 0)
             return 0
         ok
-    else
-        jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_9d6c169ef193e531")), this_v, GameMidlet__uget_UN_PAUSE_APP_BACKGROUND(this_v))
+        jm_init_0(AllBinarySensorManager__s_getInstance_0())
         if (jexc != 0)
             return 0
         ok
-    ok
+        l_gameCanvasRunnableInterface = GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v)
+        if ((l_gameCanvasRunnableInterface != NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()) != 0)
+            jm_unPause_0(l_gameCanvasRunnableInterface)
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_9d6c169ef193e531")), this_v, GameMidlet__uget_UN_PAUSE_APP_BACKGROUND(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func GameMidlet__m_destroyAppInRunnable_2__pZZ this_v, p_unconditional, p_isProgress
@@ -292,30 +292,30 @@ func GameMidlet__m_destroyAppInRunnable_2__pZZ this_v, p_unconditional, p_isProg
     l_progressCanvas = 0
     l_unconditional = p_unconditional
     l_isProgress = p_isProgress
-    l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (l_isProgress != 0)
-        jm_start_0(l_progressCanvas)
+        l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_commandAction_2__hUO(this_v, jgetf_SET_DISPLAYABLE(GameMidlet__uget_myCommandsFactory(this_v)), l_progressCanvas)
+        if (l_isProgress != 0)
+            jm_start_0(l_progressCanvas)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_commandAction_2__hUO(this_v, jgetf_SET_DISPLAYABLE(GameMidlet__uget_myCommandsFactory(this_v)), l_progressCanvas)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jm_destroyApp_1__hZ(this_v, l_unconditional)
         if (jexc != 0)
             return 0
         ok
-    ok
-    jm_destroyApp_1__hZ(this_v, l_unconditional)
-    if (jexc != 0)
-        return 0
-    ok
-    if (l_isProgress != 0)
-        jm_end_0(l_progressCanvas)
-        if (jexc != 0)
-            return 0
+        if (l_isProgress != 0)
+            jm_end_0(l_progressCanvas)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 func GameMidlet__m_destroyApp_1__pZ this_v, p_unconditional
@@ -324,64 +324,64 @@ func GameMidlet__m_destroyApp_1__pZ this_v, p_unconditional
     l_gameAdState = 0
     l_e = 0
     l_unconditional = p_unconditional
-    l_METHOD_NAME = jr_str(jr_lit("jls_516eb65d40cd5e44"))
-    while 1
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(GameStatisticsFactory__s_getInstance_0()), this_v, l_METHOD_NAME)
-        if (jexc != 0)
-            exit
-        ok
-        l_gameAdState = jm_getCurrentInstance_0(GameMidlet__uget_gameAdStateFactory(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        jm_stopAll_0(jm_getAdvertisements_0(l_gameAdState))
-        if (jexc != 0)
-            exit
-        ok
-        if ((not (jm_isDestroyed_0(this_v) != 0)) != 0)
-            jm_stopGameCanvasRunnableInterface_0(this_v)
+        l_METHOD_NAME = jr_str(jr_lit("jls_516eb65d40cd5e44"))
+        while 1
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(GameStatisticsFactory__s_getInstance_0()), this_v, l_METHOD_NAME)
             if (jexc != 0)
                 exit
             ok
-            jm_setGameCanvasRunnableInterface_1__hU(this_v, NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE())
+            l_gameAdState = jm_getCurrentInstance_0(GameMidlet__uget_gameAdStateFactory(this_v))
             if (jexc != 0)
                 exit
             ok
-            jm_mediaShutdown_0(this_v)
+            jm_stopAll_0(jm_getAdvertisements_0(l_gameAdState))
             if (jexc != 0)
                 exit
             ok
-        else
-            jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_5fd8b2e16231be48")), this_v, l_METHOD_NAME)
+            if ((not (jm_isDestroyed_0(this_v) != 0)) != 0)
+                jm_stopGameCanvasRunnableInterface_0(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_setGameCanvasRunnableInterface_1__hU(this_v, NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE())
+                if (jexc != 0)
+                    exit
+                ok
+                jm_mediaShutdown_0(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+            else
+                jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_5fd8b2e16231be48")), this_v, l_METHOD_NAME)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            ProgressMidlet__m_destroyApp_1__hZ(this_v, 1)
             if (jexc != 0)
                 exit
             ok
-        ok
-        ProgressMidlet__m_destroyApp_1__hZ(this_v, 1)
-        if (jexc != 0)
+            PreLogUtil__s_put_3__hSOS(jgetf_END(GameMidlet__uget_commonStrings(this_v)), this_v, l_METHOD_NAME)
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(GameMidlet__uget_logUtil(this_v), jgetf_EXCEPTION(GameMidlet__uget_commonStrings(this_v)), this_v, l_METHOD_NAME, l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        PreLogUtil__s_put_3__hSOS(jgetf_END(GameMidlet__uget_commonStrings(this_v)), this_v, l_METHOD_NAME)
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(GameMidlet__uget_logUtil(this_v), jgetf_EXCEPTION(GameMidlet__uget_commonStrings(this_v)), this_v, l_METHOD_NAME, l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jgetf_END(GameMidlet__uget_commonStrings(this_v)), this_v, l_METHOD_NAME)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jgetf_END(GameMidlet__uget_commonStrings(this_v)), this_v, l_METHOD_NAME)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameMidlet__m_startApp_0 this_v
@@ -389,71 +389,71 @@ func GameMidlet__m_startApp_0 this_v
     l_START_APP = 0
     l_gameCanvasRunnableInterface = 0
     l_e = 0
-    while 1
-        l_gameAdState = jm_getCurrentInstance_0(GameMidlet__uget_gameAdStateFactory(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        jm_startAll_0(jm_getAdvertisements_0(l_gameAdState))
-        if (jexc != 0)
-            exit
-        ok
-        l_START_APP = jr_str(jr_lit("jls_018990c0e4b003c4"))
-        jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jgetf_START(GameMidlet__uget_commonStrings(this_v)), this_v, l_START_APP)
-        if (jexc != 0)
-            exit
-        ok
-        l_gameCanvasRunnableInterface = GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v)
-        if ((l_gameCanvasRunnableInterface = NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()) != 0)
-            jm_setCurrentGameState_1__hU(GameMidlet__uget_gameMidletStateFactory(this_v), jgetf_NO_GAME_STATE(GameMidlet__uget_gameStateFactory(this_v)))
+        while 1
+            l_gameAdState = jm_getCurrentInstance_0(GameMidlet__uget_gameAdStateFactory(this_v))
             if (jexc != 0)
                 exit
             ok
-            jm_setDemo_0(this_v)
+            jm_startAll_0(jm_getAdvertisements_0(l_gameAdState))
             if (jexc != 0)
                 exit
             ok
-        else
-            jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_2acbd15a56eb1ec6")), this_v, l_START_APP)
+            l_START_APP = jr_str(jr_lit("jls_018990c0e4b003c4"))
+            jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jgetf_START(GameMidlet__uget_commonStrings(this_v)), this_v, l_START_APP)
             if (jexc != 0)
                 exit
             ok
-            if ((l_gameCanvasRunnableInterface = jm_getCurrentDisplayable_0(this_v)) != 0)
-                jm_unPauseAppBackground_1__hZ(this_v, 0)
+            l_gameCanvasRunnableInterface = GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v)
+            if ((l_gameCanvasRunnableInterface = NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()) != 0)
+                jm_setCurrentGameState_1__hU(GameMidlet__uget_gameMidletStateFactory(this_v), jgetf_NO_GAME_STATE(GameMidlet__uget_gameStateFactory(this_v)))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_setDemo_0(this_v)
                 if (jexc != 0)
                     exit
                 ok
             else
-                jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_0937e62bd4d425ac")), this_v, l_START_APP)
+                jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_2acbd15a56eb1ec6")), this_v, l_START_APP)
                 if (jexc != 0)
                     exit
                 ok
+                if ((l_gameCanvasRunnableInterface = jm_getCurrentDisplayable_0(this_v)) != 0)
+                    jm_unPauseAppBackground_1__hZ(this_v, 0)
+                    if (jexc != 0)
+                        exit
+                    ok
+                else
+                    jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_0937e62bd4d425ac")), this_v, l_START_APP)
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+            ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(GameMidlet__uget_logUtil(this_v), jgetf_EXCEPTION(GameMidlet__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_018990c0e4b003c4")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_destroyApp_1__hZ(this_v, 0)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_notifyDestroyed_0(this_v)
+            if (jexc != 0)
+                return 0
             ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(GameMidlet__uget_logUtil(this_v), jgetf_EXCEPTION(GameMidlet__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_018990c0e4b003c4")), l_e)
         if (jexc != 0)
             return 0
         ok
-        jm_destroyApp_1__hZ(this_v, 0)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_notifyDestroyed_0(this_v)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func GameMidlet__m_commandAction_2__pOO this_v, p_command, p_displayable
+func GameMidlet__m_commandAction_2__pOO__xCommand_Displayable this_v, p_command, p_displayable
     l_command = 0
     l_displayable = 0
     l_displayableAsString = 0
@@ -484,495 +484,411 @@ func GameMidlet__m_commandAction_2__pOO this_v, p_command, p_displayable
     l_e = 0
     l_command = p_command
     l_displayable = p_displayable
-    while 1
-        l_displayableAsString = GameMidlet__uget_NO_DISPLAYABLE(this_v)
-        if ((l_displayable != 0) != 0)
-            l_displayableAsString = jm_toString_0(l_displayable)
-            if (jexc != 0)
-                exit
-            ok
-        ok
-        l_label = GameMidlet__uget_NO_COMMAND(this_v)
-        if ((l_command != 0) != 0)
-            l_label = jm_getLabel_0(l_command)
-            if (jexc != 0)
-                exit
-            ok
-        ok
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameMidlet__uget_COMMAND_NAME(this_v)), l_label), GameMidlet__uget_DISPLAYABLE(this_v)), l_displayableAsString)), this_v, GameMidlet__uget_COMMAND_ACTION(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        l_allbinaryGameCanvasRunnableInterface = GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v)
-        l_gameCanvasRunnableInterface = l_allbinaryGameCanvasRunnableInterface
-        if ((l_command = jgetf_SHOW_GAME_CANVAS(l_gameCommandsFactory)) != 0)
-            if ((((jm_getCurrent_0(jm_getDisplay_0(this_v)) != l_gameCanvasRunnableInterface) != 0) and ((jm_getType_0(l_allbinaryGameCanvasRunnableInterface) != jm_getType_0(NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE())) != 0)) != 0)
-                jm_setDisplay_1__hO(this_v, l_gameCanvasRunnableInterface)
+        while 1
+            l_displayableAsString = GameMidlet__uget_NO_DISPLAYABLE(this_v)
+            if ((l_displayable != 0) != 0)
+                l_displayableAsString = jm_toString_0(l_displayable)
                 if (jexc != 0)
                     exit
                 ok
             ok
-            jm_unPauseAppBackground_1__hZ(this_v, 0)
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory)) != 0)
-            l_menuListener = l_displayable
-            jm_close_0(l_menuListener)
-            if (jexc != 0)
-                exit
-            ok
-            jm_setDisplay_1__hO(this_v, l_gameCanvasRunnableInterface)
-            if (jexc != 0)
-                exit
-            ok
-            jm_unPauseAppBackground_1__hZ(this_v, 0)
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = jgetf_EXIT_COMMAND(l_gameCommandsFactory)) != 0)
-            if ((jm_size_0(jm_getEventListenerInterfaceListP_0(GameMidletEventHandler__s_getInstance_0())) = 0) != 0)
-                jm_exitProgress_1__hZ(this_v, 1)
+            l_label = GameMidlet__uget_NO_COMMAND(this_v)
+            if ((l_command != 0) != 0)
+                l_label = jm_getLabel_0(l_command)
                 if (jexc != 0)
                     exit
                 ok
             ok
-            jm_fireEvent_1__hO(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this_v, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0())))
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameMidlet__uget_COMMAND_NAME(this_v)), l_label), GameMidlet__uget_DISPLAYABLE(this_v)), l_displayableAsString)), this_v, GameMidlet__uget_COMMAND_ACTION(this_v))
             if (jexc != 0)
                 exit
             ok
-        but ((l_command = jgetf_EXIT_WITHOUT_PROGRESS_COMMAND(l_gameCommandsFactory)) != 0)
-            jm_exitProgress_1__hZ(this_v, 0)
+            l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
             if (jexc != 0)
                 exit
             ok
-        but ((((((l_command = jgetf_START_COMMAND(l_gameCommandsFactory)) != 0) or ((l_command = jgetf_RESTART_COMMAND(l_gameCommandsFactory)) != 0)) != 0) or ((l_command = jgetf_CONTINUE_COMMAND(l_gameCommandsFactory)) != 0)) != 0)
-            if ((((jm_getCurrentGameState_0(GameMidlet__uget_gameMidletStateFactory(this_v)) != jgetf_PLAYING_GAME_STATE(GameMidlet__uget_gameStateFactory(this_v))) != 0) or ((l_command = jgetf_RESTART_COMMAND(l_gameCommandsFactory)) != 0)) != 0)
-                if (jm_isTimeTNT_0(GameMidlet__uget_gameStartTimeHelper(this_v)) != 0)
-                    if ((((l_command = jgetf_START_COMMAND(l_gameCommandsFactory)) != 0) and (jm_isDemoLoading_0(this_v) != 0)) != 0)
-                        jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_83074090e37a23b5")), this_v, jgetf_COMMAND_ACTION(GameMidlet__uget_midletStrings(this_v)))
-                        if (jexc != 0)
-                            exit
+            l_allbinaryGameCanvasRunnableInterface = GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v)
+            l_gameCanvasRunnableInterface = l_allbinaryGameCanvasRunnableInterface
+            if ((l_command = jgetf_SHOW_GAME_CANVAS(l_gameCommandsFactory)) != 0)
+                if ((((jm_getCurrent_0(jm_getDisplay_0(this_v)) != l_gameCanvasRunnableInterface) != 0) and ((jm_getType_0(l_allbinaryGameCanvasRunnableInterface) != jm_getType_0(NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE())) != 0)) != 0)
+                    jm_setDisplay_1__hO__xDisplayable(this_v, l_gameCanvasRunnableInterface)
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+                jm_unPauseAppBackground_1__hZ(this_v, 0)
+                if (jexc != 0)
+                    exit
+                ok
+            but ((l_command = jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory)) != 0)
+                l_menuListener = l_displayable
+                jm_close_0(l_menuListener)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_setDisplay_1__hO__xDisplayable(this_v, l_gameCanvasRunnableInterface)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_unPauseAppBackground_1__hZ(this_v, 0)
+                if (jexc != 0)
+                    exit
+                ok
+            but ((l_command = jgetf_EXIT_COMMAND(l_gameCommandsFactory)) != 0)
+                if ((jm_size_0(jm_getEventListenerInterfaceListP_0(GameMidletEventHandler__s_getInstance_0())) = 0) != 0)
+                    jm_exitProgress_1__hZ(this_v, 1)
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+                jm_fireEvent_1__hO__xDemoGameMidletEvent(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this_v, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0())))
+                if (jexc != 0)
+                    exit
+                ok
+            but ((l_command = jgetf_EXIT_WITHOUT_PROGRESS_COMMAND(l_gameCommandsFactory)) != 0)
+                jm_exitProgress_1__hZ(this_v, 0)
+                if (jexc != 0)
+                    exit
+                ok
+            but ((((((l_command = jgetf_START_COMMAND(l_gameCommandsFactory)) != 0) or ((l_command = jgetf_RESTART_COMMAND(l_gameCommandsFactory)) != 0)) != 0) or ((l_command = jgetf_CONTINUE_COMMAND(l_gameCommandsFactory)) != 0)) != 0)
+                if ((((jm_getCurrentGameState_0(GameMidlet__uget_gameMidletStateFactory(this_v)) != jgetf_PLAYING_GAME_STATE(GameMidlet__uget_gameStateFactory(this_v))) != 0) or ((l_command = jgetf_RESTART_COMMAND(l_gameCommandsFactory)) != 0)) != 0)
+                    if (jm_isTimeTNT_0(GameMidlet__uget_gameStartTimeHelper(this_v)) != 0)
+                        if ((((l_command = jgetf_START_COMMAND(l_gameCommandsFactory)) != 0) and (jm_isDemoLoading_0(this_v) != 0)) != 0)
+                            jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_83074090e37a23b5")), this_v, jgetf_COMMAND_ACTION(GameMidlet__uget_midletStrings(this_v)))
+                            if (jexc != 0)
+                                exit
+                            ok
+                        else
+                            GameMidlet__uset_startedBefore(this_v, 1)
+                            jm_createGame_0(this_v)
+                            if (jexc != 0)
+                                exit
+                            ok
+                            jm_setCurrentGameState_1__hU(GameMidlet__uget_gameMidletStateFactory(this_v), jgetf_PLAYING_GAME_STATE(GameMidlet__uget_gameStateFactory(this_v)))
+                            if (jexc != 0)
+                                exit
+                            ok
                         ok
                     else
-                        GameMidlet__uset_startedBefore(this_v, 1)
-                        jm_createGame_0(this_v)
-                        if (jexc != 0)
-                            exit
-                        ok
-                        jm_setCurrentGameState_1__hU(GameMidlet__uget_gameMidletStateFactory(this_v), jgetf_PLAYING_GAME_STATE(GameMidlet__uget_gameStateFactory(this_v)))
+                        jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_073ecbb3736fdc76")), this_v, jgetf_COMMAND_ACTION(GameMidlet__uget_midletStrings(this_v)))
                         if (jexc != 0)
                             exit
                         ok
                     ok
                 else
-                    jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_073ecbb3736fdc76")), this_v, jgetf_COMMAND_ACTION(GameMidlet__uget_midletStrings(this_v)))
+                    jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_2960707196d8b300")), this_v, GameMidlet__uget_COMMAND_ACTION(this_v))
                     if (jexc != 0)
                         exit
                     ok
                 ok
-            else
-                jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_2960707196d8b300")), this_v, GameMidlet__uget_COMMAND_ACTION(this_v))
+            but ((l_command = jgetf_BUY_COMMAND(l_gameCommandsFactory)) != 0)
+                l_inApplicationPurchaseFactory = InApplicationPurchaseFactory__s_getInstance_0()
                 if (jexc != 0)
                     exit
                 ok
-            ok
-        but ((l_command = jgetf_BUY_COMMAND(l_gameCommandsFactory)) != 0)
-            l_inApplicationPurchaseFactory = InApplicationPurchaseFactory__s_getInstance_0()
-            if (jexc != 0)
-                exit
-            ok
-            l_list = jm_getList_0(LockableFeatureFactory__s_getInstance_0())
-            if (jexc != 0)
-                exit
-            ok
-            l_lockableFeature = jm_get_1__hI(l_list, 0)
-            if (jexc != 0)
-                exit
-            ok
-            if ((((jm_size_0(l_list) > 0) != 0) and ((not (jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature) != 0)) != 0)) != 0)
-                jm_purchase_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature)
+                l_list = jm_getList_0(LockableFeatureFactory__s_getInstance_0())
                 if (jexc != 0)
                     exit
                 ok
-            else
-                jm_fireSuccess_1__hS(TextNotificationUtil__s_getInstance_0(), jr_str(jr_lit("jls_9b29b1c967e8be55")))
+                l_lockableFeature = jm_get_1__hI(l_list, 0)
                 if (jexc != 0)
                     exit
                 ok
-            ok
-        but ((l_command = jgetf_QUIT_COMMAND(l_gameCommandsFactory)) != 0)
-            if (jm_isTimeTNT_0(GameMidlet__uget_gameStartTimeHelper(this_v)) != 0)
-                if (jisa(jclass(l_displayable), jcid_HighScoreTextBox) != 0)
-                    l_menuListener = l_displayable
-                    jm_close_0(l_menuListener)
+                if ((((jm_size_0(l_list) > 0) != 0) and ((not (jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature) != 0)) != 0)) != 0)
+                    jm_purchase_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature)
+                    if (jexc != 0)
+                        exit
+                    ok
+                else
+                    jm_fireSuccess_1__hS(TextNotificationUtil__s_getInstance_0(), jr_str(jr_lit("jls_9b29b1c967e8be55")))
                     if (jexc != 0)
                         exit
                     ok
                 ok
-                jm_stopGameCanvasRunnableInterface_0(this_v)
+            but ((l_command = jgetf_QUIT_COMMAND(l_gameCommandsFactory)) != 0)
+                if (jm_isTimeTNT_0(GameMidlet__uget_gameStartTimeHelper(this_v)) != 0)
+                    if (jisa(jclass(l_displayable), jcid_HighScoreTextBox) != 0)
+                        l_menuListener = l_displayable
+                        jm_close_0(l_menuListener)
+                        if (jexc != 0)
+                            exit
+                        ok
+                    ok
+                    jm_stopGameCanvasRunnableInterface_0(this_v)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_setCurrentGameState_1__hU(GameMidlet__uget_gameMidletStateFactory(this_v), jgetf_NO_GAME_STATE(GameMidlet__uget_gameStateFactory(this_v)))
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_setDemo_0(this_v)
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+            but ((l_command = jgetf_RESUME_COMMAND(GameMidlet__uget_myCommandsFactory(this_v))) != 0)
+                jm_unPauseAppBackground_1__hZ(this_v, 0)
                 if (jexc != 0)
                     exit
                 ok
-                jm_setCurrentGameState_1__hU(GameMidlet__uget_gameMidletStateFactory(this_v), jgetf_NO_GAME_STATE(GameMidlet__uget_gameStateFactory(this_v)))
-                if (jexc != 0)
-                    exit
-                ok
-                jm_setDemo_0(this_v)
-                if (jexc != 0)
-                    exit
-                ok
-            ok
-        but ((l_command = jgetf_RESUME_COMMAND(GameMidlet__uget_myCommandsFactory(this_v))) != 0)
-            jm_unPauseAppBackground_1__hZ(this_v, 0)
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = jgetf_PAUSE_COMMAND(GameMidlet__uget_myCommandsFactory(this_v))) != 0)
-            jm_pauseAppBackground_1__hZ(this_v, 0)
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = jgetf_SET_DISPLAYABLE(GameMidlet__uget_myCommandsFactory(this_v))) != 0)
-            jm_pauseAppBackground_1__hZ(this_v, 0)
-            if (jexc != 0)
-                exit
-            ok
-            jm_setDisplay_1__hO(this_v, l_displayable)
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory)) != 0)
-            jm_pauseAppBackground_1__hZ(this_v, 0)
-            if (jexc != 0)
-                exit
-            ok
-            l_menuListener = l_displayable
-            jm_open_0(l_menuListener)
-            if (jexc != 0)
-                exit
-            ok
-            jm_setDisplay_1__hO(this_v, l_displayable)
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = jgetf_START_TRACE(l_gameCommandsFactory)) != 0)
-            jm_start_0(GameMidlet__uget_debugInterface(this_v))
-            if (jexc != 0)
-                exit
-            ok
-            l_gameCanvas = l_allbinaryGameCanvasRunnableInterface
-            jm_addCommand_1__hU(l_gameCanvas, jgetf_STOP_TRACE(l_gameCommandsFactory))
-            if (jexc != 0)
-                exit
-            ok
-            jm_removeCommand_1__hU(l_gameCanvas, jgetf_START_TRACE(l_gameCommandsFactory))
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = jgetf_STOP_TRACE(l_gameCommandsFactory)) != 0)
-            jm_pauseAppBackground_1__hZ(this_v, 0)
-            if (jexc != 0)
-                exit
-            ok
-            jm_stop_0(GameMidlet__uget_debugInterface(this_v))
-            if (jexc != 0)
-                exit
-            ok
-            jm_unPauseAppBackground_1__hZ(this_v, 0)
-            if (jexc != 0)
-                exit
-            ok
-            l_gameCanvas = l_allbinaryGameCanvasRunnableInterface
-            jm_addCommand_1__hU(l_gameCanvas, jgetf_START_TRACE(l_gameCommandsFactory))
-            if (jexc != 0)
-                exit
-            ok
-            jm_removeCommand_1__hU(l_gameCanvas, jgetf_STOP_TRACE(l_gameCommandsFactory))
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory)) != 0)
-            l_tempDisplayable = l_displayable
-            if (jisa(jclass(l_tempDisplayable), jcid_GameOptionsForm) != 0)
-                jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable)
-                if (jexc != 0)
-                    exit
-                ok
-            ok
-        but ((l_command = GameInputMappingInstructionsCanvas__sget_DISPLAY()) != 0)
-            l_tempDisplayable = l_displayable
-            if (jisa(jclass(l_tempDisplayable), jcid_GameInputMappingCanvas) != 0)
-                l_gameInputMappingCanvas = l_tempDisplayable
-                jm_update_0(l_gameInputMappingCanvas)
-                if (jexc != 0)
-                    exit
-                ok
-            ok
-            jm_commandAction_2__hUO(this_v, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_getInputMappingInstructionsCanvas_0(this_v))
-            if (jexc != 0)
-                exit
-            ok
-        but (jm_isHighScoreCommand_1__hO(HighScoreCommandsFactory__s_getInstance_0(), l_command) != 0)
-            l_tempDisplayable = l_displayable
-            if (jisa(jclass(l_tempDisplayable), jcid_HighScoresCanvas) != 0)
-                l_highScoresCanvas = l_tempDisplayable
-                jm_updateCommand_1__hO(l_highScoresCanvas, l_command)
-                if (jexc != 0)
-                    exit
-                ok
-            ok
-        but ((l_command = jgetf_DISPLAY(HighScoreCommands__s_getInstance_0())) != 0)
-            jm_commandAction_2__hUO(this_v, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_createHighScoresCanvas_0(this_v))
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = GameInputMappingInstructionsCanvas__sget_CLOSE()) != 0)
-            l_menuListener = l_displayable
-            jm_close_0(l_menuListener)
-            if (jexc != 0)
-                exit
-            ok
-            jm_commandAction_2__hUU(this_v, GameInputMappingCanvas__sget_DISPLAY(), NullCanvas__sget_NULL_CANVAS())
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = GameInputMappingCanvas__sget_DISPLAY()) != 0)
-            if (J2MEUtil__s_isHTML_0() != 0)
+            but ((l_command = jgetf_PAUSE_COMMAND(GameMidlet__uget_myCommandsFactory(this_v))) != 0)
                 jm_pauseAppBackground_1__hZ(this_v, 0)
                 if (jexc != 0)
                     exit
                 ok
-            ok
-            jm_commandAction_2__hUO(this_v, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_getInputMappingCanvas_0(this_v))
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = GameInputMappingCanvas__sget_DEFAULT()) != 0)
-            l_tempDisplayable = l_displayable
-            if (jisa(jclass(l_tempDisplayable), jcid_GameInputMappingCanvas) != 0)
-                l_gameInputMappingCanvas = l_tempDisplayable
-                jm_setDefault_0(l_gameInputMappingCanvas)
+            but ((l_command = jgetf_SET_DISPLAYABLE(GameMidlet__uget_myCommandsFactory(this_v))) != 0)
+                jm_pauseAppBackground_1__hZ(this_v, 0)
                 if (jexc != 0)
                     exit
                 ok
-            ok
-        but ((l_command = InGameOptionsForm__sget_DISPLAY()) != 0)
-            jm_pauseAppBackground_1__hZ(this_v, 0)
-            if (jexc != 0)
-                exit
-            ok
-            l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
-            if (jexc != 0)
-                exit
-            ok
-            jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit("jls_7943cd23b97e1781")))
-            if (jexc != 0)
-                exit
-            ok
-            l_layerManager = jm_createGameLayerManager_0(this_v)
-            if (jexc != 0)
-                exit
-            ok
-            l_inGameOptionsFormFactory = InGameOptionsFormFactory__s_getInstance_0()
-            if (jexc != 0)
-                exit
-            ok
-            jm_init_5__hOOSUU(l_inGameOptionsFormFactory, this_v, InGameFeatures__new_0(), jr_str(jr_lit("jls_005abaf7d277c09b")), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager))
-            if (jexc != 0)
-                exit
-            ok
-            l_inGameOptionsForm = jm_get_0(l_inGameOptionsFormFactory)
-            if (jexc != 0)
-                exit
-            ok
-            jm_setItemStateListener_1__hO(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface)
-            if (jexc != 0)
-                exit
-            ok
-            jm_commandAction_2__hUO(this_v, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), l_inGameOptionsForm)
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = InGameOptionsForm__sget_DEFAULT()) != 0)
-            l_inGameOptionsForm = jm_get_0(InGameOptionsFormFactory__s_getInstance_0())
-            if (jexc != 0)
-                exit
-            ok
-            jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm)
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = jgetf_DISPLAY_OPTIONS(l_gameCommandsFactory)) != 0)
-            AllBinaryMediaManager__s_setMuted_1__hZ(1)
-            if (jexc != 0)
-                exit
-            ok
-            jm_stopAll_0(this_v)
-            if (jexc != 0)
-                exit
-            ok
-            l_mainFeatureFactory = MainFeatureFactory__s_getInstance_0()
-            if (jexc != 0)
-                exit
-            ok
-            GameMidlet__uset_isFullScreen(this_v, jm_isFeature_1__hU(GameMidlet__uget_features(this_v), jgetf_FULL_SCREEN(l_mainFeatureFactory)))
-            if (jexc != 0)
-                exit
-            ok
-            jm_fireEvent_1__hZ(ResizableListenerHandler__s_getInstance_0(), 1)
-            if (jexc != 0)
-                exit
-            ok
-            jm_setResized_1__hZ(this_v, 0)
-            if (jexc != 0)
-                exit
-            ok
-            jm_commandAction_2__hUO(this_v, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_getGameOptionsForm_0(this_v))
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = jgetf_CLOSE_OPTIONS(l_gameCommandsFactory)) != 0)
-            jm_fireEvent_1__hZ(ResizableListenerHandler__s_getInstance_0(), 0)
-            if (jexc != 0)
-                exit
-            ok
-            jm_commandAction_2__hUO(this_v, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory), l_displayable)
-            if (jexc != 0)
-                exit
-            ok
-            l_stringBuffer = StringMaker__new_0()
-            if (jexc != 0)
-                exit
-            ok
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_78a602dbd88cdd92")))
-            if (jexc != 0)
-                exit
-            ok
-            jm_appendboolean_1__hZ(l_stringBuffer, GameMidlet__uget_isFullScreen(this_v))
-            if (jexc != 0)
-                exit
-            ok
-            jm_appendboolean_1__hZ(l_stringBuffer, jm_isScreenChange_1__hZ(GameMidlet__uget_fullScreenUtil(this_v), GameMidlet__uget_isFullScreen(this_v)))
-            if (jexc != 0)
-                exit
-            ok
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_a7202fb5c88c0788")))
-            if (jexc != 0)
-                exit
-            ok
-            jm_appendboolean_1__hZ(l_stringBuffer, jm_isResized_0(this_v))
-            if (jexc != 0)
-                exit
-            ok
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this_v, GameMidlet__uget_COMMAND_ACTION(this_v))
-            if (jexc != 0)
-                exit
-            ok
-            if (((jm_isResized_0(this_v) != 0) or (jm_isScreenChange_1__hZ(GameMidlet__uget_fullScreenUtil(this_v), GameMidlet__uget_isFullScreen(this_v)) != 0)) != 0)
-                jm_updateFullScreen_0(this_v)
+                jm_setDisplay_1__hO__xDisplayable(this_v, l_displayable)
                 if (jexc != 0)
                     exit
                 ok
-            ok
-            AllBinaryMediaManager__s_setMuted_1__hZ(0)
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = jgetf_DISPLAY_LOAD_FORM(l_gameCommandsFactory)) != 0)
-            jm_pauseAppBackground_1__hZ(this_v, 0)
-            if (jexc != 0)
-                exit
-            ok
-            l_keyValuePersistance = GamePersistanceSingleton__s_getInstance_0()
-            if (jexc != 0)
-                exit
-            ok
-            jm_clear_0(l_keyValuePersistance)
-            if (jexc != 0)
-                exit
-            ok
-            jm_loadAll_1__hU(l_keyValuePersistance, GameMidlet__uget_abeClientInformation(this_v))
-            if (jexc != 0)
-                exit
-            ok
-            if ((jm_getLoadGameForm_0(this_v) = CommandForm__s_getNullCommandForm_0()) != 0)
-                l_layerManager = jm_createGameLayerManager_0(this_v)
+            but ((l_command = jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory)) != 0)
+                jm_pauseAppBackground_1__hZ(this_v, 0)
                 if (jexc != 0)
                     exit
                 ok
-                jm_setLoadGameForm_1__hO(this_v, LoadGameForm__new_4(this_v, jr_str(jr_lit("jls_9581069e571f2eb1")), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)))
+                l_menuListener = l_displayable
+                jm_open_0(l_menuListener)
                 if (jexc != 0)
                     exit
                 ok
-            else
-                jm_update_0(jm_getLoadGameForm_0(this_v))
+                jm_setDisplay_1__hO__xDisplayable(this_v, l_displayable)
                 if (jexc != 0)
                     exit
                 ok
-            ok
-            jm_commandAction_2__hUO(this_v, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_getLoadGameForm_0(this_v))
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = jgetf_LOAD_FILE(l_gameCommandsFactory)) != 0)
-            l_loadGameForm = jm_getLoadGameForm_0(this_v)
-            if (jexc != 0)
-                exit
-            ok
-            l_index = jm_getSelectedId_0(l_loadGameForm)
-            if (jexc != 0)
-                exit
-            ok
-            if ((l_index != ((-1))) != 0)
-                l_keyValuePersistance = GamePersistanceSingleton__s_getInstance_0()
+            but ((l_command = jgetf_START_TRACE(l_gameCommandsFactory)) != 0)
+                jm_start_0(GameMidlet__uget_debugInterface(this_v))
                 if (jexc != 0)
                     exit
                 ok
-                jm_setStartStateHashtable_1__hU(this_v, jm_get_1__hI(l_keyValuePersistance, l_index))
+                l_gameCanvas = l_allbinaryGameCanvasRunnableInterface
+                jm_addCommand_1__hU(l_gameCanvas, jgetf_STOP_TRACE(l_gameCommandsFactory))
                 if (jexc != 0)
                     exit
                 ok
-                l_menuListener = jm_getLoadGameForm_0(this_v)
+                jm_removeCommand_1__hU(l_gameCanvas, jgetf_START_TRACE(l_gameCommandsFactory))
                 if (jexc != 0)
                     exit
                 ok
+            but ((l_command = jgetf_STOP_TRACE(l_gameCommandsFactory)) != 0)
+                jm_pauseAppBackground_1__hZ(this_v, 0)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_stop_0(GameMidlet__uget_debugInterface(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_unPauseAppBackground_1__hZ(this_v, 0)
+                if (jexc != 0)
+                    exit
+                ok
+                l_gameCanvas = l_allbinaryGameCanvasRunnableInterface
+                jm_addCommand_1__hU(l_gameCanvas, jgetf_START_TRACE(l_gameCommandsFactory))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_removeCommand_1__hU(l_gameCanvas, jgetf_STOP_TRACE(l_gameCommandsFactory))
+                if (jexc != 0)
+                    exit
+                ok
+            but ((l_command = jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory)) != 0)
+                l_tempDisplayable = l_displayable
+                if (jisa(jclass(l_tempDisplayable), jcid_GameOptionsForm) != 0)
+                    jm_setDefault_1__hO__xCommandForm(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable)
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+            but ((l_command = GameInputMappingInstructionsCanvas__sget_DISPLAY()) != 0)
+                l_tempDisplayable = l_displayable
+                if (jisa(jclass(l_tempDisplayable), jcid_GameInputMappingCanvas) != 0)
+                    l_gameInputMappingCanvas = l_tempDisplayable
+                    jm_update_0(l_gameInputMappingCanvas)
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+                jm_commandAction_2__hUO(this_v, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_getInputMappingInstructionsCanvas_0(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+            but (jm_isHighScoreCommand_1__hO__xCommand(HighScoreCommandsFactory__s_getInstance_0(), l_command) != 0)
+                l_tempDisplayable = l_displayable
+                if (jisa(jclass(l_tempDisplayable), jcid_HighScoresCanvas) != 0)
+                    l_highScoresCanvas = l_tempDisplayable
+                    jm_updateCommand_1__hO__xCommand(l_highScoresCanvas, l_command)
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+            but ((l_command = jgetf_DISPLAY(HighScoreCommands__s_getInstance_0())) != 0)
+                jm_commandAction_2__hUO(this_v, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_createHighScoresCanvas_0(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+            but ((l_command = GameInputMappingInstructionsCanvas__sget_CLOSE()) != 0)
+                l_menuListener = l_displayable
                 jm_close_0(l_menuListener)
                 if (jexc != 0)
                     exit
                 ok
-                PreLogUtil__s_put_3__hSOS(jm_toString_0(BasicMotionGesturesHandler__s_getInstance_0()), this_v, GameMidlet__uget_COMMAND_ACTION(this_v))
+                jm_commandAction_2__hUU(this_v, GameInputMappingCanvas__sget_DISPLAY(), NullCanvas__sget_NULL_CANVAS())
                 if (jexc != 0)
                     exit
                 ok
-                jm_commandAction_2__hUU(this_v, jgetf_START_COMMAND(l_gameCommandsFactory), NullCanvas__sget_NULL_CANVAS())
+            but ((l_command = GameInputMappingCanvas__sget_DISPLAY()) != 0)
+                if (J2MEUtil__s_isHTML_0() != 0)
+                    jm_pauseAppBackground_1__hZ(this_v, 0)
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+                jm_commandAction_2__hUO(this_v, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_getInputMappingCanvas_0(this_v))
                 if (jexc != 0)
                     exit
                 ok
-                PreLogUtil__s_put_3__hSOS(jm_toString_0(BasicMotionGesturesHandler__s_getInstance_0()), this_v, GameMidlet__uget_COMMAND_ACTION(this_v))
+            but ((l_command = GameInputMappingCanvas__sget_DEFAULT()) != 0)
+                l_tempDisplayable = l_displayable
+                if (jisa(jclass(l_tempDisplayable), jcid_GameInputMappingCanvas) != 0)
+                    l_gameInputMappingCanvas = l_tempDisplayable
+                    jm_setDefault_0(l_gameInputMappingCanvas)
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+            but ((l_command = InGameOptionsForm__sget_DISPLAY()) != 0)
+                jm_pauseAppBackground_1__hZ(this_v, 0)
                 if (jexc != 0)
                     exit
                 ok
-            ok
-        but ((l_command = jgetf_DELETE_FILE(l_gameCommandsFactory)) != 0)
-            l_loadGameForm = jm_getLoadGameForm_0(this_v)
-            if (jexc != 0)
-                exit
-            ok
-            l_index = jm_getSelectedText_0(l_loadGameForm)
-            if (jexc != 0)
-                exit
-            ok
-            if ((l_index != ((-1))) != 0)
+                l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
+                if (jexc != 0)
+                    exit
+                ok
+                jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit("jls_7943cd23b97e1781")))
+                if (jexc != 0)
+                    exit
+                ok
+                l_layerManager = jm_createGameLayerManager_0(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+                l_inGameOptionsFormFactory = InGameOptionsFormFactory__s_getInstance_0()
+                if (jexc != 0)
+                    exit
+                ok
+                jm_init_5__hOOSUU(l_inGameOptionsFormFactory, this_v, InGameFeatures__new_0(), jr_str(jr_lit("jls_005abaf7d277c09b")), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager))
+                if (jexc != 0)
+                    exit
+                ok
+                l_inGameOptionsForm = jm_get_0(l_inGameOptionsFormFactory)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_commandAction_2__hUO(this_v, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), l_inGameOptionsForm)
+                if (jexc != 0)
+                    exit
+                ok
+            but ((l_command = InGameOptionsForm__sget_DEFAULT()) != 0)
+                l_inGameOptionsForm = jm_get_0(InGameOptionsFormFactory__s_getInstance_0())
+                if (jexc != 0)
+                    exit
+                ok
+                jm_setDefault_1__hO__xInGameOptionsForm(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm)
+                if (jexc != 0)
+                    exit
+                ok
+            but ((l_command = jgetf_DISPLAY_OPTIONS(l_gameCommandsFactory)) != 0)
+                AllBinaryMediaManager__s_setMuted_1__hZ(1)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_stopAll_0(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+                l_mainFeatureFactory = MainFeatureFactory__s_getInstance_0()
+                if (jexc != 0)
+                    exit
+                ok
+                GameMidlet__uset_isFullScreen(this_v, jm_isFeature_1__hU(GameMidlet__uget_features(this_v), jgetf_FULL_SCREEN(l_mainFeatureFactory)))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_fireEvent_1__hZ(ResizableListenerHandler__s_getInstance_0(), 1)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_setResized_1__hZ(this_v, 0)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_commandAction_2__hUO(this_v, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_getGameOptionsForm_0(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+            but ((l_command = jgetf_CLOSE_OPTIONS(l_gameCommandsFactory)) != 0)
+                jm_fireEvent_1__hZ(ResizableListenerHandler__s_getInstance_0(), 0)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_commandAction_2__hUO(this_v, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory), l_displayable)
+                if (jexc != 0)
+                    exit
+                ok
+                l_stringBuffer = StringMaker__new_0()
+                if (jexc != 0)
+                    exit
+                ok
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_78a602dbd88cdd92")))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_appendboolean_1__hZ(l_stringBuffer, GameMidlet__uget_isFullScreen(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_appendboolean_1__hZ(l_stringBuffer, jm_isScreenChange_1__hZ(GameMidlet__uget_fullScreenUtil(this_v), GameMidlet__uget_isFullScreen(this_v)))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_a7202fb5c88c0788")))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_appendboolean_1__hZ(l_stringBuffer, jm_isResized_0(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+                PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this_v, GameMidlet__uget_COMMAND_ACTION(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+                if (((jm_isResized_0(this_v) != 0) or (jm_isScreenChange_1__hZ(GameMidlet__uget_fullScreenUtil(this_v), GameMidlet__uget_isFullScreen(this_v)) != 0)) != 0)
+                    jm_updateFullScreen_0(this_v)
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+                AllBinaryMediaManager__s_setMuted_1__hZ(0)
+                if (jexc != 0)
+                    exit
+                ok
+            but ((l_command = jgetf_DISPLAY_LOAD_FORM(l_gameCommandsFactory)) != 0)
+                jm_pauseAppBackground_1__hZ(this_v, 0)
+                if (jexc != 0)
+                    exit
+                ok
                 l_keyValuePersistance = GamePersistanceSingleton__s_getInstance_0()
-                if (jexc != 0)
-                    exit
-                ok
-                jm_delete_2__hUI(l_keyValuePersistance, GameMidlet__uget_abeClientInformation(this_v), l_index)
                 if (jexc != 0)
                     exit
                 ok
@@ -980,112 +896,196 @@ func GameMidlet__m_commandAction_2__pOO this_v, p_command, p_displayable
                 if (jexc != 0)
                     exit
                 ok
-                jm_loadAllSize_2__hUI(l_keyValuePersistance, GameMidlet__uget_abeClientInformation(this_v), 1)
+                jm_loadAll_1__hU(l_keyValuePersistance, GameMidlet__uget_abeClientInformation(this_v))
                 if (jexc != 0)
                     exit
                 ok
-                jm_update_0(jm_getLoadGameForm_0(this_v))
+                if ((jm_getLoadGameForm_0(this_v) = CommandForm__s_getNullCommandForm_0()) != 0)
+                    l_layerManager = jm_createGameLayerManager_0(this_v)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_setLoadGameForm_1__hO__xLoadGameForm(this_v, LoadGameForm__new_4(this_v, jr_str(jr_lit("jls_9581069e571f2eb1")), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)))
+                    if (jexc != 0)
+                        exit
+                    ok
+                else
+                    jm_update_0(jm_getLoadGameForm_0(this_v))
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+                jm_commandAction_2__hUO(this_v, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_getLoadGameForm_0(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+            but ((l_command = jgetf_LOAD_FILE(l_gameCommandsFactory)) != 0)
+                l_loadGameForm = jm_getLoadGameForm_0(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+                l_index = jm_getSelectedId_0(l_loadGameForm)
+                if (jexc != 0)
+                    exit
+                ok
+                if ((l_index != ((-1))) != 0)
+                    l_keyValuePersistance = GamePersistanceSingleton__s_getInstance_0()
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_setStartStateHashtable_1__hU(this_v, jm_get_1__hI(l_keyValuePersistance, l_index))
+                    if (jexc != 0)
+                        exit
+                    ok
+                    l_menuListener = jm_getLoadGameForm_0(this_v)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_close_0(l_menuListener)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    PreLogUtil__s_put_3__hSOS(jm_toString_0(BasicMotionGesturesHandler__s_getInstance_0()), this_v, GameMidlet__uget_COMMAND_ACTION(this_v))
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_commandAction_2__hUU(this_v, jgetf_START_COMMAND(l_gameCommandsFactory), NullCanvas__sget_NULL_CANVAS())
+                    if (jexc != 0)
+                        exit
+                    ok
+                    PreLogUtil__s_put_3__hSOS(jm_toString_0(BasicMotionGesturesHandler__s_getInstance_0()), this_v, GameMidlet__uget_COMMAND_ACTION(this_v))
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+            but ((l_command = jgetf_DELETE_FILE(l_gameCommandsFactory)) != 0)
+                l_loadGameForm = jm_getLoadGameForm_0(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+                l_index = jm_getSelectedText_0(l_loadGameForm)
+                if (jexc != 0)
+                    exit
+                ok
+                if ((l_index != ((-1))) != 0)
+                    l_keyValuePersistance = GamePersistanceSingleton__s_getInstance_0()
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_delete_2__hUI(l_keyValuePersistance, GameMidlet__uget_abeClientInformation(this_v), l_index)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_clear_0(l_keyValuePersistance)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_loadAllSize_2__hUI(l_keyValuePersistance, GameMidlet__uget_abeClientInformation(this_v), 1)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_update_0(jm_getLoadGameForm_0(this_v))
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+            but ((l_command = jgetf_SAVE(l_gameCommandsFactory)) != 0)
+                l_keyValuePersistance = GamePersistanceSingleton__s_getInstance_0()
+                if (jexc != 0)
+                    exit
+                ok
+                jm_pauseAppBackground_1__hZ(this_v, 0)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_save_2__hUO(l_keyValuePersistance, GameMidlet__uget_abeClientInformation(this_v), jm_getCurrentStateHashtable_0(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_unPauseAppBackground_1__hZ(this_v, 0)
+                if (jexc != 0)
+                    exit
+                ok
+            but ((l_command = HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND()) != 0)
+                jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_23f29f49be069ae7")), this_v, GameMidlet__uget_COMMAND_ACTION(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+                if (jisa(jclass(l_displayable), jcid_HighScoreTextBox) != 0)
+                    l_highScoreTextBox = l_displayable
+                    jsetf_submitted(l_highScoreTextBox, 1)
+                ok
+                jm_setHighScoreSubmitted_1__hZ(l_allbinaryGameCanvasRunnableInterface, 1)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_commandAction_2__hUO(this_v, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory), l_displayable)
+                if (jexc != 0)
+                    exit
+                ok
+            but ((l_command = jgetf_DISPLAY_ABOUT(l_gameCommandsFactory)) != 0)
+                jm_process_3__hOUO(GameMidlet__uget_aboutCommandProcessor(this_v), this_v, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_getAboutCanvas_0(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+            but ((l_command = jgetf_OPEN_WEB_URL(l_gameCommandsFactory)) != 0)
+                jm_process_3__hOUU(GameMidlet__uget_webCommandProcessor(this_v), this_v, jgetf_OPEN_WEB_URL(l_gameCommandsFactory), NullCanvas__sget_NULL_CANVAS())
+                if (jexc != 0)
+                    exit
+                ok
+            but ((l_command = jgetf_TOGGLE_KEYBOARD(l_gameCommandsFactory)) != 0)
+                l_virtualKeyboardEventHandler = VirtualKeyboardEventHandler__s_getInstance_0()
+                if (jexc != 0)
+                    exit
+                ok
+                jm_fireEvent_1__hU(l_virtualKeyboardEventHandler, jgetf_SHOW_EVENT(l_virtualKeyboardEventHandler))
+                if (jexc != 0)
+                    exit
+                ok
+            but ((jm_compareTo_2__hSS(GameMidlet__uget_tsUtil(this_v), jm_getLabel_0(l_command), jm_getLabel_0(jgetf_TOGGLE_FULLSCREEN(l_gameCommandsFactory))) = 0) != 0)
+                l_mainFeatureFactory = MainFeatureFactory__s_getInstance_0()
+                if (jexc != 0)
+                    exit
+                ok
+                l_isFullScreen = jm_isFeature_1__hU(GameMidlet__uget_features(this_v), jgetf_FULL_SCREEN(l_mainFeatureFactory))
+                if (jexc != 0)
+                    exit
+                ok
+                if (l_isFullScreen != 0)
+                    jm_removeDefault_1__hU(GameMidlet__uget_features(this_v), jgetf_FULL_SCREEN(l_mainFeatureFactory))
+                    if (jexc != 0)
+                        exit
+                    ok
+                else
+                    jm_addDefault_1__hU(GameMidlet__uget_features(this_v), jgetf_FULL_SCREEN(l_mainFeatureFactory))
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+                jm_updateFullScreen_0(this_v)
                 if (jexc != 0)
                     exit
                 ok
             ok
-        but ((l_command = jgetf_SAVE(l_gameCommandsFactory)) != 0)
-            l_keyValuePersistance = GamePersistanceSingleton__s_getInstance_0()
-            if (jexc != 0)
-                exit
-            ok
-            jm_pauseAppBackground_1__hZ(this_v, 0)
-            if (jexc != 0)
-                exit
-            ok
-            jm_save_2__hUO(l_keyValuePersistance, GameMidlet__uget_abeClientInformation(this_v), jm_getCurrentStateHashtable_0(this_v))
-            if (jexc != 0)
-                exit
-            ok
-            jm_unPauseAppBackground_1__hZ(this_v, 0)
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND()) != 0)
-            jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_23f29f49be069ae7")), this_v, GameMidlet__uget_COMMAND_ACTION(this_v))
-            if (jexc != 0)
-                exit
-            ok
-            if (jisa(jclass(l_displayable), jcid_HighScoreTextBox) != 0)
-                l_highScoreTextBox = l_displayable
-                jsetf_submitted(l_highScoreTextBox, 1)
-            ok
-            jm_setHighScoreSubmitted_1__hZ(l_allbinaryGameCanvasRunnableInterface, 1)
-            if (jexc != 0)
-                exit
-            ok
-            jm_commandAction_2__hUO(this_v, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory), l_displayable)
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = jgetf_DISPLAY_ABOUT(l_gameCommandsFactory)) != 0)
-            jm_process_3__hOUO(GameMidlet__uget_aboutCommandProcessor(this_v), this_v, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_getAboutCanvas_0(this_v))
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = jgetf_OPEN_WEB_URL(l_gameCommandsFactory)) != 0)
-            jm_process_3__hOUU(GameMidlet__uget_webCommandProcessor(this_v), this_v, jgetf_OPEN_WEB_URL(l_gameCommandsFactory), NullCanvas__sget_NULL_CANVAS())
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_command = jgetf_TOGGLE_KEYBOARD(l_gameCommandsFactory)) != 0)
-            l_virtualKeyboardEventHandler = VirtualKeyboardEventHandler__s_getInstance_0()
-            if (jexc != 0)
-                exit
-            ok
-            jm_fireEvent_1__hU(l_virtualKeyboardEventHandler, jgetf_SHOW_EVENT(l_virtualKeyboardEventHandler))
-            if (jexc != 0)
-                exit
-            ok
-        but ((jm_compareTo_2__hSS(GameMidlet__uget_tsUtil(this_v), jm_getLabel_0(l_command), jm_getLabel_0(jgetf_TOGGLE_FULLSCREEN(l_gameCommandsFactory))) = 0) != 0)
-            l_mainFeatureFactory = MainFeatureFactory__s_getInstance_0()
-            if (jexc != 0)
-                exit
-            ok
-            l_isFullScreen = jm_isFeature_1__hU(GameMidlet__uget_features(this_v), jgetf_FULL_SCREEN(l_mainFeatureFactory))
-            if (jexc != 0)
-                exit
-            ok
-            if (l_isFullScreen != 0)
-                jm_removeDefault_1__hU(GameMidlet__uget_features(this_v), jgetf_FULL_SCREEN(l_mainFeatureFactory))
-                if (jexc != 0)
-                    exit
-                ok
-            else
-                jm_addDefault_1__hU(GameMidlet__uget_features(this_v), jgetf_FULL_SCREEN(l_mainFeatureFactory))
-                if (jexc != 0)
-                    exit
-                ok
-            ok
-            jm_updateFullScreen_0(this_v)
-            if (jexc != 0)
-                exit
-            ok
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(GameMidlet__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(GameMidlet__uget_commonStrings(this_v))), jm_getLabel_0(l_command))), this_v, jgetf_COMMAND_ACTION(GameMidlet__uget_midletStrings(this_v)), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-        if ((l_command != jgetf_EXIT_COMMAND(GameCommandsFactory__s_getInstance_0())) != 0)
-            jm_exitProgress_1__hZ(this_v, 0)
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(GameMidlet__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(GameMidlet__uget_commonStrings(this_v))), jm_getLabel_0(l_command))), this_v, jgetf_COMMAND_ACTION(GameMidlet__uget_midletStrings(this_v)), l_e)
             if (jexc != 0)
                 return 0
             ok
+            if ((l_command != jgetf_EXIT_COMMAND(GameCommandsFactory__s_getInstance_0())) != 0)
+                jm_exitProgress_1__hZ(this_v, 0)
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameMidlet__m_updateFullScreen_0 this_v
@@ -1093,188 +1093,188 @@ func GameMidlet__m_updateFullScreen_0 this_v
     l_isFullScreen = 0
     l_displayable = 0
     l_canvas = 0
-    l_mainFeatureFactory = MainFeatureFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_isFullScreen = jm_isFeature_1__hU(GameMidlet__uget_features(this_v), jgetf_FULL_SCREEN(l_mainFeatureFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    l_displayable = jm_getCurrent_0(jm_getDisplay_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if (jisa(jclass(l_displayable), jcid_Canvas) != 0)
-        l_canvas = l_displayable
-        jm_setFullScreenMode_1__hZ(l_canvas, l_isFullScreen)
+        l_mainFeatureFactory = MainFeatureFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    ok
+        l_isFullScreen = jm_isFeature_1__hU(GameMidlet__uget_features(this_v), jgetf_FULL_SCREEN(l_mainFeatureFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        l_displayable = jm_getCurrent_0(jm_getDisplay_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        if (jisa(jclass(l_displayable), jcid_Canvas) != 0)
+            l_canvas = l_displayable
+            jm_setFullScreenMode_1__hZ(l_canvas, l_isFullScreen)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
-func GameMidlet__m_onEvent_1__pO this_v, p_eventObject
+func GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
     l_eventObject = 0
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameMidlet__m_getInputMappingInstructionsCanvas_0 this_v
-    return GameInputMappingInstructionsCanvas__new_2(this_v, jm_createGameLayerManager_0(this_v))
+        return GameInputMappingInstructionsCanvas__new_2(this_v, jm_createGameLayerManager_0(this_v))
     return 0
     return 0
 func GameMidlet__m_getInputMappingCanvas_0 this_v
-    return GameInputMappingCanvas__new_4(GameMidlet__uget_abeClientInformation(this_v), this_v, jm_createGameLayerManager_0(this_v), jm_getHelpPaintable_0(this_v))
+        return GameInputMappingCanvas__new_4(GameMidlet__uget_abeClientInformation(this_v), this_v, jm_createGameLayerManager_0(this_v), jm_getHelpPaintable_0(this_v))
     return 0
     return 0
 func GameMidlet__m_getAboutCanvas_0 this_v
-    return BasicPaintablesCanvas__new_4(this_v, jgetf_ABOUT(CanvasStrings__s_getInstance_0()), jm_createGameLayerManager_0(this_v), jgetf_paintableArray(AboutPaintableFactory__s_getInstance_0()))
+        return BasicPaintablesCanvas__new_4(this_v, jgetf_ABOUT(CanvasStrings__s_getInstance_0()), jm_createGameLayerManager_0(this_v), jgetf_paintableArray(AboutPaintableFactory__s_getInstance_0()))
     return 0
     return 0
 func GameMidlet__m_getHelpPaintable_0 this_v
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(GameMidlet__uget_commonStrings(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(GameMidlet__uget_commonStrings(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameMidlet__m_createHighScoresCanvas_0 this_v
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(GameMidlet__uget_commonStrings(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(GameMidlet__uget_commonStrings(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameMidlet__m_startGameCanvasRunnableInterface_0 this_v
     l_threadFactoryUtil = 0
-    l_threadFactoryUtil = ThreadFactoryUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    GameMidlet__uset_thread(this_v, jm_getInstanceGameCanvasRunnable_1__hO(l_threadFactoryUtil, GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_8dd221b72ca2c6aa"))), jm_getPriority_0(GameMidlet__uget_thread(this_v)))), this_v, jr_str(jr_lit("jls_d3cfd7219ca29424")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setThread_1__hO(GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v), GameMidlet__uget_thread(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_start_1__hO(l_threadFactoryUtil, GameMidlet__uget_thread(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        l_threadFactoryUtil = ThreadFactoryUtil__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        GameMidlet__uset_thread(this_v, jm_getInstanceGameCanvasRunnable_1__hO(l_threadFactoryUtil, GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_8dd221b72ca2c6aa"))), jm_getPriority_0(GameMidlet__uget_thread(this_v)))), this_v, jr_str(jr_lit("jls_d3cfd7219ca29424")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setThread_1__hO(GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v), GameMidlet__uget_thread(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_start_1__hO(l_threadFactoryUtil, GameMidlet__uget_thread(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameMidlet__m_stopGameCanvasRunnableInterface_0 this_v
     l_gameCanvasRunnableInterface = 0
     l_progressCanvas = 0
-    jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jgetf_START(GameMidlet__uget_commonStrings(this_v)), this_v, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_removeAllListeners_0(GameNotificationEventHandler__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_removeAllListeners_0(ColorChangeEventHandler__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    GameEventHandlerUtil__s_removeAllListeners_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_gameCanvasRunnableInterface = GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v)
-    if ((l_gameCanvasRunnableInterface != NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()) != 0)
-        jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_cbb89690f0e74fed"))), jm_toString_0(l_gameCanvasRunnableInterface))), this_v, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this_v)))
+        jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jgetf_START(GameMidlet__uget_commonStrings(this_v)), this_v, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this_v)))
         if (jexc != 0)
             return 0
         ok
-        jm_setRunning_1__hZ(l_gameCanvasRunnableInterface, 0)
+        jm_removeAllListeners_0(GameNotificationEventHandler__s_getInstance_0())
         if (jexc != 0)
             return 0
         ok
-    else
-        jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_77acc1b25ac6f59f")), this_v, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this_v)))
+        jm_removeAllListeners_0(ColorChangeEventHandler__s_getInstance_0())
         if (jexc != 0)
             return 0
         ok
-    ok
-    jm_join_1__hO(ThreadUtil__s_getInstance_0(), GameMidlet__uget_thread(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isFeature_1__hU(GameMidlet__uget_features(this_v), jgetf_LOAD_ALL(MainFeatureFactory__s_getInstance_0())) != 0)
-        jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit("jls_87c9b940cbd733e1")))
+        GameEventHandlerUtil__s_removeAllListeners_0()
         if (jexc != 0)
             return 0
         ok
-    else
-        jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit("jls_f898080b520081bb")))
+        l_gameCanvasRunnableInterface = GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v)
+        if ((l_gameCanvasRunnableInterface != NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()) != 0)
+            jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_cbb89690f0e74fed"))), jm_toString_0(l_gameCanvasRunnableInterface))), this_v, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_setRunning_1__hZ(l_gameCanvasRunnableInterface, 0)
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jr_str(jr_lit("jls_77acc1b25ac6f59f")), this_v, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jm_join_1__hO(ThreadUtil__s_getInstance_0(), GameMidlet__uget_thread(this_v))
         if (jexc != 0)
             return 0
         ok
-    ok
-    jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jgetf_END(GameMidlet__uget_commonStrings(this_v)), this_v, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        if (jm_isFeature_1__hU(GameMidlet__uget_features(this_v), jgetf_LOAD_ALL(MainFeatureFactory__s_getInstance_0())) != 0)
+            jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit("jls_87c9b940cbd733e1")))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit("jls_f898080b520081bb")))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jgetf_END(GameMidlet__uget_commonStrings(this_v)), this_v, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameMidlet__m_getGameCanvasRunnableInterface_0 this_v
-    return GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v)
+        return GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v)
     return 0
     return 0
-func GameMidlet__m_setGameCanvasRunnableInterface_1__pO this_v, p_gameCanvasRunnableInterface
+func GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface this_v, p_gameCanvasRunnableInterface
     l_gameCanvasRunnableInterface = 0
     l_gameCanvasRunnableInterface = p_gameCanvasRunnableInterface
-    GameMidlet__uset_allbinaryGameCanvasRunnableInterface(this_v, l_gameCanvasRunnableInterface)
+        GameMidlet__uset_allbinaryGameCanvasRunnableInterface(this_v, l_gameCanvasRunnableInterface)
     return 0
     return 0
 func GameMidlet__m_createGameLayerManager_0 this_v
     l_gameInfo = 0
-    l_gameInfo = GameInfo__new_5(jgetf_SINGLE_PLAYER(GameTypeFactory__s_getInstance_0()), GameMode__sget_SERVER(), jgetf_PLAYER_TYPE_ONE(PlayerTypesFactory__s_getInstance_0()), 1, 1)
-    if (jexc != 0)
-        return 0
-    ok
-    return AllBinaryGameLayerManager__new_3(jgetf_BLACK(GameMidlet__uget_basicColorFactory(this_v)), jgetf_WHITE(GameMidlet__uget_basicColorFactory(this_v)), l_gameInfo)
+        l_gameInfo = GameInfo__new_5(jgetf_SINGLE_PLAYER(GameTypeFactory__s_getInstance_0()), GameMode__sget_SERVER(), jgetf_PLAYER_TYPE_ONE(PlayerTypesFactory__s_getInstance_0()), 1, 1)
+        if (jexc != 0)
+            return 0
+        ok
+        return AllBinaryGameLayerManager__new_3(jgetf_BLACK(GameMidlet__uget_basicColorFactory(this_v)), jgetf_WHITE(GameMidlet__uget_basicColorFactory(this_v)), l_gameInfo)
     return 0
     return 0
 func GameMidlet__m_getGameOptionsForm_0 this_v
     l_layerManager = 0
-    l_layerManager = jm_createGameLayerManager_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_init_4__hOSUU(GameOptionsFormFactory__s_getInstance_0(), this_v, jr_str(jr_lit("jls_01779a2f8b00e1fe")), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager))
+        l_layerManager = jm_createGameLayerManager_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_init_4__hOSUU(GameOptionsFormFactory__s_getInstance_0(), this_v, jr_str(jr_lit("jls_01779a2f8b00e1fe")), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager))
     return 0
     return 0
 func GameMidlet__m_save_0 this_v
     l_hashtable = 0
-    jm_putF_3__hSOU(GameMidlet__uget_logUtil(this_v), jgetf_START(GameMidlet__uget_commonStrings(this_v)), this_v, jgetf_SAVE(GameMidlet__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_hashtable = jm_getCurrentStateHashtable_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_save_2__hUO(GamePersistanceSingleton__s_getInstance_0(), GameMidlet__uget_abeClientInformation(this_v), l_hashtable)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOU(GameMidlet__uget_logUtil(this_v), jgetf_START(GameMidlet__uget_commonStrings(this_v)), this_v, jgetf_SAVE(GameMidlet__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_hashtable = jm_getCurrentStateHashtable_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_save_2__hUO(GamePersistanceSingleton__s_getInstance_0(), GameMidlet__uget_abeClientInformation(this_v), l_hashtable)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameMidlet__m_getCurrentStateHashtable_0 this_v
@@ -1282,78 +1282,78 @@ func GameMidlet__m_getCurrentStateHashtable_0 this_v
     l_currentHashtable = 0
     l_enumeration = 0
     l_key = 0
-    jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jgetf_START(GameMidlet__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_c945a774a27a7f75")))
-    if (jexc != 0)
-        return 0
-    ok
-    l_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    if ((GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v) != NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()) != 0)
-        l_currentHashtable = jm_getCurrentStateHashtable_0(GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v))
+        jm_putF_3__hSOS(GameMidlet__uget_logUtil(this_v), jgetf_START(GameMidlet__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_c945a774a27a7f75")))
         if (jexc != 0)
             return 0
         ok
-        l_enumeration = jm_keys_0(l_currentHashtable)
+        l_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0())
         if (jexc != 0)
             return 0
         ok
-        l_key = 0
-        while (jm_hasMoreElements_1__hO(GameMidlet__uget_enumerationUtil(this_v), l_enumeration) != 0)
-            l_key = jm_nextElement_1__hO(GameMidlet__uget_enumerationUtil(this_v), l_enumeration)
+        if ((GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v) != NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()) != 0)
+            l_currentHashtable = jm_getCurrentStateHashtable_0(GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_v))
             if (jexc != 0)
-                exit
+                return 0
             ok
-            jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO(l_currentHashtable, l_key))
+            l_enumeration = jm_keys_0(l_currentHashtable)
             if (jexc != 0)
-                exit
+                return 0
             ok
-        end
-        if (jexc != 0)
-            return 0
+            l_key = 0
+            while (jm_hasMoreElements_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this_v), l_enumeration) != 0)
+                l_key = jm_nextElement_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this_v), l_enumeration)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO__xAny(l_currentHashtable, l_key))
+                if (jexc != 0)
+                    exit
+                ok
+            end
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return l_hashtable
+        return l_hashtable
     return 0
     return 0
-func GameMidlet__m_setLoadGameForm_1__pO this_v, p_loadGameForm
+func GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm this_v, p_loadGameForm
     l_loadGameForm = 0
     l_loadGameForm = p_loadGameForm
-    GameMidlet__uset_loadGameForm(this_v, l_loadGameForm)
+        GameMidlet__uset_loadGameForm(this_v, l_loadGameForm)
     return 0
     return 0
 func GameMidlet__m_getLoadGameForm_0 this_v
-    return GameMidlet__uget_loadGameForm(this_v)
+        return GameMidlet__uget_loadGameForm(this_v)
     return 0
     return 0
 func GameMidlet__m_setResized_1__pZ this_v, p_resized
     l_resized = 0
     l_resized = p_resized
-    GameMidlet__uset_resized(this_v, l_resized)
+        GameMidlet__uset_resized(this_v, l_resized)
     return 0
     return 0
 func GameMidlet__m_isResized_0 this_v
-    return GameMidlet__uget_resized(this_v)
+        return GameMidlet__uget_resized(this_v)
     return 0
     return 0
 func GameMidlet__m_isDemoLoading_0 this_v
     l_displayable = 0
     l_demoCanvas = 0
-    if (GameMidlet__uget_startedBefore(this_v) != 0)
-        return 0
-    ok
-    l_displayable = jm_getCurrent_0(jm_getDisplay_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if (jisa(jclass(l_displayable), jcid_DemoCanvas) != 0)
-        l_demoCanvas = l_displayable
-        if (jm_isDemoLoading_0(l_demoCanvas) != 0)
-            return 1
+        if (GameMidlet__uget_startedBefore(this_v) != 0)
+            return 0
         ok
-    ok
-    return 0
+        l_displayable = jm_getCurrent_0(jm_getDisplay_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        if (jisa(jclass(l_displayable), jcid_DemoCanvas) != 0)
+            l_demoCanvas = l_displayable
+            if (jm_isDemoLoading_0(l_demoCanvas) != 0)
+                return 1
+            ok
+        ok
+        return 0
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

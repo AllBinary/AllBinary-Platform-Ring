@@ -62,7 +62,7 @@ func LicenseLoadingTypeFactory__init_0 this_v
     ok
     return LicenseLoadingTypeFactory__initFields(this_v)
     return 0
-func LicenseLoadingTypeFactory__new_0
+func LicenseLoadingTypeFactory__new_0 
     this_v = 0
     LicenseLoadingTypeFactory__clinit()
     this_v = jnew(jcid_LicenseLoadingTypeFactory, jsize_LicenseLoadingTypeFactory)
@@ -74,7 +74,7 @@ func LicenseLoadingTypeFactory__new_0
     return 0
 func LicenseLoadingTypeFactory__s_getIntance_0
     LicenseLoadingTypeFactory__clinit()
-    return LicenseLoadingTypeFactory__sget_instance()
+        return LicenseLoadingTypeFactory__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

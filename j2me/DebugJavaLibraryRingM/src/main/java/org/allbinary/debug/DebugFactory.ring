@@ -34,7 +34,7 @@ func DebugFactory__init_0 this_v
     ok
     return DebugFactory__initFields(this_v)
     return 0
-func DebugFactory__new_0
+func DebugFactory__new_0 
     this_v = 0
     DebugFactory__clinit()
     this_v = jnew(jcid_DebugFactory, jsize_DebugFactory)
@@ -46,7 +46,7 @@ func DebugFactory__new_0
     return 0
 func DebugFactory__s_getInstance_0
     DebugFactory__clinit()
-    return NoDebug__s_getInstance_0()
+        return NoDebug__s_getInstance_0()
     return 0
     return 0
 

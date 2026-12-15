@@ -116,53 +116,53 @@ func WeaponProperties__init_5 this_v, p_reloadTime, p_targetingTime, p_speed, p_
         return 0
     ok
     WeaponProperties__initFields(this_v)
-    if ((((((l_speed < WeaponProperties__uget_MAX(this_v)) != 0) and ((l_speed != 0) != 0)) != 0) and ((not (WeaponProperties__sget_messageSent() != 0)) != 0)) != 0)
-        l_MESSAGE = jr_str(jr_lit("jls_afcf141ad1d12c6a"))
-        l_commonStrings = CommonStrings__s_getInstance_0()
+        if ((((((l_speed < WeaponProperties__uget_MAX(this_v)) != 0) and ((l_speed != 0) != 0)) != 0) and ((not (WeaponProperties__sget_messageSent() != 0)) != 0)) != 0)
+            l_MESSAGE = jr_str(jr_lit("jls_afcf141ad1d12c6a"))
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), l_MESSAGE), l_speed)), this_v, jgetf_CONSTRUCTOR(l_commonStrings))
+            if (jexc != 0)
+                return 0
+            ok
+            WeaponProperties__sset_messageSent(1)
+        ok
+        jm_setReloadTime_1__hL(this_v, l_reloadTime)
         if (jexc != 0)
             return 0
         ok
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), l_MESSAGE), l_speed)), this_v, jgetf_CONSTRUCTOR(l_commonStrings))
+        jm_setTargetingTime_1__hL(this_v, l_targetingTime)
         if (jexc != 0)
             return 0
         ok
-        WeaponProperties__sset_messageSent(1)
-    ok
-    jm_setReloadTime_1__hL(this_v, l_reloadTime)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setTargetingTime_1__hL(this_v, l_targetingTime)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setDamage_1__hI(this_v, l_damage)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setDissipation_1__hI(this_v, l_dissipation)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setSpeed_1__hO(this_v, BasicDecimal__new_1(l_speed))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_dissipation != WeaponProperties__uget_ZERO(this_v)) != 0)
-        l_unscaledDamage = jlmul(jm_getUnscaled_0(WeaponProperties__uget_speed(this_v)), l_damage)
+        jm_setDamage_1__hI(this_v, l_damage)
         if (jexc != 0)
             return 0
         ok
-        l_scaledDissipation = ji(jr_imul(l_dissipation, jm_getScaledFactorValue_0(WeaponProperties__uget_speed(this_v))))
+        jm_setDissipation_1__hI(this_v, l_dissipation)
         if (jexc != 0)
             return 0
         ok
-        l_value = (jldiv(l_unscaledDamage, l_scaledDissipation))
-        jm_setRange_1__hI(this_v, jidiv(ji((jlmul(l_value, 9))), 10))
+        jm_setSpeed_1__hO__xBasicDecimal(this_v, BasicDecimal__new_1(l_speed))
         if (jexc != 0)
             return 0
         ok
-    ok
+        if ((l_dissipation != WeaponProperties__uget_ZERO(this_v)) != 0)
+            l_unscaledDamage = jlmul(jm_getUnscaled_0(WeaponProperties__uget_speed(this_v)), l_damage)
+            if (jexc != 0)
+                return 0
+            ok
+            l_scaledDissipation = ji(jr_imul(l_dissipation, jm_getScaledFactorValue_0(WeaponProperties__uget_speed(this_v))))
+            if (jexc != 0)
+                return 0
+            ok
+            l_value = (jldiv(l_unscaledDamage, l_scaledDissipation))
+            jm_setRange_1__hI(this_v, jidiv(ji((jlmul(l_value, 9))), 10))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func WeaponProperties__new_5 p_reloadTime, p_targetingTime, p_speed, p_damage, p_dissipation
@@ -178,111 +178,111 @@ func WeaponProperties__new_5 p_reloadTime, p_targetingTime, p_speed, p_damage, p
 func WeaponProperties__m_setReloadTime_1__pL this_v, p_reloadTime
     l_reloadTime = 0
     l_reloadTime = p_reloadTime
-    WeaponProperties__uset_reloadTime(this_v, l_reloadTime)
+        WeaponProperties__uset_reloadTime(this_v, l_reloadTime)
     return 0
     return 0
 func WeaponProperties__m_getReloadTime_0 this_v
-    return WeaponProperties__uget_reloadTime(this_v)
+        return WeaponProperties__uget_reloadTime(this_v)
     return 0
     return 0
 func WeaponProperties__m_setTargetingTime_1__pL this_v, p_targetingTime
     l_targetingTime = 0
     l_targetingTime = p_targetingTime
-    WeaponProperties__uset_targetingTime(this_v, l_targetingTime)
+        WeaponProperties__uset_targetingTime(this_v, l_targetingTime)
     return 0
     return 0
 func WeaponProperties__m_getTargetingTime_0 this_v
-    return WeaponProperties__uget_targetingTime(this_v)
+        return WeaponProperties__uget_targetingTime(this_v)
     return 0
     return 0
 func WeaponProperties__m_getSpeed_0 this_v
-    return WeaponProperties__uget_speed(this_v)
+        return WeaponProperties__uget_speed(this_v)
     return 0
     return 0
-func WeaponProperties__m_setSpeed_1__pO this_v, p_speed
+func WeaponProperties__m_setSpeed_1__pO__xBasicDecimal this_v, p_speed
     l_speed = 0
     l_speed = p_speed
-    WeaponProperties__uset_speed(this_v, l_speed)
+        WeaponProperties__uset_speed(this_v, l_speed)
     return 0
     return 0
 func WeaponProperties__m_getDamageI_1__pI this_v, p_range
     l_range = 0
     l_range = p_range
-    return ji((jm_getDamage_0(this_v) - (jidiv((ji(jr_imul(jm_getDissipation_0(this_v), l_range))), jm_getScaled_0(WeaponProperties__uget_speed(this_v))))))
+        return ji((jm_getDamage_0(this_v) - (jidiv((ji(jr_imul(jm_getDissipation_0(this_v), l_range))), jm_getScaled_0(WeaponProperties__uget_speed(this_v))))))
     return 0
     return 0
 func WeaponProperties__m_toStringArray_0 this_v
     l_index = 0
     l_stringArray = 0
     l_stringBuffer = 0
-    jtmp_1 = 0
-    jtmp_2 = 0
-    jtmp_3 = 0
-    l_index = 0
-    l_stringArray = jr_newArray(3)
-    if (jexc != 0)
-        return 0
-    ok
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jtmp_1 = l_index
-    l_index = ji(l_index + 1)
-    jr_aset(l_stringArray, jtmp_1, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-    if (jexc != 0)
-        return 0
-    ok
-    jtmp_2 = l_index
-    l_index = ji(l_index + 1)
-    jr_aset(l_stringArray, jtmp_2, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-    if (jexc != 0)
-        return 0
-    ok
-    jtmp_3 = l_index
-    l_index = ji(l_index + 1)
-    jr_aset(l_stringArray, jtmp_3, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
-    return l_stringArray
+    jtmp_N68799 = 0
+    jtmp_N68941 = 0
+    jtmp_N69087 = 0
+        l_index = 0
+        l_stringArray = jr_newArray(3)
+        if (jexc != 0)
+            return 0
+        ok
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jtmp_N68799 = l_index
+        l_index = ji(l_index + 1)
+        jr_aset(l_stringArray, jtmp_N68799, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+        if (jexc != 0)
+            return 0
+        ok
+        jtmp_N68941 = l_index
+        l_index = ji(l_index + 1)
+        jr_aset(l_stringArray, jtmp_N68941, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+        if (jexc != 0)
+            return 0
+        ok
+        jtmp_N69087 = l_index
+        l_index = ji(l_index + 1)
+        jr_aset(l_stringArray, jtmp_N69087, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
+        return l_stringArray
     return 0
     return 0
 func WeaponProperties__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendlong_1__hL(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendlong_1__hL(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

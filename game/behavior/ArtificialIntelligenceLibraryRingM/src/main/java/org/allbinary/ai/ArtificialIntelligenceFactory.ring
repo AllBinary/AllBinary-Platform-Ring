@@ -34,7 +34,7 @@ func ArtificialIntelligenceFactory__init_0 this_v
     ok
     return ArtificialIntelligenceFactory__initFields(this_v)
     return 0
-func ArtificialIntelligenceFactory__new_0
+func ArtificialIntelligenceFactory__new_0 
     this_v = 0
     ArtificialIntelligenceFactory__clinit()
     this_v = jnew(jcid_ArtificialIntelligenceFactory, jsize_ArtificialIntelligenceFactory)
@@ -44,13 +44,13 @@ func ArtificialIntelligenceFactory__new_0
     ok
     return this_v
     return 0
-func ArtificialIntelligenceFactory__m_getInstance_1__pO this_v, p_anyType
+func ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

@@ -40,7 +40,7 @@ func ImageScaleUtil__initFields this_v
     return 0
 func ImageScaleUtil__s_getInstance_0
     ImageScaleUtil__clinit()
-    return ImageScaleUtil__sget_instance()
+        return ImageScaleUtil__sget_instance()
     return 0
     return 0
 func ImageScaleUtil__init_0 this_v
@@ -51,7 +51,7 @@ func ImageScaleUtil__init_0 this_v
     ImageScaleUtil__initFields(this_v)
     return 0
     return 0
-func ImageScaleUtil__new_0
+func ImageScaleUtil__new_0 
     this_v = 0
     ImageScaleUtil__clinit()
     this_v = jnew(jcid_ImageScaleUtil, jsize_ImageScaleUtil)
@@ -61,7 +61,7 @@ func ImageScaleUtil__new_0
     ok
     return this_v
     return 0
-func ImageScaleUtil__m_createImage2_7__pOODDDDZ this_v, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached
+func ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean this_v, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached
     l_imageCache = 0
     l_originalImage = 0
     l_scaleNominatorX = 0
@@ -76,10 +76,10 @@ func ImageScaleUtil__m_createImage2_7__pOODDDDZ this_v, p_imageCache, p_original
     l_scaleNominatorY = p_scaleNominatorY
     l_scaleDenominatorY = p_scaleDenominatorY
     l_cached = p_cached
-    return jm_createImage3_8__hOODDDDZZ(this_v, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
+        return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this_v, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
     return 0
     return 0
-func ImageScaleUtil__m_createImage3_8__pOODDDDZZ this_v, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached, p_mutable
+func ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean this_v, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached, p_mutable
     l_imageCache = 0
     l_originalImage = 0
     l_scaleNominatorX = 0
@@ -96,7 +96,7 @@ func ImageScaleUtil__m_createImage3_8__pOODDDDZZ this_v, p_imageCache, p_origina
     l_scaleDenominatorY = p_scaleDenominatorY
     l_cached = p_cached
     l_mutable = p_mutable
-    return l_originalImage
+        return l_originalImage
     return 0
     return 0
 

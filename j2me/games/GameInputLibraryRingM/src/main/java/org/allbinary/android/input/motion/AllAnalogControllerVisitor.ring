@@ -34,7 +34,7 @@ func AllAnalogControllerVisitor__init_0 this_v
     ok
     return AllAnalogControllerVisitor__initFields(this_v)
     return 0
-func AllAnalogControllerVisitor__new_0
+func AllAnalogControllerVisitor__new_0 
     this_v = 0
     AllAnalogControllerVisitor__clinit()
     this_v = jnew(jcid_AllAnalogControllerVisitor, jsize_AllAnalogControllerVisitor)
@@ -44,7 +44,7 @@ func AllAnalogControllerVisitor__new_0
     ok
     return this_v
     return 0
-func AllAnalogControllerVisitor__m_process_2__pOO this_v, p_allbinaryLayerManager, p_analogLocationInputProcessor
+func AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor this_v, p_allbinaryLayerManager, p_analogLocationInputProcessor
     l_allbinaryLayerManager = 0
     l_analogLocationInputProcessor = 0
     l_analogLocationInputList = 0
@@ -53,33 +53,33 @@ func AllAnalogControllerVisitor__m_process_2__pOO this_v, p_allbinaryLayerManage
     jfirst_N68345 = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_analogLocationInputProcessor = p_analogLocationInputProcessor
-    l_analogLocationInputList = jm_getList_0(AnalogLocationInputFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_analogLocationInput = 0
-    l_index = ji((jm_size_0(l_analogLocationInputList) - 1))
-    jfirst_N68345 = 1
-    while 1
-        if (not (jfirst_N68345 != 0))
-            l_index = ji((l_index - 1))
-        ok
-        jfirst_N68345 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_analogLocationInput = jm_get_1__hI(l_analogLocationInputList, l_index)
+        l_analogLocationInputList = jm_getList_0(AnalogLocationInputFactory__s_getInstance_0())
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
+        l_analogLocationInput = 0
+        l_index = ji((jm_size_0(l_analogLocationInputList) - 1))
+        jfirst_N68345 = 1
+        while 1
+            if (not (jfirst_N68345 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N68345 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_analogLocationInput = jm_get_1__hI(l_analogLocationInputList, l_index)
+            if (jexc != 0)
+                exit
+            ok
+            jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 

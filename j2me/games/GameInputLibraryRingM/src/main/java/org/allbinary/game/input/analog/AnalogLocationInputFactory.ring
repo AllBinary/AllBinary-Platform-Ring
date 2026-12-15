@@ -31,7 +31,7 @@ func AnalogLocationInputFactory__initFields this_v
     return 0
 func AnalogLocationInputFactory__s_getInstance_0
     AnalogLocationInputFactory__clinit()
-    return AnalogLocationInputFactory__sget_instance()
+        return AnalogLocationInputFactory__sget_instance()
     return 0
     return 0
 func AnalogLocationInputFactory__init_0 this_v
@@ -42,7 +42,7 @@ func AnalogLocationInputFactory__init_0 this_v
     AnalogLocationInputFactory__initFields(this_v)
     return 0
     return 0
-func AnalogLocationInputFactory__new_0
+func AnalogLocationInputFactory__new_0 
     this_v = 0
     AnalogLocationInputFactory__clinit()
     this_v = jnew(jcid_AnalogLocationInputFactory, jsize_AnalogLocationInputFactory)
@@ -56,33 +56,33 @@ func AnalogLocationInputFactory__m_addPlayer_1__pI this_v, p_playerInputId
     l_playerInputId = 0
     l_analogLocationInput = 0
     l_playerInputId = p_playerInputId
-    l_analogLocationInput = AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT()
-    if ((l_playerInputId < jm_size_0(AnalogLocationInputFactory__uget_list(this_v))) != 0)
-        l_analogLocationInput = jm_get_1__hI(AnalogLocationInputFactory__uget_list(this_v), l_playerInputId)
-        if (jexc != 0)
-            return 0
+        l_analogLocationInput = AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT()
+        if ((l_playerInputId < jm_size_0(AnalogLocationInputFactory__uget_list(this_v))) != 0)
+            l_analogLocationInput = jm_get_1__hI(AnalogLocationInputFactory__uget_list(this_v), l_playerInputId)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    if ((l_analogLocationInput = AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT()) != 0)
-        l_analogLocationInput = AnalogLocationInput__new_1(l_playerInputId)
-        if (jexc != 0)
-            return 0
+        if ((l_analogLocationInput = AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT()) != 0)
+            l_analogLocationInput = AnalogLocationInput__new_1(l_playerInputId)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_add_1__hO__xAnalogLocationInput(AnalogLocationInputFactory__uget_list(this_v), l_analogLocationInput)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_add_1__hO(AnalogLocationInputFactory__uget_list(this_v), l_analogLocationInput)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 func AnalogLocationInputFactory__m_getInstanceForPlayer_1__pI this_v, p_playerInputId
     l_playerInputId = 0
     l_playerInputId = p_playerInputId
-    return jm_get_1__hI(AnalogLocationInputFactory__uget_list(this_v), l_playerInputId)
+        return jm_get_1__hI(AnalogLocationInputFactory__uget_list(this_v), l_playerInputId)
     return 0
     return 0
 func AnalogLocationInputFactory__m_getList_0 this_v
-    return AnalogLocationInputFactory__uget_list(this_v)
+        return AnalogLocationInputFactory__uget_list(this_v)
     return 0
     return 0
 

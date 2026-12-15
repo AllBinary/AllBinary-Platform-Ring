@@ -34,7 +34,7 @@ func ViewPositionFactory__init_0 this_v
     ok
     return ViewPositionFactory__initFields(this_v)
     return 0
-func ViewPositionFactory__new_0
+func ViewPositionFactory__new_0 
     this_v = 0
     ViewPositionFactory__clinit()
     this_v = jnew(jcid_ViewPositionFactory, jsize_ViewPositionFactory)
@@ -45,7 +45,7 @@ func ViewPositionFactory__new_0
     return this_v
     return 0
 func ViewPositionFactory__m_getInstance_0 this_v
-    return ViewPosition__s_getInstanceD_0()
+        return ViewPosition__s_getInstanceD_0()
     return 0
     return 0
 

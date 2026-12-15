@@ -45,7 +45,7 @@ func PointFactory__initFields this_v
     return 0
 func PointFactory__s_getInstance_0
     PointFactory__clinit()
-    return PointFactory__sget_instance()
+        return PointFactory__sget_instance()
     return 0
     return 0
 func PointFactory__m_init_0 this_v
@@ -59,7 +59,7 @@ func PointFactory__init_0 this_v
     PointFactory__initFields(this_v)
     return 0
     return 0
-func PointFactory__new_0
+func PointFactory__new_0 
     this_v = 0
     PointFactory__clinit()
     this_v = jnew(jcid_PointFactory, jsize_PointFactory)
@@ -74,7 +74,7 @@ func PointFactory__m_createXY_2__pII this_v, p_x, p_y
     l_y = 0
     l_x = p_x
     l_y = p_y
-    return GPoint__new_3(l_x, l_y, 0)
+        return GPoint__new_3(l_x, l_y, 0)
     return 0
     return 0
 func PointFactory__m_createXYZ_3__pIII this_v, p_x, p_y, p_z
@@ -84,7 +84,7 @@ func PointFactory__m_createXYZ_3__pIII this_v, p_x, p_y, p_z
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    return GPoint__new_3(l_x, l_y, l_z)
+        return GPoint__new_3(l_x, l_y, l_z)
     return 0
     return 0
 

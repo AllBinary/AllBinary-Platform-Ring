@@ -38,13 +38,13 @@ func OnlyTouchButtonRecognizer__init_0 this_v
         return 0
     ok
     OnlyTouchButtonRecognizer__initFields(this_v)
-    OnlyTouchButtonRecognizer__uset_touchButtonRecognizer(this_v, TouchButtonRecognizer__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        OnlyTouchButtonRecognizer__uset_touchButtonRecognizer(this_v, TouchButtonRecognizer__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func OnlyTouchButtonRecognizer__new_0
+func OnlyTouchButtonRecognizer__new_0 
     this_v = 0
     OnlyTouchButtonRecognizer__clinit()
     this_v = jnew(jcid_OnlyTouchButtonRecognizer, jsize_OnlyTouchButtonRecognizer)
@@ -63,9 +63,9 @@ func OnlyTouchButtonRecognizer__m_processStartMotionEvent_4__pIIII this_v, p_x, 
     l_y = p_y
     l_deviceId = p_deviceId
     l_modifiers = p_modifiers
-    if (jm_pressTouchButtonInput_3__hIII(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this_v), l_x, l_y, l_deviceId) != 0)
-        OnlyTouchButtonRecognizer__uset_touchButtonProcessing(this_v, 1)
-    ok
+        if (jm_pressTouchButtonInput_3__hIII(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this_v), l_x, l_y, l_deviceId) != 0)
+            OnlyTouchButtonRecognizer__uset_touchButtonProcessing(this_v, 1)
+        ok
     return 0
     return 0
 func OnlyTouchButtonRecognizer__m_processEndMotionEvent_4__pIIII this_v, p_x, p_y, p_deviceId, p_modifiers
@@ -77,12 +77,12 @@ func OnlyTouchButtonRecognizer__m_processEndMotionEvent_4__pIIII this_v, p_x, p_
     l_y = p_y
     l_deviceId = p_deviceId
     l_modifiers = p_modifiers
-    if (OnlyTouchButtonRecognizer__uget_touchButtonProcessing(this_v) != 0)
-        OnlyTouchButtonRecognizer__uset_touchButtonProcessing(this_v, 0)
-    ok
-    if (jm_releaseTouchButtonInput_3__hIII(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this_v), l_x, l_y, l_deviceId) != 0)
-        return 0
-    ok
+        if (OnlyTouchButtonRecognizer__uget_touchButtonProcessing(this_v) != 0)
+            OnlyTouchButtonRecognizer__uset_touchButtonProcessing(this_v, 0)
+        ok
+        if (jm_releaseTouchButtonInput_3__hIII(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this_v), l_x, l_y, l_deviceId) != 0)
+            return 0
+        ok
     return 0
     return 0
 func OnlyTouchButtonRecognizer__m_processDraggedMotionEvent_4__pIIII this_v, p_x, p_y, p_deviceId, p_modifiers
@@ -94,12 +94,12 @@ func OnlyTouchButtonRecognizer__m_processDraggedMotionEvent_4__pIIII this_v, p_x
     l_y = p_y
     l_deviceId = p_deviceId
     l_modifiers = p_modifiers
-    if (OnlyTouchButtonRecognizer__uget_touchButtonProcessing(this_v) != 0)
-        jm_pressTouchButtonInput_3__hIII(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this_v), l_x, l_y, l_deviceId)
-        if (jexc != 0)
-            return 0
+        if (OnlyTouchButtonRecognizer__uget_touchButtonProcessing(this_v) != 0)
+            jm_pressTouchButtonInput_3__hIII(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this_v), l_x, l_y, l_deviceId)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 

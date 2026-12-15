@@ -37,13 +37,13 @@ func HackRotationSpriteIndexedAnimation__init_4 this_v, p_sprite, p_image, p_ang
     l_image = p_image
     l_angleInfo = p_angleInfo
     l_animationBehavior = p_animationBehavior
-    RotationAnimation__init_3(this_v, l_angleInfo, CircularIndexUtil__s_createInstance_1__hI(jidiv(360, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo)))), l_animationBehavior)
-    if (jexc != 0)
-        return 0
-    ok
-    HackRotationSpriteIndexedAnimation__initFields(this_v)
-    HackRotationSpriteIndexedAnimation__uset_sprite(this_v, l_sprite)
-    HackRotationSpriteIndexedAnimation__uset_image(this_v, l_image)
+        RotationAnimation__init_3(this_v, l_angleInfo, CircularIndexUtil__s_createInstance_1__hI(jidiv(360, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo)))), l_animationBehavior)
+        if (jexc != 0)
+            return 0
+        ok
+        HackRotationSpriteIndexedAnimation__initFields(this_v)
+        HackRotationSpriteIndexedAnimation__uset_sprite(this_v, l_sprite)
+        HackRotationSpriteIndexedAnimation__uset_image(this_v, l_image)
     return 0
     return 0
 func HackRotationSpriteIndexedAnimation__new_4 p_sprite, p_image, p_angleInfo, p_animationBehavior
@@ -57,10 +57,10 @@ func HackRotationSpriteIndexedAnimation__new_4 p_sprite, p_image, p_angleInfo, p
     return this_v
     return 0
 func HackRotationSpriteIndexedAnimation__m_getAnimationSize_0 this_v
-    return jm_getSize_0(this_v)
+        return jm_getSize_0(this_v)
     return 0
     return 0
-func HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII this_v, p_g, p_frame, p_x, p_y
+func HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int this_v, p_g, p_frame, p_x, p_y
     l_g = 0
     l_frame = 0
     l_x = 0
@@ -69,80 +69,80 @@ func HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII this_v, p_g, p_fr
     l_frame = p_frame
     l_x = p_x
     l_y = p_y
-    jm_setFrame_1__hI(this_v, l_frame)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_paintXY_3__hOII(this_v, l_g, l_x, l_y)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setFrame_1__hI(this_v, l_frame)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_paintXY_3__hOII__xGraphics_int_int(this_v, l_g, l_x, l_y)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII this_v, p_g, p_x, p_y
+func HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int this_v, p_g, p_x, p_y
     l_g = 0
     l_x = 0
     l_y = 0
     l_g = p_g
     l_x = p_x
     l_y = p_y
-    jm_setPosition_2__hII(HackRotationSpriteIndexedAnimation__uget_sprite(this_v), l_x, l_y)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_paint_1__hO(this_v, l_g)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setPosition_2__hII(HackRotationSpriteIndexedAnimation__uget_sprite(this_v), l_x, l_y)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_paint_1__hO__xGraphics(this_v, l_g)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func HackRotationSpriteIndexedAnimation__m_paint_1__pO this_v, p_g
+func HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics this_v, p_g
     l_g = 0
     l_g = p_g
-    jm_paint_1__hO(HackRotationSpriteIndexedAnimation__uget_sprite(this_v), l_g)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paint_1__hO__xGraphics(HackRotationSpriteIndexedAnimation__uget_sprite(this_v), l_g)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func HackRotationSpriteIndexedAnimation__m_nextRotation_0 this_v
-    jm_nextFrame_0(HackRotationSpriteIndexedAnimation__uget_sprite(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_nextFrame_0(HackRotationSpriteIndexedAnimation__uget_sprite(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func HackRotationSpriteIndexedAnimation__m_previousRotation_0 this_v
-    jm_prevFrame_0(HackRotationSpriteIndexedAnimation__uget_sprite(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_prevFrame_0(HackRotationSpriteIndexedAnimation__uget_sprite(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func HackRotationSpriteIndexedAnimation__m_getSize_0 this_v
-    return jm_getRawFrameCount_0(HackRotationSpriteIndexedAnimation__uget_sprite(this_v))
+        return jm_getRawFrameCount_0(HackRotationSpriteIndexedAnimation__uget_sprite(this_v))
     return 0
     return 0
 func HackRotationSpriteIndexedAnimation__m_setFrame_1__pI this_v, p_frame
     l_frame = 0
     l_frame = p_frame
-    jm_setFrame_1__hI(HackRotationSpriteIndexedAnimation__uget_sprite(this_v), l_frame)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setFrame_1__hI(HackRotationSpriteIndexedAnimation__uget_sprite(this_v), l_frame)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func HackRotationSpriteIndexedAnimation__m_getFrame_0 this_v
-    return jm_getFrame_0(HackRotationSpriteIndexedAnimation__uget_sprite(this_v))
+        return jm_getFrame_0(HackRotationSpriteIndexedAnimation__uget_sprite(this_v))
     return 0
     return 0
-func HackRotationSpriteIndexedAnimation__m_setSequence_1__pA this_v, p_sequence
+func HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA this_v, p_sequence
     l_sequence = 0
     l_sequence = p_sequence
     return 0
     return 0
 func HackRotationSpriteIndexedAnimation__m_getSequence_0 this_v
-    return PrimitiveIntUtil__s_getArrayInstance_0()
+        return PrimitiveIntUtil__s_getArrayInstance_0()
     return 0
     return 0
 

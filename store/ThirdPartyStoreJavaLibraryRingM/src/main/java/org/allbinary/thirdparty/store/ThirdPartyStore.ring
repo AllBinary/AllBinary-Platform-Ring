@@ -36,7 +36,7 @@ func ThirdPartyStore__init_1 this_v, p_name
         return 0
     ok
     ThirdPartyStore__initFields(this_v)
-    ThirdPartyStore__uset_name(this_v, l_name)
+        ThirdPartyStore__uset_name(this_v, l_name)
     return 0
     return 0
 func ThirdPartyStore__new_1 p_name
@@ -49,23 +49,23 @@ func ThirdPartyStore__new_1 p_name
     ok
     return this_v
     return 0
-func ThirdPartyStore__m_authorize_1__pO this_v, p_clientInformationInterface
+func ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface this_v, p_clientInformationInterface
     l_clientInformationInterface = 0
     l_clientInformationInterface = p_clientInformationInterface
     return 0
     return 0
 func ThirdPartyStore__m_isAuthorized_0 this_v
-    return ThirdPartyStore__uget_authorized(this_v)
+        return ThirdPartyStore__uget_authorized(this_v)
     return 0
     return 0
 func ThirdPartyStore__m_setAuthorized_1__pZ this_v, p_authorized
     l_authorized = 0
     l_authorized = p_authorized
-    ThirdPartyStore__uset_authorized(this_v, l_authorized)
+        ThirdPartyStore__uset_authorized(this_v, l_authorized)
     return 0
     return 0
 func ThirdPartyStore__m_getName_0 this_v
-    return ThirdPartyStore__uget_name(this_v)
+        return ThirdPartyStore__uget_name(this_v)
     return 0
     return 0
 

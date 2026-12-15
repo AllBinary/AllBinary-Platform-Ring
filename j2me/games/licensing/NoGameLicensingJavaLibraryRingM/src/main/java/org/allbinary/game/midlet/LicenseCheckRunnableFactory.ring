@@ -34,7 +34,7 @@ func LicenseCheckRunnableFactory__init_0 this_v
     ok
     return LicenseCheckRunnableFactory__initFields(this_v)
     return 0
-func LicenseCheckRunnableFactory__new_0
+func LicenseCheckRunnableFactory__new_0 
     this_v = 0
     LicenseCheckRunnableFactory__clinit()
     this_v = jnew(jcid_LicenseCheckRunnableFactory, jsize_LicenseCheckRunnableFactory)
@@ -44,10 +44,10 @@ func LicenseCheckRunnableFactory__new_0
     ok
     return this_v
     return 0
-func LicenseCheckRunnableFactory__m_getInstance_1__pO this_v, p_specialDemoGameMidlet
+func LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet this_v, p_specialDemoGameMidlet
     l_specialDemoGameMidlet = 0
     l_specialDemoGameMidlet = p_specialDemoGameMidlet
-    return NullABRunnable__s_getInstance_0()
+        return NullABRunnable__s_getInstance_0()
     return 0
     return 0
 

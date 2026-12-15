@@ -34,7 +34,7 @@ func LayerManagerLoggingBase__init_0 this_v
     ok
     return LayerManagerLoggingBase__initFields(this_v)
     return 0
-func LayerManagerLoggingBase__new_0
+func LayerManagerLoggingBase__new_0 
     this_v = 0
     LayerManagerLoggingBase__clinit()
     this_v = jnew(jcid_LayerManagerLoggingBase, jsize_LayerManagerLoggingBase)
@@ -44,24 +44,24 @@ func LayerManagerLoggingBase__new_0
     ok
     return this_v
     return 0
-func LayerManagerLoggingBase__m_append_1__pO this_v, p_layerInterface
+func LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer this_v, p_layerInterface
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
     return 0
     return 0
-func LayerManagerLoggingBase__m_appendAt_2__pOI this_v, p_layerInterface, p_index
+func LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int this_v, p_layerInterface, p_index
     l_layerInterface = 0
     l_index = 0
     l_layerInterface = p_layerInterface
     l_index = p_index
     return 0
     return 0
-func LayerManagerLoggingBase__m_remove_1__pO this_v, p_layerInterface
+func LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer this_v, p_layerInterface
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
     return 0
     return 0
-func LayerManagerLoggingBase__m_removeResult_3__pOOZ this_v, p_layerManager, p_layerInterface, p_result
+func LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean this_v, p_layerManager, p_layerInterface, p_result
     l_layerManager = 0
     l_layerInterface = 0
     l_result = 0

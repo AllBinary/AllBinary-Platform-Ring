@@ -65,7 +65,7 @@ func GameInfoData__initFields this_v
     return 0
 func GameInfoData__s_getInstance_0
     GameInfoData__clinit()
-    return GameInfoData__sget_instance()
+        return GameInfoData__sget_instance()
     return 0
     return 0
 func GameInfoData__init_0 this_v
@@ -76,7 +76,7 @@ func GameInfoData__init_0 this_v
     GameInfoData__initFields(this_v)
     return 0
     return 0
-func GameInfoData__new_0
+func GameInfoData__new_0 
     this_v = 0
     GameInfoData__clinit()
     this_v = jnew(jcid_GameInfoData, jsize_GameInfoData)

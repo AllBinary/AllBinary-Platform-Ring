@@ -34,7 +34,7 @@ func AnalogControllerVisitor__init_0 this_v
     ok
     return AnalogControllerVisitor__initFields(this_v)
     return 0
-func AnalogControllerVisitor__new_0
+func AnalogControllerVisitor__new_0 
     this_v = 0
     AnalogControllerVisitor__clinit()
     this_v = jnew(jcid_AnalogControllerVisitor, jsize_AnalogControllerVisitor)
@@ -44,7 +44,7 @@ func AnalogControllerVisitor__new_0
     ok
     return this_v
     return 0
-func AnalogControllerVisitor__m_process_2__pOO this_v, p_allbinaryLayerManager, p_analogLocationInputProcessor
+func AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor this_v, p_allbinaryLayerManager, p_analogLocationInputProcessor
     l_allbinaryLayerManager = 0
     l_analogLocationInputProcessor = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager

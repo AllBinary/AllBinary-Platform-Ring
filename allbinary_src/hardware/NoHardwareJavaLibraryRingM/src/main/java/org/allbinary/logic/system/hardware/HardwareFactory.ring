@@ -45,7 +45,7 @@ func HardwareFactory__initFields this_v
     return 0
 func HardwareFactory__s_getInstance_0
     HardwareFactory__clinit()
-    return HardwareFactory__sget_instance()
+        return HardwareFactory__sget_instance()
     return 0
     return 0
 func HardwareFactory__init_0 this_v
@@ -56,7 +56,7 @@ func HardwareFactory__init_0 this_v
     HardwareFactory__initFields(this_v)
     return 0
     return 0
-func HardwareFactory__new_0
+func HardwareFactory__new_0 
     this_v = 0
     HardwareFactory__clinit()
     this_v = jnew(jcid_HardwareFactory, jsize_HardwareFactory)
@@ -66,25 +66,25 @@ func HardwareFactory__new_0
     ok
     return this_v
     return 0
-func HardwareFactory__m_getInstance_1__pO this_v, p_os
+func HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface this_v, p_os
     l_os = 0
     l_e = 0
     l_os = p_os
-    while 1
-        return HardwareFactory__uget_SINGLETON(this_v)
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jthrow(l_e)
+        while 1
+            return HardwareFactory__uget_SINGLETON(this_v)
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jthrow(l_e)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 

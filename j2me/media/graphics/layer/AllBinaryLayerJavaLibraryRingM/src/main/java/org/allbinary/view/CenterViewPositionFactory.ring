@@ -34,7 +34,7 @@ func CenterViewPositionFactory__init_0 this_v
     ok
     return CenterViewPositionFactory__initFields(this_v)
     return 0
-func CenterViewPositionFactory__new_0
+func CenterViewPositionFactory__new_0 
     this_v = 0
     CenterViewPositionFactory__clinit()
     this_v = jnew(jcid_CenterViewPositionFactory, jsize_CenterViewPositionFactory)

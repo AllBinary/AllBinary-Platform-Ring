@@ -50,7 +50,7 @@ func GameLevelDisplayChangeEventListenersFactory__init_0 this_v
     ok
     return GameLevelDisplayChangeEventListenersFactory__initFields(this_v)
     return 0
-func GameLevelDisplayChangeEventListenersFactory__new_0
+func GameLevelDisplayChangeEventListenersFactory__new_0 
     this_v = 0
     GameLevelDisplayChangeEventListenersFactory__clinit()
     this_v = jnew(jcid_GameLevelDisplayChangeEventListenersFactory, jsize_GameLevelDisplayChangeEventListenersFactory)
@@ -62,20 +62,20 @@ func GameLevelDisplayChangeEventListenersFactory__new_0
     return 0
 func GameLevelDisplayChangeEventListenersFactory__s_getInstance_0
     GameLevelDisplayChangeEventListenersFactory__clinit()
-    return GameLevelDisplayChangeEventListenersFactory__sget_instance()
+        return GameLevelDisplayChangeEventListenersFactory__sget_instance()
     return 0
     return 0
-func GameLevelDisplayChangeEventListenersFactory__m_add_1__pO this_v, p_displayChangeEventListener
+func GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener this_v, p_displayChangeEventListener
     l_displayChangeEventListener = 0
     l_displayChangeEventListener = p_displayChangeEventListener
-    jm_add_1__hO(GameLevelDisplayChangeEventListenersFactory__uget_list(this_v), l_displayChangeEventListener)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(this_v), l_displayChangeEventListener)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addListenerInterface_1__hO__xDisplayChangeEventListener(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameLevelDisplayChangeEventListenersFactory__m_clear_0 this_v
@@ -83,35 +83,35 @@ func GameLevelDisplayChangeEventListenersFactory__m_clear_0 this_v
     l_displayChangeEventListener = 0
     l_index = 0
     jfirst_N67390 = 0
-    l_displayChangeEventHandler = DisplayChangeEventHandler__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_displayChangeEventListener = 0
-    l_index = jm_size_0(GameLevelDisplayChangeEventListenersFactory__uget_list(this_v))
-    jfirst_N67390 = 1
-    while 1
-        jfirst_N67390 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_displayChangeEventListener = jr_aget(jgetf_objectArray(GameLevelDisplayChangeEventListenersFactory__uget_list(this_v)), l_index)
+        l_displayChangeEventHandler = DisplayChangeEventHandler__s_getInstance_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_removeListener_1__hO(l_displayChangeEventHandler, l_displayChangeEventListener)
+        l_displayChangeEventListener = 0
+        l_index = jm_size_0(GameLevelDisplayChangeEventListenersFactory__uget_list(this_v))
+        jfirst_N67390 = 1
+        while 1
+            jfirst_N67390 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_displayChangeEventListener = jr_aget(jgetf_objectArray(GameLevelDisplayChangeEventListenersFactory__uget_list(this_v)), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            jm_removeListener_1__hO__xDisplayChangeEventListener(l_displayChangeEventHandler, l_displayChangeEventListener)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    jm_clear_0(GameLevelDisplayChangeEventListenersFactory__uget_list(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_clear_0(GameLevelDisplayChangeEventListenersFactory__uget_list(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

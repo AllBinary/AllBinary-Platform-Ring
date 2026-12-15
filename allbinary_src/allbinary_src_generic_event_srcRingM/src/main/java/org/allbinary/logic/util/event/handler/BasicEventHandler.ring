@@ -49,13 +49,13 @@ func BasicEventHandler__init_0 this_v
         return 0
     ok
     BasicEventHandler__initFields(this_v)
-    BasicEventHandler__uset_eventListenerInterfaceList(this_v, BasicArrayListD__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        BasicEventHandler__uset_eventListenerInterfaceList(this_v, BasicArrayListD__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func BasicEventHandler__new_0
+func BasicEventHandler__new_0 
     this_v = 0
     BasicEventHandler__clinit()
     this_v = jnew(jcid_BasicEventHandler, jsize_BasicEventHandler)
@@ -72,163 +72,163 @@ func BasicEventHandler__m_toString_0 this_v
     l_index = 0
     l_e = 0
     l_commonStrings = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_LISTENER = jr_str(jr_lit("jls_8ce2d422c1cccaf4"))
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_3de369829468f169")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_eventListenerInterface = 0
-    l_index = 0
-    while ((l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this_v))) != 0)
-        while 1
-            l_eventListenerInterface = jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this_v)), l_index)
-            if (jexc != 0)
-                exit
-            ok
-            jm_append_1__hS(l_stringBuffer, l_LISTENER)
-            if (jexc != 0)
-                exit
-            ok
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_eventListenerInterface))
-            if (jexc != 0)
-                exit
-            ok
-            exit
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-            l_e = jexc
-            jexc = 0
-            l_commonStrings = CommonStrings__s_getInstance_0()
-            if (jexc != 0)
-                exit
-            ok
-            jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_TOSTRING(l_commonStrings), l_e)
-            if (jexc != 0)
-                exit
-            ok
-        ok
+        l_stringBuffer = StringMaker__new_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_index = ji((l_index + 1))
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_LISTENER = jr_str(jr_lit("jls_8ce2d422c1cccaf4"))
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_3de369829468f169")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_eventListenerInterface = 0
+        l_index = 0
+        while ((l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this_v))) != 0)
+            while 1
+                l_eventListenerInterface = jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this_v)), l_index)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_append_1__hS(l_stringBuffer, l_LISTENER)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xEventListenerInterface(StringUtil__s_getInstance_0(), l_eventListenerInterface))
+                if (jexc != 0)
+                    exit
+                ok
+                exit
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+                l_e = jexc
+                jexc = 0
+                l_commonStrings = CommonStrings__s_getInstance_0()
+                if (jexc != 0)
+                    exit
+                ok
+                jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_TOSTRING(l_commonStrings), l_e)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            if (jexc != 0)
+                exit
+            ok
+            l_index = ji((l_index + 1))
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 func BasicEventHandler__m_removeAllListeners_0 this_v
-    BasicEventHandler__uset_eventListenerInterfaceList(this_v, BasicArrayListD__new_0())
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func BasicEventHandler__m_addListenerSingleThreaded_1__pO this_v, p_eventListenerInterface
-    l_eventListenerInterface = 0
-    l_eventListenerInterface = p_eventListenerInterface
-    if ((not (jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this_v), l_eventListenerInterface) != 0)) != 0)
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this_v), l_eventListenerInterface)
+        BasicEventHandler__uset_eventListenerInterfaceList(this_v, BasicArrayListD__new_0())
         if (jexc != 0)
             return 0
         ok
-    ok
     return 0
     return 0
-func BasicEventHandler__m_addListenerInterface_1__pO this_v, p_eventListenerInterface
+func BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface this_v, p_eventListenerInterface
     l_eventListenerInterface = 0
     l_eventListenerInterface = p_eventListenerInterface
-    if ((not (jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this_v), l_eventListenerInterface) != 0)) != 0)
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this_v), l_eventListenerInterface)
+        if ((not (jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this_v), l_eventListenerInterface) != 0)) != 0)
+            jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this_v), l_eventListenerInterface)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+    return 0
+    return 0
+func BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface this_v, p_eventListenerInterface
+    l_eventListenerInterface = 0
+    l_eventListenerInterface = p_eventListenerInterface
+        if ((not (jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this_v), l_eventListenerInterface) != 0)) != 0)
+            jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this_v), l_eventListenerInterface)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+    return 0
+    return 0
+func BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface this_v, p_eventListenerInterface
+    l_eventListenerInterface = 0
+    l_eventListenerInterface = p_eventListenerInterface
+        jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this_v), l_eventListenerInterface)
         if (jexc != 0)
             return 0
         ok
-    ok
     return 0
     return 0
-func BasicEventHandler__m_removeListenerSingleThreaded_1__pO this_v, p_eventListenerInterface
+func BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface this_v, p_eventListenerInterface
     l_eventListenerInterface = 0
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this_v), l_eventListenerInterface)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this_v), l_eventListenerInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func BasicEventHandler__m_removeListener_1__pO this_v, p_eventListenerInterface
-    l_eventListenerInterface = 0
-    l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this_v), l_eventListenerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func BasicEventHandler__m_fireEvent_1__pO this_v, p_eventObject
+func BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
     l_eventObject = 0
     l_index = 0
     l_eventListenerInterface = 0
     l_e = 0
     l_commonStrings = 0
     l_eventObject = p_eventObject
-    l_index = 0
-    l_eventListenerInterface = 0
-    while ((l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this_v))) != 0)
-        while 1
-            l_eventListenerInterface = jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this_v)), l_index)
+        l_index = 0
+        l_eventListenerInterface = 0
+        while ((l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this_v))) != 0)
+            while 1
+                l_eventListenerInterface = jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this_v)), l_index)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface(this_v, l_eventObject, l_eventListenerInterface)
+                if (jexc != 0)
+                    exit
+                ok
+                exit
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+                l_e = jexc
+                jexc = 0
+                l_commonStrings = CommonStrings__s_getInstance_0()
+                if (jexc != 0)
+                    exit
+                ok
+                jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
             if (jexc != 0)
                 exit
             ok
-            jm_process_2__hOO(this_v, l_eventObject, l_eventListenerInterface)
-            if (jexc != 0)
-                exit
-            ok
-            exit
+            l_index = ji((l_index + 1))
         end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-            l_e = jexc
-            jexc = 0
-            l_commonStrings = CommonStrings__s_getInstance_0()
-            if (jexc != 0)
-                exit
-            ok
-            jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
-            if (jexc != 0)
-                exit
-            ok
-        ok
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_index = ji((l_index + 1))
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func BasicEventHandler__m_process_2__pOO this_v, p_eventObject, p_eventListenerInterface
+func BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface this_v, p_eventObject, p_eventListenerInterface
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    jm_onEvent_1__hO(l_eventListenerInterface, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_onEvent_1__hO__xAllBinaryEventObject(l_eventListenerInterface, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicEventHandler__m_getEventListenerInterfaceListP_0 this_v
-    return BasicEventHandler__uget_eventListenerInterfaceList(this_v)
+        return BasicEventHandler__uget_eventListenerInterfaceList(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -89,11 +89,11 @@ func OpenGLESImage__init_3 this_v, p_image, p_bitmapFactory, p_textureFactory
         return 0
     ok
     OpenGLESImage__initFields(this_v)
-    OpenGLESImage__uset_openGLBitmap(this_v, jm_createBitmap_1__hO(l_bitmapFactory, l_image))
-    if (jexc != 0)
-        return 0
-    ok
-    OpenGLESImage__uset_textureFactory(this_v, l_textureFactory)
+        OpenGLESImage__uset_openGLBitmap(this_v, jm_createBitmap_1__hO__xImage(l_bitmapFactory, l_image))
+        if (jexc != 0)
+            return 0
+        ok
+        OpenGLESImage__uset_textureFactory(this_v, l_textureFactory)
     return 0
     return 0
 func OpenGLESImage__new_3 p_image, p_bitmapFactory, p_textureFactory
@@ -106,22 +106,22 @@ func OpenGLESImage__new_3 p_image, p_bitmapFactory, p_textureFactory
     ok
     return this_v
     return 0
-func OpenGLESImage__m_set_1__pO this_v, p_gl
+func OpenGLESImage__m_set_1__pO__xGL this_v, p_gl
     l_gl = 0
     l_gl = p_gl
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(OpenGLESImage__uget_commonStrings(this_v))))
-    if (jexc != 0)
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(OpenGLESImage__uget_commonStrings(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
+    return 0
+    return 0
+func OpenGLESImage__m_initTexture_1__pO__xGL10 this_v, p_gl
+    l_gl = 0
+    l_gl = p_gl
         return 0
-    ok
     return 0
     return 0
-func OpenGLESImage__m_initTexture_1__pO this_v, p_gl
-    l_gl = 0
-    l_gl = p_gl
-    return 0
-    return 0
-    return 0
-func OpenGLESImage__m_drawRegion_9__pOIDDDDIII this_v, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z
+func OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int this_v, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z
     l_gl = 0
     l_viewHeight = 0
     l_x_src = 0
@@ -142,7 +142,7 @@ func OpenGLESImage__m_drawRegion_9__pOIDDDDIII this_v, p_gl, p_viewHeight, p_x_s
     l_z = p_z
     return 0
     return 0
-func OpenGLESImage__m_draw_4__pOIII this_v, p_gl, p_x, p_y, p_z
+func OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int this_v, p_gl, p_x, p_y, p_z
     l_gl = 0
     l_x = 0
     l_y = 0
@@ -154,7 +154,7 @@ func OpenGLESImage__m_draw_4__pOIII this_v, p_gl, p_x, p_y, p_z
     return 0
     return 0
 func OpenGLESImage__m_getType_0 this_v
-    return OpenGLESImage__sget_TYPE()
+        return OpenGLESImage__sget_TYPE()
     return 0
     return 0
 

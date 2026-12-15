@@ -149,13 +149,13 @@ func GameCommandsFactory__initFields this_v
     return 0
 func GameCommandsFactory__s_getInstance_0
     GameCommandsFactory__clinit()
-    if ((GameCommandsFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        GameCommandsFactory__sset_instance(GameCommandsFactory__new_0())
-        if (jexc != 0)
-            return 0
+        if ((GameCommandsFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            GameCommandsFactory__sset_instance(GameCommandsFactory__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return GameCommandsFactory__sget_instance()
+        return GameCommandsFactory__sget_instance()
     return 0
     return 0
 func GameCommandsFactory__init_0 this_v
@@ -166,7 +166,7 @@ func GameCommandsFactory__init_0 this_v
     GameCommandsFactory__initFields(this_v)
     return 0
     return 0
-func GameCommandsFactory__new_0
+func GameCommandsFactory__new_0 
     this_v = 0
     GameCommandsFactory__clinit()
     this_v = jnew(jcid_GameCommandsFactory, jsize_GameCommandsFactory)

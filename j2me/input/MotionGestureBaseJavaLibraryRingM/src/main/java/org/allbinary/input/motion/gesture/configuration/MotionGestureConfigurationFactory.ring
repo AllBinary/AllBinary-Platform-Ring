@@ -46,7 +46,7 @@ func MotionGestureConfigurationFactory__init_0 this_v
     MotionGestureConfigurationFactory__initFields(this_v)
     return 0
     return 0
-func MotionGestureConfigurationFactory__new_0
+func MotionGestureConfigurationFactory__new_0 
     this_v = 0
     MotionGestureConfigurationFactory__clinit()
     this_v = jnew(jcid_MotionGestureConfigurationFactory, jsize_MotionGestureConfigurationFactory)
@@ -58,7 +58,7 @@ func MotionGestureConfigurationFactory__new_0
     return 0
 func MotionGestureConfigurationFactory__s_getInstance_0
     MotionGestureConfigurationFactory__clinit()
-    return MotionGestureConfigurationFactory__sget_config()
+        return MotionGestureConfigurationFactory__sget_config()
     return 0
     return 0
 

@@ -36,7 +36,7 @@ func EndLevelIntermissionProcessor__init_1 this_v, p_gameCanvas
         return 0
     ok
     EndLevelIntermissionProcessor__initFields(this_v)
-    EndLevelIntermissionProcessor__uset_gameCanvas(this_v, l_gameCanvas)
+        EndLevelIntermissionProcessor__uset_gameCanvas(this_v, l_gameCanvas)
     return 0
     return 0
 func EndLevelIntermissionProcessor__new_1 p_gameCanvas
@@ -50,10 +50,10 @@ func EndLevelIntermissionProcessor__new_1 p_gameCanvas
     return this_v
     return 0
 func EndLevelIntermissionProcessor__m_process_0 this_v
-    jm_processEndLevelIntermissionGameState_0(EndLevelIntermissionProcessor__uget_gameCanvas(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_processEndLevelIntermissionGameState_0(EndLevelIntermissionProcessor__uget_gameCanvas(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

@@ -40,7 +40,7 @@ func NullIntermissionEnableListener__initFields this_v
     return 0
 func NullIntermissionEnableListener__s_getInstance_0
     NullIntermissionEnableListener__clinit()
-    return NullIntermissionEnableListener__sget_SINGLETON()
+        return NullIntermissionEnableListener__sget_SINGLETON()
     return 0
     return 0
 func NullIntermissionEnableListener__init_0 this_v
@@ -51,7 +51,7 @@ func NullIntermissionEnableListener__init_0 this_v
     NullIntermissionEnableListener__initFields(this_v)
     return 0
     return 0
-func NullIntermissionEnableListener__new_0
+func NullIntermissionEnableListener__new_0 
     this_v = 0
     NullIntermissionEnableListener__clinit()
     this_v = jnew(jcid_NullIntermissionEnableListener, jsize_NullIntermissionEnableListener)

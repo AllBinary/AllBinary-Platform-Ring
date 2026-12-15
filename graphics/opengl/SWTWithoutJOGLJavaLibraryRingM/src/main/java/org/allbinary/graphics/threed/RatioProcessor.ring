@@ -34,7 +34,7 @@ func RatioProcessor__init_0 this_v
     ok
     return RatioProcessor__initFields(this_v)
     return 0
-func RatioProcessor__new_0
+func RatioProcessor__new_0 
     this_v = 0
     RatioProcessor__clinit()
     this_v = jnew(jcid_RatioProcessor, jsize_RatioProcessor)

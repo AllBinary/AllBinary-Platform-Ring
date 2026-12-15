@@ -36,7 +36,7 @@ func LineAnimationFactory__init_1 this_v, p_basicColor
         return 0
     ok
     LineAnimationFactory__initFields(this_v)
-    LineAnimationFactory__uset_basicColor(this_v, l_basicColor)
+        LineAnimationFactory__uset_basicColor(this_v, l_basicColor)
     return 0
     return 0
 func LineAnimationFactory__new_1 p_basicColor
@@ -52,10 +52,10 @@ func LineAnimationFactory__new_1 p_basicColor
 func LineAnimationFactory__m_getInstance_1__pI this_v, p_instanceId
     l_instanceId = 0
     l_instanceId = p_instanceId
-    return LineAnimation__new_1(LineAnimationFactory__uget_basicColor(this_v))
+        return LineAnimation__new_1(LineAnimationFactory__uget_basicColor(this_v))
     return 0
     return 0
-func LineAnimationFactory__m_setInitialScale_1__pO this_v, p_scaleProperties
+func LineAnimationFactory__m_setInitialScale_1__pO__xScaleProperties this_v, p_scaleProperties
     l_scaleProperties = 0
     l_scaleProperties = p_scaleProperties
     return 0

@@ -39,7 +39,7 @@ func AllBinaryRendererBase3__init_0 this_v
     ok
     return AllBinaryRendererBase3__initFields(this_v)
     return 0
-func AllBinaryRendererBase3__new_0
+func AllBinaryRendererBase3__new_0 
     this_v = 0
     AllBinaryRendererBase3__clinit()
     this_v = jnew(jcid_AllBinaryRendererBase3, jsize_AllBinaryRendererBase3)
@@ -49,34 +49,34 @@ func AllBinaryRendererBase3__new_0
     ok
     return this_v
     return 0
-func AllBinaryRendererBase3__m_update_1__pO this_v, p_gl
+func AllBinaryRendererBase3__m_update_1__pO__xGL10 this_v, p_gl
     l_gl = 0
     l_openGLESImage = 0
     l_gl = p_gl
-    while ((jm_size_0(AllBinaryRendererBase3__uget_list(this_v)) > 0) != 0)
-        l_openGLESImage = jm_removeAt_1__hI(AllBinaryRendererBase3__uget_list(this_v), 0)
-        if (jexc != 0)
-            exit
-        ok
-        if ((l_openGLESImage != 0) != 0)
-            jm_set_1__hO(l_openGLESImage, l_gl)
+        while ((jm_size_0(AllBinaryRendererBase3__uget_list(this_v)) > 0) != 0)
+            l_openGLESImage = jm_removeAt_1__hI(AllBinaryRendererBase3__uget_list(this_v), 0)
             if (jexc != 0)
                 exit
             ok
+            if ((l_openGLESImage != 0) != 0)
+                jm_set_1__hO__xGL10(l_openGLESImage, l_gl)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func AllBinaryRendererBase3__m_add_1__pO this_v, p_image
+func AllBinaryRendererBase3__m_add_1__pO__xImage this_v, p_image
     l_image = 0
     l_image = p_image
-    jm_add_1__hO(AllBinaryRendererBase3__uget_list(this_v), l_image)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xImage(AllBinaryRendererBase3__uget_list(this_v), l_image)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

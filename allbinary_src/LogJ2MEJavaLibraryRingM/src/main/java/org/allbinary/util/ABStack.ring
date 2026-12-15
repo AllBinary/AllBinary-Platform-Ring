@@ -34,7 +34,7 @@ func ABStack__init_0 this_v
     ok
     return ABStack__initFields(this_v)
     return 0
-func ABStack__new_0
+func ABStack__new_0 
     this_v = 0
     ABStack__clinit()
     this_v = jnew(jcid_ABStack, jsize_ABStack)

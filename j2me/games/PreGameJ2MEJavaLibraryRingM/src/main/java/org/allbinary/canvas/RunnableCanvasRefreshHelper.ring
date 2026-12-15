@@ -36,7 +36,7 @@ func RunnableCanvasRefreshHelper__init_1 this_v, p_runnableCanvas
         return 0
     ok
     RunnableCanvasRefreshHelper__initFields(this_v)
-    RunnableCanvasRefreshHelper__uset_runnableCanvas(this_v, l_runnableCanvas)
+        RunnableCanvasRefreshHelper__uset_runnableCanvas(this_v, l_runnableCanvas)
     return 0
     return 0
 func RunnableCanvasRefreshHelper__new_1 p_runnableCanvas
@@ -50,10 +50,10 @@ func RunnableCanvasRefreshHelper__new_1 p_runnableCanvas
     return this_v
     return 0
 func RunnableCanvasRefreshHelper__m_process_0 this_v
-    jm_repaint_0(RunnableCanvasRefreshHelper__uget_runnableCanvas(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_repaint_0(RunnableCanvasRefreshHelper__uget_runnableCanvas(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

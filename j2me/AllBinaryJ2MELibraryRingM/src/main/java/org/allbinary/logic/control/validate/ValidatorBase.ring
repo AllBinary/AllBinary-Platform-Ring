@@ -40,7 +40,7 @@ func ValidatorBase__initFields this_v
     return 0
 func ValidatorBase__s_getInstance_0
     ValidatorBase__clinit()
-    return ValidatorBase__sget_instance()
+        return ValidatorBase__sget_instance()
     return 0
     return 0
 func ValidatorBase__init_0 this_v
@@ -51,7 +51,7 @@ func ValidatorBase__init_0 this_v
     ValidatorBase__initFields(this_v)
     return 0
     return 0
-func ValidatorBase__new_0
+func ValidatorBase__new_0 
     this_v = 0
     ValidatorBase__clinit()
     this_v = jnew(jcid_ValidatorBase, jsize_ValidatorBase)
@@ -62,19 +62,19 @@ func ValidatorBase__new_0
     return this_v
     return 0
 func ValidatorBase__m_isValid_0 this_v
-    return jgetf_TRUE(BooleanFactory__s_getInstance_0())
+        return jgetf_TRUE(BooleanFactory__s_getInstance_0())
     return 0
     return 0
 func ValidatorBase__m_validationInfo_0 this_v
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 func ValidatorBase__m_toHashtable_0 this_v
-    return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
+        return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
     return 0
     return 0
 func ValidatorBase__m_toList_0 this_v
-    return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())
+        return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())
     return 0
     return 0
 

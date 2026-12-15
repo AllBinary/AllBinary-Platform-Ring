@@ -34,7 +34,7 @@ func BasicColorUtilFactory__init_0 this_v
     ok
     return BasicColorUtilFactory__initFields(this_v)
     return 0
-func BasicColorUtilFactory__new_0
+func BasicColorUtilFactory__new_0 
     this_v = 0
     BasicColorUtilFactory__clinit()
     this_v = jnew(jcid_BasicColorUtilFactory, jsize_BasicColorUtilFactory)
@@ -46,7 +46,7 @@ func BasicColorUtilFactory__new_0
     return 0
 func BasicColorUtilFactory__s_getInstance_0
     BasicColorUtilFactory__clinit()
-    return BasicColorUtil__s_getInstance_0()
+        return BasicColorUtil__s_getInstance_0()
     return 0
     return 0
 

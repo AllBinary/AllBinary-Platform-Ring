@@ -20,7 +20,7 @@ func CollisionThreedProcessor__init_0 this_v
     ok
     return CollisionThreedProcessor__initFields(this_v)
     return 0
-func CollisionThreedProcessor__new_0
+func CollisionThreedProcessor__new_0 
     this_v = 0
     CollisionThreedProcessor__clinit()
     this_v = jnew(jcid_CollisionThreedProcessor, jsize_CollisionThreedProcessor)
@@ -30,16 +30,16 @@ func CollisionThreedProcessor__new_0
     ok
     return this_v
     return 0
-func CollisionThreedProcessor__m_isCollision_2__pOO this_v, p_myLayer, p_myLayer2
+func CollisionThreedProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer this_v, p_myLayer, p_myLayer2
     l_myLayer = 0
     l_myLayer2 = 0
     l_myLayer = p_myLayer
     l_myLayer2 = p_myLayer2
-    if ((((((((((((jm_getXP_0(l_myLayer2) >= jm_getX2_0(l_myLayer)) != 0) or ((jm_getYP_0(l_myLayer2) >= jm_getY2_0(l_myLayer)) != 0)) != 0) or ((jm_getX2_0(l_myLayer2) <= jm_getXP_0(l_myLayer)) != 0)) != 0) or ((jm_getY2_0(l_myLayer2) <= jm_getYP_0(l_myLayer)) != 0)) != 0) or ((jm_getZP_0(l_myLayer2) < jm_getZ2_0(l_myLayer)) != 0)) != 0) or ((jm_getZ2_0(l_myLayer2) > jm_getZP_0(l_myLayer)) != 0)) != 0)
-        return 0
-    else
-        return 1
-    ok
+        if ((((((((((((jm_getXP_0(l_myLayer2) >= jm_getX2_0(l_myLayer)) != 0) or ((jm_getYP_0(l_myLayer2) >= jm_getY2_0(l_myLayer)) != 0)) != 0) or ((jm_getX2_0(l_myLayer2) <= jm_getXP_0(l_myLayer)) != 0)) != 0) or ((jm_getY2_0(l_myLayer2) <= jm_getYP_0(l_myLayer)) != 0)) != 0) or ((jm_getZP_0(l_myLayer2) < jm_getZ2_0(l_myLayer)) != 0)) != 0) or ((jm_getZ2_0(l_myLayer2) > jm_getZP_0(l_myLayer)) != 0)) != 0)
+            return 0
+        else
+            return 1
+        ok
     return 0
     return 0
 

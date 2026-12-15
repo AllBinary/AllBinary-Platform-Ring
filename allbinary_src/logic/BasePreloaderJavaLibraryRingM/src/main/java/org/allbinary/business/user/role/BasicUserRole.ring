@@ -37,7 +37,7 @@ func BasicUserRole__init_4 this_v, p_aRole, p_a_int_RoleId, p_aSessionTimeout, p
     l_a_int_RoleId = p_a_int_RoleId
     l_aSessionTimeout = p_aSessionTimeout
     l_aSessionInactivityTimeout = p_aSessionInactivityTimeout
-    BasicUserRole__init_5(this_v, l_aRole, l_aRole, l_a_int_RoleId, l_aSessionTimeout, l_aSessionInactivityTimeout)
+        BasicUserRole__init_5(this_v, l_aRole, l_aRole, l_a_int_RoleId, l_aSessionTimeout, l_aSessionInactivityTimeout)
     return 0
     return 0
 func BasicUserRole__new_4 p_aRole, p_a_int_RoleId, p_aSessionTimeout, p_aSessionInactivityTimeout
@@ -66,15 +66,15 @@ func BasicUserRole__init_5 this_v, p_aRole, p_aDisplayValue, p_a_int_RoleId, p_a
         return 0
     ok
     BasicUserRole__initFields(this_v)
-    BasicUserRole__uset_m_int_RoleId(this_v, l_a_int_RoleId)
-    BasicUserRole__uset_role(this_v, l_aRole)
-    BasicUserRole__uset_displayValue(this_v, l_aDisplayValue)
-    BasicUserRole__uset_sessionTimeout(this_v, l_aSessionTimeout)
-    BasicUserRole__uset_sessionInactivityTimeout(this_v, l_aSessionInactivityTimeout)
-    jm_add_1__hO(jgetf_roleVector(BasicUserRoles__s_getInstance_0()), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicUserRole__uset_m_int_RoleId(this_v, l_a_int_RoleId)
+        BasicUserRole__uset_role(this_v, l_aRole)
+        BasicUserRole__uset_displayValue(this_v, l_aDisplayValue)
+        BasicUserRole__uset_sessionTimeout(this_v, l_aSessionTimeout)
+        BasicUserRole__uset_sessionInactivityTimeout(this_v, l_aSessionInactivityTimeout)
+        jm_add_1__hO(jgetf_roleVector(BasicUserRoles__s_getInstance_0()), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicUserRole__new_5 p_aRole, p_aDisplayValue, p_a_int_RoleId, p_aSessionTimeout, p_aSessionInactivityTimeout
@@ -88,32 +88,32 @@ func BasicUserRole__new_5 p_aRole, p_aDisplayValue, p_a_int_RoleId, p_aSessionTi
     return this_v
     return 0
 func BasicUserRole__m_getRoleId_0 this_v
-    return BasicUserRole__uget_m_int_RoleId(this_v)
+        return BasicUserRole__uget_m_int_RoleId(this_v)
     return 0
     return 0
 func BasicUserRole__m_getRole_0 this_v
-    return BasicUserRole__uget_role(this_v)
+        return BasicUserRole__uget_role(this_v)
     return 0
     return 0
 func BasicUserRole__m_getSessionTimeout_0 this_v
-    return BasicUserRole__uget_sessionTimeout(this_v)
+        return BasicUserRole__uget_sessionTimeout(this_v)
     return 0
     return 0
 func BasicUserRole__m_getSessionInactivityTimeout_0 this_v
-    return BasicUserRole__uget_sessionInactivityTimeout(this_v)
+        return BasicUserRole__uget_sessionInactivityTimeout(this_v)
     return 0
     return 0
-func BasicUserRole__m_equals_1__pO this_v, p_basicUserRole
+func BasicUserRole__m_equals_1__pO__xBasicUserRole this_v, p_basicUserRole
     l_basicUserRole = 0
     l_basicUserRole = p_basicUserRole
-    if ((jm_getRoleId_0(this_v) = jm_getRoleId_0(l_basicUserRole)) != 0)
-        return 1
-    ok
-    return 0
+        if ((jm_getRoleId_0(this_v) = jm_getRoleId_0(l_basicUserRole)) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
 func BasicUserRole__m_toString_0 this_v
-    return jm_getRole_0(this_v)
+        return jm_getRole_0(this_v)
     return 0
     return 0
 

@@ -35,7 +35,7 @@ func BaseSoundsFactory__init_0 this_v
     ok
     return BaseSoundsFactory__initFields(this_v)
     return 0
-func BaseSoundsFactory__new_0
+func BaseSoundsFactory__new_0 
     this_v = 0
     BaseSoundsFactory__clinit()
     this_v = jnew(jcid_BaseSoundsFactory, jsize_BaseSoundsFactory)
@@ -49,17 +49,17 @@ func BaseSoundsFactory__m_init_0 this_v
     return 0
     return 0
 func BaseSoundsFactory__m_getSoundInterfaceArray_0 this_v
-    return jr_newArray(0)
+        return jr_newArray(0)
     return 0
     return 0
 func BaseSoundsFactory__m_setInitialized_1__pZ this_v, p_initialized
     l_initialized = 0
     l_initialized = p_initialized
-    BaseSoundsFactory__uset_initialized(this_v, l_initialized)
+        BaseSoundsFactory__uset_initialized(this_v, l_initialized)
     return 0
     return 0
 func BaseSoundsFactory__m_isInitialized_0 this_v
-    return BaseSoundsFactory__uget_initialized(this_v)
+        return BaseSoundsFactory__uget_initialized(this_v)
     return 0
     return 0
 

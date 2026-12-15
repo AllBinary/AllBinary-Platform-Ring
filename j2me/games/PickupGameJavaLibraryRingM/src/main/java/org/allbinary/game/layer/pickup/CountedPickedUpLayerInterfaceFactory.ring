@@ -47,23 +47,23 @@ func CountedPickedUpLayerInterfaceFactory__init_3 this_v, p_pickeUpLayerType, p_
     l_pickeUpLayerType = p_pickeUpLayerType
     l_iconLayer = p_iconLayer
     l_animationInterface = p_animationInterface
-    PickedUpLayerInterfaceFactory__init_3(this_v, l_pickeUpLayerType, l_iconLayer, l_animationInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    CountedPickedUpLayerInterfaceFactory__initFields(this_v)
-    l_list = jm_getList_0(CountedPickedUpLayerInterfaceFactoryPool__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    CountedPickedUpLayerInterfaceFactory__uset_id(this_v, jm_size_0(l_list))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_1__hO(l_list, this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        PickedUpLayerInterfaceFactory__init_3(this_v, l_pickeUpLayerType, l_iconLayer, l_animationInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        CountedPickedUpLayerInterfaceFactory__initFields(this_v)
+        l_list = jm_getList_0(CountedPickedUpLayerInterfaceFactoryPool__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        CountedPickedUpLayerInterfaceFactory__uset_id(this_v, jm_size_0(l_list))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_1__hO(l_list, this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func CountedPickedUpLayerInterfaceFactory__new_3 p_pickeUpLayerType, p_iconLayer, p_animationInterface
@@ -76,7 +76,7 @@ func CountedPickedUpLayerInterfaceFactory__new_3 p_pickeUpLayerType, p_iconLayer
     ok
     return this_v
     return 0
-func CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII this_v, p_hashtable, p_x, p_y, p_z
+func CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int this_v, p_hashtable, p_x, p_y, p_z
     l_hashtable = 0
     l_x = 0
     l_y = 0
@@ -85,18 +85,18 @@ func CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII this_v, p_
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func CountedPickedUpLayerInterfaceFactory__m_getTotal_0 this_v
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 func CountedPickedUpLayerInterfaceFactory__m_getId_0 this_v
-    return CountedPickedUpLayerInterfaceFactory__uget_id(this_v)
+        return CountedPickedUpLayerInterfaceFactory__uget_id(this_v)
     return 0
     return 0
 

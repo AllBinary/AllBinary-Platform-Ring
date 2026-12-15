@@ -36,7 +36,7 @@ func AllBinaryLayerFactory__init_1 this_v, p_rectangle
         return 0
     ok
     AllBinaryLayerFactory__initFields(this_v)
-    AllBinaryLayerFactory__uset_rectangle(this_v, l_rectangle)
+        AllBinaryLayerFactory__uset_rectangle(this_v, l_rectangle)
     return 0
     return 0
 func AllBinaryLayerFactory__new_1 p_rectangle
@@ -50,7 +50,7 @@ func AllBinaryLayerFactory__new_1 p_rectangle
     return this_v
     return 0
 func AllBinaryLayerFactory__m_getInstance_0 this_v
-    return AllBinaryLayer__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), AllBinaryLayerFactory__uget_rectangle(this_v), ViewPosition__s_getInstanceD_0())
+        return AllBinaryLayer__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), AllBinaryLayerFactory__uget_rectangle(this_v), ViewPosition__s_getInstanceD_0())
     return 0
     return 0
 

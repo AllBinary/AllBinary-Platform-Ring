@@ -34,7 +34,7 @@ func NullPriorityRunnable__init_0 this_v
     ok
     return NullPriorityRunnable__initFields(this_v)
     return 0
-func NullPriorityRunnable__new_0
+func NullPriorityRunnable__new_0 
     this_v = 0
     NullPriorityRunnable__clinit()
     this_v = jnew(jcid_NullPriorityRunnable, jsize_NullPriorityRunnable)
@@ -45,11 +45,11 @@ func NullPriorityRunnable__new_0
     return this_v
     return 0
 func NullPriorityRunnable__m_getPriority_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullPriorityRunnable__m_isDone_0 this_v
-    return 1
+        return 1
     return 0
     return 0
 func NullPriorityRunnable__m_reset_0 this_v

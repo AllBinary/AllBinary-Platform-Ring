@@ -43,11 +43,11 @@ func GameKey__init_2 this_v, p_key, p_name
     l_name = 0
     l_key = p_key
     l_name = p_name
-    Input__init_2(this_v, l_key, l_name)
-    if (jexc != 0)
-        return 0
-    ok
-    GameKey__initFields(this_v)
+        Input__init_2(this_v, l_key, l_name)
+        if (jexc != 0)
+            return 0
+        ok
+        GameKey__initFields(this_v)
     return 0
     return 0
 func GameKey__new_2 p_key, p_name
@@ -61,7 +61,7 @@ func GameKey__new_2 p_key, p_name
     return this_v
     return 0
 func GameKey__m_toString_0 this_v
-    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_f614d4832f6480b1"))), Input__m_toString_0(this_v)))
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_f614d4832f6480b1"))), Input__m_toString_0(this_v)))
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

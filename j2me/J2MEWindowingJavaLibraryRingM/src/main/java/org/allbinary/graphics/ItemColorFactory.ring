@@ -58,7 +58,7 @@ func ItemColorFactory__init_0 this_v
     ok
     return ItemColorFactory__initFields(this_v)
     return 0
-func ItemColorFactory__new_0
+func ItemColorFactory__new_0 
     this_v = 0
     ItemColorFactory__clinit()
     this_v = jnew(jcid_ItemColorFactory, jsize_ItemColorFactory)
@@ -70,7 +70,7 @@ func ItemColorFactory__new_0
     return 0
 func ItemColorFactory__s_getInstance_0
     ItemColorFactory__clinit()
-    return ItemColorFactory__sget_instance()
+        return ItemColorFactory__sget_instance()
     return 0
     return 0
 

@@ -45,7 +45,7 @@ func LogFactory__init_0 this_v
     ok
     return LogFactory__initFields(this_v)
     return 0
-func LogFactory__new_0
+func LogFactory__new_0 
     this_v = 0
     LogFactory__clinit()
     this_v = jnew(jcid_LogFactory, jsize_LogFactory)
@@ -59,15 +59,15 @@ func LogFactory__s_getInstanceD_0
     l_stringUtil = 0
     l_nullUtil = 0
     LogFactory__clinit()
-    l_stringUtil = StringUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_nullUtil = NullUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    return Log__new_4(jgetf_EMPTY_STRING(l_stringUtil), jgetf_NULL_OBJECT(l_nullUtil), jgetf_EMPTY_STRING(l_stringUtil), jgetf_NULL_OBJECT(l_nullUtil))
+        l_stringUtil = StringUtil__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_nullUtil = NullUtil__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        return Log__new_4(jgetf_EMPTY_STRING(l_stringUtil), jgetf_NULL_OBJECT(l_nullUtil), jgetf_EMPTY_STRING(l_stringUtil), jgetf_NULL_OBJECT(l_nullUtil))
     return 0
     return 0
 func LogFactory__s_getInstance_4__pSOSO p_specialMessage, p_anyType, p_functionName, p_exception
@@ -80,7 +80,7 @@ func LogFactory__s_getInstance_4__pSOSO p_specialMessage, p_anyType, p_functionN
     l_anyType = p_anyType
     l_functionName = p_functionName
     l_exception = p_exception
-    return Log__new_4(l_specialMessage, l_anyType, l_functionName, l_exception)
+        return Log__new_4(l_specialMessage, l_anyType, l_functionName, l_exception)
     return 0
     return 0
 func LogFactory__s_getInstanceF_3__pSOS p_specialMessage, p_anyType, p_functionName
@@ -91,7 +91,7 @@ func LogFactory__s_getInstanceF_3__pSOS p_specialMessage, p_anyType, p_functionN
     l_specialMessage = p_specialMessage
     l_anyType = p_anyType
     l_functionName = p_functionName
-    return LogFactory__sget_LOG()
+        return LogFactory__sget_LOG()
     return 0
     return 0
 

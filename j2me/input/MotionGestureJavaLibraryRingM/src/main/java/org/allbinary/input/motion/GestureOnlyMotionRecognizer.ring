@@ -56,14 +56,14 @@ func GestureOnlyMotionRecognizer__init_0 this_v
         return 0
     ok
     GestureOnlyMotionRecognizer__initFields(this_v)
-    GestureOnlyMotionRecognizer__uset_id(this_v, ji((GestureOnlyMotionRecognizer__sset_index(ji((GestureOnlyMotionRecognizer__sget_index() + 1))) - 1)))
-    GestureOnlyMotionRecognizer__uset_motionGestureRecognizer(this_v, MotionGestureRecognizer__new_1(GestureOnlyMotionRecognizer__uget_id(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        GestureOnlyMotionRecognizer__uset_id(this_v, ji((GestureOnlyMotionRecognizer__sset_index(ji((GestureOnlyMotionRecognizer__sget_index() + 1))) - 1)))
+        GestureOnlyMotionRecognizer__uset_motionGestureRecognizer(this_v, MotionGestureRecognizer__new_1(GestureOnlyMotionRecognizer__uget_id(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func GestureOnlyMotionRecognizer__new_0
+func GestureOnlyMotionRecognizer__new_0 
     this_v = 0
     GestureOnlyMotionRecognizer__clinit()
     this_v = jnew(jcid_GestureOnlyMotionRecognizer, jsize_GestureOnlyMotionRecognizer)
@@ -83,22 +83,22 @@ func GestureOnlyMotionRecognizer__m_processStartMotionEvent_4__pIIII this_v, p_x
     l_y = p_y
     l_deviceId = p_deviceId
     l_modifiers = p_modifiers
-    l_point = jm_getNextInstance_0(GestureOnlyMotionRecognizer__sget_pointCircularPool())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setX_1__hI(l_point, l_x)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setY_1__hI(l_point, l_y)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_processPressedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this_v), l_point, l_deviceId, l_modifiers)
-    if (jexc != 0)
-        return 0
-    ok
+        l_point = jm_getNextInstance_0(GestureOnlyMotionRecognizer__sget_pointCircularPool())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setX_1__hI(l_point, l_x)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setY_1__hI(l_point, l_y)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this_v), l_point, l_deviceId, l_modifiers)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GestureOnlyMotionRecognizer__m_processEndMotionEvent_4__pIIII this_v, p_x, p_y, p_deviceId, p_modifiers
@@ -111,22 +111,22 @@ func GestureOnlyMotionRecognizer__m_processEndMotionEvent_4__pIIII this_v, p_x, 
     l_y = p_y
     l_deviceId = p_deviceId
     l_modifiers = p_modifiers
-    l_point = jm_getNextInstance_0(GestureOnlyMotionRecognizer__sget_pointCircularPool())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setX_1__hI(l_point, l_x)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setY_1__hI(l_point, l_y)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_processReleasedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this_v), l_point, l_deviceId, l_modifiers)
-    if (jexc != 0)
-        return 0
-    ok
+        l_point = jm_getNextInstance_0(GestureOnlyMotionRecognizer__sget_pointCircularPool())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setX_1__hI(l_point, l_x)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setY_1__hI(l_point, l_y)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this_v), l_point, l_deviceId, l_modifiers)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GestureOnlyMotionRecognizer__m_processDraggedMotionEvent_4__pIIII this_v, p_x, p_y, p_deviceId, p_modifiers
@@ -139,22 +139,22 @@ func GestureOnlyMotionRecognizer__m_processDraggedMotionEvent_4__pIIII this_v, p
     l_y = p_y
     l_deviceId = p_deviceId
     l_modifiers = p_modifiers
-    l_point = jm_getNextInstance_0(GestureOnlyMotionRecognizer__sget_pointCircularPool())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setX_1__hI(l_point, l_x)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setY_1__hI(l_point, l_y)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_processDraggedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this_v), l_point, l_deviceId, l_modifiers)
-    if (jexc != 0)
-        return 0
-    ok
+        l_point = jm_getNextInstance_0(GestureOnlyMotionRecognizer__sget_pointCircularPool())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setX_1__hI(l_point, l_x)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setY_1__hI(l_point, l_y)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this_v), l_point, l_deviceId, l_modifiers)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

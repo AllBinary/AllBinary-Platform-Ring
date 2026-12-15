@@ -70,31 +70,31 @@ func InGameOptionsForm__init_4 this_v, p_commandListener, p_title, p_backgrounBa
     l_title = p_title
     l_backgrounBasicColor = p_backgrounBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-    CommandForm__init_4(this_v, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    InGameOptionsForm__initFields(this_v)
-    jm_putF_3__hSOS(InGameOptionsForm__uget_logUtil(this_v), jgetf_START(InGameOptionsForm__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(InGameOptionsForm__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_gameFeatureFormUtil = GameFeatureFormUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this_v, jm_get_0(InGameFeatureChoiceGroups__s_getExclusiveInstance_0()), Choice__sget_EXCLUSIVE())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this_v, jm_get_0(InGameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_initCommands_1__hO(this_v, l_commandListener)
-    if (jexc != 0)
-        return 0
-    ok
+        CommandForm__init_4(this_v, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        InGameOptionsForm__initFields(this_v)
+        jm_putF_3__hSOS(InGameOptionsForm__uget_logUtil(this_v), jgetf_START(InGameOptionsForm__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(InGameOptionsForm__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_gameFeatureFormUtil = GameFeatureFormUtil__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this_v, jm_get_0(InGameFeatureChoiceGroups__s_getExclusiveInstance_0()), Choice__sget_EXCLUSIVE())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this_v, jm_get_0(InGameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_initCommands_1__hO__xCommandListener(this_v, l_commandListener)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func InGameOptionsForm__new_4 p_commandListener, p_title, p_backgrounBasicColor, p_foregroundBasicColor
@@ -107,25 +107,25 @@ func InGameOptionsForm__new_4 p_commandListener, p_title, p_backgrounBasicColor,
     ok
     return this_v
     return 0
-func InGameOptionsForm__m_initCommands_1__pO this_v, p_cmdListener
+func InGameOptionsForm__m_initCommands_1__pO__xCommandListener this_v, p_cmdListener
     l_cmdListener = 0
     l_cmdListener = p_cmdListener
-    jm_removeAllCommands_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addCommand_1__hU(this_v, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addCommand_1__hO(this_v, InGameOptionsForm__sget_DEFAULT())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setCommandListener_1__hO(this_v, l_cmdListener)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_removeAllCommands_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addCommand_1__hU(this_v, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addCommand_1__hO(this_v, InGameOptionsForm__sget_DEFAULT())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setCommandListener_1__hO__xCommandListener(this_v, l_cmdListener)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

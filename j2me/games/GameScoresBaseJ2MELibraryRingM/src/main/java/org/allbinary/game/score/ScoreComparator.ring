@@ -40,7 +40,7 @@ func ScoreComparator__init_1 this_v, p_isHighestBest
         return 0
     ok
     ScoreComparator__initFields(this_v)
-    ScoreComparator__uset_isHighestBest(this_v, l_isHighestBest)
+        ScoreComparator__uset_isHighestBest(this_v, l_isHighestBest)
     return 0
     return 0
 func ScoreComparator__new_1 p_isHighestBest
@@ -54,16 +54,16 @@ func ScoreComparator__new_1 p_isHighestBest
     return this_v
     return 0
 func ScoreComparator__m_getBestScore_0 this_v
-    jtmp_1 = 0
-    if (ScoreComparator__uget_isHighestBest(this_v) != 0)
-        jtmp_1 = Long__sget_MAX_VALUE()
-    else
-        jtmp_1 = 0
-    ok
-    return jtmp_1
+    jtmp_N69378 = 0
+        if (ScoreComparator__uget_isHighestBest(this_v) != 0)
+            jtmp_N69378 = Long__sget_MAX_VALUE()
+        else
+            jtmp_N69378 = 0
+        ok
+        return jtmp_N69378
     return 0
     return 0
-func ScoreComparator__m_compare_2__pAA this_v, p_recordOne, p_recordTwo
+func ScoreComparator__m_compare_2__pAA__xbyteA_byteA this_v, p_recordOne, p_recordTwo
     l_recordOne = 0
     l_recordTwo = 0
     l_byteArrayInputStreamOne = 0
@@ -76,85 +76,85 @@ func ScoreComparator__m_compare_2__pAA this_v, p_recordOne, p_recordTwo
     l_commonStrings = 0
     l_recordOne = p_recordOne
     l_recordTwo = p_recordTwo
-    l_byteArrayInputStreamOne = ByteArrayInputStream__new_1(l_recordOne)
-    if (jexc != 0)
-        return 0
-    ok
-    l_inputStreamOne = DataInputStream__new_1(l_byteArrayInputStreamOne)
-    if (jexc != 0)
-        return 0
-    ok
-    l_byteArrayInputStreamTwo = ByteArrayInputStream__new_1(l_recordTwo)
-    if (jexc != 0)
-        return 0
-    ok
-    l_inputStreamTwo = DataInputStream__new_1(l_byteArrayInputStreamTwo)
-    if (jexc != 0)
-        return 0
-    ok
-    l_scoreOne = 0
-    l_scoreTwo = 0
-    while 1
-        jm_readUTF_0(l_inputStreamOne)
+        l_byteArrayInputStreamOne = ByteArrayInputStream__new_1(l_recordOne)
         if (jexc != 0)
+            return 0
+        ok
+        l_inputStreamOne = DataInputStream__new_1(l_byteArrayInputStreamOne)
+        if (jexc != 0)
+            return 0
+        ok
+        l_byteArrayInputStreamTwo = ByteArrayInputStream__new_1(l_recordTwo)
+        if (jexc != 0)
+            return 0
+        ok
+        l_inputStreamTwo = DataInputStream__new_1(l_byteArrayInputStreamTwo)
+        if (jexc != 0)
+            return 0
+        ok
+        l_scoreOne = 0
+        l_scoreTwo = 0
+        while 1
+            jm_readUTF_0(l_inputStreamOne)
+            if (jexc != 0)
+                exit
+            ok
+            jm_readUTF_0(l_inputStreamTwo)
+            if (jexc != 0)
+                exit
+            ok
+            l_scoreOne = jm_readLong_0(l_inputStreamOne)
+            if (jexc != 0)
+                exit
+            ok
+            l_scoreTwo = jm_readLong_0(l_inputStreamTwo)
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_EOFException)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_9d95c2d7b3a21700")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+        but ((jexc != 0) and ((jr_catch(jcid_IOException)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_9d95c2d7b3a21700")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+        but ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_9d95c2d7b3a21700")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_readUTF_0(l_inputStreamTwo)
-        if (jexc != 0)
-            exit
-        ok
-        l_scoreOne = jm_readLong_0(l_inputStreamOne)
-        if (jexc != 0)
-            exit
-        ok
-        l_scoreTwo = jm_readLong_0(l_inputStreamTwo)
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_EOFException)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
-        if (jexc != 0)
-            return 0
-        ok
-        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_9d95c2d7b3a21700")), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    but ((jexc != 0) and ((jr_catch(jcid_IOException)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
-        if (jexc != 0)
-            return 0
-        ok
-        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_9d95c2d7b3a21700")), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    but ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_9d95c2d7b3a21700")), l_e)
-        if (jexc != 0)
-            return 0
+        if (ScoreComparator__uget_isHighestBest(this_v) != 0)
+            return jm_getHighTooLow_2__hLL(this_v, l_scoreOne, l_scoreTwo)
+        else
+            return jm_getLowTooHigh_2__hLL(this_v, l_scoreOne, l_scoreTwo)
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
-    if (ScoreComparator__uget_isHighestBest(this_v) != 0)
-        return jm_getHighTooLow_2__hLL(this_v, l_scoreOne, l_scoreTwo)
-    else
-        return jm_getLowTooHigh_2__hLL(this_v, l_scoreOne, l_scoreTwo)
-    ok
     return 0
     return 0
 func ScoreComparator__m_getHighTooLow_2__pLL this_v, p_scoreOne, p_scoreTwo
@@ -162,13 +162,13 @@ func ScoreComparator__m_getHighTooLow_2__pLL this_v, p_scoreOne, p_scoreTwo
     l_scoreTwo = 0
     l_scoreOne = p_scoreOne
     l_scoreTwo = p_scoreTwo
-    if ((l_scoreOne > l_scoreTwo) != 0)
-        return RecordComparator__sget_PRECEDES()
-    but ((l_scoreOne < l_scoreTwo) != 0)
-        return RecordComparator__sget_FOLLOWS()
-    else
-        return RecordComparator__sget_EQUIVALENT()
-    ok
+        if ((l_scoreOne > l_scoreTwo) != 0)
+            return RecordComparator__sget_PRECEDES()
+        but ((l_scoreOne < l_scoreTwo) != 0)
+            return RecordComparator__sget_FOLLOWS()
+        else
+            return RecordComparator__sget_EQUIVALENT()
+        ok
     return 0
     return 0
 func ScoreComparator__m_getLowTooHigh_2__pLL this_v, p_scoreOne, p_scoreTwo
@@ -176,13 +176,13 @@ func ScoreComparator__m_getLowTooHigh_2__pLL this_v, p_scoreOne, p_scoreTwo
     l_scoreTwo = 0
     l_scoreOne = p_scoreOne
     l_scoreTwo = p_scoreTwo
-    if ((l_scoreOne < l_scoreTwo) != 0)
-        return RecordComparator__sget_PRECEDES()
-    but ((l_scoreOne > l_scoreTwo) != 0)
-        return RecordComparator__sget_FOLLOWS()
-    else
-        return RecordComparator__sget_EQUIVALENT()
-    ok
+        if ((l_scoreOne < l_scoreTwo) != 0)
+            return RecordComparator__sget_PRECEDES()
+        but ((l_scoreOne > l_scoreTwo) != 0)
+            return RecordComparator__sget_FOLLOWS()
+        else
+            return RecordComparator__sget_EQUIVALENT()
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

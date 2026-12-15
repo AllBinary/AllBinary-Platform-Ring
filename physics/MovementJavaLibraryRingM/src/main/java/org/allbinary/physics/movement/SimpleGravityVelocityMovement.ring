@@ -35,11 +35,11 @@ func SimpleGravityVelocityMovement__initFields this_v
 func SimpleGravityVelocityMovement__init_1 this_v, p_speedBasicDecimal
     l_speedBasicDecimal = 0
     l_speedBasicDecimal = p_speedBasicDecimal
-    BasicConstantVelocityMovement__init_2(this_v, l_speedBasicDecimal, VelocityProperties__new_2(ji(jm_getUnscaled_0(l_speedBasicDecimal)), ji(jm_getUnscaled_0(l_speedBasicDecimal))))
-    if (jexc != 0)
-        return 0
-    ok
-    SimpleGravityVelocityMovement__initFields(this_v)
+        BasicConstantVelocityMovement__init_2(this_v, l_speedBasicDecimal, VelocityProperties__new_2(ji(jm_getUnscaled_0(l_speedBasicDecimal)), ji(jm_getUnscaled_0(l_speedBasicDecimal))))
+        if (jexc != 0)
+            return 0
+        ok
+        SimpleGravityVelocityMovement__initFields(this_v)
     return 0
     return 0
 func SimpleGravityVelocityMovement__new_1 p_speedBasicDecimal
@@ -52,17 +52,17 @@ func SimpleGravityVelocityMovement__new_1 p_speedBasicDecimal
     ok
     return this_v
     return 0
-func SimpleGravityVelocityMovement__m_process_1__pO this_v, p_layer
+func SimpleGravityVelocityMovement__m_process_1__pO__xAllBinaryGameLayer this_v, p_layer
     l_layer = 0
     l_layer = p_layer
-    jm_process_2__hUI(SimpleGravityVelocityMovement__uget_gravityUtil(this_v), jm_getVelocityProperties_0(this_v), jgetf_GAME_GRAVITY_VELOCITY(SimpleGravityVelocityMovement__uget_gravityUtil(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicConstantVelocityMovement__m_process_1__hO(this_v, l_layer)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_process_2__hUI(SimpleGravityVelocityMovement__uget_gravityUtil(this_v), jm_getVelocityProperties_0(this_v), jgetf_GAME_GRAVITY_VELOCITY(SimpleGravityVelocityMovement__uget_gravityUtil(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this_v, l_layer)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

@@ -36,7 +36,7 @@ func CollisionType__init_1 this_v, p_name
         return 0
     ok
     CollisionType__initFields(this_v)
-    CollisionType__uset_name(this_v, l_name)
+        CollisionType__uset_name(this_v, l_name)
     return 0
     return 0
 func CollisionType__new_1 p_name
@@ -50,7 +50,7 @@ func CollisionType__new_1 p_name
     return this_v
     return 0
 func CollisionType__m_toString_0 this_v
-    return CollisionType__uget_name(this_v)
+        return CollisionType__uget_name(this_v)
     return 0
     return 0
 

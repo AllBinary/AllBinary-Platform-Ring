@@ -34,7 +34,7 @@ func TouchButtonsPaintableFactory__init_0 this_v
     ok
     return TouchButtonsPaintableFactory__initFields(this_v)
     return 0
-func TouchButtonsPaintableFactory__new_0
+func TouchButtonsPaintableFactory__new_0 
     this_v = 0
     TouchButtonsPaintableFactory__clinit()
     this_v = jnew(jcid_TouchButtonsPaintableFactory, jsize_TouchButtonsPaintableFactory)
@@ -48,7 +48,7 @@ func TouchButtonsPaintableFactory__s_getInstance_1__pO p_basicColor
     l_basicColor = 0
     TouchButtonsPaintableFactory__clinit()
     l_basicColor = p_basicColor
-    return Paintable__new_0()
+        return Paintable__new_0()
     return 0
     return 0
 

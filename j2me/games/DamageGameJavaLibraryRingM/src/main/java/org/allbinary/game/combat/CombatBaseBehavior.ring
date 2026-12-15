@@ -49,8 +49,8 @@ func CombatBaseBehavior__init_2 this_v, p_damageableBaseBehavior, p_destroyableB
         return 0
     ok
     CombatBaseBehavior__initFields(this_v)
-    CombatBaseBehavior__uset_damageableBaseBehavior(this_v, l_damageableBaseBehavior)
-    CombatBaseBehavior__uset_destroyableBaseBehavior(this_v, l_destroyableBaseBehavior)
+        CombatBaseBehavior__uset_damageableBaseBehavior(this_v, l_damageableBaseBehavior)
+        CombatBaseBehavior__uset_destroyableBaseBehavior(this_v, l_destroyableBaseBehavior)
     return 0
     return 0
 func CombatBaseBehavior__new_2 p_damageableBaseBehavior, p_destroyableBaseBehavior
@@ -64,21 +64,21 @@ func CombatBaseBehavior__new_2 p_damageableBaseBehavior, p_destroyableBaseBehavi
     return this_v
     return 0
 func CombatBaseBehavior__m_getDamageableBaseBehavior_0 this_v
-    return CombatBaseBehavior__uget_damageableBaseBehavior(this_v)
+        return CombatBaseBehavior__uget_damageableBaseBehavior(this_v)
     return 0
     return 0
 func CombatBaseBehavior__m_getDestroyableBaseBehavior_0 this_v
-    return CombatBaseBehavior__uget_destroyableBaseBehavior(this_v)
+        return CombatBaseBehavior__uget_destroyableBaseBehavior(this_v)
     return 0
     return 0
 func CombatBaseBehavior__m_isReadyForExplosion_0 this_v
-    return CombatBaseBehavior__uget_readyForExplosion(this_v)
+        return CombatBaseBehavior__uget_readyForExplosion(this_v)
     return 0
     return 0
 func CombatBaseBehavior__m_setReadyForExplosion_1__pZ this_v, p_readyForExplosion
     l_readyForExplosion = 0
     l_readyForExplosion = p_readyForExplosion
-    CombatBaseBehavior__uset_readyForExplosion(this_v, l_readyForExplosion)
+        CombatBaseBehavior__uset_readyForExplosion(this_v, l_readyForExplosion)
     return 0
     return 0
 

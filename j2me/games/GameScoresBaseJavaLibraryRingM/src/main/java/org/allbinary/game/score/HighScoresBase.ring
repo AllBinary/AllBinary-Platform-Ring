@@ -40,7 +40,7 @@ func HighScoresBase__init_0 this_v
     HighScoresBase__initFields(this_v)
     return 0
     return 0
-func HighScoresBase__new_0
+func HighScoresBase__new_0 
     this_v = 0
     HighScoresBase__clinit()
     this_v = jnew(jcid_HighScoresBase, jsize_HighScoresBase)
@@ -50,35 +50,35 @@ func HighScoresBase__new_0
     ok
     return this_v
     return 0
-func HighScoresBase__m_fetchHighScores_2__pOO this_v, p_gameInfo, p_highScoresResultsListener
+func HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener this_v, p_gameInfo, p_highScoresResultsListener
     l_gameInfo = 0
     l_highScoresResultsListener = 0
     l_gameInfo = p_gameInfo
     l_highScoresResultsListener = p_highScoresResultsListener
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func HighScoresBase__m_fetchHighScoresPreload_3__pOOZ this_v, p_gameInfo, p_highScoresResultsListener, p_preload
+func HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean this_v, p_gameInfo, p_highScoresResultsListener, p_preload
     l_gameInfo = 0
     l_highScoresResultsListener = 0
     l_preload = 0
     l_gameInfo = p_gameInfo
     l_highScoresResultsListener = p_highScoresResultsListener
     l_preload = p_preload
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func HighScoresBase__m_createHighScoresHelper_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

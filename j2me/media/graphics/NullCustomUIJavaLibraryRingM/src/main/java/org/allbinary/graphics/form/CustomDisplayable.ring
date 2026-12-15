@@ -20,7 +20,7 @@ func CustomDisplayable__init_0 this_v
     ok
     return CustomDisplayable__initFields(this_v)
     return 0
-func CustomDisplayable__new_0
+func CustomDisplayable__new_0 
     this_v = 0
     CustomDisplayable__clinit()
     this_v = jnew(jcid_CustomDisplayable, jsize_CustomDisplayable)

@@ -40,22 +40,22 @@ func NoSound__initFields this_v
     return 0
 func NoSound__s_getInstance_0
     NoSound__clinit()
-    return NoSound__sget_instance()
+        return NoSound__sget_instance()
     return 0
     return 0
 func NoSound__init_0 this_v
-    Sound__init_1(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    NoSound__initFields(this_v)
-    jm_setPlayerP_1__hU(this_v, NoPlayer__sget_NO_PLAYER())
-    if (jexc != 0)
-        return 0
-    ok
+        Sound__init_1(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        NoSound__initFields(this_v)
+        jm_setPlayerP_1__hU(this_v, NoPlayer__sget_NO_PLAYER())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func NoSound__new_0
+func NoSound__new_0 
     this_v = 0
     NoSound__clinit()
     this_v = jnew(jcid_NoSound, jsize_NoSound)

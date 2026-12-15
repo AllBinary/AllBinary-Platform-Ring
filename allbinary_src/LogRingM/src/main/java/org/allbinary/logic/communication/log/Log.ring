@@ -46,10 +46,10 @@ func Log__init_4 this_v, p_specialMessage, p_anyType, p_functionName, p_exceptio
         return 0
     ok
     Log__initFields(this_v)
-    Log__uset_specialMessage(this_v, l_specialMessage)
-    Log__uset_anyType(this_v, l_anyType)
-    Log__uset_functionName(this_v, l_functionName)
-    Log__uset_exception(this_v, l_exception)
+        Log__uset_specialMessage(this_v, l_specialMessage)
+        Log__uset_anyType(this_v, l_anyType)
+        Log__uset_functionName(this_v, l_functionName)
+        Log__uset_exception(this_v, l_exception)
     return 0
     return 0
 func Log__new_4 p_specialMessage, p_anyType, p_functionName, p_exception
@@ -63,39 +63,39 @@ func Log__new_4 p_specialMessage, p_anyType, p_functionName, p_exception
     return this_v
     return 0
 func Log__m_getSpecialMessage_0 this_v
-    return Log__uget_specialMessage(this_v)
+        return Log__uget_specialMessage(this_v)
     return 0
     return 0
 func Log__m_getObject_0 this_v
-    return Log__uget_anyType(this_v)
+        return Log__uget_anyType(this_v)
     return 0
     return 0
 func Log__m_getFunctionName_0 this_v
-    return Log__uget_functionName(this_v)
+        return Log__uget_functionName(this_v)
     return 0
     return 0
 func Log__m_getThrowable_0 this_v
-    return Log__uget_exception(this_v)
+        return Log__uget_exception(this_v)
     return 0
     return 0
 func Log__m_toString_0 this_v
     l_className = 0
     l_clazz = 0
-    l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_clazz = jr_classNameOf(Log__uget_anyType(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_getName_0(l_clazz) != 0) != 0)
-        l_className = jm_getName_0(l_clazz)
+        l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0())
         if (jexc != 0)
             return 0
         ok
-    ok
-    return jm_get_4__hSSSO(Log__uget_logFormatUtil(this_v), l_className, Log__uget_functionName(this_v), Log__uget_specialMessage(this_v), Log__uget_exception(this_v))
+        l_clazz = jr_classNameOf(Log__uget_anyType(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((jm_getName_0(l_clazz) != 0) != 0)
+            l_className = jm_getName_0(l_clazz)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        return jm_get_4__hSSSO(Log__uget_logFormatUtil(this_v), l_className, Log__uget_functionName(this_v), Log__uget_specialMessage(this_v), Log__uget_exception(this_v))
     return 0
     return 0
 

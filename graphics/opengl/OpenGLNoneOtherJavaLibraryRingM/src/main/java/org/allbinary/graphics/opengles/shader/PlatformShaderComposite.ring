@@ -42,11 +42,11 @@ func PlatformShaderComposite__init_7 this_v, p_requiresOpenGLVersion, p_shaderAr
     l_modelViewProjection = p_modelViewProjection
     l_colorOpenGLProcessor = p_colorOpenGLProcessor
     l_vertexOpenGLProcessor = p_vertexOpenGLProcessor
-    ShaderComposite__init_8(this_v, l_requiresOpenGLVersion, l_shaderArray, l_compositeShaderUpdater, l_shaderInitializer, l_modelViewProjection, l_colorOpenGLProcessor, l_vertexOpenGLProcessor, NullOpenGLProcessorFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    PlatformShaderComposite__initFields(this_v)
+        ShaderComposite__init_8(this_v, l_requiresOpenGLVersion, l_shaderArray, l_compositeShaderUpdater, l_shaderInitializer, l_modelViewProjection, l_colorOpenGLProcessor, l_vertexOpenGLProcessor, NullOpenGLProcessorFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        PlatformShaderComposite__initFields(this_v)
     return 0
     return 0
 func PlatformShaderComposite__new_7 p_requiresOpenGLVersion, p_shaderArray, p_compositeShaderUpdater, p_shaderInitializer, p_modelViewProjection, p_colorOpenGLProcessor, p_vertexOpenGLProcessor

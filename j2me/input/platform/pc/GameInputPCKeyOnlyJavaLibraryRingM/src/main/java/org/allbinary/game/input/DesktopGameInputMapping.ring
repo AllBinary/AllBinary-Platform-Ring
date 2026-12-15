@@ -34,7 +34,7 @@ func DesktopGameInputMapping__init_0 this_v
     ok
     return DesktopGameInputMapping__initFields(this_v)
     return 0
-func DesktopGameInputMapping__new_0
+func DesktopGameInputMapping__new_0 
     this_v = 0
     DesktopGameInputMapping__clinit()
     this_v = jnew(jcid_DesktopGameInputMapping, jsize_DesktopGameInputMapping)
@@ -45,7 +45,7 @@ func DesktopGameInputMapping__new_0
     return this_v
     return 0
 func DesktopGameInputMapping__m_getDefault_0 this_v
-    return jm_getInputMapping_0(DesktopDefaultGameInputMapping__new_0())
+        return jm_getInputMapping_0(DesktopDefaultGameInputMapping__new_0())
     return 0
     return 0
 

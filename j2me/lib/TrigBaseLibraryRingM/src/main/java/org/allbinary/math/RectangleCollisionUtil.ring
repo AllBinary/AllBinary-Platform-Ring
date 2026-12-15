@@ -40,7 +40,7 @@ func RectangleCollisionUtil__initFields this_v
     return 0
 func RectangleCollisionUtil__s_getInstance_0
     RectangleCollisionUtil__clinit()
-    return RectangleCollisionUtil__sget_instance()
+        return RectangleCollisionUtil__sget_instance()
     return 0
     return 0
 func RectangleCollisionUtil__init_0 this_v
@@ -51,7 +51,7 @@ func RectangleCollisionUtil__init_0 this_v
     RectangleCollisionUtil__initFields(this_v)
     return 0
     return 0
-func RectangleCollisionUtil__new_0
+func RectangleCollisionUtil__new_0 
     this_v = 0
     RectangleCollisionUtil__clinit()
     this_v = jnew(jcid_RectangleCollisionUtil, jsize_RectangleCollisionUtil)
@@ -78,11 +78,11 @@ func RectangleCollisionUtil__m_isCollision_8__pIIIIIIII this_v, p_rectX1, p_rect
     l_rect2Y1 = p_rect2Y1
     l_rect2X2 = p_rect2X2
     l_rect2Y2 = p_rect2Y2
-    if ((((((((l_rect2X1 >= l_rectX2) != 0) or ((l_rect2Y1 >= l_rectY2) != 0)) != 0) or ((l_rect2X2 <= l_rectX1) != 0)) != 0) or ((l_rect2Y2 <= l_rectY1) != 0)) != 0)
-        return 0
-    else
-        return 1
-    ok
+        if ((((((((l_rect2X1 >= l_rectX2) != 0) or ((l_rect2Y1 >= l_rectY2) != 0)) != 0) or ((l_rect2X2 <= l_rectX1) != 0)) != 0) or ((l_rect2Y2 <= l_rectY1) != 0)) != 0)
+            return 0
+        else
+            return 1
+        ok
     return 0
     return 0
 func RectangleCollisionUtil__m_isInside_6__pIIIIII this_v, p_rectX1, p_rectY1, p_rectX2, p_rectY2, p_x, p_y
@@ -98,11 +98,11 @@ func RectangleCollisionUtil__m_isInside_6__pIIIIII this_v, p_rectX1, p_rectY1, p
     l_rectY2 = p_rectY2
     l_x = p_x
     l_y = p_y
-    if ((((((((l_x >= l_rectX2) != 0) or ((l_y >= l_rectY2) != 0)) != 0) or ((l_x <= l_rectX1) != 0)) != 0) or ((l_y <= l_rectY1) != 0)) != 0)
-        return 0
-    else
-        return 1
-    ok
+        if ((((((((l_x >= l_rectX2) != 0) or ((l_y >= l_rectY2) != 0)) != 0) or ((l_x <= l_rectX1) != 0)) != 0) or ((l_y <= l_rectY1) != 0)) != 0)
+            return 0
+        else
+            return 1
+        ok
     return 0
     return 0
 

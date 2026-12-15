@@ -36,7 +36,7 @@ func GameCanvasPaintHelper__init_1 this_v, p_gameCanvas
         return 0
     ok
     GameCanvasPaintHelper__initFields(this_v)
-    GameCanvasPaintHelper__uset_gameCanvas(this_v, l_gameCanvas)
+        GameCanvasPaintHelper__uset_gameCanvas(this_v, l_gameCanvas)
     return 0
     return 0
 func GameCanvasPaintHelper__new_1 p_gameCanvas
@@ -52,13 +52,13 @@ func GameCanvasPaintHelper__new_1 p_gameCanvas
 func GameCanvasPaintHelper__m_process_0 this_v
     return 0
     return 0
-func GameCanvasPaintHelper__m_paint_1__pO this_v, p_graphics
+func GameCanvasPaintHelper__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_draw_1__hO(GameCanvasPaintHelper__uget_gameCanvas(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_draw_1__hO__xGraphics(GameCanvasPaintHelper__uget_gameCanvas(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

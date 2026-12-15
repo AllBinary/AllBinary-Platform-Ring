@@ -35,11 +35,11 @@ func ABCustomGaugeItem__init_5 this_v, p_label, p_maxValue, p_initialValue, p_ba
     l_initialValue = p_initialValue
     l_backgroundBasicColor = p_backgroundBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-    ABCustomItem__init_3(this_v, l_label, l_backgroundBasicColor, l_foregroundBasicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    ABCustomGaugeItem__initFields(this_v)
+        ABCustomItem__init_3(this_v, l_label, l_backgroundBasicColor, l_foregroundBasicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        ABCustomGaugeItem__initFields(this_v)
     return 0
     return 0
 func ABCustomGaugeItem__new_5 p_label, p_maxValue, p_initialValue, p_backgroundBasicColor, p_foregroundBasicColor

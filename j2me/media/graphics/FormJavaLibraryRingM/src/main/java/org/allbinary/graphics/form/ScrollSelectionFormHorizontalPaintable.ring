@@ -36,7 +36,7 @@ func ScrollSelectionFormHorizontalPaintable__init_1 this_v, p_scrollSelectionFor
         return 0
     ok
     ScrollSelectionFormHorizontalPaintable__initFields(this_v)
-    ScrollSelectionFormHorizontalPaintable__uset_scrollSelectionForm(this_v, l_scrollSelectionForm)
+        ScrollSelectionFormHorizontalPaintable__uset_scrollSelectionForm(this_v, l_scrollSelectionForm)
     return 0
     return 0
 func ScrollSelectionFormHorizontalPaintable__new_1 p_scrollSelectionForm
@@ -49,7 +49,7 @@ func ScrollSelectionFormHorizontalPaintable__new_1 p_scrollSelectionForm
     ok
     return this_v
     return 0
-func ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII this_v, p_graphics, p_index, p_item, p_dx, p_dy
+func ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int this_v, p_graphics, p_index, p_item, p_dx, p_dy
     l_graphics = 0
     l_index = 0
     l_item = 0
@@ -60,7 +60,7 @@ func ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII this_v, p_graphic
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    return jm_paintItemHorizontal_5__hOIOII(ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm(this_v), l_graphics, l_index, l_item, l_dx, l_dy)
+        return jm_paintItemHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm(this_v), l_graphics, l_index, l_item, l_dx, l_dy)
     return 0
     return 0
 

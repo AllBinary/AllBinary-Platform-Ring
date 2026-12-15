@@ -54,7 +54,7 @@ func MakeCountedPartsSingletonArrayFactory__init_0 this_v
     ok
     return MakeCountedPartsSingletonArrayFactory__initFields(this_v)
     return 0
-func MakeCountedPartsSingletonArrayFactory__new_0
+func MakeCountedPartsSingletonArrayFactory__new_0 
     this_v = 0
     MakeCountedPartsSingletonArrayFactory__clinit()
     this_v = jnew(jcid_MakeCountedPartsSingletonArrayFactory, jsize_MakeCountedPartsSingletonArrayFactory)
@@ -66,10 +66,10 @@ func MakeCountedPartsSingletonArrayFactory__new_0
     return 0
 func MakeCountedPartsSingletonArrayFactory__s_getInstance_0
     MakeCountedPartsSingletonArrayFactory__clinit()
-    return MakeCountedPartsSingletonArrayFactory__sget_instance()
+        return MakeCountedPartsSingletonArrayFactory__sget_instance()
     return 0
     return 0
-func MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA this_v, p_partInterfaceArray
+func MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA this_v, p_partInterfaceArray
     l_partInterfaceArray = 0
     l_index = 0
     jfirst_N69594 = 0
@@ -83,111 +83,111 @@ func MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA this_v, p_partInt
     l_newSize = 0
     jfirst_N70449 = 0
     l_partInterfaceArray = p_partInterfaceArray
-    MakeCountedPartsSingletonArrayFactory__uset_list(this_v, BasicArrayListD__new_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N69594 = 1
-    while 1
-        if (not (jfirst_N69594 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N69594 = 0
-        if (not ((l_index < jr_alen(l_partInterfaceArray)) != 0))
-            exit
-        ok
-        jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this_v), jr_aget(l_partInterfaceArray, l_index))
+        MakeCountedPartsSingletonArrayFactory__uset_list(this_v, BasicArrayListD__new_0())
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    l_countedBasicArrayList = jm_getList_0(CountedPickedUpLayerInterfaceFactoryPool__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_layerInterfaceFactoryInterface = 0
-    l_size = jm_size_0(l_countedBasicArrayList)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N69846 = 1
-    while 1
-        if (not (jfirst_N69846 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N69846 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_layerInterfaceFactoryInterface = jr_aget(jgetf_objectArray(l_countedBasicArrayList), l_index)
+        l_index = 0
+        jfirst_N69594 = 1
+        while 1
+            if (not (jfirst_N69594 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N69594 = 0
+            if (not ((l_index < jr_alen(l_partInterfaceArray)) != 0))
+                exit
+            ok
+            jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this_v), jr_aget(l_partInterfaceArray, l_index))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this_v), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
+        l_countedBasicArrayList = jm_getList_0(CountedPickedUpLayerInterfaceFactoryPool__s_getInstance_0())
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_8e236bce36c08e21")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jm_size_0(MakeCountedPartsSingletonArrayFactory__uget_list(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4a326371876c679c")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_countedBasicArrayList))
-    if (jexc != 0)
-        return 0
-    ok
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(MakeCountedPartsSingletonArrayFactory__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jgetf_GET_INSTANCE(l_commonStrings))
-    if (jexc != 0)
-        return 0
-    ok
-    l_newPartInterfaceArray = jr_newArray(jm_size_0(MakeCountedPartsSingletonArrayFactory__uget_list(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_newSize = jr_alen(l_newPartInterfaceArray)
-    l_index = 0
-    jfirst_N70449 = 1
-    while 1
-        if (not (jfirst_N70449 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N70449 = 0
-        if (not ((l_index < l_newSize) != 0))
-            exit
-        ok
-        jr_aset(l_newPartInterfaceArray, l_index, jm_get_1__hI(MakeCountedPartsSingletonArrayFactory__uget_list(this_v), l_index))
+        l_layerInterfaceFactoryInterface = 0
+        l_size = jm_size_0(l_countedBasicArrayList)
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_newPartInterfaceArray
+        l_index = 0
+        jfirst_N69846 = 1
+        while 1
+            if (not (jfirst_N69846 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N69846 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_layerInterfaceFactoryInterface = jr_aget(jgetf_objectArray(l_countedBasicArrayList), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            jm_add_1__hO__xCountedLayerInterfaceFactoryPart(MakeCountedPartsSingletonArrayFactory__uget_list(this_v), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_8e236bce36c08e21")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(MakeCountedPartsSingletonArrayFactory__uget_list(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4a326371876c679c")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_countedBasicArrayList))
+        if (jexc != 0)
+            return 0
+        ok
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(MakeCountedPartsSingletonArrayFactory__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jgetf_GET_INSTANCE(l_commonStrings))
+        if (jexc != 0)
+            return 0
+        ok
+        l_newPartInterfaceArray = jr_newArray(jm_size_0(MakeCountedPartsSingletonArrayFactory__uget_list(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_newSize = jr_alen(l_newPartInterfaceArray)
+        l_index = 0
+        jfirst_N70449 = 1
+        while 1
+            if (not (jfirst_N70449 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N70449 = 0
+            if (not ((l_index < l_newSize) != 0))
+                exit
+            ok
+            jr_aset(l_newPartInterfaceArray, l_index, jm_get_1__hI(MakeCountedPartsSingletonArrayFactory__uget_list(this_v), l_index))
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        return l_newPartInterfaceArray
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

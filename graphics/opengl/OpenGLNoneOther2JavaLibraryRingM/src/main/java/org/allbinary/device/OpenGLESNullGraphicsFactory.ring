@@ -31,7 +31,7 @@ func OpenGLESNullGraphicsFactory__init_0 this_v
     ok
     return OpenGLESNullGraphicsFactory__initFields(this_v)
     return 0
-func OpenGLESNullGraphicsFactory__new_0
+func OpenGLESNullGraphicsFactory__new_0 
     this_v = 0
     OpenGLESNullGraphicsFactory__clinit()
     this_v = jnew(jcid_OpenGLESNullGraphicsFactory, jsize_OpenGLESNullGraphicsFactory)
@@ -43,7 +43,7 @@ func OpenGLESNullGraphicsFactory__new_0
     return 0
 func OpenGLESNullGraphicsFactory__s_getInstance_0
     OpenGLESNullGraphicsFactory__clinit()
-    return OpenGLESNullGraphicsFactory__sget_instance()
+        return OpenGLESNullGraphicsFactory__sget_instance()
     return 0
     return 0
 

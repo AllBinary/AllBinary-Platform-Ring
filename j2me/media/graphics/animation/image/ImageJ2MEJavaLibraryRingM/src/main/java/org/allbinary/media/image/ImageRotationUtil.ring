@@ -45,7 +45,7 @@ func ImageRotationUtil__initFields this_v
     return 0
 func ImageRotationUtil__s_getInstance_0
     ImageRotationUtil__clinit()
-    return ImageRotationUtil__sget_instance()
+        return ImageRotationUtil__sget_instance()
     return 0
     return 0
 func ImageRotationUtil__init_0 this_v
@@ -56,7 +56,7 @@ func ImageRotationUtil__init_0 this_v
     ImageRotationUtil__initFields(this_v)
     return 0
     return 0
-func ImageRotationUtil__new_0
+func ImageRotationUtil__new_0 
     this_v = 0
     ImageRotationUtil__clinit()
     this_v = jnew(jcid_ImageRotationUtil, jsize_ImageRotationUtil)
@@ -66,12 +66,12 @@ func ImageRotationUtil__new_0
     ok
     return this_v
     return 0
-func ImageRotationUtil__m_createRotatedImage_2__pOI this_v, p_originalImage, p_rotationInDegrees
+func ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int this_v, p_originalImage, p_rotationInDegrees
     l_originalImage = 0
     l_rotationInDegrees = 0
     l_originalImage = p_originalImage
     l_rotationInDegrees = p_rotationInDegrees
-    return l_originalImage
+        return l_originalImage
     return 0
     return 0
 

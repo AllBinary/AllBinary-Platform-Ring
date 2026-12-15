@@ -37,11 +37,11 @@ func CommonGameInitialization__init_2 this_v, p_resourceInitializationArray, p_p
     l_portion = 0
     l_resourceInitializationArray = p_resourceInitializationArray
     l_portion = p_portion
-    BaseGameInitialization__init_2(this_v, l_resourceInitializationArray, l_portion)
-    if (jexc != 0)
-        return 0
-    ok
-    CommonGameInitialization__initFields(this_v)
+        BaseGameInitialization__init_2(this_v, l_resourceInitializationArray, l_portion)
+        if (jexc != 0)
+            return 0
+        ok
+        CommonGameInitialization__initFields(this_v)
     return 0
     return 0
 func CommonGameInitialization__new_2 p_resourceInitializationArray, p_portion
@@ -54,7 +54,7 @@ func CommonGameInitialization__new_2 p_resourceInitializationArray, p_portion
     ok
     return this_v
     return 0
-func CommonGameInitialization__m_init_3__pOOI this_v, p_abeClientInformation, p_commandListener, p_level
+func CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int this_v, p_abeClientInformation, p_commandListener, p_level
     l_abeClientInformation = 0
     l_commandListener = 0
     l_level = 0
@@ -63,67 +63,67 @@ func CommonGameInitialization__m_init_3__pOOI this_v, p_abeClientInformation, p_
     l_abeClientInformation = p_abeClientInformation
     l_commandListener = p_commandListener
     l_level = p_level
-    BaseGameInitialization__m_init_3__hOOI(this_v, l_abeClientInformation, l_commandListener, l_level)
-    if (jexc != 0)
-        return 0
-    ok
-    l_resourceLoadingLevelFactory = ResourceLoadingLevelFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if ((((not (jm_isGameInitialized_0(this_v) != 0)) != 0) and ((l_level = jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))) != 0)) != 0)
-        jm_setGameInitialized_1__hZ(this_v, 1)
+        BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int(this_v, l_abeClientInformation, l_commandListener, l_level)
         if (jexc != 0)
             return 0
         ok
-        l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
+        l_resourceLoadingLevelFactory = ResourceLoadingLevelFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_init_0(SmallIntegerSingletonFactory__s_getInstance_0())
+        if ((((not (jm_isGameInitialized_0(this_v) != 0)) != 0) and ((l_level = jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))) != 0)) != 0)
+            jm_setGameInitialized_1__hZ(this_v, 1)
+            if (jexc != 0)
+                return 0
+            ok
+            l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_init_0(SmallIntegerSingletonFactory__s_getInstance_0())
+            if (jexc != 0)
+                return 0
+            ok
+            jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit("jls_c4e30f2ecff2c9bb")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_init_0(PointFactory__s_getInstance_0())
+            if (jexc != 0)
+                return 0
+            ok
+            jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit("jls_2cc359cb8de97ccc")))
+            if (jexc != 0)
+                return 0
+            ok
+            AngleFactory__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit("jls_95823572e0a6d668")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_initGame_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_init_0(jr_aget(CommonGameInitialization__uget_resourceInitializationArray(this_v), CommonGameInitialization__uget_GAME_RESOURCES(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        BaseGameInitialization__m_resourceInitialization_1__hI(this_v, l_level)
         if (jexc != 0)
             return 0
         ok
-        jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit("jls_c4e30f2ecff2c9bb")))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_init_0(PointFactory__s_getInstance_0())
-        if (jexc != 0)
-            return 0
-        ok
-        jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit("jls_2cc359cb8de97ccc")))
-        if (jexc != 0)
-            return 0
-        ok
-        AngleFactory__s_getInstance_0()
-        if (jexc != 0)
-            return 0
-        ok
-        jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit("jls_95823572e0a6d668")))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_initGame_0(this_v)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_init_0(jr_aget(CommonGameInitialization__uget_resourceInitializationArray(this_v), CommonGameInitialization__uget_GAME_RESOURCES(this_v)))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    BaseGameInitialization__m_resourceInitialization_1__hI(this_v, l_level)
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func CommonGameInitialization__m_initGame_0 this_v
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonGameInitialization__uget_commonStrings(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonGameInitialization__uget_commonStrings(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

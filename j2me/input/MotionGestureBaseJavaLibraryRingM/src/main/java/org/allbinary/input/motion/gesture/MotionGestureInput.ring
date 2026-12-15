@@ -33,19 +33,19 @@ func MotionGestureInput__init_2 this_v, p_id, p_name
     l_inputFactory = 0
     l_id = p_id
     l_name = p_name
-    Input__init_2(this_v, l_id, l_name)
-    if (jexc != 0)
-        return 0
-    ok
-    MotionGestureInput__initFields(this_v)
-    l_inputFactory = InputFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_2__hIO(l_inputFactory, jm_getId_0(this_v), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        Input__init_2(this_v, l_id, l_name)
+        if (jexc != 0)
+            return 0
+        ok
+        MotionGestureInput__initFields(this_v)
+        l_inputFactory = InputFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_2__hIO(l_inputFactory, jm_getId_0(this_v), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func MotionGestureInput__new_2 p_id, p_name

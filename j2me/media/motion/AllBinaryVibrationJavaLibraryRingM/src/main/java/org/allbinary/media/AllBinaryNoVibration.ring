@@ -45,7 +45,7 @@ func AllBinaryNoVibration__init_0 this_v
     ok
     return AllBinaryNoVibration__initFields(this_v)
     return 0
-func AllBinaryNoVibration__new_0
+func AllBinaryNoVibration__new_0 
     this_v = 0
     AllBinaryNoVibration__clinit()
     this_v = jnew(jcid_AllBinaryNoVibration, jsize_AllBinaryNoVibration)

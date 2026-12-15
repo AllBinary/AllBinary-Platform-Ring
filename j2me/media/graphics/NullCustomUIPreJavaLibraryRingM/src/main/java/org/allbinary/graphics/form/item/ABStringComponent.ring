@@ -25,7 +25,7 @@ func ABStringComponent__initFields this_v
     return 0
     return 0
 func ABStringComponent__m_getBackgroundBasicColor_0 this_v
-    return jgetf_WHITE(BasicColorFactory__s_getInstance_0())
+        return jgetf_WHITE(BasicColorFactory__s_getInstance_0())
     return 0
     return 0
 func ABStringComponent__init_2 this_v, p_backgroundBasicColor, p_foregroundBasicColor
@@ -51,10 +51,10 @@ func ABStringComponent__new_2 p_backgroundBasicColor, p_foregroundBasicColor
     return this_v
     return 0
 func ABStringComponent__m_getForegroundBasicColor_0 this_v
-    return jgetf_WHITE(BasicColorFactory__s_getInstance_0())
+        return jgetf_WHITE(BasicColorFactory__s_getInstance_0())
     return 0
     return 0
-func ABStringComponent__m_setForegroundBasicColor_1__pO this_v, p_foregroundBasicColor
+func ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor this_v, p_foregroundBasicColor
     l_foregroundBasicColor = 0
     l_foregroundBasicColor = p_foregroundBasicColor
     return 0

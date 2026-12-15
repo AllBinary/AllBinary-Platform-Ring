@@ -55,7 +55,7 @@ func NullRotationAnimationFactory__init_0 this_v
     NullRotationAnimationFactory__initFields(this_v)
     return 0
     return 0
-func NullRotationAnimationFactory__new_0
+func NullRotationAnimationFactory__new_0 
     this_v = 0
     NullRotationAnimationFactory__clinit()
     this_v = jnew(jcid_NullRotationAnimationFactory, jsize_NullRotationAnimationFactory)
@@ -67,22 +67,22 @@ func NullRotationAnimationFactory__new_0
     return 0
 func NullRotationAnimationFactory__s_getFactoryInstance_0
     NullRotationAnimationFactory__clinit()
-    return NullRotationAnimationFactory__sget_NULL_ROTATION_ANIMATION_FACTORY()
+        return NullRotationAnimationFactory__sget_NULL_ROTATION_ANIMATION_FACTORY()
     return 0
     return 0
 func NullRotationAnimationFactory__m_getInstance_1__pI this_v, p_instanceId
     l_instanceId = 0
     l_instanceId = p_instanceId
-    return NullRotationAnimationFactory__uget_NULL_ANIMATION(this_v)
+        return NullRotationAnimationFactory__uget_NULL_ANIMATION(this_v)
     return 0
     return 0
-func NullRotationAnimationFactory__m_getInstanceAnimation_1__pO this_v, p_animationInterface
+func NullRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation this_v, p_animationInterface
     l_animationInterface = 0
     l_animationInterface = p_animationInterface
-    return NullRotationAnimationFactory__uget_NULL_ANIMATION(this_v)
+        return NullRotationAnimationFactory__uget_NULL_ANIMATION(this_v)
     return 0
     return 0
-func NullRotationAnimationFactory__m_setInitialScale_1__pO this_v, p_scaleProperties
+func NullRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties this_v, p_scaleProperties
     l_scaleProperties = 0
     l_scaleProperties = p_scaleProperties
     return 0

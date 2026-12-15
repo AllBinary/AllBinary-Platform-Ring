@@ -33,12 +33,12 @@ func ImmutableBasicArrayList__init_2 this_v, p_name, p_size
     l_size = 0
     l_name = p_name
     l_size = p_size
-    BasicArrayListS__init_1(this_v, l_size)
-    if (jexc != 0)
-        return 0
-    ok
-    ImmutableBasicArrayList__initFields(this_v)
-    ImmutableBasicArrayList__uset_name(this_v, l_name)
+        BasicArrayListS__init_1(this_v, l_size)
+        if (jexc != 0)
+            return 0
+        ok
+        ImmutableBasicArrayList__initFields(this_v)
+        ImmutableBasicArrayList__uset_name(this_v, l_name)
     return 0
     return 0
 func ImmutableBasicArrayList__new_2 p_name, p_size
@@ -51,29 +51,29 @@ func ImmutableBasicArrayList__new_2 p_name, p_size
     ok
     return this_v
     return 0
-func ImmutableBasicArrayList__m_add_1__pO this_v, p_e
+func ImmutableBasicArrayList__m_add_1__pO__xAny this_v, p_e
     l_e = 0
     l_e = p_e
-    ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this_v), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    return 1
+        ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this_v), this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        return 1
     return 0
     return 0
-func ImmutableBasicArrayList__m_addAt_2__pIO this_v, p_index, p_element
+func ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any this_v, p_index, p_element
     l_index = 0
     l_element = 0
     l_index = p_index
     l_element = p_element
-    ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this_v), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this_v), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func ImmutableBasicArrayList__m_toString_0 this_v
-    return ImmutableBasicArrayList__uget_name(this_v)
+        return ImmutableBasicArrayList__uget_name(this_v)
     return 0
     return 0
 

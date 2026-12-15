@@ -45,21 +45,21 @@ func LifePickedUpLayerInterfaceFactory__initFields this_v
     return 0
 func LifePickedUpLayerInterfaceFactory__s_init_0
     LifePickedUpLayerInterfaceFactory__clinit()
-    LifePickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(LifePickedUpLayerInterfaceFactory__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        LifePickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(LifePickedUpLayerInterfaceFactory__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LifePickedUpLayerInterfaceFactory__init_0 this_v
-    PickedUpLayerInterfaceFactory__init_3(this_v, jgetf_LIFE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LifeResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LifeResources__s_getInstance_0())), 0))
-    if (jexc != 0)
-        return 0
-    ok
-    LifePickedUpLayerInterfaceFactory__initFields(this_v)
+        PickedUpLayerInterfaceFactory__init_3(this_v, jgetf_LIFE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LifeResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LifeResources__s_getInstance_0())), 0))
+        if (jexc != 0)
+            return 0
+        ok
+        LifePickedUpLayerInterfaceFactory__initFields(this_v)
     return 0
     return 0
-func LifePickedUpLayerInterfaceFactory__new_0
+func LifePickedUpLayerInterfaceFactory__new_0 
     this_v = 0
     LifePickedUpLayerInterfaceFactory__clinit()
     this_v = jnew(jcid_LifePickedUpLayerInterfaceFactory, jsize_LifePickedUpLayerInterfaceFactory)
@@ -70,21 +70,21 @@ func LifePickedUpLayerInterfaceFactory__new_0
     return this_v
     return 0
 func LifePickedUpLayerInterfaceFactory__m_getTotal_0 this_v
-    return 1
+        return 1
     return 0
     return 0
 func LifePickedUpLayerInterfaceFactory__s_getInstance_0
     LifePickedUpLayerInterfaceFactory__clinit()
-    return LifePickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface()
+        return LifePickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface()
     return 0
     return 0
-func LifePickedUpLayerInterfaceFactory__m_process_1__pO this_v, p_sourceLayerInterface
+func LifePickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer this_v, p_sourceLayerInterface
     l_sourceLayerInterface = 0
     l_sourceLayerInterface = p_sourceLayerInterface
-    jm_visit_1__hO(LifePickedUpLayerInterfaceFactory__uget_pool(this_v), l_sourceLayerInterface)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_visit_1__hO__xAllBinaryLayer(LifePickedUpLayerInterfaceFactory__uget_pool(this_v), l_sourceLayerInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

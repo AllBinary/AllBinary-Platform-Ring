@@ -50,7 +50,7 @@ func CharArrayFactory__init_0 this_v
     ok
     return CharArrayFactory__initFields(this_v)
     return 0
-func CharArrayFactory__new_0
+func CharArrayFactory__new_0 
     this_v = 0
     CharArrayFactory__clinit()
     this_v = jnew(jcid_CharArrayFactory, jsize_CharArrayFactory)
@@ -62,11 +62,11 @@ func CharArrayFactory__new_0
     return 0
 func CharArrayFactory__s_getInstance_0
     CharArrayFactory__clinit()
-    return CharArrayFactory__sget_instance()
+        return CharArrayFactory__sget_instance()
     return 0
     return 0
 func CharArrayFactory__m_getZeroCharArray_0 this_v
-    return CharArrayFactory__uget_zeroCharArray(this_v)
+        return CharArrayFactory__uget_zeroCharArray(this_v)
     return 0
     return 0
 

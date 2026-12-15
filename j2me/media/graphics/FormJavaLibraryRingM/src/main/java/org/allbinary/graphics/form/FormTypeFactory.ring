@@ -66,7 +66,7 @@ func FormTypeFactory__init_0 this_v
     ok
     return FormTypeFactory__initFields(this_v)
     return 0
-func FormTypeFactory__new_0
+func FormTypeFactory__new_0 
     this_v = 0
     FormTypeFactory__clinit()
     this_v = jnew(jcid_FormTypeFactory, jsize_FormTypeFactory)
@@ -78,23 +78,23 @@ func FormTypeFactory__new_0
     return 0
 func FormTypeFactory__s_getInstance_0
     FormTypeFactory__clinit()
-    return FormTypeFactory__sget_instance()
+        return FormTypeFactory__sget_instance()
     return 0
     return 0
 func FormTypeFactory__m_getFormType_0 this_v
     l_displayInfo = 0
     l_formType = 0
-    l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_formType = 0
-    if (jm_isPortrait_0(l_displayInfo) != 0)
-        l_formType = FormTypeFactory__uget_VERTICAL_CENTER_FORM(this_v)
-    else
-        l_formType = FormTypeFactory__uget_HORIZONTAL_FORM(this_v)
-    ok
-    return l_formType
+        l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_formType = 0
+        if (jm_isPortrait_0(l_displayInfo) != 0)
+            l_formType = FormTypeFactory__uget_VERTICAL_CENTER_FORM(this_v)
+        else
+            l_formType = FormTypeFactory__uget_HORIZONTAL_FORM(this_v)
+        ok
+        return l_formType
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

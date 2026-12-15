@@ -65,7 +65,7 @@ func CharacterSetData__initFields this_v
     return 0
 func CharacterSetData__s_getInstance_0
     CharacterSetData__clinit()
-    return CharacterSetData__sget_instance()
+        return CharacterSetData__sget_instance()
     return 0
     return 0
 func CharacterSetData__init_0 this_v
@@ -76,7 +76,7 @@ func CharacterSetData__init_0 this_v
     CharacterSetData__initFields(this_v)
     return 0
     return 0
-func CharacterSetData__new_0
+func CharacterSetData__new_0 
     this_v = 0
     CharacterSetData__clinit()
     this_v = jnew(jcid_CharacterSetData, jsize_CharacterSetData)

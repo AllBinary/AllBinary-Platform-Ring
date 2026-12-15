@@ -41,7 +41,7 @@ func GameMidletStateFactory__init_0 this_v
     GameMidletStateFactory__initFields(this_v)
     return 0
     return 0
-func GameMidletStateFactory__new_0
+func GameMidletStateFactory__new_0 
     this_v = 0
     GameMidletStateFactory__clinit()
     this_v = jnew(jcid_GameMidletStateFactory, jsize_GameMidletStateFactory)
@@ -53,21 +53,21 @@ func GameMidletStateFactory__new_0
     return 0
 func GameMidletStateFactory__s_getInstance_0
     GameMidletStateFactory__clinit()
-    return GameMidletStateFactory__sget_INSTANCE()
+        return GameMidletStateFactory__sget_INSTANCE()
     return 0
     return 0
 func GameMidletStateFactory__m_getCurrentGameState_0 this_v
-    return GameMidletStateFactory__uget_currentGameState(this_v)
+        return GameMidletStateFactory__uget_currentGameState(this_v)
     return 0
     return 0
-func GameMidletStateFactory__m_setCurrentGameState_1__pO this_v, p_currentGameState
+func GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState this_v, p_currentGameState
     l_currentGameState = 0
     l_currentGameState = p_currentGameState
-    jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(jr_lit("jls_66492a62e57b884a"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_currentGameState))), this_v, jr_str(jr_lit("jls_d8b0b105055045b7")))
-    if (jexc != 0)
-        return 0
-    ok
-    GameMidletStateFactory__uset_currentGameState(this_v, l_currentGameState)
+        jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(jr_lit("jls_66492a62e57b884a"))), jm_toString_1__hO__xGameState(StringUtil__s_getInstance_0(), l_currentGameState))), this_v, jr_str(jr_lit("jls_d8b0b105055045b7")))
+        if (jexc != 0)
+            return 0
+        ok
+        GameMidletStateFactory__uset_currentGameState(this_v, l_currentGameState)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

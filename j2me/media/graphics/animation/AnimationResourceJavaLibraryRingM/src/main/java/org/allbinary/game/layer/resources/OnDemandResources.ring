@@ -51,7 +51,7 @@ func OnDemandResources__init_0 this_v
     OnDemandResources__initFields(this_v)
     return 0
     return 0
-func OnDemandResources__new_0
+func OnDemandResources__new_0 
     this_v = 0
     OnDemandResources__clinit()
     this_v = jnew(jcid_OnDemandResources, jsize_OnDemandResources)
@@ -67,7 +67,7 @@ func OnDemandResources__m_waitFor_0 this_v
 func OnDemandResources__m_init_0 this_v
     return 0
     return 0
-func OnDemandResources__m_initAt_5__pOOISI this_v, p_imageCache, p_resourceAnimationInterfaceFactoryInterfaceFactory, p_portion, p_loadingString, p_index
+func OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int this_v, p_imageCache, p_resourceAnimationInterfaceFactoryInterfaceFactory, p_portion, p_loadingString, p_index
     l_imageCache = 0
     l_resourceAnimationInterfaceFactoryInterfaceFactory = 0
     l_portion = 0
@@ -78,7 +78,7 @@ func OnDemandResources__m_initAt_5__pOOISI this_v, p_imageCache, p_resourceAnima
     l_portion = p_portion
     l_loadingString = p_loadingString
     l_index = p_index
-    return 0
+        return 0
     return 0
     return 0
 

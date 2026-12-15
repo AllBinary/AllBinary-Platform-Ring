@@ -45,7 +45,7 @@ func NullRecordFilter__init_0 this_v
     ok
     return NullRecordFilter__initFields(this_v)
     return 0
-func NullRecordFilter__new_0
+func NullRecordFilter__new_0 
     this_v = 0
     NullRecordFilter__clinit()
     this_v = jnew(jcid_NullRecordFilter, jsize_NullRecordFilter)
@@ -55,10 +55,10 @@ func NullRecordFilter__new_0
     ok
     return this_v
     return 0
-func NullRecordFilter__m_matches_1__pA this_v, p_candidate
+func NullRecordFilter__m_matches_1__pA__xbyteA this_v, p_candidate
     l_candidate = 0
     l_candidate = p_candidate
-    return 1
+        return 1
     return 0
     return 0
 

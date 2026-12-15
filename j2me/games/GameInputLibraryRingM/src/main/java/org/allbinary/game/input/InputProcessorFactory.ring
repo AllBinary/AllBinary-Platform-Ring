@@ -50,7 +50,7 @@ func InputProcessorFactory__init_0 this_v
     ok
     return InputProcessorFactory__initFields(this_v)
     return 0
-func InputProcessorFactory__new_0
+func InputProcessorFactory__new_0 
     this_v = 0
     InputProcessorFactory__clinit()
     this_v = jnew(jcid_InputProcessorFactory, jsize_InputProcessorFactory)
@@ -62,11 +62,11 @@ func InputProcessorFactory__new_0
     return 0
 func InputProcessorFactory__s_getInstance_0
     InputProcessorFactory__clinit()
-    return InputProcessorFactory__sget_instance()
+        return InputProcessorFactory__sget_instance()
     return 0
     return 0
 func InputProcessorFactory__m_getInputProcessor_0 this_v
-    return InputProcessorFactory__uget_inputProcessor(this_v)
+        return InputProcessorFactory__uget_inputProcessor(this_v)
     return 0
     return 0
 

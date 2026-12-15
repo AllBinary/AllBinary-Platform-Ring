@@ -36,7 +36,7 @@ func SingletonAnimationInterfaceFactory__init_1 this_v, p_animationInterface
         return 0
     ok
     SingletonAnimationInterfaceFactory__initFields(this_v)
-    SingletonAnimationInterfaceFactory__uset_animationInterface(this_v, l_animationInterface)
+        SingletonAnimationInterfaceFactory__uset_animationInterface(this_v, l_animationInterface)
     return 0
     return 0
 func SingletonAnimationInterfaceFactory__new_1 p_animationInterface
@@ -52,16 +52,16 @@ func SingletonAnimationInterfaceFactory__new_1 p_animationInterface
 func SingletonAnimationInterfaceFactory__m_getInstance_1__pI this_v, p_instanceId
     l_instanceId = 0
     l_instanceId = p_instanceId
-    return SingletonAnimationInterfaceFactory__uget_animationInterface(this_v)
+        return SingletonAnimationInterfaceFactory__uget_animationInterface(this_v)
     return 0
     return 0
-func SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO this_v, p_animationInterface
+func SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation this_v, p_animationInterface
     l_animationInterface = 0
     l_animationInterface = p_animationInterface
-    return SingletonAnimationInterfaceFactory__uget_animationInterface(this_v)
+        return SingletonAnimationInterfaceFactory__uget_animationInterface(this_v)
     return 0
     return 0
-func SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO this_v, p_scaleProperties
+func SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties this_v, p_scaleProperties
     l_scaleProperties = 0
     l_scaleProperties = p_scaleProperties
     return 0

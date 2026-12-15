@@ -47,7 +47,7 @@ func AllBinaryEventObject__init_1 this_v, p_anyType
         return 0
     ok
     AllBinaryEventObject__initFields(this_v)
-    AllBinaryEventObject__uset_source(this_v, l_anyType)
+        AllBinaryEventObject__uset_source(this_v, l_anyType)
     return 0
     return 0
 func AllBinaryEventObject__new_1 p_anyType
@@ -61,13 +61,13 @@ func AllBinaryEventObject__new_1 p_anyType
     return this_v
     return 0
 func AllBinaryEventObject__m_getSource_0 this_v
-    return AllBinaryEventObject__uget_source(this_v)
+        return AllBinaryEventObject__uget_source(this_v)
     return 0
     return 0
-func AllBinaryEventObject__m_setSource_1__pO this_v, p_source
+func AllBinaryEventObject__m_setSource_1__pO__xAny this_v, p_source
     l_source = 0
     l_source = p_source
-    AllBinaryEventObject__uset_source(this_v, l_source)
+        AllBinaryEventObject__uset_source(this_v, l_source)
     return 0
     return 0
 

@@ -46,14 +46,14 @@ func GameInputMapping__init_2 this_v, p_name, p_gameKey
         return 0
     ok
     GameInputMapping__initFields(this_v)
-    jm_setName_1__hS(this_v, l_name)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setGameKey_1__hO(this_v, l_gameKey)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setName_1__hS(this_v, l_name)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setGameKey_1__hO__xGameKey(this_v, l_gameKey)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameInputMapping__new_2 p_name, p_gameKey
@@ -66,24 +66,24 @@ func GameInputMapping__new_2 p_name, p_gameKey
     ok
     return this_v
     return 0
-func GameInputMapping__m_setGameKey_1__pO this_v, p_gameKey
+func GameInputMapping__m_setGameKey_1__pO__xGameKey this_v, p_gameKey
     l_gameKey = 0
     l_gameKey = p_gameKey
-    GameInputMapping__uset_gameKey(this_v, l_gameKey)
+        GameInputMapping__uset_gameKey(this_v, l_gameKey)
     return 0
     return 0
 func GameInputMapping__m_getGameKey_0 this_v
-    return GameInputMapping__uget_gameKey(this_v)
+        return GameInputMapping__uget_gameKey(this_v)
     return 0
     return 0
 func GameInputMapping__m_setName_1__pS this_v, p_name
     l_name = 0
     l_name = p_name
-    GameInputMapping__uset_name(this_v, l_name)
+        GameInputMapping__uset_name(this_v, l_name)
     return 0
     return 0
 func GameInputMapping__m_getName_0 this_v
-    return GameInputMapping__uget_name(this_v)
+        return GameInputMapping__uget_name(this_v)
     return 0
     return 0
 

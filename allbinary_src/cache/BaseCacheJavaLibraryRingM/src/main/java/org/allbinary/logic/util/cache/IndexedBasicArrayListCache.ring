@@ -45,15 +45,15 @@ func IndexedBasicArrayListCache__s_createCache_1__pI p_size
     l_indexedBasicArrayListCache = 0
     IndexedBasicArrayListCache__clinit()
     l_size = p_size
-    l_indexedBasicArrayListCache = IndexedBasicArrayListCache__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_1__hI(l_indexedBasicArrayListCache, l_size)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_indexedBasicArrayListCache
+        l_indexedBasicArrayListCache = IndexedBasicArrayListCache__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_init_1__hI(l_indexedBasicArrayListCache, l_size)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_indexedBasicArrayListCache
     return 0
     return 0
 func IndexedBasicArrayListCache__init_0 this_v
@@ -64,7 +64,7 @@ func IndexedBasicArrayListCache__init_0 this_v
     IndexedBasicArrayListCache__initFields(this_v)
     return 0
     return 0
-func IndexedBasicArrayListCache__new_0
+func IndexedBasicArrayListCache__new_0 
     this_v = 0
     IndexedBasicArrayListCache__clinit()
     this_v = jnew(jcid_IndexedBasicArrayListCache, jsize_IndexedBasicArrayListCache)
@@ -79,71 +79,71 @@ func IndexedBasicArrayListCache__m_init_1__pI this_v, p_size
     l_index = 0
     jfirst_N67157 = 0
     l_size = p_size
-    if ((IndexedBasicArrayListCache__uget_size(this_v) < l_size) != 0)
-        jm_ensureCapacity_1__hI(IndexedBasicArrayListCache__uget_list(this_v), l_size)
-        if (jexc != 0)
-            return 0
-        ok
-        l_index = ji((l_size - 1))
-        jfirst_N67157 = 1
-        while 1
-            if (not (jfirst_N67157 != 0))
-                l_index = ji((l_index - 1))
-            ok
-            jfirst_N67157 = 0
-            if (not ((l_index >= IndexedBasicArrayListCache__uget_size(this_v)) != 0))
-                exit
-            ok
-            jm_addDefault_0(this_v)
+        if ((IndexedBasicArrayListCache__uget_size(this_v) < l_size) != 0)
+            jm_ensureCapacity_1__hI(IndexedBasicArrayListCache__uget_list(this_v), l_size)
             if (jexc != 0)
-                exit
+                return 0
             ok
-        end
-        if (jexc != 0)
-            return 0
+            l_index = ji((l_size - 1))
+            jfirst_N67157 = 1
+            while 1
+                if (not (jfirst_N67157 != 0))
+                    l_index = ji((l_index - 1))
+                ok
+                jfirst_N67157 = 0
+                if (not ((l_index >= IndexedBasicArrayListCache__uget_size(this_v)) != 0))
+                    exit
+                ok
+                jm_addDefault_0(this_v)
+                if (jexc != 0)
+                    exit
+                ok
+            end
+            if (jexc != 0)
+                return 0
+            ok
+            IndexedBasicArrayListCache__uset_size(this_v, l_size)
         ok
-        IndexedBasicArrayListCache__uset_size(this_v, l_size)
-    ok
     return 0
     return 0
 func IndexedBasicArrayListCache__m_getAt_1__pI this_v, p_index
     l_index = 0
     l_index = p_index
-    return jr_aget(jgetf_objectArray(IndexedBasicArrayListCache__uget_list(this_v)), l_index)
+        return jr_aget(jgetf_objectArray(IndexedBasicArrayListCache__uget_list(this_v)), l_index)
     return 0
     return 0
 func IndexedBasicArrayListCache__m_addDefault_0 this_v
     return 0
     return 0
-func IndexedBasicArrayListCache__m_addObject_1__pO this_v, p_anyType
+func IndexedBasicArrayListCache__m_addObject_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this_v), l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xAny(IndexedBasicArrayListCache__uget_list(this_v), l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func IndexedBasicArrayListCache__m_add_1__pO this_v, p_cacheableInterface
+func IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface this_v, p_cacheableInterface
     l_cacheableInterface = 0
     l_cacheableInterface = p_cacheableInterface
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this_v), l_cacheableInterface)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xCacheableInterface(IndexedBasicArrayListCache__uget_list(this_v), l_cacheableInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func IndexedBasicArrayListCache__m_addArray_1__pA this_v, p_cacheableInterfaces
+func IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA this_v, p_cacheableInterfaces
     l_cacheableInterfaces = 0
     l_cacheableInterfaces = p_cacheableInterfaces
-    jthrow(Exception__new_1(jr_str(jr_lit("jls_59649f3bb15f1af2"))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jr_str(jr_lit("jls_59649f3bb15f1af2"))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func IndexedBasicArrayListCache__m_clear_0 this_v
-    IndexedBasicArrayListCache__uset_index(this_v, 0)
+        IndexedBasicArrayListCache__uset_index(this_v, 0)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

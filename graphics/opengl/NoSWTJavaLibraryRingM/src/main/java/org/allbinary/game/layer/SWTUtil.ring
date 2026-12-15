@@ -56,7 +56,7 @@ func SWTUtil__init_0 this_v
     ok
     return SWTUtil__initFields(this_v)
     return 0
-func SWTUtil__new_0
+func SWTUtil__new_0 
     this_v = 0
     SWTUtil__clinit()
     this_v = jnew(jcid_SWTUtil, jsize_SWTUtil)

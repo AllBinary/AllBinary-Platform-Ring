@@ -50,7 +50,7 @@ func Visitor__init_0 this_v
     ok
     return Visitor__initFields(this_v)
     return 0
-func Visitor__new_0
+func Visitor__new_0 
     this_v = 0
     Visitor__clinit()
     this_v = jnew(jcid_Visitor, jsize_Visitor)
@@ -60,15 +60,15 @@ func Visitor__new_0
     ok
     return this_v
     return 0
-func Visitor__m_visit_1__pO this_v, p_anyType
+func Visitor__m_visit_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    return jgetf_NULL_OBJECT(Visitor__uget_nullUtil(this_v))
+        return jgetf_NULL_OBJECT(Visitor__uget_nullUtil(this_v))
     return 0
     return 0
 func Visitor__s_getInstance_0
     Visitor__clinit()
-    return Visitor__sget_instance()
+        return Visitor__sget_instance()
     return 0
     return 0
 

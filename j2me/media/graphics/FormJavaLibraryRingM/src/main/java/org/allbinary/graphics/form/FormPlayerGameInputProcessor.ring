@@ -36,7 +36,7 @@ func FormPlayerGameInputProcessor__init_1 this_v, p_playerGameInputCompositeInte
         return 0
     ok
     FormPlayerGameInputProcessor__initFields(this_v)
-    FormPlayerGameInputProcessor__uset_playerGameInputCompositeInterface(this_v, l_playerGameInputCompositeInterface)
+        FormPlayerGameInputProcessor__uset_playerGameInputCompositeInterface(this_v, l_playerGameInputCompositeInterface)
     return 0
     return 0
 func FormPlayerGameInputProcessor__new_1 p_playerGameInputCompositeInterface
@@ -50,10 +50,10 @@ func FormPlayerGameInputProcessor__new_1 p_playerGameInputCompositeInterface
     return this_v
     return 0
 func FormPlayerGameInputProcessor__m_process_0 this_v
-    jm_update_0(jm_getPlayerGameInput_0(FormPlayerGameInputProcessor__uget_playerGameInputCompositeInterface(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_update_0(jm_getPlayerGameInput_0(FormPlayerGameInputProcessor__uget_playerGameInputCompositeInterface(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

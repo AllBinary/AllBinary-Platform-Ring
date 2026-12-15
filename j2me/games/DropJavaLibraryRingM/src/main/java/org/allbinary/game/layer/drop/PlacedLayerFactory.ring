@@ -41,7 +41,7 @@ func PlacedLayerFactory__init_0 this_v
     PlacedLayerFactory__initFields(this_v)
     return 0
     return 0
-func PlacedLayerFactory__new_0
+func PlacedLayerFactory__new_0 
     this_v = 0
     PlacedLayerFactory__clinit()
     this_v = jnew(jcid_PlacedLayerFactory, jsize_PlacedLayerFactory)
@@ -52,32 +52,32 @@ func PlacedLayerFactory__new_0
     return this_v
     return 0
 func PlacedLayerFactory__m_clear_0 this_v
-    jm_clear_0(PlacedLayerFactory__uget_list(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_clear_0(PlacedLayerFactory__uget_list(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PlacedLayerFactory__s_getInstance_0
     PlacedLayerFactory__clinit()
-    return PlacedLayerFactory__sget_instance()
+        return PlacedLayerFactory__sget_instance()
     return 0
     return 0
 func PlacedLayerFactory__m_getSize_0 this_v
-    return jm_size_0(PlacedLayerFactory__uget_list(this_v))
+        return jm_size_0(PlacedLayerFactory__uget_list(this_v))
     return 0
     return 0
 func PlacedLayerFactory__m_getRandomInstance_0 this_v
-    return jm_getRandom_1__hO(PlacedLayerFactory__uget_basicArrayListUtil(this_v), PlacedLayerFactory__uget_list(this_v))
+        return jm_getRandom_1__hO(PlacedLayerFactory__uget_basicArrayListUtil(this_v), PlacedLayerFactory__uget_list(this_v))
     return 0
     return 0
-func PlacedLayerFactory__m_add_1__pO this_v, p_layerInterfaceFactoryInterface
+func PlacedLayerFactory__m_add_1__pO__xAllBinaryLayerFactoryInterface this_v, p_layerInterfaceFactoryInterface
     l_layerInterfaceFactoryInterface = 0
     l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface
-    jm_add_1__hO(PlacedLayerFactory__uget_list(this_v), l_layerInterfaceFactoryInterface)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xAllBinaryLayerFactoryInterface(PlacedLayerFactory__uget_list(this_v), l_layerInterfaceFactoryInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

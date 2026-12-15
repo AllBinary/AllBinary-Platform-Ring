@@ -20,7 +20,7 @@ func ABImageStringItem__init_0 this_v
     ok
     return ABImageStringItem__initFields(this_v)
     return 0
-func ABImageStringItem__new_0
+func ABImageStringItem__new_0 
     this_v = 0
     ABImageStringItem__clinit()
     this_v = jnew(jcid_ABImageStringItem, jsize_ABImageStringItem)

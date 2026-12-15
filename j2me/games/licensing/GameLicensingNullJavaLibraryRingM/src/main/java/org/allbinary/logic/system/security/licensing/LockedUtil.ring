@@ -45,7 +45,7 @@ func LockedUtil__init_0 this_v
     ok
     return LockedUtil__initFields(this_v)
     return 0
-func LockedUtil__new_0
+func LockedUtil__new_0 
     this_v = 0
     LockedUtil__clinit()
     this_v = jnew(jcid_LockedUtil, jsize_LockedUtil)
@@ -57,17 +57,17 @@ func LockedUtil__new_0
     return 0
 func LockedUtil__s_getInstance_0
     LockedUtil__clinit()
-    return LockedUtil__sget_instance()
+        return LockedUtil__sget_instance()
     return 0
     return 0
 func LockedUtil__m_isLocked_0 this_v
-    return 1
+        return 1
     return 0
     return 0
-func LockedUtil__m_isLockedFeature_1__pO this_v, p_lockableFeatrue
+func LockedUtil__m_isLockedFeature_1__pO__xLockableFeature this_v, p_lockableFeatrue
     l_lockableFeatrue = 0
     l_lockableFeatrue = p_lockableFeatrue
-    return 1
+        return 1
     return 0
     return 0
 

@@ -40,18 +40,18 @@ func TouchButtonReverseResource__initFields this_v
     return 0
 func TouchButtonReverseResource__s_getInstance_0
     TouchButtonReverseResource__clinit()
-    return TouchButtonReverseResource__sget_instance()
+        return TouchButtonReverseResource__sget_instance()
     return 0
     return 0
 func TouchButtonReverseResource__init_0 this_v
-    TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_d4f4550478d302f4")), jr_str(jr_lit("jls_0ec048c06ccc838e")))
-    if (jexc != 0)
-        return 0
-    ok
-    TouchButtonReverseResource__initFields(this_v)
+        TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_d4f4550478d302f4")), jr_str(jr_lit("jls_0ec048c06ccc838e")))
+        if (jexc != 0)
+            return 0
+        ok
+        TouchButtonReverseResource__initFields(this_v)
     return 0
     return 0
-func TouchButtonReverseResource__new_0
+func TouchButtonReverseResource__new_0 
     this_v = 0
     TouchButtonReverseResource__clinit()
     this_v = jnew(jcid_TouchButtonReverseResource, jsize_TouchButtonReverseResource)

@@ -35,8 +35,8 @@ func AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRotationAnim
     AdjustedImageArrayRotationAnimation__clinit()
     l_anyType = p_anyType
     l_animationBehavior = p_animationBehavior
-    l_imageRotationAnimationInfo = l_anyType
-    return AdjustedImageArrayRotationAnimation__new_6(jm_getImageArray_0(l_imageRotationAnimationInfo), jm_getAngleInfoP_0(l_imageRotationAnimationInfo), jm_getTotalAngle_0(l_imageRotationAnimationInfo), jm_getDx_0(l_imageRotationAnimationInfo), jm_getDy_0(l_imageRotationAnimationInfo), l_animationBehavior)
+        l_imageRotationAnimationInfo = l_anyType
+        return AdjustedImageArrayRotationAnimation__new_6(jm_getImageArray_0(l_imageRotationAnimationInfo), jm_getAngleInfoP_0(l_imageRotationAnimationInfo), jm_getTotalAngle_0(l_imageRotationAnimationInfo), jm_getDx_0(l_imageRotationAnimationInfo), jm_getDy_0(l_imageRotationAnimationInfo), l_animationBehavior)
     return 0
     return 0
 func AdjustedImageArrayRotationAnimation__s_createAnimation_4__pAOIO p_imageArray, p_angleInfo, p_totalAngle, p_animationBehavior
@@ -49,7 +49,7 @@ func AdjustedImageArrayRotationAnimation__s_createAnimation_4__pAOIO p_imageArra
     l_angleInfo = p_angleInfo
     l_totalAngle = p_totalAngle
     l_animationBehavior = p_animationBehavior
-    return AdjustedImageArrayRotationAnimation__new_6(l_imageArray, l_angleInfo, l_totalAngle, ji((0 - (jishr(jm_getWidth_0(jr_aget(l_imageArray, 0)), 2)))), ji((0 - (jishr(jm_getHeight_0(jr_aget(l_imageArray, 0)), 2)))), l_animationBehavior)
+        return AdjustedImageArrayRotationAnimation__new_6(l_imageArray, l_angleInfo, l_totalAngle, ji((0 - (jishr(jm_getWidth_0(jr_aget(l_imageArray, 0)), 2)))), ji((0 - (jishr(jm_getHeight_0(jr_aget(l_imageArray, 0)), 2)))), l_animationBehavior)
     return 0
     return 0
 func AdjustedImageArrayRotationAnimation__init_6 this_v, p_imageArray, p_angleInfo, p_totalAngle, p_dx, p_dy, p_animationBehavior
@@ -65,15 +65,15 @@ func AdjustedImageArrayRotationAnimation__init_6 this_v, p_imageArray, p_angleIn
     l_dx = p_dx
     l_dy = p_dy
     l_animationBehavior = p_animationBehavior
-    ImageArrayRotationAnimation__init_4(this_v, l_imageArray, l_angleInfo, l_totalAngle, l_animationBehavior)
-    if (jexc != 0)
-        return 0
-    ok
-    AdjustedImageArrayRotationAnimation__initFields(this_v)
-    jm_init_2__hII(this_v, l_dx, l_dy)
-    if (jexc != 0)
-        return 0
-    ok
+        ImageArrayRotationAnimation__init_4(this_v, l_imageArray, l_angleInfo, l_totalAngle, l_animationBehavior)
+        if (jexc != 0)
+            return 0
+        ok
+        AdjustedImageArrayRotationAnimation__initFields(this_v)
+        jm_init_2__hII(this_v, l_dx, l_dy)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func AdjustedImageArrayRotationAnimation__new_6 p_imageArray, p_angleInfo, p_totalAngle, p_dx, p_dy, p_animationBehavior
@@ -91,47 +91,47 @@ func AdjustedImageArrayRotationAnimation__m_init_2__pII this_v, p_dx, p_dy
     l_dy = 0
     l_dx = p_dx
     l_dy = p_dy
-    jm_setDx_1__hI(this_v, l_dx)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setDy_1__hI(this_v, l_dy)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setDx_1__hI(this_v, l_dx)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setDy_1__hI(this_v, l_dy)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func AdjustedImageArrayRotationAnimation__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
+func AdjustedImageArrayRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int this_v, p_graphics, p_x, p_y
     l_graphics = 0
     l_x = 0
     l_y = 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    ImageArrayRotationAnimation__m_paintXY_3__hOII(this_v, l_graphics, ji((l_x + AdjustedImageArrayRotationAnimation__uget_dx(this_v))), ji((l_y + AdjustedImageArrayRotationAnimation__uget_dy(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        ImageArrayRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int(this_v, l_graphics, ji((l_x + AdjustedImageArrayRotationAnimation__uget_dx(this_v))), ji((l_y + AdjustedImageArrayRotationAnimation__uget_dy(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func AdjustedImageArrayRotationAnimation__m_setDx_1__pI this_v, p_dx
     l_dx = 0
     l_dx = p_dx
-    AdjustedImageArrayRotationAnimation__uset_dx(this_v, l_dx)
+        AdjustedImageArrayRotationAnimation__uset_dx(this_v, l_dx)
     return 0
     return 0
 func AdjustedImageArrayRotationAnimation__m_getDx_0 this_v
-    return AdjustedImageArrayRotationAnimation__uget_dx(this_v)
+        return AdjustedImageArrayRotationAnimation__uget_dx(this_v)
     return 0
     return 0
 func AdjustedImageArrayRotationAnimation__m_setDy_1__pI this_v, p_dy
     l_dy = 0
     l_dy = p_dy
-    AdjustedImageArrayRotationAnimation__uset_dy(this_v, l_dy)
+        AdjustedImageArrayRotationAnimation__uset_dy(this_v, l_dy)
     return 0
     return 0
 func AdjustedImageArrayRotationAnimation__m_getDy_0 this_v
-    return AdjustedImageArrayRotationAnimation__uget_dy(this_v)
+        return AdjustedImageArrayRotationAnimation__uget_dy(this_v)
     return 0
     return 0
 

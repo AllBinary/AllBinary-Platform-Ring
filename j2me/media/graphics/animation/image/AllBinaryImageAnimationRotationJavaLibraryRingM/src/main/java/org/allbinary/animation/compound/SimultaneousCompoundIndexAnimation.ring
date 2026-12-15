@@ -33,12 +33,12 @@ func SimultaneousCompoundIndexAnimation__init_2 this_v, p_animationInterfaceArra
     l_animationBehavior = 0
     l_animationInterfaceArray = p_animationInterfaceArray
     l_animationBehavior = p_animationBehavior
-    IndexedAnimation__init_1(this_v, l_animationBehavior)
-    if (jexc != 0)
-        return 0
-    ok
-    SimultaneousCompoundIndexAnimation__initFields(this_v)
-    SimultaneousCompoundIndexAnimation__uset_animationInterfaceArray(this_v, l_animationInterfaceArray)
+        IndexedAnimation__init_1(this_v, l_animationBehavior)
+        if (jexc != 0)
+            return 0
+        ok
+        SimultaneousCompoundIndexAnimation__initFields(this_v)
+        SimultaneousCompoundIndexAnimation__uset_animationInterfaceArray(this_v, l_animationInterfaceArray)
     return 0
     return 0
 func SimultaneousCompoundIndexAnimation__new_2 p_animationInterfaceArray, p_animationBehavior
@@ -56,88 +56,88 @@ func SimultaneousCompoundIndexAnimation__m_setFrame_1__pI this_v, p_frameIndex
     l_index = 0
     jfirst_N68148 = 0
     l_frameIndex = p_frameIndex
-    l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v))
-    jfirst_N68148 = 1
-    while 1
-        jfirst_N68148 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        jm_setFrame_1__hI(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), l_index), l_frameIndex)
+        l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v))
+        jfirst_N68148 = 1
+        while 1
+            jfirst_N68148 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            jm_setFrame_1__hI(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), l_index), l_frameIndex)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func SimultaneousCompoundIndexAnimation__m_getFrame_0 this_v
-    return jm_getFrame_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), 0))
+        return jm_getFrame_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), 0))
     return 0
     return 0
 func SimultaneousCompoundIndexAnimation__m_getAnimationSize_0 this_v
-    return jm_getAnimationSize_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), 0))
+        return jm_getAnimationSize_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), 0))
     return 0
     return 0
 func SimultaneousCompoundIndexAnimation__m_getSize_0 this_v
-    return jm_getSize_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), 0))
+        return jm_getSize_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), 0))
     return 0
     return 0
 func SimultaneousCompoundIndexAnimation__m_previousFrame_0 this_v
     l_index = 0
     jfirst_N68542 = 0
-    l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v))
-    jfirst_N68542 = 1
-    while 1
-        jfirst_N68542 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        jm_previousFrame_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), l_index))
+        l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v))
+        jfirst_N68542 = 1
+        while 1
+            jfirst_N68542 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            jm_previousFrame_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), l_index))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func SimultaneousCompoundIndexAnimation__m_nextFrame_0 this_v
     l_index = 0
     jfirst_N68687 = 0
-    l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v))
-    jfirst_N68687 = 1
-    while 1
-        jfirst_N68687 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        jm_nextFrame_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), l_index))
+        l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v))
+        jfirst_N68687 = 1
+        while 1
+            jfirst_N68687 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            jm_nextFrame_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), l_index))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func SimultaneousCompoundIndexAnimation__m_setSequence_1__pA this_v, p_sequence
+func SimultaneousCompoundIndexAnimation__m_setSequence_1__pA__xintA this_v, p_sequence
     l_sequence = 0
     l_sequence = p_sequence
     return 0
     return 0
 func SimultaneousCompoundIndexAnimation__m_getSequence_0 this_v
-    return PrimitiveIntUtil__s_getArrayInstance_0()
+        return PrimitiveIntUtil__s_getArrayInstance_0()
     return 0
     return 0
-func SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
+func SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII__xGraphics_int_int this_v, p_graphics, p_x, p_y
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -146,25 +146,25 @@ func SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII this_v, p_graphics, p
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v))
-    jfirst_N68965 = 1
-    while 1
-        jfirst_N68965 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), l_index), l_graphics, l_x, l_y)
+        l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v))
+        jfirst_N68965 = 1
+        while 1
+            jfirst_N68965 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), l_index), l_graphics, l_x, l_y)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII this_v, p_graphics, p_x, p_y, p_z
+func SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int this_v, p_graphics, p_x, p_y, p_z
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -175,55 +175,55 @@ func SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII this_v, p_gra
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v))
-    jfirst_N69204 = 1
-    while 1
-        jfirst_N69204 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), l_index), l_graphics, l_x, l_y, l_z)
+        l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v))
+        jfirst_N69204 = 1
+        while 1
+            jfirst_N69204 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), l_index), l_graphics, l_x, l_y, l_z)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func SimultaneousCompoundIndexAnimation__m_set_1__pO this_v, p_gl
+func SimultaneousCompoundIndexAnimation__m_set_1__pO__xGL this_v, p_gl
     l_gl = 0
     l_index = 0
     jfirst_N69471 = 0
     l_gl = p_gl
-    l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v))
-    jfirst_N69471 = 1
-    while 1
-        jfirst_N69471 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        jm_set_1__hO(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), l_index), l_gl)
+        l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v))
+        jfirst_N69471 = 1
+        while 1
+            jfirst_N69471 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            jm_set_1__hO__xGL(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v), l_index), l_gl)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func SimultaneousCompoundIndexAnimation__m_getAnimationInterfaceArray_0 this_v
-    return SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v)
+        return SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this_v)
     return 0
     return 0
-func SimultaneousCompoundIndexAnimation__m_setAnimationInterfaceArray_1__pA this_v, p_animationInterfaceArray
+func SimultaneousCompoundIndexAnimation__m_setAnimationInterfaceArray_1__pA__xIndexedAnimationA this_v, p_animationInterfaceArray
     l_animationInterfaceArray = 0
     l_animationInterfaceArray = p_animationInterfaceArray
-    SimultaneousCompoundIndexAnimation__uset_animationInterfaceArray(this_v, l_animationInterfaceArray)
+        SimultaneousCompoundIndexAnimation__uset_animationInterfaceArray(this_v, l_animationInterfaceArray)
     return 0
     return 0
 

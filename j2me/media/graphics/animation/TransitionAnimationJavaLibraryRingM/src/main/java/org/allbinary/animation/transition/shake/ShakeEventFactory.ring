@@ -62,7 +62,7 @@ func ShakeEventFactory__init_0 this_v
     ok
     return ShakeEventFactory__initFields(this_v)
     return 0
-func ShakeEventFactory__new_0
+func ShakeEventFactory__new_0 
     this_v = 0
     ShakeEventFactory__clinit()
     this_v = jnew(jcid_ShakeEventFactory, jsize_ShakeEventFactory)
@@ -74,7 +74,7 @@ func ShakeEventFactory__new_0
     return 0
 func ShakeEventFactory__s_getInstance_0
     ShakeEventFactory__clinit()
-    return ShakeEventFactory__sget_instance()
+        return ShakeEventFactory__sget_instance()
     return 0
     return 0
 func ShakeEventFactory__m_init_0 this_v

@@ -45,7 +45,7 @@ func LicenseStupidTimerFactory__init_0 this_v
     ok
     return LicenseStupidTimerFactory__initFields(this_v)
     return 0
-func LicenseStupidTimerFactory__new_0
+func LicenseStupidTimerFactory__new_0 
     this_v = 0
     LicenseStupidTimerFactory__clinit()
     this_v = jnew(jcid_LicenseStupidTimerFactory, jsize_LicenseStupidTimerFactory)
@@ -57,7 +57,7 @@ func LicenseStupidTimerFactory__new_0
     return 0
 func LicenseStupidTimerFactory__s_getInstance_0
     LicenseStupidTimerFactory__clinit()
-    return LicenseStupidTimerFactory__sget_instance()
+        return LicenseStupidTimerFactory__sget_instance()
     return 0
     return 0
 

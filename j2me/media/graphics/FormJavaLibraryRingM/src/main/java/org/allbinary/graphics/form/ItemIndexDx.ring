@@ -45,7 +45,7 @@ func ItemIndexDx__init_0 this_v
     ok
     return ItemIndexDx__initFields(this_v)
     return 0
-func ItemIndexDx__new_0
+func ItemIndexDx__new_0 
     this_v = 0
     ItemIndexDx__clinit()
     this_v = jnew(jcid_ItemIndexDx, jsize_ItemIndexDx)
@@ -57,10 +57,10 @@ func ItemIndexDx__new_0
     return 0
 func ItemIndexDx__s_getInstance_0
     ItemIndexDx__clinit()
-    return ItemIndexDx__sget_instance()
+        return ItemIndexDx__sget_instance()
     return 0
     return 0
-func ItemIndexDx__m_getDx_4__pIOII this_v, p_index, p_item, p_dx, p_dy
+func ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int this_v, p_index, p_item, p_dx, p_dy
     l_index = 0
     l_item = 0
     l_dx = 0
@@ -69,7 +69,7 @@ func ItemIndexDx__m_getDx_4__pIOII this_v, p_index, p_item, p_dx, p_dy
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    return 0
+        return 0
     return 0
     return 0
 

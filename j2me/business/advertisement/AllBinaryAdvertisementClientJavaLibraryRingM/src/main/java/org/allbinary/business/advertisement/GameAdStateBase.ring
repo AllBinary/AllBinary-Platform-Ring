@@ -40,7 +40,7 @@ func GameAdStateBase__init_1 this_v, p_adConfiguration
         return 0
     ok
     GameAdStateBase__initFields(this_v)
-    GameAdStateBase__uset_adConfigurationP(this_v, l_adConfiguration)
+        GameAdStateBase__uset_adConfigurationP(this_v, l_adConfiguration)
     return 0
     return 0
 func GameAdStateBase__new_1 p_adConfiguration
@@ -53,18 +53,18 @@ func GameAdStateBase__new_1 p_adConfiguration
     ok
     return this_v
     return 0
-func GameAdStateBase__m_initViewArray_1__pA this_v, p_viewArray
+func GameAdStateBase__m_initViewArray_1__pA__xAnyA this_v, p_viewArray
     l_viewArray = 0
     l_viewArray = p_viewArray
     return 0
     return 0
-func GameAdStateBase__m_onStart_1__pO this_v, p_anyType
+func GameAdStateBase__m_onStart_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    jm_init_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_init_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameAdStateBase__m_init_0 this_v
@@ -73,11 +73,11 @@ func GameAdStateBase__m_init_0 this_v
 func GameAdStateBase__m_isShowingAtLocation_1__pI this_v, p_location
     l_location = 0
     l_location = p_location
-    return 0
+        return 0
     return 0
     return 0
 func GameAdStateBase__m_isShowingAt_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func GameAdStateBase__m_show_0 this_v
@@ -86,16 +86,16 @@ func GameAdStateBase__m_show_0 this_v
 func GameAdStateBase__m_hide_0 this_v
     return 0
     return 0
-func GameAdStateBase__m_onEvent_1__pO this_v, p_eventObject
+func GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
     l_eventObject = 0
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func GameAdStateBase__m_processAdState_2__pOO this_v, p_gameState, p_gameType
+func GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType this_v, p_gameState, p_gameType
     l_gameState = 0
     l_gameType = 0
     l_gameState = p_gameState
@@ -124,33 +124,33 @@ func GameAdStateBase__m_setGameIsReady_1__pZ this_v, p_gameIsReady
     return 0
     return 0
 func GameAdStateBase__m_isGameIsReady_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func GameAdStateBase__m_getAdvertisements_0 this_v
-    return GameAdStateBase__uget_advertisementsP(this_v)
+        return GameAdStateBase__uget_advertisementsP(this_v)
     return 0
     return 0
 func GameAdStateBase__m_getAdConfiguration_0 this_v
-    return GameAdStateBase__uget_adConfigurationP(this_v)
+        return GameAdStateBase__uget_adConfigurationP(this_v)
     return 0
     return 0
 func GameAdStateBase__m_isOkayToShowPageAd_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func GameAdStateBase__m_setOkayToShowAds_1__pZ this_v, p_okayToShowAds
     l_okayToShowAds = 0
     l_okayToShowAds = p_okayToShowAds
-    GameAdStateBase__uset_okayToShowAdsP(this_v, l_okayToShowAds)
+        GameAdStateBase__uset_okayToShowAdsP(this_v, l_okayToShowAds)
     return 0
     return 0
 func GameAdStateBase__m_isOkayToShowAds_0 this_v
-    return GameAdStateBase__uget_okayToShowAdsP(this_v)
+        return GameAdStateBase__uget_okayToShowAdsP(this_v)
     return 0
     return 0
 func GameAdStateBase__m_isEnabled_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 

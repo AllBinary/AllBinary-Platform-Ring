@@ -46,8 +46,8 @@ func KeyValueDrawCharArray__init_2 this_v, p_label, p_x
         return 0
     ok
     KeyValueDrawCharArray__initFields(this_v)
-    KeyValueDrawCharArray__uset_LABEL(this_v, l_label)
-    KeyValueDrawCharArray__uset_labelX(this_v, l_x)
+        KeyValueDrawCharArray__uset_LABEL(this_v, l_label)
+        KeyValueDrawCharArray__uset_labelX(this_v, l_x)
     return 0
     return 0
 func KeyValueDrawCharArray__new_2 p_label, p_x
@@ -60,47 +60,47 @@ func KeyValueDrawCharArray__new_2 p_label, p_x
     ok
     return this_v
     return 0
-func KeyValueDrawCharArray__m_updateMeasurement_1__pO this_v, p_graphics
+func KeyValueDrawCharArray__m_updateMeasurement_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_labelWidth = 0
     l_graphics = p_graphics
-    l_labelWidth = ji((jm_stringWidth_1__hS(jm_getFont_0(l_graphics), KeyValueDrawCharArray__uget_LABEL(this_v)) - jm_length_0(KeyValueDrawCharArray__uget_LABEL(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
-    KeyValueDrawCharArray__uset_valueX(this_v, ji((l_labelWidth + KeyValueDrawCharArray__uget_labelX(this_v))))
-    KeyValueDrawCharArray__uset_myFontProcessor(this_v, MyFontProcessor__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        l_labelWidth = ji((jm_stringWidth_1__hS(jm_getFont_0(l_graphics), KeyValueDrawCharArray__uget_LABEL(this_v)) - jm_length_0(KeyValueDrawCharArray__uget_LABEL(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
+        KeyValueDrawCharArray__uset_valueX(this_v, ji((l_labelWidth + KeyValueDrawCharArray__uget_labelX(this_v))))
+        KeyValueDrawCharArray__uset_myFontProcessor(this_v, MyFontProcessor__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func KeyValueDrawCharArray__m_paint_2__pOI this_v, p_graphics, p_y
+func KeyValueDrawCharArray__m_paint_2__pOI__xGraphics_int this_v, p_graphics, p_y
     l_graphics = 0
     l_y = 0
     l_graphics = p_graphics
     l_y = p_y
-    jm_process_1__hO(KeyValueDrawCharArray__uget_myFontProcessor(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawString_4__hSIII(l_graphics, KeyValueDrawCharArray__uget_LABEL(this_v), KeyValueDrawCharArray__uget_labelX(this_v), l_y, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawChars_6__hAIIIII(l_graphics, KeyValueDrawCharArray__uget_value(this_v), 0, KeyValueDrawCharArray__uget_len(this_v), KeyValueDrawCharArray__uget_valueX(this_v), l_y, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_process_1__hO__xGraphics(KeyValueDrawCharArray__uget_myFontProcessor(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawString_4__hSIII(l_graphics, KeyValueDrawCharArray__uget_LABEL(this_v), KeyValueDrawCharArray__uget_labelX(this_v), l_y, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawChars_6__hAIIIII(l_graphics, KeyValueDrawCharArray__uget_value(this_v), 0, KeyValueDrawCharArray__uget_len(this_v), KeyValueDrawCharArray__uget_valueX(this_v), l_y, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func KeyValueDrawCharArray__m_update_2__pAI this_v, p_value, p_len
+func KeyValueDrawCharArray__m_update_2__pAI__xcharA_int this_v, p_value, p_len
     l_value = 0
     l_len = 0
     l_value = p_value
     l_len = p_len
-    KeyValueDrawCharArray__uset_value(this_v, l_value)
-    KeyValueDrawCharArray__uset_len(this_v, l_len)
+        KeyValueDrawCharArray__uset_value(this_v, l_value)
+        KeyValueDrawCharArray__uset_len(this_v, l_len)
     return 0
     return 0
 

@@ -68,36 +68,36 @@ func NullGameCanvas__initFields this_v
 func NullGameCanvas__s_createNull_0
     l_e = 0
     NullGameCanvas__clinit()
-    while 1
-        return NullGameCanvas__new_1(AllBinaryGameLayerManager__s_getNullInstance_0())
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSSSU(LogUtil__s_getInstance_0(), jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), jr_str(jr_lit("jls_5b7e462e3a1b527a")), jgetf_GET_INSTANCE(CommonStrings__s_getInstance_0()), l_e)
+        while 1
+            return NullGameCanvas__new_1(AllBinaryGameLayerManager__s_getNullInstance_0())
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSSSU(LogUtil__s_getInstance_0(), jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), jr_str(jr_lit("jls_5b7e462e3a1b527a")), jgetf_GET_INSTANCE(CommonStrings__s_getInstance_0()), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            jthrow(RuntimeException__new_0())
+            if (jexc != 0)
+                return 0
+            ok
+        ok
         if (jexc != 0)
             return 0
         ok
-        jthrow(RuntimeException__new_0())
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func NullGameCanvas__s_getInstance_0
     NullGameCanvas__clinit()
-    if ((NullGameCanvas__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        NullGameCanvas__sset_instance(NullGameCanvas__s_createNull_0())
-        if (jexc != 0)
-            return 0
+        if ((NullGameCanvas__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            NullGameCanvas__sset_instance(NullGameCanvas__s_createNull_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return NullGameCanvas__sget_instance()
+        return NullGameCanvas__sget_instance()
     return 0
     return 0
 func NullGameCanvas__s_createCanvas_1__pO p_gameLayerManager
@@ -105,33 +105,33 @@ func NullGameCanvas__s_createCanvas_1__pO p_gameLayerManager
     l_nullGameCanvas = 0
     NullGameCanvas__clinit()
     l_gameLayerManager = p_gameLayerManager
-    l_nullGameCanvas = NullGameCanvas__new_1(l_gameLayerManager)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setInitialized_1__hZ(l_nullGameCanvas, 1)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setTitle_1__hS(l_nullGameCanvas, NullGameCanvas__sget_NO_GAME())
-    if (jexc != 0)
-        return 0
-    ok
-    return l_nullGameCanvas
+        l_nullGameCanvas = NullGameCanvas__new_1(l_gameLayerManager)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setInitialized_1__hZ(l_nullGameCanvas, 1)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setTitle_1__hS(l_nullGameCanvas, NullGameCanvas__sget_NO_GAME())
+        if (jexc != 0)
+            return 0
+        ok
+        return l_nullGameCanvas
     return 0
     return 0
 func NullGameCanvas__init_1 this_v, p_gameLayerManager
     l_gameLayerManager = 0
     l_gameLayerManager = p_gameLayerManager
-    AllBinaryGameCanvas__init_5(this_v, NullCommandListener__sget_NULL_COMMAND_LISTENER(), l_gameLayerManager, NoHighScoresFactory__s_getInstance_0(), BasicBuildGameInitializerFactory__sget_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY(), 0)
-    if (jexc != 0)
-        return 0
-    ok
-    NullGameCanvas__initFields(this_v)
-    AllBinaryGameCanvas__m_setWait_1__hI(this_v, 1200)
-    if (jexc != 0)
-        return 0
-    ok
+        AllBinaryGameCanvas__init_5(this_v, NullCommandListener__sget_NULL_COMMAND_LISTENER(), l_gameLayerManager, NoHighScoresFactory__s_getInstance_0(), BasicBuildGameInitializerFactory__sget_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY(), 0)
+        if (jexc != 0)
+            return 0
+        ok
+        NullGameCanvas__initFields(this_v)
+        AllBinaryGameCanvas__m_setWait_1__hI(this_v, 1200)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func NullGameCanvas__new_1 p_gameLayerManager
@@ -145,44 +145,44 @@ func NullGameCanvas__new_1 p_gameLayerManager
     return this_v
     return 0
 func NullGameCanvas__m_isGameOver_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullGameCanvas__m_setRunning_1__pZ this_v, p_running
     l_running = 0
     l_running = p_running
-    NullGameCanvas__uset_runningNull(this_v, l_running)
+        NullGameCanvas__uset_runningNull(this_v, l_running)
     return 0
     return 0
 func NullGameCanvas__m_isRunning_0 this_v
-    return NullGameCanvas__uget_runningNull(this_v)
+        return NullGameCanvas__uget_runningNull(this_v)
     return 0
     return 0
 func NullGameCanvas__m_pause_0 this_v
-    jm_setPaused_1__hZ(this_v, 1)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setPaused_1__hZ(this_v, 1)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func NullGameCanvas__m_unPause_0 this_v
-    jm_setPaused_1__hZ(this_v, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setPaused_1__hZ(this_v, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func NullGameCanvas__m_initCommands_1__pO this_v, p_cmdListener
+func NullGameCanvas__m_initCommands_1__pO__xCommandListener this_v, p_cmdListener
     l_cmdListener = 0
     l_cmdListener = p_cmdListener
-    jm_removeAllCommands_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setCommandListener_1__hO(this_v, l_cmdListener)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_removeAllCommands_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setCommandListener_1__hO__xCommandListener(this_v, l_cmdListener)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func NullGameCanvas__m_buildGameInit_1__pZ this_v, p_isProgress
@@ -190,39 +190,39 @@ func NullGameCanvas__m_buildGameInit_1__pZ this_v, p_isProgress
     l_isProgress = p_isProgress
     return 0
     return 0
-func NullGameCanvas__m_draw_1__pO this_v, p_graphics
+func NullGameCanvas__m_draw_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0
     return 0
 func NullGameCanvas__m_run_0 this_v
     l_e = 0
-    while 1
-        jm_putF_3__hSOS(NullGameCanvas__uget_logUtil(this_v), jgetf_START_RUNNABLE(NullGameCanvas__uget_commonStrings(this_v)), this_v, jgetf_RUN(NullGameCanvas__uget_commonStrings(this_v)))
-        if (jexc != 0)
+        while 1
+            jm_putF_3__hSOS(NullGameCanvas__uget_logUtil(this_v), jgetf_START_RUNNABLE(NullGameCanvas__uget_commonStrings(this_v)), this_v, jgetf_RUN(NullGameCanvas__uget_commonStrings(this_v)))
+            if (jexc != 0)
+                exit
+            ok
+            jm_putF_3__hSOS(NullGameCanvas__uget_logUtil(this_v), jgetf_END_RUNNABLE(NullGameCanvas__uget_commonStrings(this_v)), this_v, jgetf_RUN(NullGameCanvas__uget_commonStrings(this_v)))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(NullGameCanvas__uget_logUtil(this_v), jgetf_EXCEPTION(NullGameCanvas__uget_commonStrings(this_v)), this_v, jgetf_RUN(NullGameCanvas__uget_commonStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_putF_3__hSOS(NullGameCanvas__uget_logUtil(this_v), jgetf_END_RUNNABLE(NullGameCanvas__uget_commonStrings(this_v)), this_v, jgetf_RUN(NullGameCanvas__uget_commonStrings(this_v)))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(NullGameCanvas__uget_logUtil(this_v), jgetf_EXCEPTION(NullGameCanvas__uget_commonStrings(this_v)), this_v, jgetf_RUN(NullGameCanvas__uget_commonStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func NullGameCanvas__m_getType_0 this_v
-    return NullGameCanvas__sget_TYPE()
+        return NullGameCanvas__sget_TYPE()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

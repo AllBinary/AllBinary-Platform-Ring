@@ -54,7 +54,7 @@ func RepaintBehavior__init_0 this_v
     ok
     return RepaintBehavior__initFields(this_v)
     return 0
-func RepaintBehavior__new_0
+func RepaintBehavior__new_0 
     this_v = 0
     RepaintBehavior__clinit()
     this_v = jnew(jcid_RepaintBehavior, jsize_RepaintBehavior)
@@ -66,43 +66,43 @@ func RepaintBehavior__new_0
     return 0
 func RepaintBehavior__s_getInstance_0
     RepaintBehavior__clinit()
-    return RepaintBehavior__sget_instance()
+        return RepaintBehavior__sget_instance()
     return 0
     return 0
-func RepaintBehavior__m_repaint_1__pO this_v, p_canvas
+func RepaintBehavior__m_repaint_1__pO__xCanvas this_v, p_canvas
     l_canvas = 0
     l_canvas = p_canvas
     return 0
     return 0
-func RepaintBehavior__m_onChangeRepaint_1__pO this_v, p_canvas
+func RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas this_v, p_canvas
     l_canvas = 0
     l_features = 0
     l_openGLFeatureFactory = 0
     l_thread = 0
     l_canvas = p_canvas
-    l_features = Features__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)) != 0)
-        jm_process_0(DisplayInfoSingleton__s_getInstance_0())
+        l_features = Features__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    else
-        l_thread = Thread__new_2(RepaintRunnable__new_1(l_canvas), RepaintBehavior__uget_NAME(this_v))
+        l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_start_0(l_thread)
-        if (jexc != 0)
-            return 0
+        if (jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)) != 0)
+            jm_process_0(DisplayInfoSingleton__s_getInstance_0())
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            l_thread = Thread__new_2(RepaintRunnable__new_1(l_canvas), RepaintBehavior__uget_NAME(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_start_0(l_thread)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

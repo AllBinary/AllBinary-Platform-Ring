@@ -36,7 +36,7 @@ func GameCanvasNonBotPaintable__init_1 this_v, p_gameCanvas
         return 0
     ok
     GameCanvasNonBotPaintable__initFields(this_v)
-    GameCanvasNonBotPaintable__uset_gameCanvas(this_v, l_gameCanvas)
+        GameCanvasNonBotPaintable__uset_gameCanvas(this_v, l_gameCanvas)
     return 0
     return 0
 func GameCanvasNonBotPaintable__new_1 p_gameCanvas
@@ -49,13 +49,13 @@ func GameCanvasNonBotPaintable__new_1 p_gameCanvas
     ok
     return this_v
     return 0
-func GameCanvasNonBotPaintable__m_paint_1__pO this_v, p_graphics
+func GameCanvasNonBotPaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_nonBotPaint_1__hO(GameCanvasNonBotPaintable__uget_gameCanvas(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_nonBotPaint_1__hO__xGraphics(GameCanvasNonBotPaintable__uget_gameCanvas(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

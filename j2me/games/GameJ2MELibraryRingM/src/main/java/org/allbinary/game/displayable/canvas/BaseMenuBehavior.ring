@@ -45,7 +45,7 @@ func BaseMenuBehavior__init_0 this_v
     ok
     return BaseMenuBehavior__initFields(this_v)
     return 0
-func BaseMenuBehavior__new_0
+func BaseMenuBehavior__new_0 
     this_v = 0
     BaseMenuBehavior__clinit()
     this_v = jnew(jcid_BaseMenuBehavior, jsize_BaseMenuBehavior)
@@ -57,41 +57,41 @@ func BaseMenuBehavior__new_0
     return 0
 func BaseMenuBehavior__s_getInstance_0
     BaseMenuBehavior__clinit()
-    return BaseMenuBehavior__sget_instance()
+        return BaseMenuBehavior__sget_instance()
     return 0
     return 0
-func BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO this_v, p_allBinaryGameCanvas, p_displayChangeEvent
+func BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent this_v, p_allBinaryGameCanvas, p_displayChangeEvent
     l_allBinaryGameCanvas = 0
     l_displayChangeEvent = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     l_displayChangeEvent = p_displayChangeEvent
     return 0
     return 0
-func BaseMenuBehavior__m_initSpecialPaint_1__pO this_v, p_allBinaryGameCanvas
+func BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas this_v, p_allBinaryGameCanvas
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
-    jm_setNonBotPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setNonBotPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func BaseMenuBehavior__m_initMenu_1__pO this_v, p_allBinaryGameCanvas
-    l_allBinaryGameCanvas = 0
-    l_allBinaryGameCanvas = p_allBinaryGameCanvas
-    return 0
-    return 0
-func BaseMenuBehavior__m_updateMenu_1__pO this_v, p_allBinaryGameCanvas
+func BaseMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas this_v, p_allBinaryGameCanvas
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
-func BaseMenuBehavior__m_popupMenu_1__pO this_v, p_allBinaryGameCanvas
+func BaseMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas this_v, p_allBinaryGameCanvas
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
-func BaseMenuBehavior__m_closeMenu_1__pO this_v, p_allBinaryGameCanvas
+func BaseMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas this_v, p_allBinaryGameCanvas
+    l_allBinaryGameCanvas = 0
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas
+    return 0
+    return 0
+func BaseMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas this_v, p_allBinaryGameCanvas
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0

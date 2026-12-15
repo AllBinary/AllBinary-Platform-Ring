@@ -40,7 +40,7 @@ func NoAllBinarySensor__initFields this_v
     return 0
 func NoAllBinarySensor__s_getInstance_0
     NoAllBinarySensor__clinit()
-    return NoAllBinarySensor__sget_instance()
+        return NoAllBinarySensor__sget_instance()
     return 0
     return 0
 func NoAllBinarySensor__init_0 this_v
@@ -51,7 +51,7 @@ func NoAllBinarySensor__init_0 this_v
     NoAllBinarySensor__initFields(this_v)
     return 0
     return 0
-func NoAllBinarySensor__new_0
+func NoAllBinarySensor__new_0 
     this_v = 0
     NoAllBinarySensor__clinit()
     this_v = jnew(jcid_NoAllBinarySensor, jsize_NoAllBinarySensor)

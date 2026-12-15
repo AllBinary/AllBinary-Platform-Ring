@@ -33,10 +33,10 @@ func WindowsOS__init_0 this_v
         return 0
     ok
     WindowsOS__initFields(this_v)
-    WindowsOS__uset_scalable(this_v, 1)
+        WindowsOS__uset_scalable(this_v, 1)
     return 0
     return 0
-func WindowsOS__new_0
+func WindowsOS__new_0 
     this_v = 0
     WindowsOS__clinit()
     this_v = jnew(jcid_WindowsOS, jsize_WindowsOS)
@@ -47,7 +47,7 @@ func WindowsOS__new_0
     return this_v
     return 0
 func WindowsOS__m_isAutoHide_0 this_v
-    return 1
+        return 1
     return 0
     return 0
 

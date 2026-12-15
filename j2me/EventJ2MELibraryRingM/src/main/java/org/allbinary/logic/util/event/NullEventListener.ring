@@ -45,7 +45,7 @@ func NullEventListener__init_0 this_v
     ok
     return NullEventListener__initFields(this_v)
     return 0
-func NullEventListener__new_0
+func NullEventListener__new_0 
     this_v = 0
     NullEventListener__clinit()
     this_v = jnew(jcid_NullEventListener, jsize_NullEventListener)
@@ -55,7 +55,7 @@ func NullEventListener__new_0
     ok
     return this_v
     return 0
-func NullEventListener__m_onEvent_1__pO this_v, p_eventObject
+func NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
     l_eventObject = 0
     l_eventObject = p_eventObject
     return 0

@@ -35,7 +35,7 @@ func BasicTouchButtonCellPositionFactory__init_0 this_v
     BasicTouchButtonCellPositionFactory__initFields(this_v)
     return 0
     return 0
-func BasicTouchButtonCellPositionFactory__new_0
+func BasicTouchButtonCellPositionFactory__new_0 
     this_v = 0
     BasicTouchButtonCellPositionFactory__clinit()
     this_v = jnew(jcid_BasicTouchButtonCellPositionFactory, jsize_BasicTouchButtonCellPositionFactory)

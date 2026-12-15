@@ -28,16 +28,16 @@ func NoGameGameNotificationHud__initFields this_v
     return 0
     return 0
 func NoGameGameNotificationHud__init_0 this_v
-    GameNotificationHud__init_4(this_v, jgetf_TOPCENTER(BasicHudFactory__s_getInstance_0()), jgetf_HORIZONTAL(BasicHudFactory__s_getInstance_0()), 2, jgetf_RED(BasicColorFactory__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    NoGameGameNotificationHud__initFields(this_v)
-    NoGameGameNotificationHud__uset_updateMaxWidth(this_v, 40)
-    NoGameGameNotificationHud__uset_updateMaxHeight(this_v, 14)
+        GameNotificationHud__init_4(this_v, jgetf_TOPCENTER(BasicHudFactory__s_getInstance_0()), jgetf_HORIZONTAL(BasicHudFactory__s_getInstance_0()), 2, jgetf_RED(BasicColorFactory__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        NoGameGameNotificationHud__initFields(this_v)
+        NoGameGameNotificationHud__uset_updateMaxWidth(this_v, 40)
+        NoGameGameNotificationHud__uset_updateMaxHeight(this_v, 14)
     return 0
     return 0
-func NoGameGameNotificationHud__new_0
+func NoGameGameNotificationHud__new_0 
     this_v = 0
     NoGameGameNotificationHud__clinit()
     this_v = jnew(jcid_NoGameGameNotificationHud, jsize_NoGameGameNotificationHud)

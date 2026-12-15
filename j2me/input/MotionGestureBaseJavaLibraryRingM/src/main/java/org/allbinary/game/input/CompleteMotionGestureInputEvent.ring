@@ -47,37 +47,37 @@ func CompleteMotionGestureInputEvent__init_2 this_v, p_name, p_motionGestureInpu
     l_commonStrings = 0
     l_name = p_name
     l_motionGestureInput = p_motionGestureInput
-    AllBinaryEventObject__init_1(this_v, l_motionGestureInput)
-    if (jexc != 0)
-        return 0
-    ok
-    CompleteMotionGestureInputEvent__initFields(this_v)
-    jm_setName_1__hS(this_v, l_name)
-    if (jexc != 0)
-        return 0
-    ok
-    while 1
-        jm_setMotionGestureInput_1__hO(this_v, l_motionGestureInput)
+        AllBinaryEventObject__init_1(this_v, l_motionGestureInput)
         if (jexc != 0)
+            return 0
+        ok
+        CompleteMotionGestureInputEvent__initFields(this_v)
+        jm_setName_1__hS(this_v, l_name)
+        if (jexc != 0)
+            return 0
+        ok
+        while 1
+            jm_setMotionGestureInput_1__hO__xMotionGestureInput(this_v, l_motionGestureInput)
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(CompleteMotionGestureInputEvent__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_30b10470b229940f")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(CompleteMotionGestureInputEvent__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_30b10470b229940f")), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func CompleteMotionGestureInputEvent__new_2 p_name, p_motionGestureInput
@@ -93,21 +93,21 @@ func CompleteMotionGestureInputEvent__new_2 p_name, p_motionGestureInput
 func CompleteMotionGestureInputEvent__m_setName_1__pS this_v, p_name
     l_name = 0
     l_name = p_name
-    CompleteMotionGestureInputEvent__uset_name(this_v, l_name)
+        CompleteMotionGestureInputEvent__uset_name(this_v, l_name)
     return 0
     return 0
 func CompleteMotionGestureInputEvent__m_getName_0 this_v
-    return CompleteMotionGestureInputEvent__uget_name(this_v)
+        return CompleteMotionGestureInputEvent__uget_name(this_v)
     return 0
     return 0
-func CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO this_v, p_motionGestureInput
+func CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput this_v, p_motionGestureInput
     l_motionGestureInput = 0
     l_motionGestureInput = p_motionGestureInput
-    CompleteMotionGestureInputEvent__uset_motionGestureInput(this_v, l_motionGestureInput)
+        CompleteMotionGestureInputEvent__uset_motionGestureInput(this_v, l_motionGestureInput)
     return 0
     return 0
 func CompleteMotionGestureInputEvent__m_getMotionGestureInput_0 this_v
-    return CompleteMotionGestureInputEvent__uget_motionGestureInput(this_v)
+        return CompleteMotionGestureInputEvent__uget_motionGestureInput(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

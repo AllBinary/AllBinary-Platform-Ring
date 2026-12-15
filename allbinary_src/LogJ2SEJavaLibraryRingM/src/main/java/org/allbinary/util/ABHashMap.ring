@@ -34,7 +34,7 @@ func ABHashMap__init_0 this_v
     ok
     return ABHashMap__initFields(this_v)
     return 0
-func ABHashMap__new_0
+func ABHashMap__new_0 
     this_v = 0
     ABHashMap__clinit()
     this_v = jnew(jcid_ABHashMap, jsize_ABHashMap)

@@ -39,7 +39,7 @@ func KeyFactoryInitializer__init_0 this_v
     ok
     return KeyFactoryInitializer__initFields(this_v)
     return 0
-func KeyFactoryInitializer__new_0
+func KeyFactoryInitializer__new_0 
     this_v = 0
     KeyFactoryInitializer__clinit()
     this_v = jnew(jcid_KeyFactoryInitializer, jsize_KeyFactoryInitializer)
@@ -50,10 +50,10 @@ func KeyFactoryInitializer__new_0
     return this_v
     return 0
 func KeyFactoryInitializer__m_init_0 this_v
-    jm_putF_3__hSOS(KeyFactoryInitializer__uget_logUtil(this_v), jgetf_START(KeyFactoryInitializer__uget_commonStrings(this_v)), this_v, jgetf_INIT(KeyFactoryInitializer__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(KeyFactoryInitializer__uget_logUtil(this_v), jgetf_START(KeyFactoryInitializer__uget_commonStrings(this_v)), this_v, jgetf_INIT(KeyFactoryInitializer__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

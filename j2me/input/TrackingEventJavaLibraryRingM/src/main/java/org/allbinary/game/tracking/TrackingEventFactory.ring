@@ -35,7 +35,7 @@ func TrackingEventFactory__init_0 this_v
     TrackingEventFactory__initFields(this_v)
     return 0
     return 0
-func TrackingEventFactory__new_0
+func TrackingEventFactory__new_0 
     this_v = 0
     TrackingEventFactory__clinit()
     this_v = jnew(jcid_TrackingEventFactory, jsize_TrackingEventFactory)
@@ -46,7 +46,7 @@ func TrackingEventFactory__new_0
     return this_v
     return 0
 func TrackingEventFactory__m_getInstance_0 this_v
-    return TrackingEvent__new_1(TrackingEventHandler__s_getInstance_0())
+        return TrackingEvent__new_1(TrackingEventHandler__s_getInstance_0())
     return 0
     return 0
 

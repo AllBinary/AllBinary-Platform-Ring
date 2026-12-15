@@ -43,25 +43,25 @@ func HealthBarAnimation__init_2 this_v, p_layerInterface, p_location
         return 0
     ok
     HealthBarAnimation__initFields(this_v)
-    HealthBarAnimation__uset_allbinaryLayer(this_v, l_layerInterface)
-    HealthBarAnimation__uset_location(this_v, l_location)
-    l_basicHudFactory = BasicHudFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if ((((HealthBarAnimation__uget_location(this_v) != jgetf_TOPLEFT(l_basicHudFactory)) != 0) and ((HealthBarAnimation__uget_location(this_v) != jgetf_BOTTOMLEFT(l_basicHudFactory)) != 0)) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_09656b392f76d14a"))))
+        HealthBarAnimation__uset_allbinaryLayer(this_v, l_layerInterface)
+        HealthBarAnimation__uset_location(this_v, l_location)
+        l_basicHudFactory = BasicHudFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    ok
-    if ((jm_getWidth_0(l_layerInterface) > 40) != 0)
-        HealthBarAnimation__uset_thickness(this_v, 3)
-    but ((jm_getWidth_0(l_layerInterface) > 20) != 0)
-        HealthBarAnimation__uset_thickness(this_v, 2)
-    else
-        HealthBarAnimation__uset_thickness(this_v, 1)
-    ok
+        if ((((HealthBarAnimation__uget_location(this_v) != jgetf_TOPLEFT(l_basicHudFactory)) != 0) and ((HealthBarAnimation__uget_location(this_v) != jgetf_BOTTOMLEFT(l_basicHudFactory)) != 0)) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_09656b392f76d14a"))))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if ((jm_getWidth_0(l_layerInterface) > 40) != 0)
+            HealthBarAnimation__uset_thickness(this_v, 3)
+        but ((jm_getWidth_0(l_layerInterface) > 20) != 0)
+            HealthBarAnimation__uset_thickness(this_v, 2)
+        else
+            HealthBarAnimation__uset_thickness(this_v, 1)
+        ok
     return 0
     return 0
 func HealthBarAnimation__new_2 p_layerInterface, p_location
@@ -78,50 +78,50 @@ func HealthBarAnimation__m_onHealthChange_1__pI this_v, p_newX2
     l_newX2 = 0
     l_quarter = 0
     l_newX2 = p_newX2
-    HealthBarAnimation__uset_x2(this_v, l_newX2)
-    l_quarter = (jishr(jm_getWidth_0(HealthBarAnimation__uget_allbinaryLayer(this_v)), 2))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((HealthBarAnimation__uget_x2(this_v) > ji(jr_imul(l_quarter, 3))) != 0)
-        HealthBarAnimation__uset_basicColor(this_v, jgetf_GREEN(HealthBarAnimation__uget_basicColorFactory(this_v)))
-        HealthBarAnimation__uset_colorP(this_v, jm_intValue_0(HealthBarAnimation__uget_basicColor(this_v)))
+        HealthBarAnimation__uset_x2(this_v, l_newX2)
+        l_quarter = (jishr(jm_getWidth_0(HealthBarAnimation__uget_allbinaryLayer(this_v)), 2))
         if (jexc != 0)
             return 0
         ok
-    but ((HealthBarAnimation__uget_x2(this_v) > ji(jr_imul(l_quarter, 2))) != 0)
-        HealthBarAnimation__uset_basicColor(this_v, jgetf_YELLOW(HealthBarAnimation__uget_basicColorFactory(this_v)))
-        HealthBarAnimation__uset_colorP(this_v, jm_intValue_0(HealthBarAnimation__uget_basicColor(this_v)))
-        if (jexc != 0)
-            return 0
+        if ((HealthBarAnimation__uget_x2(this_v) > ji(jr_imul(l_quarter, 3))) != 0)
+            HealthBarAnimation__uset_basicColor(this_v, jgetf_GREEN(HealthBarAnimation__uget_basicColorFactory(this_v)))
+            HealthBarAnimation__uset_colorP(this_v, jm_intValue_0(HealthBarAnimation__uget_basicColor(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+        but ((HealthBarAnimation__uget_x2(this_v) > ji(jr_imul(l_quarter, 2))) != 0)
+            HealthBarAnimation__uset_basicColor(this_v, jgetf_YELLOW(HealthBarAnimation__uget_basicColorFactory(this_v)))
+            HealthBarAnimation__uset_colorP(this_v, jm_intValue_0(HealthBarAnimation__uget_basicColor(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+        but ((HealthBarAnimation__uget_x2(this_v) > l_quarter) != 0)
+            HealthBarAnimation__uset_basicColor(this_v, jgetf_ORANGE(HealthBarAnimation__uget_basicColorFactory(this_v)))
+            HealthBarAnimation__uset_colorP(this_v, jm_intValue_0(HealthBarAnimation__uget_basicColor(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            HealthBarAnimation__uset_basicColor(this_v, jgetf_RED(HealthBarAnimation__uget_basicColorFactory(this_v)))
+            HealthBarAnimation__uset_colorP(this_v, jm_intValue_0(HealthBarAnimation__uget_basicColor(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    but ((HealthBarAnimation__uget_x2(this_v) > l_quarter) != 0)
-        HealthBarAnimation__uset_basicColor(this_v, jgetf_ORANGE(HealthBarAnimation__uget_basicColorFactory(this_v)))
-        HealthBarAnimation__uset_colorP(this_v, jm_intValue_0(HealthBarAnimation__uget_basicColor(this_v)))
-        if (jexc != 0)
-            return 0
-        ok
-    else
-        HealthBarAnimation__uset_basicColor(this_v, jgetf_RED(HealthBarAnimation__uget_basicColorFactory(this_v)))
-        HealthBarAnimation__uset_colorP(this_v, jm_intValue_0(HealthBarAnimation__uget_basicColor(this_v)))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 func HealthBarAnimation__m_getY_0 this_v
     l_basicHudFactory = 0
-    l_basicHudFactory = BasicHudFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if ((HealthBarAnimation__uget_location(this_v) = jgetf_TOPLEFT(l_basicHudFactory)) != 0)
-        return ji((jm_getY_0(jm_getViewPosition_0(HealthBarAnimation__uget_allbinaryLayer(this_v))) - 4))
-    but ((HealthBarAnimation__uget_location(this_v) = jgetf_BOTTOMLEFT(l_basicHudFactory)) != 0)
-        return ji((jm_getY2_0(jm_getViewPosition_0(HealthBarAnimation__uget_allbinaryLayer(this_v))) + 4))
-    ok
-    return ((-1))
+        l_basicHudFactory = BasicHudFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        if ((HealthBarAnimation__uget_location(this_v) = jgetf_TOPLEFT(l_basicHudFactory)) != 0)
+            return ji((jm_getY_0(jm_getViewPosition_0(HealthBarAnimation__uget_allbinaryLayer(this_v))) - 4))
+        but ((HealthBarAnimation__uget_location(this_v) = jgetf_BOTTOMLEFT(l_basicHudFactory)) != 0)
+            return ji((jm_getY2_0(jm_getViewPosition_0(HealthBarAnimation__uget_allbinaryLayer(this_v))) + 4))
+        ok
+        return ((-1))
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

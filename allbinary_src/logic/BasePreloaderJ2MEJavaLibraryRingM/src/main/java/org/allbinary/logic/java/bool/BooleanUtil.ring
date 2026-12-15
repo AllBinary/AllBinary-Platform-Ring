@@ -45,7 +45,7 @@ func BooleanUtil__initFields this_v
     return 0
 func BooleanUtil__s_getInstance_0
     BooleanUtil__clinit()
-    return BooleanUtil__sget_instance()
+        return BooleanUtil__sget_instance()
     return 0
     return 0
 func BooleanUtil__init_0 this_v
@@ -56,7 +56,7 @@ func BooleanUtil__init_0 this_v
     BooleanUtil__initFields(this_v)
     return 0
     return 0
-func BooleanUtil__new_0
+func BooleanUtil__new_0 
     this_v = 0
     BooleanUtil__clinit()
     this_v = jnew(jcid_BooleanUtil, jsize_BooleanUtil)
@@ -72,31 +72,31 @@ func BooleanUtil__m_getFromString_1__pS this_v, p_booleanString
     l_booleanFactory = 0
     l_booleanStringLowerCase = 0
     l_booleanString = p_booleanString
-    l_stringValidationUtil = StringValidationUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_booleanFactory = BooleanFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isEmpty_1__hS(l_stringValidationUtil, l_booleanString) != 0)
-        return 0
-    ok
-    l_booleanStringLowerCase = jm_toLowerCase_0(l_booleanString)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_compareTo_2__hSS(BooleanUtil__uget_tsUtil(this_v), l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) = 0) != 0)
-        return 1
-    but ((jm_compareTo_2__hSS(BooleanUtil__uget_tsUtil(this_v), l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) = 0) != 0)
-        return 0
-    else
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_78239a5ab8ac5d88"))))
+        l_stringValidationUtil = StringValidationUtil__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    ok
+        l_booleanFactory = BooleanFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        if (jm_isEmpty_1__hS(l_stringValidationUtil, l_booleanString) != 0)
+            return 0
+        ok
+        l_booleanStringLowerCase = jm_toLowerCase_0(l_booleanString)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((jm_compareTo_2__hSS(BooleanUtil__uget_tsUtil(this_v), l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) = 0) != 0)
+            return 1
+        but ((jm_compareTo_2__hSS(BooleanUtil__uget_tsUtil(this_v), l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) = 0) != 0)
+            return 0
+        else
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_78239a5ab8ac5d88"))))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func BooleanUtil__m_isStringBoolean_1__pS this_v, p_booleanString
@@ -104,51 +104,51 @@ func BooleanUtil__m_isStringBoolean_1__pS this_v, p_booleanString
     l_booleanFactory = 0
     l_booleanStringLowerCase = 0
     l_booleanString = p_booleanString
-    l_booleanFactory = BooleanFactory__s_getInstance_0()
-    if (jexc != 0)
+        l_booleanFactory = BooleanFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_booleanStringLowerCase = jm_toLowerCase_0(l_booleanString)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((((jm_compareTo_1__hS(l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) = 0) != 0) or ((jm_compareTo_1__hS(l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) = 0) != 0)) != 0)
+            return 1
+        ok
         return 0
-    ok
-    l_booleanStringLowerCase = jm_toLowerCase_0(l_booleanString)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((((jm_compareTo_1__hS(l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) = 0) != 0) or ((jm_compareTo_1__hS(l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) = 0) != 0)) != 0)
-        return 1
-    ok
     return 0
     return 0
-    return 0
-func BooleanUtil__m_toStringFromBooleanArray_1__pA this_v, p_booleanArray
+func BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA this_v, p_booleanArray
     l_booleanArray = 0
     l_stringMaker = 0
     l_size = 0
     l_index = 0
     jfirst_N67537 = 0
     l_booleanArray = p_booleanArray
-    l_stringMaker = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jr_alen(l_booleanArray)
-    l_index = 0
-    jfirst_N67537 = 1
-    while 1
-        if (not (jfirst_N67537 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N67537 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        jm_appendboolean_1__hZ(l_stringMaker, jr_aget(l_booleanArray, l_index))
+        l_stringMaker = StringMaker__new_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringMaker)
+        l_size = jr_alen(l_booleanArray)
+        l_index = 0
+        jfirst_N67537 = 1
+        while 1
+            if (not (jfirst_N67537 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N67537 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            jm_appendboolean_1__hZ(l_stringMaker, jr_aget(l_booleanArray, l_index))
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringMaker)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

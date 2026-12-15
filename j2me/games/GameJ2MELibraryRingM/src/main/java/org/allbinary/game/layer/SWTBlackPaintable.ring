@@ -43,7 +43,7 @@ func SWTBlackPaintable__init_0 this_v
     ok
     return SWTBlackPaintable__initFields(this_v)
     return 0
-func SWTBlackPaintable__new_0
+func SWTBlackPaintable__new_0 
     this_v = 0
     SWTBlackPaintable__clinit()
     this_v = jnew(jcid_SWTBlackPaintable, jsize_SWTBlackPaintable)
@@ -53,13 +53,13 @@ func SWTBlackPaintable__new_0
     ok
     return this_v
     return 0
-func SWTBlackPaintable__m_paint_1__pO this_v, p_graphics
+func SWTBlackPaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_setBasicColorP_2__hOO(SWTBlackPaintable__uget_basicSetColorUtil(this_v), l_graphics, SWTBlackPaintable__uget_BLACK(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setBasicColorP_2__hOO(SWTBlackPaintable__uget_basicSetColorUtil(this_v), l_graphics, SWTBlackPaintable__uget_BLACK(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

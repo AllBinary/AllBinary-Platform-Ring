@@ -44,7 +44,7 @@ func BaseTouchInput__init_0 this_v
     BaseTouchInput__initFields(this_v)
     return 0
     return 0
-func BaseTouchInput__new_0
+func BaseTouchInput__new_0 
     this_v = 0
     BaseTouchInput__clinit()
     this_v = jnew(jcid_BaseTouchInput, jsize_BaseTouchInput)
@@ -55,11 +55,11 @@ func BaseTouchInput__new_0
     return this_v
     return 0
 func BaseTouchInput__m_getList_0 this_v
-    return jm_getImmutableInstance_0(BaseTouchInput__uget_basicArrayListUtil(this_v))
+        return jm_getImmutableInstance_0(BaseTouchInput__uget_basicArrayListUtil(this_v))
     return 0
     return 0
 func BaseTouchInput__m_toString_0 this_v
-    return jr_classNameOf(this_v)
+        return jr_classNameOf(this_v)
     return 0
     return 0
 

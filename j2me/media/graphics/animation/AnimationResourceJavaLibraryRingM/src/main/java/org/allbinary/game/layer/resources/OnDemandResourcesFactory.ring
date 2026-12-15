@@ -34,7 +34,7 @@ func OnDemandResourcesFactory__init_0 this_v
     ok
     return OnDemandResourcesFactory__initFields(this_v)
     return 0
-func OnDemandResourcesFactory__new_0
+func OnDemandResourcesFactory__new_0 
     this_v = 0
     OnDemandResourcesFactory__clinit()
     this_v = jnew(jcid_OnDemandResourcesFactory, jsize_OnDemandResourcesFactory)
@@ -45,13 +45,13 @@ func OnDemandResourcesFactory__new_0
     return this_v
     return 0
 func OnDemandResourcesFactory__m_size_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func OnDemandResourcesFactory__m_remove_1__pI this_v, p_layerId
     l_layerId = 0
     l_layerId = p_layerId
-    return OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES()
+        return OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES()
     return 0
     return 0
 

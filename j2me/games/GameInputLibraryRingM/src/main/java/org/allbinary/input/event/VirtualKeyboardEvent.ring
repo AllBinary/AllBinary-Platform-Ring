@@ -30,11 +30,11 @@ func VirtualKeyboardEvent__initFields this_v
 func VirtualKeyboardEvent__init_1 this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    AllBinaryEventObject__init_1(this_v, l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
-    VirtualKeyboardEvent__initFields(this_v)
+        AllBinaryEventObject__init_1(this_v, l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
+        VirtualKeyboardEvent__initFields(this_v)
     return 0
     return 0
 func VirtualKeyboardEvent__new_1 p_anyType

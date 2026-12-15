@@ -35,15 +35,15 @@ func TerrainEvent__initFields this_v
 func TerrainEvent__init_1 this_v, p_basicTerrainInfo
     l_basicTerrainInfo = 0
     l_basicTerrainInfo = p_basicTerrainInfo
-    AllBinaryEventObject__init_1(this_v, l_basicTerrainInfo)
-    if (jexc != 0)
-        return 0
-    ok
-    TerrainEvent__initFields(this_v)
-    jm_setBasicTerrainInfo_1__hO(this_v, TerrainEvent__uget_basicTerrainInfo(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        AllBinaryEventObject__init_1(this_v, l_basicTerrainInfo)
+        if (jexc != 0)
+            return 0
+        ok
+        TerrainEvent__initFields(this_v)
+        jm_setBasicTerrainInfo_1__hO(this_v, TerrainEvent__uget_basicTerrainInfo(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TerrainEvent__new_1 p_basicTerrainInfo
@@ -58,39 +58,39 @@ func TerrainEvent__new_1 p_basicTerrainInfo
     return 0
 func TerrainEvent__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_6262a9557176bbeb")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5b15767b3f1437dd")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_0(TerrainEvent__uget_basicTerrainInfo(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_6262a9557176bbeb")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5b15767b3f1437dd")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(TerrainEvent__uget_basicTerrainInfo(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 func TerrainEvent__m_getBasicTerrainInfo_0 this_v
-    return TerrainEvent__uget_basicTerrainInfo(this_v)
+        return TerrainEvent__uget_basicTerrainInfo(this_v)
     return 0
     return 0
-func TerrainEvent__m_setBasicTerrainInfo_1__pO this_v, p_basicTerrainInfo
+func TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo this_v, p_basicTerrainInfo
     l_basicTerrainInfo = 0
     l_basicTerrainInfo = p_basicTerrainInfo
-    TerrainEvent__uset_basicTerrainInfo(this_v, l_basicTerrainInfo)
+        TerrainEvent__uset_basicTerrainInfo(this_v, l_basicTerrainInfo)
     return 0
     return 0
-func TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO this_v, p_basicTerrainInfo
+func TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo this_v, p_basicTerrainInfo
     l_basicTerrainInfo = 0
     l_basicTerrainInfo = p_basicTerrainInfo
-    TerrainEvent__uset_basicTerrainInfo(this_v, l_basicTerrainInfo)
+        TerrainEvent__uset_basicTerrainInfo(this_v, l_basicTerrainInfo)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

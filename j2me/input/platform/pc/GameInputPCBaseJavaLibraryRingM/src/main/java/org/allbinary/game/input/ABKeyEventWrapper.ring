@@ -802,7 +802,7 @@ func ABKeyEventWrapper__init_0 this_v
     ok
     return ABKeyEventWrapper__initFields(this_v)
     return 0
-func ABKeyEventWrapper__new_0
+func ABKeyEventWrapper__new_0 
     this_v = 0
     ABKeyEventWrapper__clinit()
     this_v = jnew(jcid_ABKeyEventWrapper, jsize_ABKeyEventWrapper)
@@ -814,7 +814,7 @@ func ABKeyEventWrapper__new_0
     return 0
 func ABKeyEventWrapper__s_getInstance_0
     ABKeyEventWrapper__clinit()
-    return ABKeyEventWrapper__sget_instance()
+        return ABKeyEventWrapper__sget_instance()
     return 0
     return 0
 

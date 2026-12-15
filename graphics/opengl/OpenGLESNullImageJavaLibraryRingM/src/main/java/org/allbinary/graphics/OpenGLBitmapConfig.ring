@@ -36,7 +36,7 @@ func OpenGLBitmapConfig__init_1 this_v, p_bitmapConfig
         return 0
     ok
     OpenGLBitmapConfig__initFields(this_v)
-    OpenGLBitmapConfig__uset_bitmapConfig(this_v, l_bitmapConfig)
+        OpenGLBitmapConfig__uset_bitmapConfig(this_v, l_bitmapConfig)
     return 0
     return 0
 func OpenGLBitmapConfig__new_1 p_bitmapConfig

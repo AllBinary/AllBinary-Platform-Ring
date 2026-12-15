@@ -40,7 +40,7 @@ func GameAdStateFactory__init_0 this_v
     ok
     return GameAdStateFactory__initFields(this_v)
     return 0
-func GameAdStateFactory__new_0
+func GameAdStateFactory__new_0 
     this_v = 0
     GameAdStateFactory__clinit()
     this_v = jnew(jcid_GameAdStateFactory, jsize_GameAdStateFactory)
@@ -52,25 +52,25 @@ func GameAdStateFactory__new_0
     return 0
 func GameAdStateFactory__s_getInstance_0
     GameAdStateFactory__clinit()
-    return GameAdStateFactory__sget_instance()
+        return GameAdStateFactory__sget_instance()
     return 0
     return 0
 func GameAdStateFactory__m_getCurrentInstance_0 this_v
-    return GameAdStateFactory__uget_gameAdState(this_v)
+        return GameAdStateFactory__uget_gameAdState(this_v)
     return 0
     return 0
-func GameAdStateFactory__m_getInstanceForApp_1__pO this_v, p_softwareInformation
+func GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation this_v, p_softwareInformation
     l_softwareInformation = 0
     l_softwareInformation = p_softwareInformation
-    GameAdStateFactory__uset_gameAdState(this_v, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this_v), 0))
-    if (jexc != 0)
-        return 0
-    ok
-    return jr_aget(GameAdStateFactory__uget_gameAdStateArray(this_v), 0)
+        GameAdStateFactory__uset_gameAdState(this_v, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this_v), 0))
+        if (jexc != 0)
+            return 0
+        ok
+        return jr_aget(GameAdStateFactory__uget_gameAdStateArray(this_v), 0)
     return 0
     return 0
 func GameAdStateFactory__m_isEnabled_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 

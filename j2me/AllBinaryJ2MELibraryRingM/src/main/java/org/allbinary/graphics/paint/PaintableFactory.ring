@@ -34,7 +34,7 @@ func PaintableFactory__init_0 this_v
     ok
     return PaintableFactory__initFields(this_v)
     return 0
-func PaintableFactory__new_0
+func PaintableFactory__new_0 
     this_v = 0
     PaintableFactory__clinit()
     this_v = jnew(jcid_PaintableFactory, jsize_PaintableFactory)
@@ -45,7 +45,7 @@ func PaintableFactory__new_0
     return this_v
     return 0
 func PaintableFactory__m_getInstance_0 this_v
-    return NullPaintable__s_getInstance_0()
+        return NullPaintable__s_getInstance_0()
     return 0
     return 0
 

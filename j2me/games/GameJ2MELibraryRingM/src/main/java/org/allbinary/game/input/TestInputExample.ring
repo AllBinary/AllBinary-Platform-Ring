@@ -35,7 +35,7 @@ func TestInputExample__init_0 this_v
     ok
     return TestInputExample__initFields(this_v)
     return 0
-func TestInputExample__new_0
+func TestInputExample__new_0 
     this_v = 0
     TestInputExample__clinit()
     this_v = jnew(jcid_TestInputExample, jsize_TestInputExample)
@@ -52,11 +52,11 @@ func TestInputExample__m_down_0 this_v
     return 0
     return 0
 func TestInputExample__m_left_0 this_v
-    TestInputExample__uset_testValue(this_v, ji((TestInputExample__uget_testValue(this_v) + 1)))
+        TestInputExample__uset_testValue(this_v, ji((TestInputExample__uget_testValue(this_v) + 1)))
     return 0
     return 0
 func TestInputExample__m_right_0 this_v
-    TestInputExample__uset_testValue(this_v, ji((TestInputExample__uget_testValue(this_v) - 1)))
+        TestInputExample__uset_testValue(this_v, ji((TestInputExample__uget_testValue(this_v) - 1)))
     return 0
     return 0
 func TestInputExample__m_strafeLeft_0 this_v
@@ -65,12 +65,12 @@ func TestInputExample__m_strafeLeft_0 this_v
 func TestInputExample__m_strafeRight_0 this_v
     return 0
     return 0
-func TestInputExample__m_paint_1__pO this_v, p_graphics
+func TestInputExample__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0
     return 0
-func TestInputExample__m_paintThreed_1__pO this_v, p_graphics
+func TestInputExample__m_paintThreed_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
     return 0

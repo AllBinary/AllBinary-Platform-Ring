@@ -45,7 +45,7 @@ func ImageCompleteUtil__init_0 this_v
     ok
     return ImageCompleteUtil__initFields(this_v)
     return 0
-func ImageCompleteUtil__new_0
+func ImageCompleteUtil__new_0 
     this_v = 0
     ImageCompleteUtil__clinit()
     this_v = jnew(jcid_ImageCompleteUtil, jsize_ImageCompleteUtil)
@@ -57,10 +57,10 @@ func ImageCompleteUtil__new_0
     return 0
 func ImageCompleteUtil__s_getInstance_0
     ImageCompleteUtil__clinit()
-    return ImageCompleteUtil__sget_instance()
+        return ImageCompleteUtil__sget_instance()
     return 0
     return 0
-func ImageCompleteUtil__m_waitForImage_2__pOS this_v, p_image, p_name
+func ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String this_v, p_image, p_name
     l_image = 0
     l_name = 0
     l_image = p_image

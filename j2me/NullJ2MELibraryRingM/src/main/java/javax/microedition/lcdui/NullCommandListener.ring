@@ -31,7 +31,7 @@ func NullCommandListener__init_0 this_v
     ok
     return NullCommandListener__initFields(this_v)
     return 0
-func NullCommandListener__new_0
+func NullCommandListener__new_0 
     this_v = 0
     NullCommandListener__clinit()
     this_v = jnew(jcid_NullCommandListener, jsize_NullCommandListener)
@@ -41,7 +41,7 @@ func NullCommandListener__new_0
     ok
     return this_v
     return 0
-func NullCommandListener__m_commandAction_2__pOO this_v, p_c, p_d
+func NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable this_v, p_c, p_d
     l_c = 0
     l_d = 0
     l_c = p_c

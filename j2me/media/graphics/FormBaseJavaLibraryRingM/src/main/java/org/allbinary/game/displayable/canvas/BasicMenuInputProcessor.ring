@@ -43,12 +43,12 @@ func BasicMenuInputProcessor__init_3 this_v, p_gameKeyEventList, p_playerInputId
     l_gameKeyEventList = p_gameKeyEventList
     l_playerInputId = p_playerInputId
     l_gameCanvas = p_gameCanvas
-    PlayerGameInput__init_3(this_v, l_gameKeyEventList, BasicArrayListD__new_0(), l_playerInputId)
-    if (jexc != 0)
-        return 0
-    ok
-    BasicMenuInputProcessor__initFields(this_v)
-    BasicMenuInputProcessor__uset_canvas(this_v, l_gameCanvas)
+        PlayerGameInput__init_3(this_v, l_gameKeyEventList, BasicArrayListD__new_0(), l_playerInputId)
+        if (jexc != 0)
+            return 0
+        ok
+        BasicMenuInputProcessor__initFields(this_v)
+        BasicMenuInputProcessor__uset_canvas(this_v, l_gameCanvas)
     return 0
     return 0
 func BasicMenuInputProcessor__new_3 p_gameKeyEventList, p_playerInputId, p_gameCanvas
@@ -61,32 +61,32 @@ func BasicMenuInputProcessor__new_3 p_gameKeyEventList, p_playerInputId, p_gameC
     ok
     return this_v
     return 0
-func BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO this_v, p_motionGestureEvent
+func BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent this_v, p_motionGestureEvent
     l_motionGestureEvent = 0
     l_motionGestureEvent = p_motionGestureEvent
-    jm_add_1__hO(BasicMenuInputProcessor__uget_motionGestureEventList(this_v), l_motionGestureEvent)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(this_v), l_motionGestureEvent)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO this_v, p_motionGestureEvent
+func BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent this_v, p_motionGestureEvent
     l_motionGestureEvent = 0
     l_motionGestureEvent = p_motionGestureEvent
     return 0
     return 0
-func BasicMenuInputProcessor__m_setCanvas_1__pO this_v, p_canvas
+func BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas this_v, p_canvas
     l_canvas = 0
     l_canvas = p_canvas
-    BasicMenuInputProcessor__uset_canvas(this_v, l_canvas)
+        BasicMenuInputProcessor__uset_canvas(this_v, l_canvas)
     return 0
     return 0
 func BasicMenuInputProcessor__m_getCanvas_0 this_v
-    return BasicMenuInputProcessor__uget_canvas(this_v)
+        return BasicMenuInputProcessor__uget_canvas(this_v)
     return 0
     return 0
 func BasicMenuInputProcessor__m_processInputList_0 this_v
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 

@@ -49,7 +49,7 @@ func UniformCameraPositionOpenGLProcessor__new_2 p_shaderComposite, p_handleInde
     ok
     return this_v
     return 0
-func UniformCameraPositionOpenGLProcessor__m_process_2__pOO this_v, p_gl, p_anyType
+func UniformCameraPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any this_v, p_gl, p_anyType
     l_gl = 0
     l_anyType = 0
     l_gl = p_gl

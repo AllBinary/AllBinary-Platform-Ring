@@ -81,7 +81,7 @@ func DirectionFactory__initFields this_v
     return 0
 func DirectionFactory__s_getInstance_0
     DirectionFactory__clinit()
-    return DirectionFactory__sget_instance()
+        return DirectionFactory__sget_instance()
     return 0
     return 0
 func DirectionFactory__init_0 this_v
@@ -92,45 +92,45 @@ func DirectionFactory__init_0 this_v
         return 0
     ok
     DirectionFactory__initFields(this_v)
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_commonSeps = CommonSeps__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    DirectionFactory__uset_UP_LEFT(this_v, Direction__new_4(jr_str(jr_lit("jls_dfd334f6a87ae21f")), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_UP(this_v))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_LEFT(this_v)))), 4, 0))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-    if (jexc != 0)
-        return 0
-    ok
-    DirectionFactory__uset_UP_RIGHT(this_v, Direction__new_4(jr_str(jr_lit("jls_b8d65a10fae474d1")), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_UP(this_v))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_RIGHT(this_v)))), 5, 0))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-    if (jexc != 0)
-        return 0
-    ok
-    DirectionFactory__uset_DOWN_LEFT(this_v, Direction__new_4(jr_str(jr_lit("jls_2e2c8994c38f4aa4")), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_DOWN(this_v))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_LEFT(this_v)))), 6, 0))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-    if (jexc != 0)
-        return 0
-    ok
-    DirectionFactory__uset_DOWN_RIGHT(this_v, Direction__new_4(jr_str(jr_lit("jls_f0cdee7c3bce923d")), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_DOWN(this_v))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_RIGHT(this_v)))), 7, 0))
-    if (jexc != 0)
-        return 0
-    ok
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_commonSeps = CommonSeps__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        DirectionFactory__uset_UP_LEFT(this_v, Direction__new_4(jr_str(jr_lit("jls_dfd334f6a87ae21f")), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_UP(this_v))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_LEFT(this_v)))), 4, 0))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+        if (jexc != 0)
+            return 0
+        ok
+        DirectionFactory__uset_UP_RIGHT(this_v, Direction__new_4(jr_str(jr_lit("jls_b8d65a10fae474d1")), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_UP(this_v))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_RIGHT(this_v)))), 5, 0))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+        if (jexc != 0)
+            return 0
+        ok
+        DirectionFactory__uset_DOWN_LEFT(this_v, Direction__new_4(jr_str(jr_lit("jls_2e2c8994c38f4aa4")), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_DOWN(this_v))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_LEFT(this_v)))), 6, 0))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+        if (jexc != 0)
+            return 0
+        ok
+        DirectionFactory__uset_DOWN_RIGHT(this_v, Direction__new_4(jr_str(jr_lit("jls_f0cdee7c3bce923d")), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_DOWN(this_v))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_RIGHT(this_v)))), 7, 0))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func DirectionFactory__new_0
+func DirectionFactory__new_0 
     this_v = 0
     DirectionFactory__clinit()
     this_v = jnew(jcid_DirectionFactory, jsize_DirectionFactory)

@@ -49,7 +49,7 @@ func FilePathData__initFields this_v
     return 0
 func FilePathData__s_getInstance_0
     FilePathData__clinit()
-    return FilePathData__sget_instance()
+        return FilePathData__sget_instance()
     return 0
     return 0
 func FilePathData__init_0 this_v
@@ -58,12 +58,12 @@ func FilePathData__init_0 this_v
         return 0
     ok
     FilePathData__initFields(this_v)
-    if ((File__sget_separatorChar() = 92) != 0)
-        FilePathData__uset_PATH_START(this_v, jr_concat(File__sget_separator(), File__sget_separator()))
-    ok
+        if ((File__sget_separatorChar() = 92) != 0)
+            FilePathData__uset_PATH_START(this_v, jr_concat(File__sget_separator(), File__sget_separator()))
+        ok
     return 0
     return 0
-func FilePathData__new_0
+func FilePathData__new_0 
     this_v = 0
     FilePathData__clinit()
     this_v = jnew(jcid_FilePathData, jsize_FilePathData)

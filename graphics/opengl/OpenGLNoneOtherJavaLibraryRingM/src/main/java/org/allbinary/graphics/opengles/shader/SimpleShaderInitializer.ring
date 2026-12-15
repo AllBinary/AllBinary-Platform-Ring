@@ -45,7 +45,7 @@ func SimpleShaderInitializer__init_0 this_v
     ok
     return SimpleShaderInitializer__initFields(this_v)
     return 0
-func SimpleShaderInitializer__new_0
+func SimpleShaderInitializer__new_0 
     this_v = 0
     SimpleShaderInitializer__clinit()
     this_v = jnew(jcid_SimpleShaderInitializer, jsize_SimpleShaderInitializer)
@@ -57,7 +57,7 @@ func SimpleShaderInitializer__new_0
     return 0
 func SimpleShaderInitializer__s_getInstance_0
     SimpleShaderInitializer__clinit()
-    return SimpleShaderInitializer__sget_instanceC()
+        return SimpleShaderInitializer__sget_instanceC()
     return 0
     return 0
 

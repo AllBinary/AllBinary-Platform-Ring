@@ -90,7 +90,7 @@ func DomData__init_0 this_v
     DomData__initFields(this_v)
     return 0
     return 0
-func DomData__new_0
+func DomData__new_0 
     this_v = 0
     DomData__clinit()
     this_v = jnew(jcid_DomData, jsize_DomData)

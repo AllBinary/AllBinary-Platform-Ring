@@ -90,7 +90,7 @@ func PersistanceStrings__init_0 this_v
     ok
     return PersistanceStrings__initFields(this_v)
     return 0
-func PersistanceStrings__new_0
+func PersistanceStrings__new_0 
     this_v = 0
     PersistanceStrings__clinit()
     this_v = jnew(jcid_PersistanceStrings, jsize_PersistanceStrings)
@@ -102,7 +102,7 @@ func PersistanceStrings__new_0
     return 0
 func PersistanceStrings__s_getInstance_0
     PersistanceStrings__clinit()
-    return PersistanceStrings__sget_instance()
+        return PersistanceStrings__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

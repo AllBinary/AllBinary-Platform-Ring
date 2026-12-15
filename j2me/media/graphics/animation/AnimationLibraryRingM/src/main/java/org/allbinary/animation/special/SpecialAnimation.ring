@@ -40,17 +40,17 @@ func SpecialAnimation__initFields this_v
     return 0
 func SpecialAnimation__s_getInstance_0
     SpecialAnimation__clinit()
-    return SpecialAnimation__sget_NULL_SPECIAL_ANIMATION()
+        return SpecialAnimation__sget_NULL_SPECIAL_ANIMATION()
     return 0
     return 0
 func SpecialAnimation__init_1 this_v, p_animationBehavior
     l_animationBehavior = 0
     l_animationBehavior = p_animationBehavior
-    IndexedAnimation__init_1(this_v, l_animationBehavior)
-    if (jexc != 0)
-        return 0
-    ok
-    SpecialAnimation__initFields(this_v)
+        IndexedAnimation__init_1(this_v, l_animationBehavior)
+        if (jexc != 0)
+            return 0
+        ok
+        SpecialAnimation__initFields(this_v)
     return 0
     return 0
 func SpecialAnimation__new_1 p_animationBehavior
@@ -65,15 +65,15 @@ func SpecialAnimation__new_1 p_animationBehavior
     return 0
 func SpecialAnimation__m_nextFrame_0 this_v
     l_indexedAnimationBehavior = 0
-    l_indexedAnimationBehavior = (SpecialAnimation__uget_animationBehaviorP(this_v))
-    jsetf_loopIndex(l_indexedAnimationBehavior, ji((jgetf_loopIndex(l_indexedAnimationBehavior) + 1)))
+        l_indexedAnimationBehavior = (SpecialAnimation__uget_animationBehaviorP(this_v))
+        jsetf_loopIndex(l_indexedAnimationBehavior, ji((jgetf_loopIndex(l_indexedAnimationBehavior) + 1)))
     return 0
     return 0
 func SpecialAnimation__m_setLastFrame_0 this_v
     return 0
     return 0
 func SpecialAnimation__m_isComplete_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func SpecialAnimation__m_open_0 this_v

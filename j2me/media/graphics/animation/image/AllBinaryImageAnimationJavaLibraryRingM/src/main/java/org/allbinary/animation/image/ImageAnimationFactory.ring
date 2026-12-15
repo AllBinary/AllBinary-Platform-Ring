@@ -31,7 +31,7 @@ func ImageAnimationFactory__s_createFactory_1__pO p_image
     l_image = 0
     ImageAnimationFactory__clinit()
     l_image = p_image
-    return ImageAnimationFactory__new_6(l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), 0, 0, AnimationBehaviorFactory__s_getInstance_0())
+        return ImageAnimationFactory__new_6(l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), 0, 0, AnimationBehaviorFactory__s_getInstance_0())
     return 0
     return 0
 func ImageAnimationFactory__init_6 this_v, p_image, p_width, p_height, p_dx, p_dy, p_animationBehaviorFactory
@@ -47,11 +47,11 @@ func ImageAnimationFactory__init_6 this_v, p_image, p_width, p_height, p_dx, p_d
     l_dx = p_dx
     l_dy = p_dy
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    BaseImageAnimationFactory__init_7(this_v, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_width, l_height, l_dx, l_dy, l_animationBehaviorFactory)
-    if (jexc != 0)
-        return 0
-    ok
-    ImageAnimationFactory__initFields(this_v)
+        BaseImageAnimationFactory__init_7(this_v, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_width, l_height, l_dx, l_dy, l_animationBehaviorFactory)
+        if (jexc != 0)
+            return 0
+        ok
+        ImageAnimationFactory__initFields(this_v)
     return 0
     return 0
 func ImageAnimationFactory__new_6 p_image, p_width, p_height, p_dx, p_dy, p_animationBehaviorFactory
@@ -69,27 +69,27 @@ func ImageAnimationFactory__m_getInstance_1__pI this_v, p_instanceId
     l_scaledImage = 0
     l_openGLUtil = 0
     l_instanceId = p_instanceId
-    l_scaledImage = jm_createImage_5__hUIIII(ImageAnimationFactory__uget_animationFactoryImageScaleUtil(this_v), jm_getImage_0(this_v), jgetf_width(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_height(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_scaleWidth(ImageAnimationFactory__uget_scaleProperties(this_v)), jgetf_scaleHeight(ImageAnimationFactory__uget_scaleProperties(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_openGLUtil = OpenGLUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_scaledImage = jm_addImage_1__hO(l_openGLUtil, l_scaledImage)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((((jgetf_dx(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)) != 0) != 0) or ((jgetf_dy(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)) != 0) != 0)) != 0)
-        jm_processAdjust_1__hO(ImageAnimationFactory__uget_animationFactoryImageScaleUtil(this_v), this_v)
+        l_scaledImage = jm_createImage_5__hUIIII(ImageAnimationFactory__uget_animationFactoryImageScaleUtil(this_v), jm_getImage_0(this_v), jgetf_width(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_height(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_scaleWidth(ImageAnimationFactory__uget_scaleProperties(this_v)), jgetf_scaleHeight(ImageAnimationFactory__uget_scaleProperties(this_v)))
         if (jexc != 0)
             return 0
         ok
-        return AdjustedImageAnimation__new_4(l_scaledImage, jgetf_dx(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_dy(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jm_getOrCreateInstance_0(ImageAnimationFactory__uget_animationBehaviorFactory(this_v)))
-    else
-        return ImageAnimation__new_2(l_scaledImage, jm_getOrCreateInstance_0(ImageAnimationFactory__uget_animationBehaviorFactory(this_v)))
-    ok
+        l_openGLUtil = OpenGLUtil__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_scaledImage = jm_addImage_1__hO__xImage(l_openGLUtil, l_scaledImage)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((((jgetf_dx(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)) != 0) != 0) or ((jgetf_dy(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)) != 0) != 0)) != 0)
+            jm_processAdjust_1__hO(ImageAnimationFactory__uget_animationFactoryImageScaleUtil(this_v), this_v)
+            if (jexc != 0)
+                return 0
+            ok
+            return AdjustedImageAnimation__new_4(l_scaledImage, jgetf_dx(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_dy(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jm_getOrCreateInstance_0(ImageAnimationFactory__uget_animationBehaviorFactory(this_v)))
+        else
+            return ImageAnimation__new_2(l_scaledImage, jm_getOrCreateInstance_0(ImageAnimationFactory__uget_animationBehaviorFactory(this_v)))
+        ok
     return 0
     return 0
 

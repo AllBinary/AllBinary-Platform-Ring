@@ -40,18 +40,18 @@ func NoScoreable__initFields this_v
     return 0
 func NoScoreable__s_getInstance_0
     NoScoreable__clinit()
-    return NoScoreable__sget_SINGLETON()
+        return NoScoreable__sget_SINGLETON()
     return 0
     return 0
 func NoScoreable__init_0 this_v
-    Scoreable__init_1(this_v, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    NoScoreable__initFields(this_v)
+        Scoreable__init_1(this_v, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        NoScoreable__initFields(this_v)
     return 0
     return 0
-func NoScoreable__new_0
+func NoScoreable__new_0 
     this_v = 0
     NoScoreable__clinit()
     this_v = jnew(jcid_NoScoreable, jsize_NoScoreable)

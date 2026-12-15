@@ -45,7 +45,7 @@ func ModifierOpenGLESImageProcessor__init_0 this_v
     ok
     return ModifierOpenGLESImageProcessor__initFields(this_v)
     return 0
-func ModifierOpenGLESImageProcessor__new_0
+func ModifierOpenGLESImageProcessor__new_0 
     this_v = 0
     ModifierOpenGLESImageProcessor__clinit()
     this_v = jnew(jcid_ModifierOpenGLESImageProcessor, jsize_ModifierOpenGLESImageProcessor)
@@ -57,7 +57,7 @@ func ModifierOpenGLESImageProcessor__new_0
     return 0
 func ModifierOpenGLESImageProcessor__s_getInstance_0
     ModifierOpenGLESImageProcessor__clinit()
-    return ModifierOpenGLESImageProcessor__sget_instanceC()
+        return ModifierOpenGLESImageProcessor__sget_instanceC()
     return 0
     return 0
 

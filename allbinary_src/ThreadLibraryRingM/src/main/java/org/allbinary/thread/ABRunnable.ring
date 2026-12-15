@@ -39,7 +39,7 @@ func ABRunnable__init_0 this_v
     ok
     return ABRunnable__initFields(this_v)
     return 0
-func ABRunnable__new_0
+func ABRunnable__new_0 
     this_v = 0
     ABRunnable__clinit()
     this_v = jnew(jcid_ABRunnable, jsize_ABRunnable)
@@ -49,26 +49,26 @@ func ABRunnable__new_0
     ok
     return this_v
     return 0
-func ABRunnable__m_setThread_1__pO this_v, p_thread
+func ABRunnable__m_setThread_1__pO__xThread this_v, p_thread
     l_thread = 0
     l_thread = p_thread
     return 0
     return 0
 func ABRunnable__m_isRunning_0 this_v
-    return ABRunnable__uget_running(this_v)
+        return ABRunnable__uget_running(this_v)
     return 0
     return 0
 func ABRunnable__m_setRunning_1__pZ this_v, p_running
     l_running = 0
     l_running = p_running
-    ABRunnable__uset_running(this_v, l_running)
+        ABRunnable__uset_running(this_v, l_running)
     return 0
     return 0
 func ABRunnable__m_run_0 this_v
     return 0
     return 0
 func ABRunnable__m_getType_0 this_v
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 

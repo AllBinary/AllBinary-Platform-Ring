@@ -35,7 +35,7 @@ func PrimitiveFloatUtil__init_0 this_v
     PrimitiveFloatUtil__initFields(this_v)
     return 0
     return 0
-func PrimitiveFloatUtil__new_0
+func PrimitiveFloatUtil__new_0 
     this_v = 0
     PrimitiveFloatUtil__clinit()
     this_v = jnew(jcid_PrimitiveFloatUtil, jsize_PrimitiveFloatUtil)
@@ -47,7 +47,7 @@ func PrimitiveFloatUtil__new_0
     return 0
 func PrimitiveFloatUtil__s_getArrayInstance_0
     PrimitiveFloatUtil__clinit()
-    return jr_newArray(0)
+        return jr_newArray(0)
     return 0
     return 0
 

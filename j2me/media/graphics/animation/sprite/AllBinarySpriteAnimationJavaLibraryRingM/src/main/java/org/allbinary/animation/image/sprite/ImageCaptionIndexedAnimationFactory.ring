@@ -68,23 +68,23 @@ func ImageCaptionIndexedAnimationFactory__init_11 this_v, p_captionImage, p_spri
         return 0
     ok
     ImageCaptionIndexedAnimationFactory__initFields(this_v)
-    if ((l_animationBehaviorFactory = AnimationBehaviorFactory__s_getInstance_0()) != 0)
-        ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit("jls_1fe83860bc76887c")), this_v)
-        if (jexc != 0)
-            return 0
+        if ((l_animationBehaviorFactory = AnimationBehaviorFactory__s_getInstance_0()) != 0)
+            ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit("jls_1fe83860bc76887c")), this_v)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    ImageCaptionIndexedAnimationFactory__uset_captionImage(this_v, l_captionImage)
-    ImageCaptionIndexedAnimationFactory__uset_spriteMovieImage(this_v, l_spriteMovieImage)
-    ImageCaptionIndexedAnimationFactory__uset_frameWidth(this_v, l_frameWidth)
-    ImageCaptionIndexedAnimationFactory__uset_frameHeight(this_v, l_frameHeight)
-    ImageCaptionIndexedAnimationFactory__uset_captionDx(this_v, l_captionDx)
-    ImageCaptionIndexedAnimationFactory__uset_captionDy(this_v, l_captionDy)
-    ImageCaptionIndexedAnimationFactory__uset_dx(this_v, l_dx)
-    ImageCaptionIndexedAnimationFactory__uset_dy(this_v, l_dy)
-    ImageCaptionIndexedAnimationFactory__uset_time(this_v, l_time)
-    ImageCaptionIndexedAnimationFactory__uset_soundInterface(this_v, l_soundInterface)
-    ImageCaptionIndexedAnimationFactory__uset_animationBehaviorFactory(this_v, l_animationBehaviorFactory)
+        ImageCaptionIndexedAnimationFactory__uset_captionImage(this_v, l_captionImage)
+        ImageCaptionIndexedAnimationFactory__uset_spriteMovieImage(this_v, l_spriteMovieImage)
+        ImageCaptionIndexedAnimationFactory__uset_frameWidth(this_v, l_frameWidth)
+        ImageCaptionIndexedAnimationFactory__uset_frameHeight(this_v, l_frameHeight)
+        ImageCaptionIndexedAnimationFactory__uset_captionDx(this_v, l_captionDx)
+        ImageCaptionIndexedAnimationFactory__uset_captionDy(this_v, l_captionDy)
+        ImageCaptionIndexedAnimationFactory__uset_dx(this_v, l_dx)
+        ImageCaptionIndexedAnimationFactory__uset_dy(this_v, l_dy)
+        ImageCaptionIndexedAnimationFactory__uset_time(this_v, l_time)
+        ImageCaptionIndexedAnimationFactory__uset_soundInterface(this_v, l_soundInterface)
+        ImageCaptionIndexedAnimationFactory__uset_animationBehaviorFactory(this_v, l_animationBehaviorFactory)
     return 0
     return 0
 func ImageCaptionIndexedAnimationFactory__new_11 p_captionImage, p_spriteMovieImage, p_soundInterface, p_frameWidth, p_frameHeight, p_captionDx, p_captionDy, p_dx, p_dy, p_time, p_animationBehaviorFactory
@@ -105,39 +105,39 @@ func ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI this_v, p_instance
     l_movieIndexedAnimationInterface = 0
     l_player = 0
     l_instanceId = p_instanceId
-    l_scaledImage = jm_createImage_5__hOIIII(ImageCaptionIndexedAnimationFactory__uget_animationFactoryImageScaleUtil(this_v), ImageCaptionIndexedAnimationFactory__uget_captionImage(this_v), jm_getWidth_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this_v)), jm_getHeight_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this_v)), jgetf_scaleWidth(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this_v)), jgetf_scaleHeight(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_animationInterface = ImageAnimation__new_2(l_scaledImage, jm_getOrCreateInstance_0(ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_sprite = jm_createImage_5__hOIIII(ImageCaptionIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this_v), ImageCaptionIndexedAnimationFactory__uget_spriteMovieImage(this_v), ImageCaptionIndexedAnimationFactory__uget_frameWidth(this_v), ImageCaptionIndexedAnimationFactory__uget_frameHeight(this_v), jgetf_scaleWidth(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this_v)), jgetf_scaleHeight(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_movieIndexedAnimationInterface = SpriteIndexedAnimation__new_4(l_sprite, ImageCaptionIndexedAnimationFactory__uget_spriteMovieImage(this_v), jgetf_ZERO_ARRAY(BasicColorUtil__s_getInstance_0()), jm_getOrCreateInstance_0(ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_player = jm_getPlayerP_0(ImageCaptionIndexedAnimationFactory__uget_soundInterface(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_player = 0) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_19a35ca27a45e38d"))))
+        l_scaledImage = jm_createImage_5__hOIIII(ImageCaptionIndexedAnimationFactory__uget_animationFactoryImageScaleUtil(this_v), ImageCaptionIndexedAnimationFactory__uget_captionImage(this_v), jm_getWidth_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this_v)), jm_getHeight_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this_v)), jgetf_scaleWidth(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this_v)), jgetf_scaleHeight(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this_v)))
         if (jexc != 0)
             return 0
         ok
-    ok
-    return CaptionIndexedAnimation__new_9(l_animationInterface, l_movieIndexedAnimationInterface, l_player, ImageCaptionIndexedAnimationFactory__uget_captionDx(this_v), ImageCaptionIndexedAnimationFactory__uget_captionDy(this_v), ImageCaptionIndexedAnimationFactory__uget_dx(this_v), ImageCaptionIndexedAnimationFactory__uget_dy(this_v), ImageCaptionIndexedAnimationFactory__uget_time(this_v), jm_getOrCreateInstance_0(ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory(this_v)))
+        l_animationInterface = ImageAnimation__new_2(l_scaledImage, jm_getOrCreateInstance_0(ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_sprite = jm_createImage_5__hOIIII(ImageCaptionIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this_v), ImageCaptionIndexedAnimationFactory__uget_spriteMovieImage(this_v), ImageCaptionIndexedAnimationFactory__uget_frameWidth(this_v), ImageCaptionIndexedAnimationFactory__uget_frameHeight(this_v), jgetf_scaleWidth(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this_v)), jgetf_scaleHeight(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_movieIndexedAnimationInterface = SpriteIndexedAnimation__new_4(l_sprite, ImageCaptionIndexedAnimationFactory__uget_spriteMovieImage(this_v), jgetf_ZERO_ARRAY(BasicColorUtil__s_getInstance_0()), jm_getOrCreateInstance_0(ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_player = jm_getPlayerP_0(ImageCaptionIndexedAnimationFactory__uget_soundInterface(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_player = 0) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_19a35ca27a45e38d"))))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        return CaptionIndexedAnimation__new_9(l_animationInterface, l_movieIndexedAnimationInterface, l_player, ImageCaptionIndexedAnimationFactory__uget_captionDx(this_v), ImageCaptionIndexedAnimationFactory__uget_captionDy(this_v), ImageCaptionIndexedAnimationFactory__uget_dx(this_v), ImageCaptionIndexedAnimationFactory__uget_dy(this_v), ImageCaptionIndexedAnimationFactory__uget_time(this_v), jm_getOrCreateInstance_0(ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory(this_v)))
     return 0
     return 0
-func ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO this_v, p_scaleProperties
+func ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties this_v, p_scaleProperties
     l_scaleProperties = 0
     l_scaleProperties = p_scaleProperties
-    ImageCaptionIndexedAnimationFactory__uset_scaleProperties(this_v, l_scaleProperties)
+        ImageCaptionIndexedAnimationFactory__uset_scaleProperties(this_v, l_scaleProperties)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

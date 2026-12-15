@@ -33,21 +33,21 @@ func PCGameKey__init_2 this_v, p_keyCode, p_name
     l_id = 0
     l_keyCode = p_keyCode
     l_name = p_name
-    Input__init_2(this_v, l_keyCode, l_name)
-    if (jexc != 0)
-        return 0
-    ok
-    PCGameKey__initFields(this_v)
-    l_id = jm_getId_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_id >= 0) != 0)
-        jm_add_2__hIO(InputFactory__s_getInstance_0(), l_id, this_v)
+        Input__init_2(this_v, l_keyCode, l_name)
         if (jexc != 0)
             return 0
         ok
-    ok
+        PCGameKey__initFields(this_v)
+        l_id = jm_getId_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_id >= 0) != 0)
+            jm_add_2__hIO(InputFactory__s_getInstance_0(), l_id, this_v)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func PCGameKey__new_2 p_keyCode, p_name
@@ -61,7 +61,7 @@ func PCGameKey__new_2 p_keyCode, p_name
     return this_v
     return 0
 func PCGameKey__m_toString_0 this_v
-    return jr_concat(jr_str(jr_lit("jls_8d57f023b48fa39e")), Input__m_toString_0(this_v))
+        return jr_concat(jr_str(jr_lit("jls_8d57f023b48fa39e")), Input__m_toString_0(this_v))
     return 0
     return 0
 func PCGameKey__s_getString_1__pI p_keyCode
@@ -69,15 +69,15 @@ func PCGameKey__s_getString_1__pI p_keyCode
     l_input = 0
     PCGameKey__clinit()
     l_keyCode = p_keyCode
-    l_input = jm_getInstanceById_1__hI(InputFactory__s_getInstance_0(), l_keyCode)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_input != 0) != 0)
-        return jm_getName_0(l_input)
-    else
-        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-    ok
+        l_input = jm_getInstanceById_1__hI(InputFactory__s_getInstance_0(), l_keyCode)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_input != 0) != 0)
+            return jm_getName_0(l_input)
+        else
+            return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -40,24 +40,24 @@ func UpTouchInputToGameKeyEventAction__initFields this_v
     return 0
 func UpTouchInputToGameKeyEventAction__s_getInstance_0
     UpTouchInputToGameKeyEventAction__clinit()
-    if ((UpTouchInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        UpTouchInputToGameKeyEventAction__sset_instance(UpTouchInputToGameKeyEventAction__new_0())
-        if (jexc != 0)
-            return 0
+        if ((UpTouchInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            UpTouchInputToGameKeyEventAction__sset_instance(UpTouchInputToGameKeyEventAction__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return UpTouchInputToGameKeyEventAction__sget_instance()
+        return UpTouchInputToGameKeyEventAction__sget_instance()
     return 0
     return 0
 func UpTouchInputToGameKeyEventAction__init_0 this_v
-    GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_dc52097b99d8314e")), jgetf_UP(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    UpTouchInputToGameKeyEventAction__initFields(this_v)
+        GameKeyCompleteMotionGestureInputEvent__init_3(this_v, jr_str(jr_lit("jls_dc52097b99d8314e")), jgetf_UP(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        UpTouchInputToGameKeyEventAction__initFields(this_v)
     return 0
     return 0
-func UpTouchInputToGameKeyEventAction__new_0
+func UpTouchInputToGameKeyEventAction__new_0 
     this_v = 0
     UpTouchInputToGameKeyEventAction__clinit()
     this_v = jnew(jcid_UpTouchInputToGameKeyEventAction, jsize_UpTouchInputToGameKeyEventAction)

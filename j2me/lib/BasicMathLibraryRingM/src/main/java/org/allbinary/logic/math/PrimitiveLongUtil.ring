@@ -43,25 +43,25 @@ func PrimitiveLongUtil__s_createPowerOfTen_1__pI p_powerOfTen
     l_commonStrings = 0
     PrimitiveLongUtil__clinit()
     l_powerOfTen = p_powerOfTen
-    l_primitiveLongUtil = PrimitiveLongUtil__new_2(l_powerOfTen, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jirem(l_powerOfTen, 10) != 0) != 0)
-        l_logUtil = LogUtil__s_getInstance_0()
+        l_primitiveLongUtil = PrimitiveLongUtil__new_2(l_powerOfTen, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
         if (jexc != 0)
             return 0
         ok
-        l_commonStrings = CommonStrings__s_getInstance_0()
-        if (jexc != 0)
-            return 0
+        if ((jirem(l_powerOfTen, 10) != 0) != 0)
+            l_logUtil = LogUtil__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_primitiveLongUtil, jgetf_CONSTRUCTOR(l_commonStrings), Exception__new_1(jr_str(jr_lit("jls_5562642738f2d11f"))))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_put_4__hSOSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_primitiveLongUtil, jgetf_CONSTRUCTOR(l_commonStrings), Exception__new_1(jr_str(jr_lit("jls_5562642738f2d11f"))))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    return l_primitiveLongUtil
+        return l_primitiveLongUtil
     return 0
     return 0
 func PrimitiveLongUtil__init_2 this_v, p_powerOfTen, p_unused
@@ -74,16 +74,16 @@ func PrimitiveLongUtil__init_2 this_v, p_powerOfTen, p_unused
         return 0
     ok
     PrimitiveLongUtil__initFields(this_v)
-    PrimitiveLongUtil__uset_maxDigits(this_v, jm_getTotalDigits_1__hI(MathUtil__s_getInstance_0(), l_powerOfTen))
-    if (jexc != 0)
-        return 0
-    ok
-    PrimitiveLongUtil__uset_powerOfTen(this_v, l_powerOfTen)
-    PrimitiveLongUtil__uset_maxValue(this_v, ji(((ji(jr_imul(l_powerOfTen, 10))) - 1)))
-    PrimitiveLongUtil__uset_charArray(this_v, jr_newArray(PrimitiveLongUtil__uget_maxDigits(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        PrimitiveLongUtil__uset_maxDigits(this_v, jm_getTotalDigits_1__hI(MathUtil__s_getInstance_0(), l_powerOfTen))
+        if (jexc != 0)
+            return 0
+        ok
+        PrimitiveLongUtil__uset_powerOfTen(this_v, l_powerOfTen)
+        PrimitiveLongUtil__uset_maxValue(this_v, ji(((ji(jr_imul(l_powerOfTen, 10))) - 1)))
+        PrimitiveLongUtil__uset_charArray(this_v, jr_newArray(PrimitiveLongUtil__uget_maxDigits(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PrimitiveLongUtil__new_2 p_powerOfTen, p_unused
@@ -102,63 +102,63 @@ func PrimitiveLongUtil__m_getCharArray_1__pI this_v, p_value
     l_div = 0
     l_lastValue = 0
     l_digit = 0
-    jtmp_1 = 0
+    jtmp_N68895 = 0
     l_value = p_value
-    if ((l_value < 10) != 0)
-        jm_setCurrentTotalDigits_1__hI(this_v, 1)
-        if (jexc != 0)
-            return 0
-        ok
-        return jr_aget(jgetf_NUMBER_CHAR_ARRAYS(PrimitiveLongUtil__uget_primitiveLongSingleton(this_v)), l_value)
-    ok
-    if ((l_value > PrimitiveLongUtil__uget_maxValue(this_v)) != 0)
-        jm_setCurrentTotalDigits_1__hI(this_v, 3)
-        if (jexc != 0)
-            return 0
-        ok
-        return jgetf_UNK(PrimitiveLongUtil__uget_primitiveLongSingleton(this_v))
-    ok
-    l_index = 0
-    l_div = PrimitiveLongUtil__uget_powerOfTen(this_v)
-    l_lastValue = 0
-    while ((l_div >= 1) != 0)
-        l_digit = jidiv((ji((l_value - l_lastValue))), l_div)
-        if ((((l_digit >= 0) != 0) and ((l_digit < 10) != 0)) != 0)
-            if ((((l_digit = 0) != 0) and ((l_index = 0) != 0)) != 0)
-            else
-                jtmp_1 = l_index
-                l_index = ji(l_index + 1)
-                jr_aset(PrimitiveLongUtil__uget_charArray(this_v), jtmp_1, jr_aget(jgetf_NUMBER_CHAR_ARRAY(PrimitiveLongUtil__uget_primitiveLongSingleton(this_v)), l_digit))
-                if (jexc != 0)
-                    exit
-                ok
+        if ((l_value < 10) != 0)
+            jm_setCurrentTotalDigits_1__hI(this_v, 1)
+            if (jexc != 0)
+                return 0
             ok
-            l_lastValue = ji((l_lastValue + ji(jr_imul(l_digit, l_div))))
+            return jr_aget(jgetf_NUMBER_CHAR_ARRAYS(PrimitiveLongUtil__uget_primitiveLongSingleton(this_v)), l_value)
         ok
-        l_div = jidiv(l_div, 10)
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setCurrentTotalDigits_1__hI(this_v, l_index)
-    if (jexc != 0)
-        return 0
-    ok
-    return PrimitiveLongUtil__uget_charArray(this_v)
+        if ((l_value > PrimitiveLongUtil__uget_maxValue(this_v)) != 0)
+            jm_setCurrentTotalDigits_1__hI(this_v, 3)
+            if (jexc != 0)
+                return 0
+            ok
+            return jgetf_UNK(PrimitiveLongUtil__uget_primitiveLongSingleton(this_v))
+        ok
+        l_index = 0
+        l_div = PrimitiveLongUtil__uget_powerOfTen(this_v)
+        l_lastValue = 0
+        while ((l_div >= 1) != 0)
+            l_digit = jidiv((ji((l_value - l_lastValue))), l_div)
+            if ((((l_digit >= 0) != 0) and ((l_digit < 10) != 0)) != 0)
+                if ((((l_digit = 0) != 0) and ((l_index = 0) != 0)) != 0)
+                else
+                    jtmp_N68895 = l_index
+                    l_index = ji(l_index + 1)
+                    jr_aset(PrimitiveLongUtil__uget_charArray(this_v), jtmp_N68895, jr_aget(jgetf_NUMBER_CHAR_ARRAY(PrimitiveLongUtil__uget_primitiveLongSingleton(this_v)), l_digit))
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+                l_lastValue = ji((l_lastValue + ji(jr_imul(l_digit, l_div))))
+            ok
+            l_div = jidiv(l_div, 10)
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setCurrentTotalDigits_1__hI(this_v, l_index)
+        if (jexc != 0)
+            return 0
+        ok
+        return PrimitiveLongUtil__uget_charArray(this_v)
     return 0
     return 0
 func PrimitiveLongUtil__m_setCurrentTotalDigits_1__pI this_v, p_currentTotalDigits
     l_currentTotalDigits = 0
     l_currentTotalDigits = p_currentTotalDigits
-    PrimitiveLongUtil__uset_currentTotalDigits(this_v, l_currentTotalDigits)
+        PrimitiveLongUtil__uset_currentTotalDigits(this_v, l_currentTotalDigits)
     return 0
     return 0
 func PrimitiveLongUtil__m_getCurrentTotalDigits_0 this_v
-    return PrimitiveLongUtil__uget_currentTotalDigits(this_v)
+        return PrimitiveLongUtil__uget_currentTotalDigits(this_v)
     return 0
     return 0
 func PrimitiveLongUtil__m_getMaxDigits_0 this_v
-    return PrimitiveLongUtil__uget_maxDigits(this_v)
+        return PrimitiveLongUtil__uget_maxDigits(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

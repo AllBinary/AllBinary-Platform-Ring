@@ -34,23 +34,23 @@ func LurchRotationAI__init_2 this_v, p_ownerLayerInterface, p_gameInput
     l_rotationAnimationInterfaceCompositeInterface = 0
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    LurchAI__init_2(this_v, l_ownerLayerInterface, l_gameInput)
-    if (jexc != 0)
-        return 0
-    ok
-    LurchRotationAI__initFields(this_v)
-    l_rotationAnimationInterfaceCompositeInterface = jm_getOwnerLayerInterface_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    LurchRotationAI__uset_rotationAnimationInterface(this_v, jm_getRotationAnimationInterface_0(l_rotationAnimationInterfaceCompositeInterface))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_update_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        LurchAI__init_2(this_v, l_ownerLayerInterface, l_gameInput)
+        if (jexc != 0)
+            return 0
+        ok
+        LurchRotationAI__initFields(this_v)
+        l_rotationAnimationInterfaceCompositeInterface = jm_getOwnerLayerInterface_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        LurchRotationAI__uset_rotationAnimationInterface(this_v, jm_getRotationAnimationInterface_0(l_rotationAnimationInterfaceCompositeInterface))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_update_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LurchRotationAI__new_2 p_ownerLayerInterface, p_gameInput
@@ -64,49 +64,49 @@ func LurchRotationAI__new_2 p_ownerLayerInterface, p_gameInput
     return this_v
     return 0
 func LurchRotationAI__m_reverse_0 this_v
-    LurchAI__m_reverse_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_update_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        LurchAI__m_reverse_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_update_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LurchRotationAI__m_update_0 this_v
     l_rotationAnimationInterface = 0
     l_angleIncrementInfo = 0
     l_rotationAnimationInterfaceCompositeInterface = 0
-    if ((LurchRotationAI__uget_currentRelativeAngle(this_v) = 0) != 0)
-        l_rotationAnimationInterface = LurchRotationAI__uget_rotationAnimationInterface(this_v)
-        l_angleIncrementInfo = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface))
-        if (jexc != 0)
-            return 0
+        if ((LurchRotationAI__uget_currentRelativeAngle(this_v) = 0) != 0)
+            l_rotationAnimationInterface = LurchRotationAI__uget_rotationAnimationInterface(this_v)
+            l_angleIncrementInfo = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface))
+            if (jexc != 0)
+                return 0
+            ok
+            l_rotationAnimationInterfaceCompositeInterface = jm_getOwnerLayerInterface_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo)))
+            if (jexc != 0)
+                return 0
+            ok
+        but ((LurchRotationAI__uget_currentRelativeAngle(this_v) = 180) != 0)
+            l_rotationAnimationInterface = LurchRotationAI__uget_rotationAnimationInterface(this_v)
+            l_angleIncrementInfo = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface))
+            if (jexc != 0)
+                return 0
+            ok
+            l_rotationAnimationInterfaceCompositeInterface = jm_getOwnerLayerInterface_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo)))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        l_rotationAnimationInterfaceCompositeInterface = jm_getOwnerLayerInterface_0(this_v)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo)))
-        if (jexc != 0)
-            return 0
-        ok
-    but ((LurchRotationAI__uget_currentRelativeAngle(this_v) = 180) != 0)
-        l_rotationAnimationInterface = LurchRotationAI__uget_rotationAnimationInterface(this_v)
-        l_angleIncrementInfo = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface))
-        if (jexc != 0)
-            return 0
-        ok
-        l_rotationAnimationInterfaceCompositeInterface = jm_getOwnerLayerInterface_0(this_v)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo)))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 

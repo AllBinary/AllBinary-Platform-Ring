@@ -70,49 +70,49 @@ func DirectionalAnalogLocationInputProcessor__init_1 this_v, p_inputProcessorArr
         return 0
     ok
     DirectionalAnalogLocationInputProcessor__initFields(this_v)
-    DirectionalAnalogLocationInputProcessor__uset_inputProcessorArray(this_v, l_inputProcessorArray)
-    while 1
-        DirectionalAnalogLocationInputProcessor__uset_leftGameKeyEvent(this_v, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this_v, jgetf_LEFT(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this_v))))
-        if (jexc != 0)
+        DirectionalAnalogLocationInputProcessor__uset_inputProcessorArray(this_v, l_inputProcessorArray)
+        while 1
+            DirectionalAnalogLocationInputProcessor__uset_leftGameKeyEvent(this_v, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this_v, jgetf_LEFT(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this_v))))
+            if (jexc != 0)
+                exit
+            ok
+            DirectionalAnalogLocationInputProcessor__uset_rightGameKeyEvent(this_v, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this_v, jgetf_RIGHT(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this_v))))
+            if (jexc != 0)
+                exit
+            ok
+            DirectionalAnalogLocationInputProcessor__uset_upGameKeyEvent(this_v, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this_v, jgetf_UP(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this_v))))
+            if (jexc != 0)
+                exit
+            ok
+            DirectionalAnalogLocationInputProcessor__uset_downGameKeyEvent(this_v, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this_v, jgetf_DOWN(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this_v))))
+            if (jexc != 0)
+                exit
+            ok
+            DirectionalAnalogLocationInputProcessor__uset_leftTriggerGameKeyEvent(this_v, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this_v, jgetf_KEY_NUM0(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this_v))))
+            if (jexc != 0)
+                exit
+            ok
+            DirectionalAnalogLocationInputProcessor__uset_rightTriggerGameKeyEvent(this_v, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this_v, jgetf_KEY_NUM5(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this_v))))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(DirectionalAnalogLocationInputProcessor__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        DirectionalAnalogLocationInputProcessor__uset_rightGameKeyEvent(this_v, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this_v, jgetf_RIGHT(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this_v))))
-        if (jexc != 0)
-            exit
-        ok
-        DirectionalAnalogLocationInputProcessor__uset_upGameKeyEvent(this_v, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this_v, jgetf_UP(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this_v))))
-        if (jexc != 0)
-            exit
-        ok
-        DirectionalAnalogLocationInputProcessor__uset_downGameKeyEvent(this_v, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this_v, jgetf_DOWN(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this_v))))
-        if (jexc != 0)
-            exit
-        ok
-        DirectionalAnalogLocationInputProcessor__uset_leftTriggerGameKeyEvent(this_v, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this_v, jgetf_KEY_NUM0(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this_v))))
-        if (jexc != 0)
-            exit
-        ok
-        DirectionalAnalogLocationInputProcessor__uset_rightTriggerGameKeyEvent(this_v, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this_v, jgetf_KEY_NUM5(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this_v))))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(DirectionalAnalogLocationInputProcessor__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func DirectionalAnalogLocationInputProcessor__new_1 p_inputProcessorArray
@@ -125,7 +125,7 @@ func DirectionalAnalogLocationInputProcessor__new_1 p_inputProcessorArray
     ok
     return this_v
     return 0
-func DirectionalAnalogLocationInputProcessor__m_process_2__pOO this_v, p_allbinaryLayerManager, p_analogLocationInput
+func DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput this_v, p_allbinaryLayerManager, p_analogLocationInput
     l_allbinaryLayerManager = 0
     l_analogLocationInput = 0
     l_customGPoint = 0
@@ -137,83 +137,83 @@ func DirectionalAnalogLocationInputProcessor__m_process_2__pOO this_v, p_allbina
     l_commonStrings = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_analogLocationInput = p_analogLocationInput
-    while 1
-        l_customGPoint = 0
-        l_customGPoint = jm_getCustomGPoint_0(l_analogLocationInput)
-        if (jexc != 0)
+        while 1
+            l_customGPoint = 0
+            l_customGPoint = jm_getCustomGPoint_0(l_analogLocationInput)
+            if (jexc != 0)
+                exit
+            ok
+            l_x = jm_getX_0(l_customGPoint)
+            if (jexc != 0)
+                exit
+            ok
+            l_y = jm_getY_0(l_customGPoint)
+            if (jexc != 0)
+                exit
+            ok
+            l_leftTrigger = jm_getLeftTrigger_0(l_analogLocationInput)
+            if (jexc != 0)
+                exit
+            ok
+            l_rightTrigger = jm_getRightTrigger_0(l_analogLocationInput)
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_x < 0) != 0)
+                jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this_v), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent(this_v))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent(this_v), l_x)
+                if (jexc != 0)
+                    exit
+                ok
+            but ((l_x > 0) != 0)
+                jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this_v), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent(this_v))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent(this_v), l_x)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            if ((l_y < 0) != 0)
+                jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this_v), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent(this_v))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent(this_v), l_y)
+                if (jexc != 0)
+                    exit
+                ok
+            but ((l_y > 0) != 0)
+                jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this_v), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent(this_v))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent(this_v), l_y)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            if ((l_leftTrigger > 0) != 0)
+                jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this_v), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent(this_v))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent(this_v), l_leftTrigger)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            if ((l_rightTrigger > 0) != 0)
+                jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this_v), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent(this_v))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent(this_v), l_rightTrigger)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
             exit
-        ok
-        l_x = jm_getX_0(l_customGPoint)
-        if (jexc != 0)
-            exit
-        ok
-        l_y = jm_getY_0(l_customGPoint)
-        if (jexc != 0)
-            exit
-        ok
-        l_leftTrigger = jm_getLeftTrigger_0(l_analogLocationInput)
-        if (jexc != 0)
-            exit
-        ok
-        l_rightTrigger = jm_getRightTrigger_0(l_analogLocationInput)
-        if (jexc != 0)
-            exit
-        ok
-        if ((l_x < 0) != 0)
-            jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this_v), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent(this_v))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent(this_v), l_x)
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0)
-                exit
+                return 0
             ok
-        but ((l_x > 0) != 0)
-            jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this_v), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent(this_v))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent(this_v), l_x)
+            jm_put_4__hSOSU(DirectionalAnalogLocationInputProcessor__uget_logUtil(this_v), jr_str(jr_lit("jls_827c77105f609f82")), this_v, jgetf_PROCESS(l_commonStrings), l_e)
             if (jexc != 0)
-                exit
+                return 0
             ok
         ok
-        if ((l_y < 0) != 0)
-            jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this_v), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent(this_v))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent(this_v), l_y)
-            if (jexc != 0)
-                exit
-            ok
-        but ((l_y > 0) != 0)
-            jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this_v), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent(this_v))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent(this_v), l_y)
-            if (jexc != 0)
-                exit
-            ok
-        ok
-        if ((l_leftTrigger > 0) != 0)
-            jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this_v), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent(this_v))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent(this_v), l_leftTrigger)
-            if (jexc != 0)
-                exit
-            ok
-        ok
-        if ((l_rightTrigger > 0) != 0)
-            jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this_v), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent(this_v))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent(this_v), l_rightTrigger)
-            if (jexc != 0)
-                exit
-            ok
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(DirectionalAnalogLocationInputProcessor__uget_logUtil(this_v), jr_str(jr_lit("jls_827c77105f609f82")), this_v, jgetf_PROCESS(l_commonStrings), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func DirectionalAnalogLocationInputProcessor__m_getSourceId_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

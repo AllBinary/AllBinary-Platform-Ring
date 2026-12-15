@@ -39,7 +39,7 @@ func InputProcessor__init_0 this_v
     ok
     return InputProcessor__initFields(this_v)
     return 0
-func InputProcessor__new_0
+func InputProcessor__new_0 
     this_v = 0
     InputProcessor__clinit()
     this_v = jnew(jcid_InputProcessor, jsize_InputProcessor)
@@ -56,7 +56,7 @@ func InputProcessor__m_keyPressedByDevice_2__pII this_v, p_keyCode, p_deviceId
     l_deviceId = p_deviceId
     return 0
     return 0
-func InputProcessor__m_keyReleasedByDevice_3__pOII this_v, p_canvas, p_keyCode, p_deviceId
+func InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int this_v, p_canvas, p_keyCode, p_deviceId
     l_canvas = 0
     l_keyCode = 0
     l_deviceId = 0

@@ -50,7 +50,7 @@ func CollidableAlwaysPickupNeverCollideBehaviorFactory__init_0 this_v
     ok
     return CollidableAlwaysPickupNeverCollideBehaviorFactory__initFields(this_v)
     return 0
-func CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0
+func CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0 
     this_v = 0
     CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit()
     this_v = jnew(jcid_CollidableAlwaysPickupNeverCollideBehaviorFactory, jsize_CollidableAlwaysPickupNeverCollideBehaviorFactory)
@@ -62,11 +62,11 @@ func CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0
     return 0
 func CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0
     CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit()
-    return CollidableAlwaysPickupNeverCollideBehaviorFactory__sget_instanceC()
+        return CollidableAlwaysPickupNeverCollideBehaviorFactory__sget_instanceC()
     return 0
     return 0
 func CollidableAlwaysPickupNeverCollideBehaviorFactory__m_createBehavior_0 this_v
-    return CollidableAlwaysPickupNeverCollideBehaviorFactory__uget_instance(this_v)
+        return CollidableAlwaysPickupNeverCollideBehaviorFactory__uget_instance(this_v)
     return 0
     return 0
 

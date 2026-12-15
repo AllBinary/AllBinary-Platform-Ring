@@ -35,12 +35,12 @@ func SpinnerAI__init_3 this_v, p_direction, p_ownerLayerInterface, p_gameInput
     l_direction = p_direction
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    BasicAI__init_2(this_v, l_ownerLayerInterface, l_gameInput)
-    if (jexc != 0)
-        return 0
-    ok
-    SpinnerAI__initFields(this_v)
-    SpinnerAI__uset_direction(this_v, l_direction)
+        BasicAI__init_2(this_v, l_ownerLayerInterface, l_gameInput)
+        if (jexc != 0)
+            return 0
+        ok
+        SpinnerAI__initFields(this_v)
+        SpinnerAI__uset_direction(this_v, l_direction)
     return 0
     return 0
 func SpinnerAI__new_3 p_direction, p_ownerLayerInterface, p_gameInput
@@ -53,22 +53,22 @@ func SpinnerAI__new_3 p_direction, p_ownerLayerInterface, p_gameInput
     ok
     return this_v
     return 0
-func SpinnerAI__m_processAI_1__pO this_v, p_allBinaryLayerManager
+func SpinnerAI__m_processAI_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    if (SpinnerAI__uget_isEven(this_v) != 0)
-        BasicAI__m_processKeyAI_1__hI(this_v, jr_aget(SpinnerAI__uget_direction(this_v), 0))
-        if (jexc != 0)
-            return 0
+        if (SpinnerAI__uget_isEven(this_v) != 0)
+            BasicAI__m_processKeyAI_1__hI(this_v, jr_aget(SpinnerAI__uget_direction(this_v), 0))
+            if (jexc != 0)
+                return 0
+            ok
+            SpinnerAI__uset_isEven(this_v, 0)
+        else
+            BasicAI__m_processKeyAI_1__hI(this_v, Canvas__sget_KEY_NUM1())
+            if (jexc != 0)
+                return 0
+            ok
+            SpinnerAI__uset_isEven(this_v, 1)
         ok
-        SpinnerAI__uset_isEven(this_v, 0)
-    else
-        BasicAI__m_processKeyAI_1__hI(this_v, Canvas__sget_KEY_NUM1())
-        if (jexc != 0)
-            return 0
-        ok
-        SpinnerAI__uset_isEven(this_v, 1)
-    ok
     return 0
     return 0
 

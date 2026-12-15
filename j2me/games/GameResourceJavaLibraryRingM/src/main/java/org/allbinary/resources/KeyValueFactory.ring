@@ -50,7 +50,7 @@ func KeyValueFactory__init_0 this_v
     ok
     return KeyValueFactory__initFields(this_v)
     return 0
-func KeyValueFactory__new_0
+func KeyValueFactory__new_0 
     this_v = 0
     KeyValueFactory__clinit()
     this_v = jnew(jcid_KeyValueFactory, jsize_KeyValueFactory)
@@ -62,16 +62,16 @@ func KeyValueFactory__new_0
     return 0
 func KeyValueFactory__s_getInstance_0
     KeyValueFactory__clinit()
-    return KeyValueFactory__sget_instance()
+        return KeyValueFactory__sget_instance()
     return 0
     return 0
 func KeyValueFactory__m_get_1__pS this_v, p_key
     l_key = 0
     l_key = p_key
-    if ((not (jm_containsKey_1__hO(KeyValueFactory__uget_MAP(this_v), l_key) != 0)) != 0)
-        return l_key
-    ok
-    return jm_get_1__hO(KeyValueFactory__uget_MAP(this_v), l_key)
+        if ((not (jm_containsKey_1__hO__xAny(KeyValueFactory__uget_MAP(this_v), l_key) != 0)) != 0)
+            return l_key
+        ok
+        return jm_get_1__hO__xAny(KeyValueFactory__uget_MAP(this_v), l_key)
     return 0
     return 0
 

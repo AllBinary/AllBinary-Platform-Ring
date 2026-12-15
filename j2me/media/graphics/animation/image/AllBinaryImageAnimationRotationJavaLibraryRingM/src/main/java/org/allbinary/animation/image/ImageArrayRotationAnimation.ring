@@ -35,8 +35,8 @@ func ImageArrayRotationAnimation__s_createAnimation_2__pOO p_anyType, p_animatio
     ImageArrayRotationAnimation__clinit()
     l_anyType = p_anyType
     l_animationBehavior = p_animationBehavior
-    l_imageRotationAnimationInfo = l_anyType
-    return ImageArrayRotationAnimation__new_4(jm_getImageArray_0(l_imageRotationAnimationInfo), jm_getAngleInfoP_0(l_imageRotationAnimationInfo), jm_getTotalAngle_0(l_imageRotationAnimationInfo), l_animationBehavior)
+        l_imageRotationAnimationInfo = l_anyType
+        return ImageArrayRotationAnimation__new_4(jm_getImageArray_0(l_imageRotationAnimationInfo), jm_getAngleInfoP_0(l_imageRotationAnimationInfo), jm_getTotalAngle_0(l_imageRotationAnimationInfo), l_animationBehavior)
     return 0
     return 0
 func ImageArrayRotationAnimation__init_4 this_v, p_imageArray, p_angleInfo, p_totalAngle, p_animationBehavior
@@ -48,15 +48,15 @@ func ImageArrayRotationAnimation__init_4 this_v, p_imageArray, p_angleInfo, p_to
     l_angleInfo = p_angleInfo
     l_totalAngle = p_totalAngle
     l_animationBehavior = p_animationBehavior
-    ImageArrayBaseRotationAnimation__init_3(this_v, l_imageArray, l_angleInfo, l_animationBehavior)
-    if (jexc != 0)
-        return 0
-    ok
-    ImageArrayRotationAnimation__initFields(this_v)
-    jm_initImageArray_3__hAOI(this_v, l_imageArray, l_angleInfo, l_totalAngle)
-    if (jexc != 0)
-        return 0
-    ok
+        ImageArrayBaseRotationAnimation__init_3(this_v, l_imageArray, l_angleInfo, l_animationBehavior)
+        if (jexc != 0)
+            return 0
+        ok
+        ImageArrayRotationAnimation__initFields(this_v)
+        jm_initImageArray_3__hAOI(this_v, l_imageArray, l_angleInfo, l_totalAngle)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func ImageArrayRotationAnimation__new_4 p_imageArray, p_angleInfo, p_totalAngle, p_animationBehavior
@@ -69,40 +69,40 @@ func ImageArrayRotationAnimation__new_4 p_imageArray, p_angleInfo, p_totalAngle,
     ok
     return this_v
     return 0
-func ImageArrayRotationAnimation__m_initImageArray_3__pAOI this_v, p_imageArray, p_angleInfo, p_totalAngle
+func ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int this_v, p_imageArray, p_angleInfo, p_totalAngle
     l_imageArray = 0
     l_angleInfo = 0
     l_totalAngle = 0
     l_imageArray = p_imageArray
     l_angleInfo = p_angleInfo
     l_totalAngle = p_totalAngle
-    ImageArrayRotationAnimation__uset_expectedTotalFrames(this_v, jidiv(l_totalAngle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(ImageArrayRotationAnimation__uget_angleInfo(this_v)))))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_adjustAngle_1__hI(ImageArrayRotationAnimation__uget_angleInfo(this_v), 0)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((ImageArrayRotationAnimation__uget_expectedTotalFrames(this_v) != jm_getSize_0(this_v)) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_645ef9a5e656f58a"))))
+        ImageArrayRotationAnimation__uset_expectedTotalFrames(this_v, jidiv(l_totalAngle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(ImageArrayRotationAnimation__uget_angleInfo(this_v)))))
         if (jexc != 0)
             return 0
         ok
-    ok
+        jm_adjustAngle_1__hI(ImageArrayRotationAnimation__uget_angleInfo(this_v), 0)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((ImageArrayRotationAnimation__uget_expectedTotalFrames(this_v) != jm_getSize_0(this_v)) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_645ef9a5e656f58a"))))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
-func ImageArrayRotationAnimation__m_setImageArray_1__pA this_v, p_imageArray
+func ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA this_v, p_imageArray
     l_imageArray = 0
     l_imageArray = p_imageArray
-    ImageArrayBaseRotationAnimation__m_setImageArray_1__hA(this_v, l_imageArray)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_adjustAngle_1__hI(ImageArrayRotationAnimation__uget_angleInfo(this_v), 0)
-    if (jexc != 0)
-        return 0
-    ok
+        ImageArrayBaseRotationAnimation__m_setImageArray_1__hA(this_v, l_imageArray)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_adjustAngle_1__hI(ImageArrayRotationAnimation__uget_angleInfo(this_v), 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

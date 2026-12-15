@@ -62,7 +62,7 @@ func CollisionTypeFactory__init_0 this_v
     ok
     return CollisionTypeFactory__initFields(this_v)
     return 0
-func CollisionTypeFactory__new_0
+func CollisionTypeFactory__new_0 
     this_v = 0
     CollisionTypeFactory__clinit()
     this_v = jnew(jcid_CollisionTypeFactory, jsize_CollisionTypeFactory)
@@ -74,7 +74,7 @@ func CollisionTypeFactory__new_0
     return 0
 func CollisionTypeFactory__s_getInstance_0
     CollisionTypeFactory__clinit()
-    return CollisionTypeFactory__sget_SINGLETON()
+        return CollisionTypeFactory__sget_SINGLETON()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

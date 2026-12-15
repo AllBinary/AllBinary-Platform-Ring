@@ -45,7 +45,7 @@ func LicenseUtil__init_0 this_v
     ok
     return LicenseUtil__initFields(this_v)
     return 0
-func LicenseUtil__new_0
+func LicenseUtil__new_0 
     this_v = 0
     LicenseUtil__clinit()
     this_v = jnew(jcid_LicenseUtil, jsize_LicenseUtil)
@@ -57,14 +57,14 @@ func LicenseUtil__new_0
     return 0
 func LicenseUtil__s_getInstance_0
     LicenseUtil__clinit()
-    return LicenseUtil__sget_instance()
+        return LicenseUtil__sget_instance()
     return 0
     return 0
 func LicenseUtil__m_init_0 this_v
     return 0
     return 0
 func LicenseUtil__m_isRunning_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func LicenseUtil__m_setRunning_1__pZ this_v, p_running
@@ -72,10 +72,10 @@ func LicenseUtil__m_setRunning_1__pZ this_v, p_running
     l_running = p_running
     return 0
     return 0
-func LicenseUtil__m_shouldWait_1__pO this_v, p_commandListener
+func LicenseUtil__m_shouldWait_1__pO__xCommandListener this_v, p_commandListener
     l_commandListener = 0
     l_commandListener = p_commandListener
-    return jm_isRunning_0(this_v)
+        return jm_isRunning_0(this_v)
     return 0
     return 0
 

@@ -50,7 +50,7 @@ func SWTProcessorUtil__init_0 this_v
     ok
     return SWTProcessorUtil__initFields(this_v)
     return 0
-func SWTProcessorUtil__new_0
+func SWTProcessorUtil__new_0 
     this_v = 0
     SWTProcessorUtil__clinit()
     this_v = jnew(jcid_SWTProcessorUtil, jsize_SWTProcessorUtil)
@@ -62,7 +62,7 @@ func SWTProcessorUtil__new_0
     return 0
 func SWTProcessorUtil__s_getInstance_0
     SWTProcessorUtil__clinit()
-    return SWTProcessorUtil__sget_instance()
+        return SWTProcessorUtil__sget_instance()
     return 0
     return 0
 

@@ -34,11 +34,11 @@ func TopToBottomImageAnimationFactory__init_3 this_v, p_image, p_sequenceArray, 
     l_image = p_image
     l_sequenceArray = p_sequenceArray
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    BaseImageAnimationFactory__init_7(this_v, l_image, l_sequenceArray, jm_getWidth_0(l_image), jm_getHeight_0(l_image), 0, 0, l_animationBehaviorFactory)
-    if (jexc != 0)
-        return 0
-    ok
-    TopToBottomImageAnimationFactory__initFields(this_v)
+        BaseImageAnimationFactory__init_7(this_v, l_image, l_sequenceArray, jm_getWidth_0(l_image), jm_getHeight_0(l_image), 0, 0, l_animationBehaviorFactory)
+        if (jexc != 0)
+            return 0
+        ok
+        TopToBottomImageAnimationFactory__initFields(this_v)
     return 0
     return 0
 func TopToBottomImageAnimationFactory__new_3 p_image, p_sequenceArray, p_animationBehaviorFactory
@@ -55,11 +55,11 @@ func TopToBottomImageAnimationFactory__m_getInstance_1__pI this_v, p_instanceId
     l_instanceId = 0
     l_scaledImage = 0
     l_instanceId = p_instanceId
-    l_scaledImage = jm_createImage_5__hUIIII(TopToBottomImageAnimationFactory__uget_animationFactoryImageScaleUtil(this_v), jm_getImage_0(this_v), jgetf_width(TopToBottomImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_height(TopToBottomImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_scaleWidth(TopToBottomImageAnimationFactory__uget_scaleProperties(this_v)), jgetf_scaleHeight(TopToBottomImageAnimationFactory__uget_scaleProperties(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return TopToBottomImageAnimation__new_3(l_scaledImage, jm_getSequenceArray_0(this_v), jm_getOrCreateInstance_0(TopToBottomImageAnimationFactory__uget_animationBehaviorFactory(this_v)))
+        l_scaledImage = jm_createImage_5__hUIIII(TopToBottomImageAnimationFactory__uget_animationFactoryImageScaleUtil(this_v), jm_getImage_0(this_v), jgetf_width(TopToBottomImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_height(TopToBottomImageAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_scaleWidth(TopToBottomImageAnimationFactory__uget_scaleProperties(this_v)), jgetf_scaleHeight(TopToBottomImageAnimationFactory__uget_scaleProperties(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return TopToBottomImageAnimation__new_3(l_scaledImage, jm_getSequenceArray_0(this_v), jm_getOrCreateInstance_0(TopToBottomImageAnimationFactory__uget_animationBehaviorFactory(this_v)))
     return 0
     return 0
 

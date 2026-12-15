@@ -36,7 +36,7 @@ func PoolType__init_1 this_v, p_cacheType
         return 0
     ok
     PoolType__initFields(this_v)
-    PoolType__uset_cacheType(this_v, l_cacheType)
+        PoolType__uset_cacheType(this_v, l_cacheType)
     return 0
     return 0
 func PoolType__new_1 p_cacheType
@@ -50,13 +50,13 @@ func PoolType__new_1 p_cacheType
     return this_v
     return 0
 func PoolType__m_getCacheType_0 this_v
-    return PoolType__uget_cacheType(this_v)
+        return PoolType__uget_cacheType(this_v)
     return 0
     return 0
 func PoolType__m_toString_0 this_v
     l_POOL_TYPE = 0
-    l_POOL_TYPE = jr_str(jr_lit("jls_98d3028a2b86ec52"))
-    return jr_concat(l_POOL_TYPE, jm_toString_0(jm_getCacheType_0(this_v)))
+        l_POOL_TYPE = jr_str(jr_lit("jls_98d3028a2b86ec52"))
+        return jr_concat(l_POOL_TYPE, jm_toString_0(jm_getCacheType_0(this_v)))
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

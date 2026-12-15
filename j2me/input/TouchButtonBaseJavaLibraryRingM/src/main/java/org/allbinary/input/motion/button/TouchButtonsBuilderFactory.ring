@@ -45,7 +45,7 @@ func TouchButtonsBuilderFactory__init_0 this_v
     ok
     return TouchButtonsBuilderFactory__initFields(this_v)
     return 0
-func TouchButtonsBuilderFactory__new_0
+func TouchButtonsBuilderFactory__new_0 
     this_v = 0
     TouchButtonsBuilderFactory__clinit()
     this_v = jnew(jcid_TouchButtonsBuilderFactory, jsize_TouchButtonsBuilderFactory)
@@ -56,7 +56,7 @@ func TouchButtonsBuilderFactory__new_0
     return this_v
     return 0
 func TouchButtonsBuilderFactory__m_getInstance_0 this_v
-    return NoButtonsTouchInputFactory__s_getInstance_0()
+        return NoButtonsTouchInputFactory__s_getInstance_0()
     return 0
     return 0
 

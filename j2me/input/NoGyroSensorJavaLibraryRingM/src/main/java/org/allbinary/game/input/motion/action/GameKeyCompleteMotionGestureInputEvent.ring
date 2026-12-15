@@ -43,11 +43,11 @@ func GameKeyCompleteMotionGestureInputEvent__init_3 this_v, p_name, p_motionGest
     l_name = p_name
     l_motionGestureInput = p_motionGestureInput
     l_inputToGameKeyMapping = p_inputToGameKeyMapping
-    CompleteMotionGestureInputEvent__init_2(this_v, l_name, l_motionGestureInput)
-    if (jexc != 0)
-        return 0
-    ok
-    GameKeyCompleteMotionGestureInputEvent__initFields(this_v)
+        CompleteMotionGestureInputEvent__init_2(this_v, l_name, l_motionGestureInput)
+        if (jexc != 0)
+            return 0
+        ok
+        GameKeyCompleteMotionGestureInputEvent__initFields(this_v)
     return 0
     return 0
 func GameKeyCompleteMotionGestureInputEvent__new_3 p_name, p_motionGestureInput, p_inputToGameKeyMapping
@@ -61,30 +61,30 @@ func GameKeyCompleteMotionGestureInputEvent__new_3 p_name, p_motionGestureInput,
     return this_v
     return 0
 func GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func GameKeyCompleteMotionGestureInputEvent__m_update_0 this_v
     return 0
     return 0
-func GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO this_v, p_gameKeyEvent
+func GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent this_v, p_gameKeyEvent
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-    GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this_v, l_gameKeyEvent)
+        GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this_v, l_gameKeyEvent)
     return 0
     return 0
 func GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0 this_v
-    return GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this_v)
+        return GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this_v)
     return 0
     return 0
-func GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO this_v, p_gameKey
+func GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey this_v, p_gameKey
     l_gameKey = 0
     l_gameKey = p_gameKey
-    GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this_v, l_gameKey)
+        GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this_v, l_gameKey)
     return 0
     return 0
 func GameKeyCompleteMotionGestureInputEvent__m_getGameKey_0 this_v
-    return GameKeyCompleteMotionGestureInputEvent__uget_gameKey(this_v)
+        return GameKeyCompleteMotionGestureInputEvent__uget_gameKey(this_v)
     return 0
     return 0
 

@@ -54,7 +54,7 @@ func BasicHighScoresGameInfoFactory__init_0 this_v
     ok
     return BasicHighScoresGameInfoFactory__initFields(this_v)
     return 0
-func BasicHighScoresGameInfoFactory__new_0
+func BasicHighScoresGameInfoFactory__new_0 
     this_v = 0
     BasicHighScoresGameInfoFactory__clinit()
     this_v = jnew(jcid_BasicHighScoresGameInfoFactory, jsize_BasicHighScoresGameInfoFactory)
@@ -66,7 +66,7 @@ func BasicHighScoresGameInfoFactory__new_0
     return 0
 func BasicHighScoresGameInfoFactory__s_getInstance_0
     BasicHighScoresGameInfoFactory__clinit()
-    return BasicHighScoresGameInfoFactory__sget_SINGLETON()
+        return BasicHighScoresGameInfoFactory__sget_SINGLETON()
     return 0
     return 0
 

@@ -46,12 +46,12 @@ func IconLayer__init_3 this_v, p_animationInterface, p_width, p_height
     l_animationInterface = p_animationInterface
     l_width = p_width
     l_height = p_height
-    AllBinaryLayer__init_3(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), l_width, l_height), ViewPosition__s_getInstanceD_0())
-    if (jexc != 0)
-        return 0
-    ok
-    IconLayer__initFields(this_v)
-    IconLayer__uset_animationInterface(this_v, l_animationInterface)
+        AllBinaryLayer__init_3(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), l_width, l_height), ViewPosition__s_getInstanceD_0())
+        if (jexc != 0)
+            return 0
+        ok
+        IconLayer__initFields(this_v)
+        IconLayer__uset_animationInterface(this_v, l_animationInterface)
     return 0
     return 0
 func IconLayer__new_3 p_animationInterface, p_width, p_height
@@ -64,26 +64,26 @@ func IconLayer__new_3 p_animationInterface, p_width, p_height
     ok
     return this_v
     return 0
-func IconLayer__m_paint_1__pO this_v, p_graphics
+func IconLayer__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paintXY_3__hOUU(IconLayer__uget_animationInterface(this_v), l_graphics, IconLayer__uget_x(this_v), IconLayer__uget_y(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paintXY_3__hOUU(IconLayer__uget_animationInterface(this_v), l_graphics, IconLayer__uget_x(this_v), IconLayer__uget_y(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func IconLayer__m_paintThreed_1__pO this_v, p_graphics
+func IconLayer__m_paintThreed_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paintThreedXYZ_4__hOUUU(IconLayer__uget_animationInterface(this_v), l_graphics, IconLayer__uget_x(this_v), IconLayer__uget_y(this_v), IconLayer__uget_z(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paintThreedXYZ_4__hOUUU(IconLayer__uget_animationInterface(this_v), l_graphics, IconLayer__uget_x(this_v), IconLayer__uget_y(this_v), IconLayer__uget_z(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func IconLayer__m_getAnimationInterface_0 this_v
-    return IconLayer__uget_animationInterface(this_v)
+        return IconLayer__uget_animationInterface(this_v)
     return 0
     return 0
 

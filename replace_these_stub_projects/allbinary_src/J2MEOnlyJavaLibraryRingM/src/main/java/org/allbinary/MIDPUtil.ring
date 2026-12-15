@@ -45,7 +45,7 @@ func MIDPUtil__init_0 this_v
     ok
     return MIDPUtil__initFields(this_v)
     return 0
-func MIDPUtil__new_0
+func MIDPUtil__new_0 
     this_v = 0
     MIDPUtil__clinit()
     this_v = jnew(jcid_MIDPUtil, jsize_MIDPUtil)
@@ -57,7 +57,7 @@ func MIDPUtil__new_0
     return 0
 func MIDPUtil__s_getInstance_0
     MIDPUtil__clinit()
-    return MIDPUtil__sget_instance()
+        return MIDPUtil__sget_instance()
     return 0
     return 0
 func MIDPUtil__m_createImageWH_2__pII this_v, p_width, p_height
@@ -65,39 +65,39 @@ func MIDPUtil__m_createImageWH_2__pII this_v, p_width, p_height
     l_height = 0
     l_width = p_width
     l_height = p_height
-    return Image__s_createImageWH_2(l_width, l_height)
+        return Image__s_createImageWH_2(l_width, l_height)
     return 0
     return 0
-func MIDPUtil__m_createImageFromByteArray_3__pAII this_v, p_imageData, p_imageOffset, p_imageLength
+func MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int this_v, p_imageData, p_imageOffset, p_imageLength
     l_imageData = 0
     l_imageOffset = 0
     l_imageLength = 0
     l_imageData = p_imageData
     l_imageOffset = p_imageOffset
     l_imageLength = p_imageLength
-    return Image__s_createImageFromByteArray_3(l_imageData, l_imageOffset, l_imageLength)
+        return Image__s_createImageFromByteArray_3(l_imageData, l_imageOffset, l_imageLength)
     return 0
     return 0
-func MIDPUtil__m_createImageFromInputStream_1__pO this_v, p_inputStream
+func MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream this_v, p_inputStream
     l_inputStream = 0
     l_inputStream = p_inputStream
-    return Image__s_createImageFromInputStream_1(l_inputStream)
+        return Image__s_createImageFromInputStream_1(l_inputStream)
     return 0
     return 0
-func MIDPUtil__m_createPlayerFromInputStream_2__pOS this_v, p_inputStream, p_type
+func MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String this_v, p_inputStream, p_type
     l_inputStream = 0
     l_type = 0
     l_inputStream = p_inputStream
     l_type = p_type
-    return Manager__s_createPlayerFromInputStream_2(l_inputStream, l_type)
+        return Manager__s_createPlayerFromInputStream_2(l_inputStream, l_type)
     return 0
     return 0
-func MIDPUtil__m_appendItem_2__pOO this_v, p_form, p_item
+func MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem this_v, p_form, p_item
     l_form = 0
     l_item = 0
     l_form = p_form
     l_item = p_item
-    return jm_appendItem_1(l_form, l_item)
+        return jm_appendItem_1(l_form, l_item)
     return 0
     return 0
 

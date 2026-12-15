@@ -45,7 +45,7 @@ func NullWriter__init_0 this_v
     ok
     return NullWriter__initFields(this_v)
     return 0
-func NullWriter__new_0
+func NullWriter__new_0 
     this_v = 0
     NullWriter__clinit()
     this_v = jnew(jcid_NullWriter, jsize_NullWriter)
@@ -60,7 +60,7 @@ func NullWriter__m_write_1__pI this_v, p_c
     l_c = p_c
     return 0
     return 0
-func NullWriter__m_write_3__pAII this_v, p_cbuf, p_off, p_len
+func NullWriter__m_write_3__pAII__xcharA_int_int this_v, p_cbuf, p_off, p_len
     l_cbuf = 0
     l_off = 0
     l_len = 0

@@ -51,7 +51,7 @@ func ArtificialIntelligence__initFields this_v
     return 0
 func ArtificialIntelligence__s_getInstance_0
     ArtificialIntelligence__clinit()
-    return ArtificialIntelligence__sget_instance()
+        return ArtificialIntelligence__sget_instance()
     return 0
     return 0
 func ArtificialIntelligence__init_0 this_v
@@ -62,7 +62,7 @@ func ArtificialIntelligence__init_0 this_v
     ArtificialIntelligence__initFields(this_v)
     return 0
     return 0
-func ArtificialIntelligence__new_0
+func ArtificialIntelligence__new_0 
     this_v = 0
     ArtificialIntelligence__clinit()
     this_v = jnew(jcid_ArtificialIntelligence, jsize_ArtificialIntelligence)
@@ -72,13 +72,13 @@ func ArtificialIntelligence__new_0
     ok
     return this_v
     return 0
-func ArtificialIntelligence__m_processAI_1__pO this_v, p_layerManager
+func ArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager this_v, p_layerManager
     l_layerManager = 0
     l_layerManager = p_layerManager
     return 0
     return 0
 func ArtificialIntelligence__m_getId_0 this_v
-    return 1
+        return 1
     return 0
     return 0
 

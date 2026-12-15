@@ -79,37 +79,37 @@ func DiveAndDirectionalTrackingAI__init_4 this_v, p_ownerLayerInterface, p_artif
     l_artificialIntelligenceInterface = p_artificialIntelligenceInterface
     l_gameInput = p_gameInput
     l_visitor = p_visitor
-    BasicAI__init_2(this_v, l_ownerLayerInterface, l_gameInput)
-    if (jexc != 0)
-        return 0
-    ok
-    DiveAndDirectionalTrackingAI__initFields(this_v)
-    DiveAndDirectionalTrackingAI__uset_aiVistor(this_v, l_visitor)
-    DiveAndDirectionalTrackingAI__uset_artificialIntelligenceInterface(this_v, l_artificialIntelligenceInterface)
-    l_directionalCompositeInterface = jm_getOwnerLayerInterface_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    DiveAndDirectionalTrackingAI__uset_directionalInterface(this_v, jm_getDirectionalInterface_0(l_directionalCompositeInterface))
-    if (jexc != 0)
-        return 0
-    ok
-    l_velocityInterfaceCompositeInterface = jm_getOwnerLayerInterface_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    DiveAndDirectionalTrackingAI__uset_velocityInterface(this_v, jm_getVelocityProperties_0(l_velocityInterfaceCompositeInterface))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addListenerInterface_1__hO(DestroyedEventHandler__s_getInstance_0(), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicAI__init_2(this_v, l_ownerLayerInterface, l_gameInput)
+        if (jexc != 0)
+            return 0
+        ok
+        DiveAndDirectionalTrackingAI__initFields(this_v)
+        DiveAndDirectionalTrackingAI__uset_aiVistor(this_v, l_visitor)
+        DiveAndDirectionalTrackingAI__uset_artificialIntelligenceInterface(this_v, l_artificialIntelligenceInterface)
+        l_directionalCompositeInterface = jm_getOwnerLayerInterface_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        DiveAndDirectionalTrackingAI__uset_directionalInterface(this_v, jm_getDirectionalInterface_0(l_directionalCompositeInterface))
+        if (jexc != 0)
+            return 0
+        ok
+        l_velocityInterfaceCompositeInterface = jm_getOwnerLayerInterface_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        DiveAndDirectionalTrackingAI__uset_velocityInterface(this_v, jm_getVelocityProperties_0(l_velocityInterfaceCompositeInterface))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addListenerInterface_1__hO(DestroyedEventHandler__s_getInstance_0(), this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_init_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DiveAndDirectionalTrackingAI__new_4 p_ownerLayerInterface, p_artificialIntelligenceInterface, p_gameInput, p_visitor
@@ -122,53 +122,53 @@ func DiveAndDirectionalTrackingAI__new_4 p_ownerLayerInterface, p_artificialInte
     ok
     return this_v
     return 0
-func DiveAndDirectionalTrackingAI__m_processAI_1__pO this_v, p_allBinaryLayerManager
+func DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    if (jm_isBeyondTarget_0(this_v) != 0)
-        jm_init_0(this_v)
+        if (jm_isBeyondTarget_0(this_v) != 0)
+            jm_init_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_zero_0(DiveAndDirectionalTrackingAI__uget_velocityInterface(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        if ((not (DiveAndDirectionalTrackingAI__uget_diveP(this_v) != 0)) != 0)
+            jm_target_1__hO__xAllBinaryLayerManager(this_v, l_allBinaryLayerManager)
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_dive_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_attack_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jm_clear_0(DiveAndDirectionalTrackingAI__uget_list(this_v))
         if (jexc != 0)
             return 0
         ok
-        jm_zero_0(DiveAndDirectionalTrackingAI__uget_velocityInterface(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if ((not (DiveAndDirectionalTrackingAI__uget_diveP(this_v) != 0)) != 0)
-        jm_target_1__hO(this_v, l_allBinaryLayerManager)
-        if (jexc != 0)
-            return 0
-        ok
-    else
-        jm_dive_0(this_v)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_attack_0(this_v)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    jm_clear_0(DiveAndDirectionalTrackingAI__uget_list(this_v))
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func DiveAndDirectionalTrackingAI__m_init_0 this_v
-    DiveAndDirectionalTrackingAI__uset_diveP(this_v, 0)
-    DiveAndDirectionalTrackingAI__uset_directionOfTarget(this_v, jgetf_NOT_BORDERED_WITH(DirectionFactory__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addListenerInterface_1__hO(TrackingEventHandler__s_getInstance_0(), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        DiveAndDirectionalTrackingAI__uset_diveP(this_v, 0)
+        DiveAndDirectionalTrackingAI__uset_directionOfTarget(this_v, jgetf_NOT_BORDERED_WITH(DirectionFactory__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addListenerInterface_1__hO(TrackingEventHandler__s_getInstance_0(), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func DiveAndDirectionalTrackingAI__m_target_1__pO this_v, p_allBinaryLayerManager
+func DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_lastTrackingEvent = 0
     l_layerInterface = 0
@@ -181,381 +181,381 @@ func DiveAndDirectionalTrackingAI__m_target_1__pO this_v, p_allBinaryLayerManage
     l_xDistance = 0
     l_directionFactory = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    if ((jm_size_0(DiveAndDirectionalTrackingAI__uget_list(this_v)) = 0) != 0)
-        return 0
-    ok
-    l_lastTrackingEvent = jm_removeAt_1__hI(DiveAndDirectionalTrackingAI__uget_list(this_v), 0)
-    if (jexc != 0)
-        return 0
-    ok
-    DiveAndDirectionalTrackingAI__uset_lastTrackingLayerInterface(this_v, jm_getLayerInterface_0(l_lastTrackingEvent))
-    if (jexc != 0)
-        return 0
-    ok
-    l_layerInterface = DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this_v)
-    l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_groupArray = jm_getGroupInterface_0(l_layerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    l_ownerGroupArray = jm_getGroupInterface_0(l_ownerLayerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_groupArray = l_ownerGroupArray) != 0)
-        return 0
-    ok
-    l_x = jm_getXP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_y = jm_getYP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_yDistance = ji((ji((jm_getYP_0(l_ownerLayerInterface) - l_y)) - jm_getHeight_0(l_ownerLayerInterface)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_xDistance = ji((ji((jm_getXP_0(l_ownerLayerInterface) - l_x)) - jm_getWidth_0(l_ownerLayerInterface)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_directionFactory = DirectionFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_abs_1__hI(DiveAndDirectionalTrackingAI__uget_mathUtil(this_v), l_yDistance) > jm_abs_1__hI(DiveAndDirectionalTrackingAI__uget_mathUtil(this_v), l_xDistance)) != 0)
-        if ((l_yDistance > DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this_v)) != 0)
-            DiveAndDirectionalTrackingAI__uset_directionOfTarget(this_v, jgetf_UP(l_directionFactory))
-        but ((l_yDistance < ji((0 - DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this_v)))) != 0)
-            DiveAndDirectionalTrackingAI__uset_directionOfTarget(this_v, jgetf_DOWN(l_directionFactory))
+        if ((jm_size_0(DiveAndDirectionalTrackingAI__uget_list(this_v)) = 0) != 0)
+            return 0
         ok
-    else
-        if ((l_xDistance > DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this_v)) != 0)
-            DiveAndDirectionalTrackingAI__uset_directionOfTarget(this_v, jgetf_LEFT(l_directionFactory))
-        but ((l_xDistance < ji((0 - DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this_v)))) != 0)
-            DiveAndDirectionalTrackingAI__uset_directionOfTarget(this_v, jgetf_RIGHT(l_directionFactory))
-        ok
-    ok
-    if ((((not (DiveAndDirectionalTrackingAI__uget_initialDropped(this_v) != 0)) != 0) and ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) != jgetf_NOT_BORDERED_WITH(l_directionFactory)) != 0)) != 0)
-        jm_drop_0(this_v)
+        l_lastTrackingEvent = jm_removeAt_1__hI(DiveAndDirectionalTrackingAI__uget_list(this_v), 0)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (DiveAndDirectionalTrackingAI__uget_initialDropped(this_v) != 0)
-        if ((((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) = jgetf_UP(l_directionFactory)) != 0) or ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) = jgetf_DOWN(l_directionFactory)) != 0)) != 0)
-            jm_verticalTargeting_1__hI(this_v, l_x)
-            if (jexc != 0)
-                return 0
-            ok
-        but ((((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) = jgetf_LEFT(l_directionFactory)) != 0) or ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) = jgetf_RIGHT(l_directionFactory)) != 0)) != 0)
-            jm_horizontalTargeting_1__hI(this_v, l_y)
-            if (jexc != 0)
-                return 0
+        DiveAndDirectionalTrackingAI__uset_lastTrackingLayerInterface(this_v, jm_getLayerInterface_0(l_lastTrackingEvent))
+        if (jexc != 0)
+            return 0
+        ok
+        l_layerInterface = DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this_v)
+        l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        l_groupArray = jm_getGroupInterface_0(l_layerInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        l_ownerGroupArray = jm_getGroupInterface_0(l_ownerLayerInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_groupArray = l_ownerGroupArray) != 0)
+            return 0
+        ok
+        l_x = jm_getXP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_y = jm_getYP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_yDistance = ji((ji((jm_getYP_0(l_ownerLayerInterface) - l_y)) - jm_getHeight_0(l_ownerLayerInterface)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_xDistance = ji((ji((jm_getXP_0(l_ownerLayerInterface) - l_x)) - jm_getWidth_0(l_ownerLayerInterface)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_directionFactory = DirectionFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        if ((jm_abs_1__hI(DiveAndDirectionalTrackingAI__uget_mathUtil(this_v), l_yDistance) > jm_abs_1__hI(DiveAndDirectionalTrackingAI__uget_mathUtil(this_v), l_xDistance)) != 0)
+            if ((l_yDistance > DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this_v)) != 0)
+                DiveAndDirectionalTrackingAI__uset_directionOfTarget(this_v, jgetf_UP(l_directionFactory))
+            but ((l_yDistance < ji((0 - DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this_v)))) != 0)
+                DiveAndDirectionalTrackingAI__uset_directionOfTarget(this_v, jgetf_DOWN(l_directionFactory))
             ok
         else
-            jm_processAI_1__hO(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this_v), l_allBinaryLayerManager)
+            if ((l_xDistance > DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this_v)) != 0)
+                DiveAndDirectionalTrackingAI__uset_directionOfTarget(this_v, jgetf_LEFT(l_directionFactory))
+            but ((l_xDistance < ji((0 - DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this_v)))) != 0)
+                DiveAndDirectionalTrackingAI__uset_directionOfTarget(this_v, jgetf_RIGHT(l_directionFactory))
+            ok
+        ok
+        if ((((not (DiveAndDirectionalTrackingAI__uget_initialDropped(this_v) != 0)) != 0) and ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) != jgetf_NOT_BORDERED_WITH(l_directionFactory)) != 0)) != 0)
+            jm_drop_0(this_v)
             if (jexc != 0)
                 return 0
             ok
         ok
-    ok
+        if (DiveAndDirectionalTrackingAI__uget_initialDropped(this_v) != 0)
+            if ((((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) = jgetf_UP(l_directionFactory)) != 0) or ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) = jgetf_DOWN(l_directionFactory)) != 0)) != 0)
+                jm_verticalTargeting_1__hI(this_v, l_x)
+                if (jexc != 0)
+                    return 0
+                ok
+            but ((((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) = jgetf_LEFT(l_directionFactory)) != 0) or ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) = jgetf_RIGHT(l_directionFactory)) != 0)) != 0)
+                jm_horizontalTargeting_1__hI(this_v, l_y)
+                if (jexc != 0)
+                    return 0
+                ok
+            else
+                jm_processAI_1__hO__xAllBinaryLayerManager(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this_v), l_allBinaryLayerManager)
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
+        ok
     return 0
     return 0
 func DiveAndDirectionalTrackingAI__m_verticalTargeting_1__pI this_v, p_x
     l_x = 0
     l_ownerLayerInterface = 0
     l_x = p_x
-    l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_getXP_0(l_ownerLayerInterface) < l_x) != 0)
-        jm_moveRight_0(this_v)
+        l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this_v)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if ((jm_getXP_0(l_ownerLayerInterface) > l_x) != 0)
-        jm_moveLeft_0(this_v)
-        if (jexc != 0)
-            return 0
+        if ((jm_getXP_0(l_ownerLayerInterface) < l_x) != 0)
+            jm_moveRight_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    if ((((jm_getXP_0(l_ownerLayerInterface) > ji((l_x - 3))) != 0) and ((jm_getXP_0(l_ownerLayerInterface) < ji((l_x + 3))) != 0)) != 0)
-        jm_setDive_0(this_v)
-        if (jexc != 0)
-            return 0
+        if ((jm_getXP_0(l_ownerLayerInterface) > l_x) != 0)
+            jm_moveLeft_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
+        if ((((jm_getXP_0(l_ownerLayerInterface) > ji((l_x - 3))) != 0) and ((jm_getXP_0(l_ownerLayerInterface) < ji((l_x + 3))) != 0)) != 0)
+            jm_setDive_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func DiveAndDirectionalTrackingAI__m_horizontalTargeting_1__pI this_v, p_y
     l_y = 0
     l_ownerLayerInterface = 0
     l_y = p_y
-    l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_getYP_0(l_ownerLayerInterface) < l_y) != 0)
-        jm_moveDown_0(this_v)
+        l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this_v)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if ((jm_getYP_0(l_ownerLayerInterface) > l_y) != 0)
-        jm_moveUp_0(this_v)
-        if (jexc != 0)
-            return 0
+        if ((jm_getYP_0(l_ownerLayerInterface) < l_y) != 0)
+            jm_moveDown_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    if ((((jm_getYP_0(l_ownerLayerInterface) > ji((l_y - 3))) != 0) and ((jm_getYP_0(l_ownerLayerInterface) < ji((l_y + 3))) != 0)) != 0)
-        jm_setDive_0(this_v)
-        if (jexc != 0)
-            return 0
+        if ((jm_getYP_0(l_ownerLayerInterface) > l_y) != 0)
+            jm_moveUp_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
+        if ((((jm_getYP_0(l_ownerLayerInterface) > ji((l_y - 3))) != 0) and ((jm_getYP_0(l_ownerLayerInterface) < ji((l_y + 3))) != 0)) != 0)
+            jm_setDive_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func DiveAndDirectionalTrackingAI__m_setDive_0 this_v
-    DiveAndDirectionalTrackingAI__uset_diveP(this_v, 1)
-    jm_zero_0(DiveAndDirectionalTrackingAI__uget_velocityInterface(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_removeListener_1__hO(TrackingEventHandler__s_getInstance_0(), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func DiveAndDirectionalTrackingAI__m_moveRight_0 this_v
-    jm_setLastDirection_1__hU(this_v, jgetf_RIGHT(DiveAndDirectionalTrackingAI__uget_directionFactory(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this_v), DiveAndDirectionalTrackingAI__uget_lastDirection(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this_v), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func DiveAndDirectionalTrackingAI__m_moveLeft_0 this_v
-    jm_setLastDirection_1__hU(this_v, jgetf_LEFT(DiveAndDirectionalTrackingAI__uget_directionFactory(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this_v), DiveAndDirectionalTrackingAI__uget_lastDirection(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this_v), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func DiveAndDirectionalTrackingAI__m_moveDown_0 this_v
-    jm_setLastDirection_1__hU(this_v, jgetf_DOWN(DiveAndDirectionalTrackingAI__uget_directionFactory(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this_v), DiveAndDirectionalTrackingAI__uget_lastDirection(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this_v), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func DiveAndDirectionalTrackingAI__m_moveUp_0 this_v
-    jm_setLastDirection_1__hU(this_v, jgetf_UP(DiveAndDirectionalTrackingAI__uget_directionFactory(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this_v), DiveAndDirectionalTrackingAI__uget_lastDirection(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this_v), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func DiveAndDirectionalTrackingAI__m_dive_0 this_v
-    jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this_v), DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this_v), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func DiveAndDirectionalTrackingAI__m_attack_0 this_v
-    BasicAI__m_processKeyAI_1__hI(this_v, Canvas__sget_KEY_NUM1())
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func DiveAndDirectionalTrackingAI__m_drop_0 this_v
-    if (jm_isTime_1__hL(DiveAndDirectionalTrackingAI__uget_timeDelayHelper(this_v), jgetf_startTime(DiveAndDirectionalTrackingAI__uget_gameTickTimeDelayHelper(this_v))) != 0)
-        DiveAndDirectionalTrackingAI__uset_initialDropped(this_v, 1)
-        jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this_v), this_v)
+        DiveAndDirectionalTrackingAI__uset_diveP(this_v, 1)
+        jm_zero_0(DiveAndDirectionalTrackingAI__uget_velocityInterface(this_v))
         if (jexc != 0)
             return 0
         ok
-    ok
-    return 0
-    return 0
-func DiveAndDirectionalTrackingAI__m_isBeyondTarget_0 this_v
-    if ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) = jgetf_DOWN(DiveAndDirectionalTrackingAI__uget_directionFactory(this_v))) != 0)
-        if ((jm_getYP_0(jm_getOwnerLayerInterface_0(this_v)) > ji((jm_getYP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this_v)) + DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this_v)))) != 0)
-            return 1
-        else
-            return 0
-        ok
-    but ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) = jgetf_UP(DiveAndDirectionalTrackingAI__uget_directionFactory(this_v))) != 0)
-        if ((jm_getYP_0(jm_getOwnerLayerInterface_0(this_v)) < ji((jm_getYP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this_v)) + DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this_v)))) != 0)
-            return 1
-        else
-            return 0
-        ok
-    but ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) = jgetf_RIGHT(DiveAndDirectionalTrackingAI__uget_directionFactory(this_v))) != 0)
-        if ((jm_getXP_0(jm_getOwnerLayerInterface_0(this_v)) > ji((jm_getXP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this_v)) + DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this_v)))) != 0)
-            return 1
-        else
-            return 0
-        ok
-    but ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) = jgetf_LEFT(DiveAndDirectionalTrackingAI__uget_directionFactory(this_v))) != 0)
-        if ((jm_getXP_0(jm_getOwnerLayerInterface_0(this_v)) < ji((jm_getXP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this_v)) + DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this_v)))) != 0)
-            return 1
-        else
-            return 0
-        ok
-    else
-        return 0
-    ok
-    return 0
-    return 0
-func DiveAndDirectionalTrackingAI__m_onEvent_1__pO this_v, p_eventObject
-    l_eventObject = 0
-    l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func DiveAndDirectionalTrackingAI__m_onMovement_1__pO this_v, p_trackingEvent
-    l_trackingEvent = 0
-    l_trackingEvent = p_trackingEvent
-    jm_add_1__hO(DiveAndDirectionalTrackingAI__uget_list(this_v), l_trackingEvent)
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO this_v, p_destroyedEvent
-    l_destroyedEvent = 0
-    l_destroyedEvent = p_destroyedEvent
-    if ((jm_getOwnerLayerInterface_0(this_v) = jm_getLayerInterface_0(l_destroyedEvent)) != 0)
         jm_removeListener_1__hO(TrackingEventHandler__s_getInstance_0(), this_v)
         if (jexc != 0)
             return 0
         ok
-        jm_removeListener_1__hO(DestroyedEventHandler__s_getInstance_0(), this_v)
+    return 0
+    return 0
+func DiveAndDirectionalTrackingAI__m_moveRight_0 this_v
+        jm_setLastDirection_1__hU(this_v, jgetf_RIGHT(DiveAndDirectionalTrackingAI__uget_directionFactory(this_v)))
         if (jexc != 0)
             return 0
         ok
-    ok
+        jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this_v), DiveAndDirectionalTrackingAI__uget_lastDirection(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this_v), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO this_v, p_lastDirection
+func DiveAndDirectionalTrackingAI__m_moveLeft_0 this_v
+        jm_setLastDirection_1__hU(this_v, jgetf_LEFT(DiveAndDirectionalTrackingAI__uget_directionFactory(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this_v), DiveAndDirectionalTrackingAI__uget_lastDirection(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this_v), this_v)
+        if (jexc != 0)
+            return 0
+        ok
+    return 0
+    return 0
+func DiveAndDirectionalTrackingAI__m_moveDown_0 this_v
+        jm_setLastDirection_1__hU(this_v, jgetf_DOWN(DiveAndDirectionalTrackingAI__uget_directionFactory(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this_v), DiveAndDirectionalTrackingAI__uget_lastDirection(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this_v), this_v)
+        if (jexc != 0)
+            return 0
+        ok
+    return 0
+    return 0
+func DiveAndDirectionalTrackingAI__m_moveUp_0 this_v
+        jm_setLastDirection_1__hU(this_v, jgetf_UP(DiveAndDirectionalTrackingAI__uget_directionFactory(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this_v), DiveAndDirectionalTrackingAI__uget_lastDirection(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this_v), this_v)
+        if (jexc != 0)
+            return 0
+        ok
+    return 0
+    return 0
+func DiveAndDirectionalTrackingAI__m_dive_0 this_v
+        jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this_v), DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this_v), this_v)
+        if (jexc != 0)
+            return 0
+        ok
+    return 0
+    return 0
+func DiveAndDirectionalTrackingAI__m_attack_0 this_v
+        BasicAI__m_processKeyAI_1__hI(this_v, Canvas__sget_KEY_NUM1())
+        if (jexc != 0)
+            return 0
+        ok
+    return 0
+    return 0
+func DiveAndDirectionalTrackingAI__m_drop_0 this_v
+        if (jm_isTime_1__hL(DiveAndDirectionalTrackingAI__uget_timeDelayHelper(this_v), jgetf_startTime(DiveAndDirectionalTrackingAI__uget_gameTickTimeDelayHelper(this_v))) != 0)
+            DiveAndDirectionalTrackingAI__uset_initialDropped(this_v, 1)
+            jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this_v), this_v)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+    return 0
+    return 0
+func DiveAndDirectionalTrackingAI__m_isBeyondTarget_0 this_v
+        if ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) = jgetf_DOWN(DiveAndDirectionalTrackingAI__uget_directionFactory(this_v))) != 0)
+            if ((jm_getYP_0(jm_getOwnerLayerInterface_0(this_v)) > ji((jm_getYP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this_v)) + DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this_v)))) != 0)
+                return 1
+            else
+                return 0
+            ok
+        but ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) = jgetf_UP(DiveAndDirectionalTrackingAI__uget_directionFactory(this_v))) != 0)
+            if ((jm_getYP_0(jm_getOwnerLayerInterface_0(this_v)) < ji((jm_getYP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this_v)) + DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this_v)))) != 0)
+                return 1
+            else
+                return 0
+            ok
+        but ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) = jgetf_RIGHT(DiveAndDirectionalTrackingAI__uget_directionFactory(this_v))) != 0)
+            if ((jm_getXP_0(jm_getOwnerLayerInterface_0(this_v)) > ji((jm_getXP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this_v)) + DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this_v)))) != 0)
+                return 1
+            else
+                return 0
+            ok
+        but ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this_v) = jgetf_LEFT(DiveAndDirectionalTrackingAI__uget_directionFactory(this_v))) != 0)
+            if ((jm_getXP_0(jm_getOwnerLayerInterface_0(this_v)) < ji((jm_getXP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this_v)) + DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this_v)))) != 0)
+                return 1
+            else
+                return 0
+            ok
+        else
+            return 0
+        ok
+    return 0
+    return 0
+func DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
+    l_eventObject = 0
+    l_eventObject = p_eventObject
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
+        if (jexc != 0)
+            return 0
+        ok
+    return 0
+    return 0
+func DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent this_v, p_trackingEvent
+    l_trackingEvent = 0
+    l_trackingEvent = p_trackingEvent
+        jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(this_v), l_trackingEvent)
+        if (jexc != 0)
+            return 0
+        ok
+    return 0
+    return 0
+func DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent this_v, p_destroyedEvent
+    l_destroyedEvent = 0
+    l_destroyedEvent = p_destroyedEvent
+        if ((jm_getOwnerLayerInterface_0(this_v) = jm_getLayerInterface_0(l_destroyedEvent)) != 0)
+            jm_removeListener_1__hO(TrackingEventHandler__s_getInstance_0(), this_v)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_removeListener_1__hO(DestroyedEventHandler__s_getInstance_0(), this_v)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+    return 0
+    return 0
+func DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection this_v, p_lastDirection
     l_lastDirection = 0
     l_value = 0
     l_lastDirection = p_lastDirection
-    DiveAndDirectionalTrackingAI__uset_lastDirection(this_v, l_lastDirection)
-    l_value = jm_getValue_0(jm_getLastDirection_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_value < 4) != 0)
-        BasicAI__m_setLastKey_1__hI(this_v, jr_aget(DiveAndDirectionalTrackingAI__uget_directionToKeyMap(this_v), l_value))
+        DiveAndDirectionalTrackingAI__uset_lastDirection(this_v, l_lastDirection)
+        l_value = jm_getValue_0(jm_getLastDirection_0(this_v))
         if (jexc != 0)
             return 0
         ok
-    ok
+        if ((l_value < 4) != 0)
+            BasicAI__m_setLastKey_1__hI(this_v, jr_aget(DiveAndDirectionalTrackingAI__uget_directionToKeyMap(this_v), l_value))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func DiveAndDirectionalTrackingAI__m_setLastKey_1__pI this_v, p_lastKey
     l_lastKey = 0
     l_lastKey = p_lastKey
-    BasicAI__m_setLastKey_1__hI(this_v, l_lastKey)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_getLastKey_0(this_v) = Canvas__sget_LEFT()) != 0)
-        DiveAndDirectionalTrackingAI__uset_lastDirection(this_v, jgetf_LEFT(DirectionFactory__s_getInstance_0()))
+        BasicAI__m_setLastKey_1__hI(this_v, l_lastKey)
         if (jexc != 0)
             return 0
         ok
-    but ((jm_getLastKey_0(this_v) = Canvas__sget_DOWN()) != 0)
-        DiveAndDirectionalTrackingAI__uset_lastDirection(this_v, jgetf_DOWN(DirectionFactory__s_getInstance_0()))
-        if (jexc != 0)
-            return 0
+        if ((jm_getLastKey_0(this_v) = Canvas__sget_LEFT()) != 0)
+            DiveAndDirectionalTrackingAI__uset_lastDirection(this_v, jgetf_LEFT(DirectionFactory__s_getInstance_0()))
+            if (jexc != 0)
+                return 0
+            ok
+        but ((jm_getLastKey_0(this_v) = Canvas__sget_DOWN()) != 0)
+            DiveAndDirectionalTrackingAI__uset_lastDirection(this_v, jgetf_DOWN(DirectionFactory__s_getInstance_0()))
+            if (jexc != 0)
+                return 0
+            ok
+        but ((jm_getLastKey_0(this_v) = Canvas__sget_UP()) != 0)
+            DiveAndDirectionalTrackingAI__uset_lastDirection(this_v, jgetf_UP(DirectionFactory__s_getInstance_0()))
+            if (jexc != 0)
+                return 0
+            ok
+        but ((jm_getLastKey_0(this_v) = Canvas__sget_RIGHT()) != 0)
+            DiveAndDirectionalTrackingAI__uset_lastDirection(this_v, jgetf_RIGHT(DirectionFactory__s_getInstance_0()))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    but ((jm_getLastKey_0(this_v) = Canvas__sget_UP()) != 0)
-        DiveAndDirectionalTrackingAI__uset_lastDirection(this_v, jgetf_UP(DirectionFactory__s_getInstance_0()))
-        if (jexc != 0)
-            return 0
-        ok
-    but ((jm_getLastKey_0(this_v) = Canvas__sget_RIGHT()) != 0)
-        DiveAndDirectionalTrackingAI__uset_lastDirection(this_v, jgetf_RIGHT(DirectionFactory__s_getInstance_0()))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 func DiveAndDirectionalTrackingAI__m_getLastDirection_0 this_v
-    return DiveAndDirectionalTrackingAI__uget_lastDirection(this_v)
+        return DiveAndDirectionalTrackingAI__uget_lastDirection(this_v)
     return 0
     return 0
 func DiveAndDirectionalTrackingAI__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, BasicAI__m_toString_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c0a7aea212839e2f")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getLastDirection_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, BasicAI__m_toString_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c0a7aea212839e2f")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getLastDirection_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

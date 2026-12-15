@@ -45,7 +45,7 @@ func LicenseLevelUtil__init_0 this_v
     ok
     return LicenseLevelUtil__initFields(this_v)
     return 0
-func LicenseLevelUtil__new_0
+func LicenseLevelUtil__new_0 
     this_v = 0
     LicenseLevelUtil__clinit()
     this_v = jnew(jcid_LicenseLevelUtil, jsize_LicenseLevelUtil)
@@ -57,7 +57,7 @@ func LicenseLevelUtil__new_0
     return 0
 func LicenseLevelUtil__s_getInstance_0
     LicenseLevelUtil__clinit()
-    return LicenseLevelUtil__sget_instance()
+        return LicenseLevelUtil__sget_instance()
     return 0
     return 0
 func LicenseLevelUtil__m_getMaxLevel_2__pII this_v, p_maxLevel, p_demoLevel
@@ -65,7 +65,7 @@ func LicenseLevelUtil__m_getMaxLevel_2__pII this_v, p_maxLevel, p_demoLevel
     l_demoLevel = 0
     l_maxLevel = p_maxLevel
     l_demoLevel = p_demoLevel
-    return l_demoLevel
+        return l_demoLevel
     return 0
     return 0
 

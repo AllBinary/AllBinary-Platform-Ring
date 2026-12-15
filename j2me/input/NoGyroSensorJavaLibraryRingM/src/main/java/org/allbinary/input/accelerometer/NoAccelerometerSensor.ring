@@ -35,7 +35,7 @@ func NoAccelerometerSensor__init_0 this_v
     NoAccelerometerSensor__initFields(this_v)
     return 0
     return 0
-func NoAccelerometerSensor__new_0
+func NoAccelerometerSensor__new_0 
     this_v = 0
     NoAccelerometerSensor__clinit()
     this_v = jnew(jcid_NoAccelerometerSensor, jsize_NoAccelerometerSensor)
@@ -46,7 +46,7 @@ func NoAccelerometerSensor__new_0
     return this_v
     return 0
 func NoAccelerometerSensor__m_getOrientation_0 this_v
-    return Orientation__sget_NONE()
+        return Orientation__sget_NONE()
     return 0
     return 0
 func NoAccelerometerSensor__m_onSensorChange_0 this_v

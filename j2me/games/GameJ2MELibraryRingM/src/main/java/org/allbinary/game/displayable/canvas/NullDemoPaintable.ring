@@ -45,7 +45,7 @@ func NullDemoPaintable__init_0 this_v
     ok
     return NullDemoPaintable__initFields(this_v)
     return 0
-func NullDemoPaintable__new_0
+func NullDemoPaintable__new_0 
     this_v = 0
     NullDemoPaintable__clinit()
     this_v = jnew(jcid_NullDemoPaintable, jsize_NullDemoPaintable)

@@ -46,8 +46,8 @@ func KeyValueDrawString__init_2 this_v, p_label, p_x
         return 0
     ok
     KeyValueDrawString__initFields(this_v)
-    KeyValueDrawString__uset_LABEL(this_v, l_label)
-    KeyValueDrawString__uset_labelX(this_v, l_x)
+        KeyValueDrawString__uset_LABEL(this_v, l_label)
+        KeyValueDrawString__uset_labelX(this_v, l_x)
     return 0
     return 0
 func KeyValueDrawString__new_2 p_label, p_x
@@ -60,44 +60,44 @@ func KeyValueDrawString__new_2 p_label, p_x
     ok
     return this_v
     return 0
-func KeyValueDrawString__m_updateMeasurement_1__pO this_v, p_graphics
+func KeyValueDrawString__m_updateMeasurement_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_labelWidth = 0
     l_graphics = p_graphics
-    l_labelWidth = ji((jm_stringWidth_1__hS(jm_getFont_0(l_graphics), KeyValueDrawString__uget_LABEL(this_v)) - jm_length_0(KeyValueDrawString__uget_LABEL(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
-    KeyValueDrawString__uset_valueX(this_v, ji((l_labelWidth + KeyValueDrawString__uget_labelX(this_v))))
-    KeyValueDrawString__uset_myFontProcessor(this_v, MyFontProcessor__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        l_labelWidth = ji((jm_stringWidth_1__hS(jm_getFont_0(l_graphics), KeyValueDrawString__uget_LABEL(this_v)) - jm_length_0(KeyValueDrawString__uget_LABEL(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
+        KeyValueDrawString__uset_valueX(this_v, ji((l_labelWidth + KeyValueDrawString__uget_labelX(this_v))))
+        KeyValueDrawString__uset_myFontProcessor(this_v, MyFontProcessor__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func KeyValueDrawString__m_paint_2__pOI this_v, p_graphics, p_y
+func KeyValueDrawString__m_paint_2__pOI__xGraphics_int this_v, p_graphics, p_y
     l_graphics = 0
     l_y = 0
     l_graphics = p_graphics
     l_y = p_y
-    jm_process_1__hO(KeyValueDrawString__uget_myFontProcessor(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawString_4__hSIII(l_graphics, KeyValueDrawString__uget_LABEL(this_v), KeyValueDrawString__uget_labelX(this_v), l_y, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawString_4__hSIII(l_graphics, KeyValueDrawString__uget_value(this_v), KeyValueDrawString__uget_valueX(this_v), l_y, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_process_1__hO__xGraphics(KeyValueDrawString__uget_myFontProcessor(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawString_4__hSIII(l_graphics, KeyValueDrawString__uget_LABEL(this_v), KeyValueDrawString__uget_labelX(this_v), l_y, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawString_4__hSIII(l_graphics, KeyValueDrawString__uget_value(this_v), KeyValueDrawString__uget_valueX(this_v), l_y, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func KeyValueDrawString__m_update_1__pS this_v, p_value
     l_value = 0
     l_value = p_value
-    KeyValueDrawString__uset_value(this_v, l_value)
+        KeyValueDrawString__uset_value(this_v, l_value)
     return 0
     return 0
 

@@ -39,14 +39,14 @@ func ErrorSound__initFields this_v
     return 0
     return 0
 func ErrorSound__init_0 this_v
-    CompositeSound__init_1(this_v, jr_str(jr_lit("jls_4a45a6180e88a234")))
-    if (jexc != 0)
-        return 0
-    ok
-    ErrorSound__initFields(this_v)
+        CompositeSound__init_1(this_v, jr_str(jr_lit("jls_4a45a6180e88a234")))
+        if (jexc != 0)
+            return 0
+        ok
+        ErrorSound__initFields(this_v)
     return 0
     return 0
-func ErrorSound__new_0
+func ErrorSound__new_0 
     this_v = 0
     ErrorSound__clinit()
     this_v = jnew(jcid_ErrorSound, jsize_ErrorSound)
@@ -58,7 +58,7 @@ func ErrorSound__new_0
     return 0
 func ErrorSound__s_getInstance_0
     ErrorSound__clinit()
-    return ErrorSound__sget_soundInterface()
+        return ErrorSound__sget_soundInterface()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

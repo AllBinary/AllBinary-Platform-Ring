@@ -58,7 +58,7 @@ func GameNotification__init_0 this_v
     ok
     return GameNotification__initFields(this_v)
     return 0
-func GameNotification__new_0
+func GameNotification__new_0 
     this_v = 0
     GameNotification__clinit()
     this_v = jnew(jcid_GameNotification, jsize_GameNotification)
@@ -68,46 +68,46 @@ func GameNotification__new_0
     ok
     return this_v
     return 0
-func GameNotification__m_add_3__pSOO this_v, p_string, p_seconds, p_basicColor
+func GameNotification__m_add_3__pSOO__xString_Integer_BasicColor this_v, p_string, p_seconds, p_basicColor
     l_string = 0
     l_seconds = 0
     l_basicColor = 0
     l_string = p_string
     l_seconds = p_seconds
     l_basicColor = p_basicColor
-    if ((not (jm_contains_1__hS(GameNotification__uget_stringList(this_v), l_string) != 0)) != 0)
-        jm_add_1__hS(GameNotification__uget_stringList(this_v), l_string)
-        if (jexc != 0)
-            return 0
+        if ((not (jm_contains_1__hS(GameNotification__uget_stringList(this_v), l_string) != 0)) != 0)
+            jm_add_1__hS(GameNotification__uget_stringList(this_v), l_string)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_add_1__hO__xInteger(GameNotification__uget_timeList(this_v), l_seconds)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_add_1__hO__xBasicColor(GameNotification__uget_colorList(this_v), l_basicColor)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_add_1__hO(GameNotification__uget_timeList(this_v), l_seconds)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_add_1__hO(GameNotification__uget_colorList(this_v), l_basicColor)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 func GameNotification__m_clear_0 this_v
-    jm_clear_0(GameNotification__uget_stringList(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_clear_0(GameNotification__uget_timeList(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_clear_0(GameNotification__uget_colorList(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_clear_0(GameNotification__uget_stringList(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_clear_0(GameNotification__uget_timeList(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_clear_0(GameNotification__uget_colorList(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameNotification__m_getSize_0 this_v
-    return jm_size_0(GameNotification__uget_stringList(this_v))
+        return jm_size_0(GameNotification__uget_stringList(this_v))
     return 0
     return 0
 

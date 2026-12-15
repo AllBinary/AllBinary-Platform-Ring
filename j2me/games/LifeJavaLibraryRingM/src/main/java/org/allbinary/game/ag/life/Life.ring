@@ -42,21 +42,21 @@ func Life__initFields this_v
 func Life__s_createLife_0
     l_e = 0
     Life__clinit()
-    while 1
-        return Life__new_2(jr_i16(0), jr_i16(0))
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jthrow(RuntimeException__new_0())
+        while 1
+            return Life__new_2(jr_i16(0), jr_i16(0))
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jthrow(RuntimeException__new_0())
+            if (jexc != 0)
+                return 0
+            ok
+        ok
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func Life__init_2 this_v, p_lives, p_maxlives
@@ -69,15 +69,15 @@ func Life__init_2 this_v, p_lives, p_maxlives
         return 0
     ok
     Life__initFields(this_v)
-    Life__uset_maxlives(this_v, l_maxlives)
-    if ((l_lives > Life__uget_maxlives(this_v)) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_712764a25af0dff2"))))
-        if (jexc != 0)
-            return 0
+        Life__uset_maxlives(this_v, l_maxlives)
+        if ((l_lives > Life__uget_maxlives(this_v)) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_712764a25af0dff2"))))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    Life__uset_lives(this_v, l_lives)
-    Life__uset_startLives(this_v, l_lives)
+        Life__uset_lives(this_v, l_lives)
+        Life__uset_startLives(this_v, l_lives)
     return 0
     return 0
 func Life__new_2 p_lives, p_maxlives
@@ -91,74 +91,74 @@ func Life__new_2 p_lives, p_maxlives
     return this_v
     return 0
 func Life__m_get_0 this_v
-    return Life__uget_lives(this_v)
+        return Life__uget_lives(this_v)
     return 0
     return 0
 func Life__m_set_1__pI this_v, p_lives
     l_lives = 0
     l_lives = p_lives
-    Life__uset_lives(this_v, l_lives)
+        Life__uset_lives(this_v, l_lives)
     return 0
     return 0
 func Life__m_reset_0 this_v
-    Life__uset_lives(this_v, Life__uget_startLives(this_v))
+        Life__uset_lives(this_v, Life__uget_startLives(this_v))
     return 0
     return 0
 func Life__m_add_1__pI this_v, p_lives
     l_lives = 0
     l_lives = p_lives
-    if ((not (jm_reachedLimit_0(this_v) != 0)) != 0)
-        if ((ji((Life__uget_lives(this_v) + l_lives)) <= jm_getMaxlives_0(this_v)) != 0)
-            Life__uset_lives(this_v, jr_i16((ji((Life__uget_lives(this_v) + l_lives)))))
-        else
-            Life__uset_lives(this_v, jm_getMaxlives_0(this_v))
-            if (jexc != 0)
-                return 0
+        if ((not (jm_reachedLimit_0(this_v) != 0)) != 0)
+            if ((ji((Life__uget_lives(this_v) + l_lives)) <= jm_getMaxlives_0(this_v)) != 0)
+                Life__uset_lives(this_v, jr_i16((ji((Life__uget_lives(this_v) + l_lives)))))
+            else
+                Life__uset_lives(this_v, jm_getMaxlives_0(this_v))
+                if (jexc != 0)
+                    return 0
+                ok
             ok
         ok
-    ok
     return 0
     return 0
 func Life__m_isAlive_0 this_v
-    if ((Life__uget_lives(this_v) <= 0) != 0)
-        return 0
-    else
-        return 1
-    ok
+        if ((Life__uget_lives(this_v) <= 0) != 0)
+            return 0
+        else
+            return 1
+        ok
     return 0
     return 0
 func Life__m_getMaxlives_0 this_v
-    return Life__uget_maxlives(this_v)
+        return Life__uget_maxlives(this_v)
     return 0
     return 0
 func Life__m_reachedLimit_0 this_v
-    if ((((Life__uget_lives(this_v) > Life__uget_maxlives(this_v)) != 0) or ((Life__uget_lives(this_v) < 0) != 0)) != 0)
-        return 1
-    else
-        return 0
-    ok
+        if ((((Life__uget_lives(this_v) > Life__uget_maxlives(this_v)) != 0) or ((Life__uget_lives(this_v) < 0) != 0)) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
 func Life__m_deaths_1__pI this_v, p_lives
     l_lives = 0
     l_lives = p_lives
-    if ((not (jm_reachedLimit_0(this_v) != 0)) != 0)
-        if ((ji((Life__uget_lives(this_v) - l_lives)) >= 0) != 0)
-            Life__uset_lives(this_v, jr_i16((ji((Life__uget_lives(this_v) - l_lives)))))
-        else
-            Life__uset_lives(this_v, 0)
+        if ((not (jm_reachedLimit_0(this_v) != 0)) != 0)
+            if ((ji((Life__uget_lives(this_v) - l_lives)) >= 0) != 0)
+                Life__uset_lives(this_v, jr_i16((ji((Life__uget_lives(this_v) - l_lives)))))
+            else
+                Life__uset_lives(this_v, 0)
+            ok
         ok
-    ok
     return 0
     return 0
 func Life__m_getStartLives_0 this_v
-    return Life__uget_startLives(this_v)
+        return Life__uget_startLives(this_v)
     return 0
     return 0
 func Life__m_setStartLives_1__pI this_v, p_startLives
     l_startLives = 0
     l_startLives = p_startLives
-    Life__uset_startLives(this_v, l_startLives)
+        Life__uset_startLives(this_v, l_startLives)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

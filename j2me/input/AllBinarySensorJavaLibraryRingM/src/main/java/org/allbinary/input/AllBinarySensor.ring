@@ -66,7 +66,7 @@ func AllBinarySensor__init_0 this_v
     AllBinarySensor__initFields(this_v)
     return 0
     return 0
-func AllBinarySensor__new_0
+func AllBinarySensor__new_0 
     this_v = 0
     AllBinarySensor__clinit()
     this_v = jnew(jcid_AllBinarySensor, jsize_AllBinarySensor)
@@ -86,30 +86,30 @@ func AllBinarySensor__s_setMax_1__pI p_max
     l_max = 0
     AllBinarySensor__clinit()
     l_max = p_max
-    AllBinarySensor__sset_max(l_max)
+        AllBinarySensor__sset_max(l_max)
     return 0
     return 0
 func AllBinarySensor__s_getMax_0
     AllBinarySensor__clinit()
-    return AllBinarySensor__sget_max()
+        return AllBinarySensor__sget_max()
     return 0
     return 0
 func AllBinarySensor__m_getId_0 this_v
-    return AllBinarySensor__s_getMax_0()
+        return AllBinarySensor__s_getMax_0()
     return 0
     return 0
 func AllBinarySensor__m_shutdown_0 this_v
-    jm_putF_3__hSOS(AllBinarySensor__uget_logUtil(this_v), jgetf_START(AllBinarySensor__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_aa08f4c243a0cad2")))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(AllBinarySensor__uget_logUtil(this_v), jgetf_START(AllBinarySensor__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_aa08f4c243a0cad2")))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func AllBinarySensor__m_onSensorChange_0 this_v
-    ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(AllBinarySensor__uget_commonStrings(this_v)), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(AllBinarySensor__uget_commonStrings(this_v)), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

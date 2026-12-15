@@ -50,7 +50,7 @@ func PlatformTextureBaseFactory__init_0 this_v
     ok
     return PlatformTextureBaseFactory__initFields(this_v)
     return 0
-func PlatformTextureBaseFactory__new_0
+func PlatformTextureBaseFactory__new_0 
     this_v = 0
     PlatformTextureBaseFactory__clinit()
     this_v = jnew(jcid_PlatformTextureBaseFactory, jsize_PlatformTextureBaseFactory)
@@ -60,7 +60,7 @@ func PlatformTextureBaseFactory__new_0
     ok
     return this_v
     return 0
-func PlatformTextureBaseFactory__m_load_6__pOIIOIZ this_v, p_gl, p_target, p_level, p_image, p_border, p_flip
+func PlatformTextureBaseFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean this_v, p_gl, p_target, p_level, p_image, p_border, p_flip
     l_gl = 0
     l_target = 0
     l_level = 0

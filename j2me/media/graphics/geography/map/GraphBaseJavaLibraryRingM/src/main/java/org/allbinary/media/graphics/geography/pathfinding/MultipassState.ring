@@ -35,7 +35,7 @@ func MultipassState__init_0 this_v
     ok
     return MultipassState__initFields(this_v)
     return 0
-func MultipassState__new_0
+func MultipassState__new_0 
     this_v = 0
     MultipassState__clinit()
     this_v = jnew(jcid_MultipassState, jsize_MultipassState)

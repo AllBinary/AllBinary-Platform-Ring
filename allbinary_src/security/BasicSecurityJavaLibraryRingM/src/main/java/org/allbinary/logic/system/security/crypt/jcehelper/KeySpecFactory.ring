@@ -53,7 +53,7 @@ func KeySpecFactory__initFields this_v
     return 0
 func KeySpecFactory__s_getInstance_0
     KeySpecFactory__clinit()
-    return KeySpecFactory__sget_instance()
+        return KeySpecFactory__sget_instance()
     return 0
     return 0
 func KeySpecFactory__init_0 this_v
@@ -64,7 +64,7 @@ func KeySpecFactory__init_0 this_v
     KeySpecFactory__initFields(this_v)
     return 0
     return 0
-func KeySpecFactory__new_0
+func KeySpecFactory__new_0 
     this_v = 0
     KeySpecFactory__clinit()
     this_v = jnew(jcid_KeySpecFactory, jsize_KeySpecFactory)
@@ -74,7 +74,7 @@ func KeySpecFactory__new_0
     ok
     return this_v
     return 0
-func KeySpecFactory__m_getInstance_2__pSA this_v, p_algorithm, p_keyData
+func KeySpecFactory__m_getInstance_2__pSA__xString_byteA this_v, p_algorithm, p_keyData
     l_algorithm = 0
     l_keyData = 0
     l_tsUtil = 0
@@ -82,42 +82,42 @@ func KeySpecFactory__m_getInstance_2__pSA this_v, p_algorithm, p_keyData
     l_commonStrings = 0
     l_algorithm = p_algorithm
     l_keyData = p_keyData
-    while 1
-        l_tsUtil = TsUtil__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        if ((jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DES(this_v)) = 0) != 0)
-            return DESKeySpec__new_1(l_keyData)
-        but ((jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DESEDE(this_v)) = 0) != 0)
-            return DESedeKeySpec__new_1(l_keyData)
-        else
-            jthrow(RuntimeException__new_0())
+        while 1
+            l_tsUtil = TsUtil__s_getInstance_0()
             if (jexc != 0)
                 exit
             ok
+            if ((jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DES(this_v)) = 0) != 0)
+                return DESKeySpec__new_1(l_keyData)
+            but ((jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DESEDE(this_v)) = 0) != 0)
+                return DESedeKeySpec__new_1(l_keyData)
+            else
+                jthrow(RuntimeException__new_0())
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            jthrow(RuntimeException__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_GET_INSTANCE(l_commonStrings), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-        jthrow(RuntimeException__new_0())
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

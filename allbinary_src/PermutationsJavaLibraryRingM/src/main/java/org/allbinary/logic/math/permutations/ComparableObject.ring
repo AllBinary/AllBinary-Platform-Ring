@@ -34,7 +34,7 @@ func ComparableObject__init_0 this_v
     ok
     return ComparableObject__initFields(this_v)
     return 0
-func ComparableObject__new_0
+func ComparableObject__new_0 
     this_v = 0
     ComparableObject__clinit()
     this_v = jnew(jcid_ComparableObject, jsize_ComparableObject)
@@ -44,15 +44,15 @@ func ComparableObject__new_0
     ok
     return this_v
     return 0
-func ComparableObject__m_compareTo_1__pO this_v, p_anyType
+func ComparableObject__m_compareTo_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    if ((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v) < jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)) != 0)
-        return ((-1))
-    but ((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v) > jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)) != 0)
-        return 1
-    ok
-    return 0
+        if ((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v) < jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)) != 0)
+            return ((-1))
+        but ((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v) > jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
 

@@ -28,14 +28,14 @@ func TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__initF
     return 0
     return 0
 func TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__init_0 this_v
-    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__init_1(this_v, jr_str(jr_lit("jls_1719f063943f6cd8")))
-    if (jexc != 0)
-        return 0
-    ok
-    TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__initFields(this_v)
+        TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__init_1(this_v, jr_str(jr_lit("jls_1719f063943f6cd8")))
+        if (jexc != 0)
+            return 0
+        ok
+        TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__initFields(this_v)
     return 0
     return 0
-func TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__new_0
+func TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__new_0 
     this_v = 0
     TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__clinit()
     this_v = jnew(jcid_TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory, jsize_TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory)
@@ -48,18 +48,18 @@ func TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__new_0
 func TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI this_v, p_level
     l_level = 0
     l_level = p_level
-    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI(this_v, OpenGLImageCacheFactory__s_getInstance_0(), l_level)
-    if (jexc != 0)
-        return 0
-    ok
+        TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI(this_v, OpenGLImageCacheFactory__s_getInstance_0(), l_level)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__m_isFeature_0 this_v
-    if (jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0)
-        return 1
-    else
-        return 0
-    ok
+        if (jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

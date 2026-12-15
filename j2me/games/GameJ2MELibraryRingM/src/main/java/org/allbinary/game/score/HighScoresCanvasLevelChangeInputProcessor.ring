@@ -51,11 +51,11 @@ func HighScoresCanvasLevelChangeInputProcessor__initFields this_v
 func HighScoresCanvasLevelChangeInputProcessor__init_1 this_v, p_highScoresCanvas
     l_highScoresCanvas = 0
     l_highScoresCanvas = p_highScoresCanvas
-    HighScoresCanvasInputProcessor__init_1(this_v, l_highScoresCanvas)
-    if (jexc != 0)
-        return 0
-    ok
-    HighScoresCanvasLevelChangeInputProcessor__initFields(this_v)
+        HighScoresCanvasInputProcessor__init_1(this_v, l_highScoresCanvas)
+        if (jexc != 0)
+            return 0
+        ok
+        HighScoresCanvasLevelChangeInputProcessor__initFields(this_v)
     return 0
     return 0
 func HighScoresCanvasLevelChangeInputProcessor__new_1 p_highScoresCanvas
@@ -68,117 +68,117 @@ func HighScoresCanvasLevelChangeInputProcessor__new_1 p_highScoresCanvas
     ok
     return this_v
     return 0
-func HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO this_v, p_graphics
+func HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
-    l_font = jm_getFont_0(l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    HighScoresCanvasLevelChangeInputProcessor__uset_fontHeight(this_v, jm_getHeight_0(l_font))
-    if (jexc != 0)
-        return 0
-    ok
-    HighScoresCanvasLevelChangeInputProcessor__uset_myFontProcessor(this_v, MyFontProcessor__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        l_font = jm_getFont_0(l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        HighScoresCanvasLevelChangeInputProcessor__uset_fontHeight(this_v, jm_getHeight_0(l_font))
+        if (jexc != 0)
+            return 0
+        ok
+        HighScoresCanvasLevelChangeInputProcessor__uset_myFontProcessor(this_v, MyFontProcessor__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func HighScoresCanvasLevelChangeInputProcessor__m_open_0 this_v
-    jm_addListener_1__hO(GameKeyEventHandler__s_getInstance_0(), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_addListener_1__hO(GameKeyEventHandler__s_getInstance_0(), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func HighScoresCanvasLevelChangeInputProcessor__m_close_0 this_v
-    jm_removeListener_1__hO(GameKeyEventHandler__s_getInstance_0(), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_removeListener_1__hO(GameKeyEventHandler__s_getInstance_0(), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func HighScoresCanvasLevelChangeInputProcessor__m_update_0 this_v
     l_list = 0
     l_size = 0
     l_index = 0
-    jfirst_N79925 = 0
+    jfirst_N80030 = 0
     l_anyType = 0
     l_key = 0
-    l_list = jm_getGameKeyEventList_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jm_size_0(l_list)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N79925 = 1
-    while 1
-        if (not (jfirst_N79925 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N79925 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_anyType = jr_aget(jgetf_objectArray(l_list), l_index)
+        l_list = jm_getGameKeyEventList_0(this_v)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+        l_size = jm_size_0(l_list)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if ((l_key = Canvas__sget_RIGHT()) != 0)
-            jm_nextGameLevel_0(jm_getGameInfo_0(jm_getHighScoresCanvas_0(this_v)))
+        l_index = 0
+        jfirst_N80030 = 1
+        while 1
+            if (not (jfirst_N80030 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N80030 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_anyType = jr_aget(jgetf_objectArray(l_list), l_index)
             if (jexc != 0)
                 exit
             ok
-        but ((l_key = Canvas__sget_LEFT()) != 0)
-            jm_previousGameLevel_0(jm_getGameInfo_0(jm_getHighScoresCanvas_0(this_v)))
+            l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
             if (jexc != 0)
                 exit
             ok
-        ok
-        jm_executeUpdate_0(jm_getHighScoresCanvas_0(this_v))
+            if ((l_key = Canvas__sget_RIGHT()) != 0)
+                jm_nextGameLevel_0(jm_getGameInfo_0(jm_getHighScoresCanvas_0(this_v)))
+                if (jexc != 0)
+                    exit
+                ok
+            but ((l_key = Canvas__sget_LEFT()) != 0)
+                jm_previousGameLevel_0(jm_getGameInfo_0(jm_getHighScoresCanvas_0(this_v)))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            jm_executeUpdate_0(jm_getHighScoresCanvas_0(this_v))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    jm_clear_0(l_list)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_clear_0(l_list)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO this_v, p_graphics
+func HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_width = 0
     l_topScoresWidth = 0
     l_graphics = p_graphics
-    jm_process_1__hO(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    l_width = jm_getLastWidth_0(HighScoresCanvasLevelChangeInputProcessor__uget_displayInfoSingleton(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_topScoresWidth = (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), HighScoresCanvasLevelChangeInputProcessor__uget_INSTRUCTIONS(this_v)), 1))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawString_4__hSIII(l_graphics, HighScoresCanvasLevelChangeInputProcessor__uget_INSTRUCTIONS(this_v), ji(((jishr(l_width, 1)) - l_topScoresWidth)), ji(jr_imul(HighScoresCanvasLevelChangeInputProcessor__uget_fontHeight(this_v), 2)), HighScoresCanvasLevelChangeInputProcessor__uget_anchor(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        l_width = jm_getLastWidth_0(HighScoresCanvasLevelChangeInputProcessor__uget_displayInfoSingleton(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_topScoresWidth = (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), HighScoresCanvasLevelChangeInputProcessor__uget_INSTRUCTIONS(this_v)), 1))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawString_4__hSIII(l_graphics, HighScoresCanvasLevelChangeInputProcessor__uget_INSTRUCTIONS(this_v), ji(((jishr(l_width, 1)) - l_topScoresWidth)), ji(jr_imul(HighScoresCanvasLevelChangeInputProcessor__uget_fontHeight(this_v), 2)), HighScoresCanvasLevelChangeInputProcessor__uget_anchor(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

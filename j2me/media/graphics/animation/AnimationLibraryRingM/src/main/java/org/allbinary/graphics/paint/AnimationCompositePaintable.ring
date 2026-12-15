@@ -36,7 +36,7 @@ func AnimationCompositePaintable__init_1 this_v, p_animationInterface
         return 0
     ok
     AnimationCompositePaintable__initFields(this_v)
-    AnimationCompositePaintable__uset_animationInterface(this_v, l_animationInterface)
+        AnimationCompositePaintable__uset_animationInterface(this_v, l_animationInterface)
     return 0
     return 0
 func AnimationCompositePaintable__new_1 p_animationInterface
@@ -49,22 +49,22 @@ func AnimationCompositePaintable__new_1 p_animationInterface
     ok
     return this_v
     return 0
-func AnimationCompositePaintable__m_paint_1__pO this_v, p_graphics
+func AnimationCompositePaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paintXY_3__hOII(AnimationCompositePaintable__uget_animationInterface(this_v), l_graphics, 0, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paintXY_3__hOII__xGraphics_int_int(AnimationCompositePaintable__uget_animationInterface(this_v), l_graphics, 0, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func AnimationCompositePaintable__m_paintThreed_1__pO this_v, p_graphics
+func AnimationCompositePaintable__m_paintThreed_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paintThreedXYZ_4__hOIII(AnimationCompositePaintable__uget_animationInterface(this_v), l_graphics, 0, 0, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(AnimationCompositePaintable__uget_animationInterface(this_v), l_graphics, 0, 0, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

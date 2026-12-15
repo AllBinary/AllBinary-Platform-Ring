@@ -35,7 +35,7 @@ func StatePaintable__init_0 this_v
     StatePaintable__initFields(this_v)
     return 0
     return 0
-func StatePaintable__new_0
+func StatePaintable__new_0 
     this_v = 0
     StatePaintable__clinit()
     this_v = jnew(jcid_StatePaintable, jsize_StatePaintable)

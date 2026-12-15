@@ -36,7 +36,7 @@ func AudioContentTypeData__init_1 this_v, p_name
         return 0
     ok
     AudioContentTypeData__initFields(this_v)
-    AudioContentTypeData__uset_name(this_v, l_name)
+        AudioContentTypeData__uset_name(this_v, l_name)
     return 0
     return 0
 func AudioContentTypeData__new_1 p_name
@@ -50,7 +50,7 @@ func AudioContentTypeData__new_1 p_name
     return this_v
     return 0
 func AudioContentTypeData__m_getName_0 this_v
-    return AudioContentTypeData__uget_name(this_v)
+        return AudioContentTypeData__uget_name(this_v)
     return 0
     return 0
 

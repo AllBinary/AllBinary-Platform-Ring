@@ -46,7 +46,7 @@ func DemoGameMidletEventHandler__init_0 this_v
     DemoGameMidletEventHandler__initFields(this_v)
     return 0
     return 0
-func DemoGameMidletEventHandler__new_0
+func DemoGameMidletEventHandler__new_0 
     this_v = 0
     DemoGameMidletEventHandler__clinit()
     this_v = jnew(jcid_DemoGameMidletEventHandler, jsize_DemoGameMidletEventHandler)
@@ -58,20 +58,20 @@ func DemoGameMidletEventHandler__new_0
     return 0
 func DemoGameMidletEventHandler__s_getInstance_0
     DemoGameMidletEventHandler__clinit()
-    return DemoGameMidletEventHandler__sget_gameKeyEventHandler()
+        return DemoGameMidletEventHandler__sget_gameKeyEventHandler()
     return 0
     return 0
-func DemoGameMidletEventHandler__m_process_2__pOO this_v, p_eventObject, p_eventListenerInterface
+func DemoGameMidletEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface this_v, p_eventObject, p_eventListenerInterface
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_demoGameMidletEventListener = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    l_demoGameMidletEventListener = l_eventListenerInterface
-    jm_onDemoGameMidletEvent_1__hO(l_demoGameMidletEventListener, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        l_demoGameMidletEventListener = l_eventListenerInterface
+        jm_onDemoGameMidletEvent_1__hO__xDemoGameMidletEvent(l_demoGameMidletEventListener, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

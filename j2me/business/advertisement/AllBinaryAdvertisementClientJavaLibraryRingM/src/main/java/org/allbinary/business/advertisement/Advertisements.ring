@@ -47,7 +47,7 @@ func Advertisements__init_0 this_v
     ok
     return Advertisements__initFields(this_v)
     return 0
-func Advertisements__new_0
+func Advertisements__new_0 
     this_v = 0
     Advertisements__clinit()
     this_v = jnew(jcid_Advertisements, jsize_Advertisements)
@@ -57,46 +57,21 @@ func Advertisements__new_0
     ok
     return this_v
     return 0
-func Advertisements__m_addPage_1__pO this_v, p_advertisementProcessorInterface
+func Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface this_v, p_advertisementProcessorInterface
     l_advertisementProcessorInterface = 0
     l_advertisementProcessorInterface = p_advertisementProcessorInterface
-    if ((not (jm_contains_1__hO(Advertisements__uget_pageList(this_v), l_advertisementProcessorInterface) != 0)) != 0)
-        jm_add_1__hO(Advertisements__uget_pageList(this_v), l_advertisementProcessorInterface)
-        if (jexc != 0)
-            return 0
+        if ((not (jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this_v), l_advertisementProcessorInterface) != 0)) != 0)
+            jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this_v), l_advertisementProcessorInterface)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 func Advertisements__m_startRandomPage_0 this_v
     l_size = 0
     l_random = 0
     l_advertisementProcessorInterface = 0
-    l_size = jm_size_0(Advertisements__uget_pageList(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_size > 0) != 0)
-        l_random = jm_getAbsoluteNextInt_1__hI(Advertisements__uget_myRandomFactory(this_v), l_size)
-        if (jexc != 0)
-            return 0
-        ok
-        l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_pageList(this_v)), l_random)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_start_0(l_advertisementProcessorInterface)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    return 0
-    return 0
-func Advertisements__m_processRandomPage_0 this_v
-    l_size = 0
-    l_random = 0
-    l_advertisementProcessorInterface = 0
-    if (jm_isLocked_0(LockedUtil__s_getInstance_0()) != 0)
         l_size = jm_size_0(Advertisements__uget_pageList(this_v))
         if (jexc != 0)
             return 0
@@ -110,123 +85,148 @@ func Advertisements__m_processRandomPage_0 this_v
             if (jexc != 0)
                 return 0
             ok
-            jm_process_0(l_advertisementProcessorInterface)
+            jm_start_0(l_advertisementProcessorInterface)
             if (jexc != 0)
                 return 0
             ok
         ok
-    ok
+    return 0
+    return 0
+func Advertisements__m_processRandomPage_0 this_v
+    l_size = 0
+    l_random = 0
+    l_advertisementProcessorInterface = 0
+        if (jm_isLocked_0(LockedUtil__s_getInstance_0()) != 0)
+            l_size = jm_size_0(Advertisements__uget_pageList(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            if ((l_size > 0) != 0)
+                l_random = jm_getAbsoluteNextInt_1__hI(Advertisements__uget_myRandomFactory(this_v), l_size)
+                if (jexc != 0)
+                    return 0
+                ok
+                l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_pageList(this_v)), l_random)
+                if (jexc != 0)
+                    return 0
+                ok
+                jm_process_0(l_advertisementProcessorInterface)
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
+        ok
     return 0
     return 0
 func Advertisements__m_stopAllPage_0 this_v
     l_index = 0
     jfirst_N67521 = 0
     l_advertisementProcessorInterface = 0
-    l_index = jm_size_0(Advertisements__uget_pageList(this_v))
-    jfirst_N67521 = 1
-    while 1
-        jfirst_N67521 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_pageList(this_v)), l_index)
-        if (jexc != 0)
-            exit
-        ok
-        jm_stop_0(l_advertisementProcessorInterface)
-        if (jexc != 0)
-            exit
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func Advertisements__m_addBanner_1__pO this_v, p_advertisementProcessorInterface
-    l_advertisementProcessorInterface = 0
-    l_advertisementProcessorInterface = p_advertisementProcessorInterface
-    if ((not (jm_contains_1__hO(Advertisements__uget_bannerList(this_v), l_advertisementProcessorInterface) != 0)) != 0)
-        jm_add_1__hO(Advertisements__uget_bannerList(this_v), l_advertisementProcessorInterface)
+        l_index = jm_size_0(Advertisements__uget_pageList(this_v))
+        jfirst_N67521 = 1
+        while 1
+            jfirst_N67521 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_pageList(this_v)), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            jm_stop_0(l_advertisementProcessorInterface)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
             return 0
         ok
-    ok
+    return 0
+    return 0
+func Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface this_v, p_advertisementProcessorInterface
+    l_advertisementProcessorInterface = 0
+    l_advertisementProcessorInterface = p_advertisementProcessorInterface
+        if ((not (jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this_v), l_advertisementProcessorInterface) != 0)) != 0)
+            jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this_v), l_advertisementProcessorInterface)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func Advertisements__m_startAll_0 this_v
     l_index = 0
     jfirst_N67835 = 0
     l_advertisementProcessorInterface = 0
-    l_index = jm_size_0(Advertisements__uget_bannerList(this_v))
-    jfirst_N67835 = 1
-    while 1
-        jfirst_N67835 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this_v)), l_index)
+        l_index = jm_size_0(Advertisements__uget_bannerList(this_v))
+        jfirst_N67835 = 1
+        while 1
+            jfirst_N67835 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this_v)), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            jm_start_0(l_advertisementProcessorInterface)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_start_0(l_advertisementProcessorInterface)
-        if (jexc != 0)
-            exit
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func Advertisements__m_stopAllBanner_0 this_v
     l_index = 0
     jfirst_N68024 = 0
     l_advertisementProcessorInterface = 0
-    l_index = jm_size_0(Advertisements__uget_bannerList(this_v))
-    jfirst_N68024 = 1
-    while 1
-        jfirst_N68024 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this_v)), l_index)
+        l_index = jm_size_0(Advertisements__uget_bannerList(this_v))
+        jfirst_N68024 = 1
+        while 1
+            jfirst_N68024 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this_v)), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            jm_stop_0(l_advertisementProcessorInterface)
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_stop_0(l_advertisementProcessorInterface)
-        if (jexc != 0)
-            exit
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func Advertisements__m_getBanner_1__pI this_v, p_index
     l_index = 0
     l_advertisementProcessorInterface = 0
     l_index = p_index
-    l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this_v)), l_index)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_advertisementProcessorInterface
+        l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this_v)), l_index)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_advertisementProcessorInterface
     return 0
     return 0
 func Advertisements__m_stopAll_0 this_v
-    jm_stopAllBanner_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_stopAllPage_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_stopAllBanner_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_stopAllPage_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

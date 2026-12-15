@@ -36,7 +36,7 @@ func BaseAnimationInterfaceFactoryInterfaceComposite__init_1 this_v, p_basicAnim
         return 0
     ok
     BaseAnimationInterfaceFactoryInterfaceComposite__initFields(this_v)
-    BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(this_v, l_basicAnimationInterfaceFactoryInterfaceArray)
+        BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(this_v, l_basicAnimationInterfaceFactoryInterfaceArray)
     return 0
     return 0
 func BaseAnimationInterfaceFactoryInterfaceComposite__new_1 p_basicAnimationInterfaceFactoryInterfaceArray
@@ -52,20 +52,20 @@ func BaseAnimationInterfaceFactoryInterfaceComposite__new_1 p_basicAnimationInte
 func BaseAnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI this_v, p_instanceId
     l_instanceId = 0
     l_instanceId = p_instanceId
-    return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
+        return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
     return 0
     return 0
 func BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterfaceFactoryInterfaceArray_0 this_v
-    return BaseAnimationInterfaceFactoryInterfaceComposite__uget_basicAnimationInterfaceFactoryInterfaceArray(this_v)
+        return BaseAnimationInterfaceFactoryInterfaceComposite__uget_basicAnimationInterfaceFactoryInterfaceArray(this_v)
     return 0
     return 0
-func BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA this_v, p_basicAnimationInterfaceFactoryInterfaceArray
+func BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA this_v, p_basicAnimationInterfaceFactoryInterfaceArray
     l_basicAnimationInterfaceFactoryInterfaceArray = 0
     l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray
-    BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(this_v, l_basicAnimationInterfaceFactoryInterfaceArray)
+        BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(this_v, l_basicAnimationInterfaceFactoryInterfaceArray)
     return 0
     return 0
-func BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO this_v, p_scaleProperties
+func BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties this_v, p_scaleProperties
     l_scaleProperties = 0
     l_scaleProperties = p_scaleProperties
     return 0

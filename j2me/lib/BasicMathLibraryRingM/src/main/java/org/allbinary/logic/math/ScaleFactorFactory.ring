@@ -54,7 +54,7 @@ func ScaleFactorFactory__init_0 this_v
     ok
     return ScaleFactorFactory__initFields(this_v)
     return 0
-func ScaleFactorFactory__new_0
+func ScaleFactorFactory__new_0 
     this_v = 0
     ScaleFactorFactory__clinit()
     this_v = jnew(jcid_ScaleFactorFactory, jsize_ScaleFactorFactory)
@@ -66,7 +66,7 @@ func ScaleFactorFactory__new_0
     return 0
 func ScaleFactorFactory__s_getInstance_0
     ScaleFactorFactory__clinit()
-    return ScaleFactorFactory__sget_instance()
+        return ScaleFactorFactory__sget_instance()
     return 0
     return 0
 

@@ -28,14 +28,14 @@ func ArtificialIntelligenceLayerManager__initFields this_v
     return 0
     return 0
 func ArtificialIntelligenceLayerManager__init_0 this_v
-    LayerManager__init_1(this_v, LayerManagerNoDebug__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    ArtificialIntelligenceLayerManager__initFields(this_v)
+        LayerManager__init_1(this_v, LayerManagerNoDebug__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        ArtificialIntelligenceLayerManager__initFields(this_v)
     return 0
     return 0
-func ArtificialIntelligenceLayerManager__new_0
+func ArtificialIntelligenceLayerManager__new_0 
     this_v = 0
     ArtificialIntelligenceLayerManager__clinit()
     this_v = jnew(jcid_ArtificialIntelligenceLayerManager, jsize_ArtificialIntelligenceLayerManager)

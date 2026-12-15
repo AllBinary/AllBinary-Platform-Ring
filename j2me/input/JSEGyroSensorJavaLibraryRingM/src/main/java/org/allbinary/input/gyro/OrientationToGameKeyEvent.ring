@@ -38,20 +38,20 @@ func OrientationToGameKeyEvent__init_0 this_v
         return 0
     ok
     OrientationToGameKeyEvent__initFields(this_v)
-    if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_NO_ORIENTATION(SensorFeatureFactory__s_getInstance_0())) != 0)
-        OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this_v, NoGyroSensor__new_0())
-        if (jexc != 0)
-            return 0
+        if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_NO_ORIENTATION(SensorFeatureFactory__s_getInstance_0())) != 0)
+            OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this_v, NoGyroSensor__new_0())
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_5a3b4f6f2f7e289a"))))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    else
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_5a3b4f6f2f7e289a"))))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
-func OrientationToGameKeyEvent__new_0
+func OrientationToGameKeyEvent__new_0 
     this_v = 0
     OrientationToGameKeyEvent__clinit()
     this_v = jnew(jcid_OrientationToGameKeyEvent, jsize_OrientationToGameKeyEvent)
@@ -61,20 +61,20 @@ func OrientationToGameKeyEvent__new_0
     ok
     return this_v
     return 0
-func OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO this_v, p_allBinaryGyroSensor
+func OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor this_v, p_allBinaryGyroSensor
     l_allBinaryGyroSensor = 0
     l_allBinaryGyroSensor = p_allBinaryGyroSensor
-    OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this_v, l_allBinaryGyroSensor)
+        OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this_v, l_allBinaryGyroSensor)
     return 0
     return 0
 func OrientationToGameKeyEvent__m_getAllBinaryGyroSensor_0 this_v
-    return OrientationToGameKeyEvent__uget_allBinaryGyroSensor(this_v)
+        return OrientationToGameKeyEvent__uget_allBinaryGyroSensor(this_v)
     return 0
     return 0
 func OrientationToGameKeyEvent__m_process_0 this_v
     return 0
     return 0
-func OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII this_v, p_orientation, p_yaw, p_pitch, p_roll
+func OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int this_v, p_orientation, p_yaw, p_pitch, p_roll
     l_orientation = 0
     l_yaw = 0
     l_pitch = 0

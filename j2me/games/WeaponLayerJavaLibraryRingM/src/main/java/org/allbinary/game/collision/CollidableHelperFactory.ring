@@ -34,7 +34,7 @@ func CollidableHelperFactory__init_0 this_v
     ok
     return CollidableHelperFactory__initFields(this_v)
     return 0
-func CollidableHelperFactory__new_0
+func CollidableHelperFactory__new_0 
     this_v = 0
     CollidableHelperFactory__clinit()
     this_v = jnew(jcid_CollidableHelperFactory, jsize_CollidableHelperFactory)
@@ -46,11 +46,11 @@ func CollidableHelperFactory__new_0
     return 0
 func CollidableHelperFactory__s_getInstance_0
     CollidableHelperFactory__clinit()
-    if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_COLLISIONS_WITH_SOURCE(GameFeatureFactory__s_getInstance_0())) != 0)
-        return CollisionHelper__new_1(AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())
-    else
-        return SourceCollisionHelper__new_1(AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())
-    ok
+        if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_COLLISIONS_WITH_SOURCE(GameFeatureFactory__s_getInstance_0())) != 0)
+            return CollisionHelper__new_1(AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())
+        else
+            return SourceCollisionHelper__new_1(AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())
+        ok
     return 0
     return 0
 

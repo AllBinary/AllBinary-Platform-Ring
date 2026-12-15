@@ -41,13 +41,13 @@ func OrientationMotionGestureFactory__initFields this_v
     return 0
 func OrientationMotionGestureFactory__s_getInstance_0
     OrientationMotionGestureFactory__clinit()
-    if ((OrientationMotionGestureFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        OrientationMotionGestureFactory__sset_instance(OrientationMotionGestureFactory__new_0())
-        if (jexc != 0)
-            return 0
+        if ((OrientationMotionGestureFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            OrientationMotionGestureFactory__sset_instance(OrientationMotionGestureFactory__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return OrientationMotionGestureFactory__sget_instance()
+        return OrientationMotionGestureFactory__sget_instance()
     return 0
     return 0
 func OrientationMotionGestureFactory__init_0 this_v
@@ -57,37 +57,37 @@ func OrientationMotionGestureFactory__init_0 this_v
         return 0
     ok
     OrientationMotionGestureFactory__initFields(this_v)
-    l_MAX = jgetf_MAX(InputFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    OrientationMotionGestureFactory__uset_LEFT(this_v, MotionGestureInput__new_2(ji((l_MAX - 20)), jr_str(jr_lit("jls_e36b665e8daf0ab4"))))
-    if (jexc != 0)
-        return 0
-    ok
-    OrientationMotionGestureFactory__uset_RIGHT(this_v, MotionGestureInput__new_2(ji((l_MAX - 21)), jr_str(jr_lit("jls_5e8cf42eb7ad3d2b"))))
-    if (jexc != 0)
-        return 0
-    ok
-    OrientationMotionGestureFactory__uset_UP(this_v, MotionGestureInput__new_2(ji((l_MAX - 22)), jr_str(jr_lit("jls_71851a6184dc0eac"))))
-    if (jexc != 0)
-        return 0
-    ok
-    OrientationMotionGestureFactory__uset_DOWN(this_v, MotionGestureInput__new_2(ji((l_MAX - 23)), jr_str(jr_lit("jls_ebb5334d45e5ce29"))))
-    if (jexc != 0)
-        return 0
-    ok
-    OrientationMotionGestureFactory__uset_ROLL_LEFT(this_v, MotionGestureInput__new_2(ji((l_MAX - 24)), jr_str(jr_lit("jls_bcc4c65b11f97c4d"))))
-    if (jexc != 0)
-        return 0
-    ok
-    OrientationMotionGestureFactory__uset_ROLL_RIGHT(this_v, MotionGestureInput__new_2(ji((l_MAX - 25)), jr_str(jr_lit("jls_ba1ec04b0d4b6f5c"))))
-    if (jexc != 0)
-        return 0
-    ok
+        l_MAX = jgetf_MAX(InputFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        OrientationMotionGestureFactory__uset_LEFT(this_v, MotionGestureInput__new_2(ji((l_MAX - 20)), jr_str(jr_lit("jls_e36b665e8daf0ab4"))))
+        if (jexc != 0)
+            return 0
+        ok
+        OrientationMotionGestureFactory__uset_RIGHT(this_v, MotionGestureInput__new_2(ji((l_MAX - 21)), jr_str(jr_lit("jls_5e8cf42eb7ad3d2b"))))
+        if (jexc != 0)
+            return 0
+        ok
+        OrientationMotionGestureFactory__uset_UP(this_v, MotionGestureInput__new_2(ji((l_MAX - 22)), jr_str(jr_lit("jls_71851a6184dc0eac"))))
+        if (jexc != 0)
+            return 0
+        ok
+        OrientationMotionGestureFactory__uset_DOWN(this_v, MotionGestureInput__new_2(ji((l_MAX - 23)), jr_str(jr_lit("jls_ebb5334d45e5ce29"))))
+        if (jexc != 0)
+            return 0
+        ok
+        OrientationMotionGestureFactory__uset_ROLL_LEFT(this_v, MotionGestureInput__new_2(ji((l_MAX - 24)), jr_str(jr_lit("jls_bcc4c65b11f97c4d"))))
+        if (jexc != 0)
+            return 0
+        ok
+        OrientationMotionGestureFactory__uset_ROLL_RIGHT(this_v, MotionGestureInput__new_2(ji((l_MAX - 25)), jr_str(jr_lit("jls_ba1ec04b0d4b6f5c"))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func OrientationMotionGestureFactory__new_0
+func OrientationMotionGestureFactory__new_0 
     this_v = 0
     OrientationMotionGestureFactory__clinit()
     this_v = jnew(jcid_OrientationMotionGestureFactory, jsize_OrientationMotionGestureFactory)

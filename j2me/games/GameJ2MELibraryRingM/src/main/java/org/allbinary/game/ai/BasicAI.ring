@@ -76,8 +76,8 @@ func BasicAI__init_2 this_v, p_ownerLayerInterface, p_gameInput
         return 0
     ok
     BasicAI__initFields(this_v)
-    BasicAI__uset_ownerLayerInterface(this_v, l_ownerLayerInterface)
-    BasicAI__uset_gameInput(this_v, l_gameInput)
+        BasicAI__uset_ownerLayerInterface(this_v, l_ownerLayerInterface)
+        BasicAI__uset_gameInput(this_v, l_gameInput)
     return 0
     return 0
 func BasicAI__new_2 p_ownerLayerInterface, p_gameInput
@@ -90,75 +90,75 @@ func BasicAI__new_2 p_ownerLayerInterface, p_gameInput
     ok
     return this_v
     return 0
-func BasicAI__m_processAI_1__pO this_v, p_allBinaryLayerManager
+func BasicAI__m_processAI_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(BasicAI__uget_commonStrings(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(BasicAI__uget_commonStrings(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicAI__m_processKeyAI_1__pI this_v, p_key
     l_key = 0
     l_key = p_key
-    if ((l_key != ((-1))) != 0)
-        jm_add_1__hU(BasicAI__uget_gameInput(this_v), jm_getInstanceForKey_2__hOI(BasicAI__uget_gameKeyEventFactory(this_v), this_v, l_key))
-        if (jexc != 0)
-            return 0
+        if ((l_key != ((-1))) != 0)
+            jm_add_1__hU(BasicAI__uget_gameInput(this_v), jm_getInstanceForKey_2__hOI(BasicAI__uget_gameKeyEventFactory(this_v), this_v, l_key))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 func BasicAI__m_setLastKey_1__pI this_v, p_lastKey
     l_lastKey = 0
     l_lastKey = p_lastKey
-    BasicAI__uset_lastKey(this_v, l_lastKey)
+        BasicAI__uset_lastKey(this_v, l_lastKey)
     return 0
     return 0
 func BasicAI__m_getLastKey_0 this_v
-    return BasicAI__uget_lastKey(this_v)
+        return BasicAI__uget_lastKey(this_v)
     return 0
     return 0
 func BasicAI__m_getOwnerLayerInterface_0 this_v
-    return BasicAI__uget_ownerLayerInterface(this_v)
+        return BasicAI__uget_ownerLayerInterface(this_v)
     return 0
     return 0
 func BasicAI__m_getGameInput_0 this_v
-    return BasicAI__uget_gameInput(this_v)
+        return BasicAI__uget_gameInput(this_v)
     return 0
     return 0
 func BasicAI__m_getName_0 this_v
-    return jr_classNameOf(this_v)
+        return jr_classNameOf(this_v)
     return 0
     return 0
 func BasicAI__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_getName_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_79dbd2bf5bf0cc57")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_79dbd2bf5bf0cc57")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 func BasicAI__m_getSourceId_0 this_v
-    return 1
+        return 1
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -30,11 +30,11 @@ func SourceCollisionHelper__initFields this_v
 func SourceCollisionHelper__init_1 this_v, p_layerInterface
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    CollisionHelper__init_1(this_v, l_layerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    SourceCollisionHelper__initFields(this_v)
+        CollisionHelper__init_1(this_v, l_layerInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        SourceCollisionHelper__initFields(this_v)
     return 0
     return 0
 func SourceCollisionHelper__new_1 p_layerInterface
@@ -47,13 +47,13 @@ func SourceCollisionHelper__new_1 p_layerInterface
     ok
     return this_v
     return 0
-func SourceCollisionHelper__m_isCollidable_1__pO this_v, p_layerInterface
+func SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer this_v, p_layerInterface
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    if ((SourceCollisionHelper__uget_sourceLayerInterface(this_v) != l_layerInterface) != 0)
-        return 1
-    ok
-    return 0
+        if ((SourceCollisionHelper__uget_sourceLayerInterface(this_v) != l_layerInterface) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
 

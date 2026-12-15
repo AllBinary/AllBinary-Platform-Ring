@@ -16,11 +16,11 @@ func NullIndexedAnimation__initFields this_v
 func NullIndexedAnimation__init_1 this_v, p_animationBehavior
     l_animationBehavior = 0
     l_animationBehavior = p_animationBehavior
-    IndexedAnimation__init_1(this_v, l_animationBehavior)
-    if (jexc != 0)
-        return 0
-    ok
-    NullIndexedAnimation__initFields(this_v)
+        IndexedAnimation__init_1(this_v, l_animationBehavior)
+        if (jexc != 0)
+            return 0
+        ok
+        NullIndexedAnimation__initFields(this_v)
     return 0
     return 0
 func NullIndexedAnimation__new_1 p_animationBehavior
@@ -34,7 +34,7 @@ func NullIndexedAnimation__new_1 p_animationBehavior
     return this_v
     return 0
 func NullIndexedAnimation__m_getAnimationSize_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 

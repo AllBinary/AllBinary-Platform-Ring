@@ -46,11 +46,11 @@ func SequenceAI__init_3 this_v, p_artificialIntelligenceInterfaceArray, p_ownerL
     l_artificialIntelligenceInterfaceArray = p_artificialIntelligenceInterfaceArray
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    ArrayAI__init_3(this_v, l_artificialIntelligenceInterfaceArray, l_ownerLayerInterface, l_gameInput)
-    if (jexc != 0)
-        return 0
-    ok
-    SequenceAI__initFields(this_v)
+        ArrayAI__init_3(this_v, l_artificialIntelligenceInterfaceArray, l_ownerLayerInterface, l_gameInput)
+        if (jexc != 0)
+            return 0
+        ok
+        SequenceAI__initFields(this_v)
     return 0
     return 0
 func SequenceAI__new_3 p_artificialIntelligenceInterfaceArray, p_ownerLayerInterface, p_gameInput
@@ -63,69 +63,69 @@ func SequenceAI__new_3 p_artificialIntelligenceInterfaceArray, p_ownerLayerInter
     ok
     return this_v
     return 0
-func SequenceAI__m_processAI_1__pO this_v, p_allBinaryLayerManager
+func SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    jm_processAI_1__hO(jr_aget(jm_getArtificialIntelligenceInterface_0(this_v), SequenceAI__uget_index(this_v)), l_allBinaryLayerManager)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(jm_getArtificialIntelligenceInterface_0(this_v), SequenceAI__uget_index(this_v)), l_allBinaryLayerManager)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func SequenceAI__m_next_0 this_v
     l_artificialIntelligenceInterface = 0
     l_artificialIntelligenceTransitionInterface = 0
-    SequenceAI__uset_index(this_v, ji((SequenceAI__uget_index(this_v) + 1)))
-    l_artificialIntelligenceInterface = jm_getSelectedArtificialIntelligenceInterface_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_getId_0(l_artificialIntelligenceInterface) = ArtificialIntelligence__sget_AI_ID()) != 0)
-        l_artificialIntelligenceTransitionInterface = l_artificialIntelligenceInterface
-        jm_transition_0(l_artificialIntelligenceTransitionInterface)
+        SequenceAI__uset_index(this_v, ji((SequenceAI__uget_index(this_v) + 1)))
+        l_artificialIntelligenceInterface = jm_getSelectedArtificialIntelligenceInterface_0(this_v)
         if (jexc != 0)
             return 0
         ok
-    ok
+        if ((jm_getId_0(l_artificialIntelligenceInterface) = ArtificialIntelligence__sget_AI_ID()) != 0)
+            l_artificialIntelligenceTransitionInterface = l_artificialIntelligenceInterface
+            jm_transition_0(l_artificialIntelligenceTransitionInterface)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func SequenceAI__m_getIndex_0 this_v
-    return SequenceAI__uget_index(this_v)
+        return SequenceAI__uget_index(this_v)
     return 0
     return 0
 func SequenceAI__m_setIndex_1__pI this_v, p_index
     l_index = 0
     l_index = p_index
-    SequenceAI__uset_index(this_v, l_index)
+        SequenceAI__uset_index(this_v, l_index)
     return 0
     return 0
 func SequenceAI__m_getSelectedArtificialIntelligenceInterface_0 this_v
-    return jr_aget(jm_getArtificialIntelligenceInterface_0(this_v), SequenceAI__uget_index(this_v))
+        return jr_aget(jm_getArtificialIntelligenceInterface_0(this_v), SequenceAI__uget_index(this_v))
     return 0
     return 0
 func SequenceAI__m_getName_0 this_v
-    return SequenceAI__sget_SEQUENCE_AI()
+        return SequenceAI__sget_SEQUENCE_AI()
     return 0
     return 0
 func SequenceAI__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, ArrayAI__m_toString_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_32b3643e564ba240")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getSelectedArtificialIntelligenceInterface_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, ArrayAI__m_toString_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_32b3643e564ba240")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getSelectedArtificialIntelligenceInterface_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

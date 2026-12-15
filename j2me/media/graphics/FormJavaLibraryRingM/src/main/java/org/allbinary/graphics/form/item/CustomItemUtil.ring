@@ -50,7 +50,7 @@ func CustomItemUtil__init_0 this_v
     ok
     return CustomItemUtil__initFields(this_v)
     return 0
-func CustomItemUtil__new_0
+func CustomItemUtil__new_0 
     this_v = 0
     CustomItemUtil__clinit()
     this_v = jnew(jcid_CustomItemUtil, jsize_CustomItemUtil)
@@ -62,7 +62,7 @@ func CustomItemUtil__new_0
     return 0
 func CustomItemUtil__s_getInstance_0
     CustomItemUtil__clinit()
-    return CustomItemUtil__sget_instance()
+        return CustomItemUtil__sget_instance()
     return 0
     return 0
 

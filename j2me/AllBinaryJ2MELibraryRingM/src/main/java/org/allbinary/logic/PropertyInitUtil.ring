@@ -45,7 +45,7 @@ func PropertyInitUtil__init_0 this_v
     ok
     return PropertyInitUtil__initFields(this_v)
     return 0
-func PropertyInitUtil__new_0
+func PropertyInitUtil__new_0 
     this_v = 0
     PropertyInitUtil__clinit()
     this_v = jnew(jcid_PropertyInitUtil, jsize_PropertyInitUtil)
@@ -61,19 +61,19 @@ func PropertyInitUtil__s_getInstance_1__pI p_value
     l_logUtil = 0
     PropertyInitUtil__clinit()
     l_value = p_value
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_logUtil = LogUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_f62e09e4168f1061"))), l_value)), l_logUtil, jgetf_CONSTRUCTOR(l_commonStrings))
-    if (jexc != 0)
-        return 0
-    ok
-    return PropertyInitUtil__sget_instance()
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_logUtil = LogUtil__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS__xString_LogUtil_String(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_f62e09e4168f1061"))), l_value)), l_logUtil, jgetf_CONSTRUCTOR(l_commonStrings))
+        if (jexc != 0)
+            return 0
+        ok
+        return PropertyInitUtil__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

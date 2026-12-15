@@ -34,7 +34,7 @@ func ForcedLogUtil__init_0 this_v
     ok
     return ForcedLogUtil__initFields(this_v)
     return 0
-func ForcedLogUtil__new_0
+func ForcedLogUtil__new_0 
     this_v = 0
     ForcedLogUtil__clinit()
     this_v = jnew(jcid_ForcedLogUtil, jsize_ForcedLogUtil)
@@ -51,24 +51,24 @@ func ForcedLogUtil__s_log_2__pSO p_message, p_anyType
     ForcedLogUtil__clinit()
     l_message = p_message
     l_anyType = p_anyType
-    while 1
-        jthrow(Exception__new_1(l_message))
-        if (jexc != 0)
+        while 1
+            jthrow(Exception__new_1(l_message))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), l_anyType, jr_str(jr_lit("jls_1e40a02eb4fde725")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), l_anyType, jr_str(jr_lit("jls_1e40a02eb4fde725")), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

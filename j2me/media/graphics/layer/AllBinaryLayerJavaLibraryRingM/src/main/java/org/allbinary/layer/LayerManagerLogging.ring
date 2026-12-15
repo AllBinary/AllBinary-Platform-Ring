@@ -97,7 +97,7 @@ func LayerManagerLogging__init_0 this_v
     ok
     return LayerManagerLogging__initFields(this_v)
     return 0
-func LayerManagerLogging__new_0
+func LayerManagerLogging__new_0 
     this_v = 0
     LayerManagerLogging__clinit()
     this_v = jnew(jcid_LayerManagerLogging, jsize_LayerManagerLogging)
@@ -109,167 +109,167 @@ func LayerManagerLogging__new_0
     return 0
 func LayerManagerLogging__s_getInstance_0
     LayerManagerLogging__clinit()
-    return LayerManagerLogging__sget_instance()
+        return LayerManagerLogging__sget_instance()
     return 0
     return 0
-func LayerManagerLogging__m_append_1__pO this_v, p_layerInterface
+func LayerManagerLogging__m_append_1__pO__xAllBinaryLayer this_v, p_layerInterface
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v)), LayerManagerLogging__uget_APPEND_(this_v)), jm_getName_0(l_layerInterface))), this_v, LayerManagerLogging__uget_APPEND(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v)), LayerManagerLogging__uget_APPEND_(this_v)), jm_getName_0(l_layerInterface))), this_v, LayerManagerLogging__uget_APPEND(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func LayerManagerLogging__m_appendAt_2__pOI this_v, p_layerInterface, p_index
+func LayerManagerLogging__m_appendAt_2__pOI__xAllBinaryLayer_int this_v, p_layerInterface, p_index
     l_layerInterface = 0
     l_index = 0
     l_layerInterface = p_layerInterface
     l_index = p_index
-    jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v)), LayerManagerLogging__uget_APPEND_(this_v)), jm_getName_0(l_layerInterface)), LayerManagerLogging__uget__AT_(this_v)), l_index)), this_v, LayerManagerLogging__uget_APPEND(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v)), LayerManagerLogging__uget_APPEND_(this_v)), jm_getName_0(l_layerInterface)), LayerManagerLogging__uget__AT_(this_v)), l_index)), this_v, LayerManagerLogging__uget_APPEND(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func LayerManagerLogging__m_remove_1__pO this_v, p_layerInterface
+func LayerManagerLogging__m_remove_1__pO__xAllBinaryLayer this_v, p_layerInterface
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    if ((l_layerInterface = 0) != 0)
-        jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_v)))
-        if (jexc != 0)
-            return 0
+        if ((l_layerInterface = 0) != 0)
+            jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(this_v)), jm_toString_1__hO__xAllBinaryLayer(StringUtil__s_getInstance_0(), l_layerInterface))), this_v, LayerManagerLogging__uget_REMOVE(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(this_v)), jm_getName_0(l_layerInterface))), this_v, LayerManagerLogging__uget_REMOVE(this_v))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(this_v)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_layerInterface))), this_v, LayerManagerLogging__uget_REMOVE(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-    else
-        jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_v)))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(this_v)), jm_getName_0(l_layerInterface))), this_v, LayerManagerLogging__uget_REMOVE(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
-func LayerManagerLogging__m_removeResult_3__pOOZ this_v, p_layerManager, p_layerInterface, p_result
+func LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean this_v, p_layerManager, p_layerInterface, p_result
     l_layerManager = 0
     l_layerInterface = 0
     l_result = 0
     l_layerManager = p_layerManager
     l_layerInterface = p_layerInterface
     l_result = p_result
-    if ((l_layerInterface = 0) != 0)
-        jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_v)))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v)), LayerManagerLogging__uget_REMOVE_(this_v)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_layerInterface))), this_v, LayerManagerLogging__uget_REMOVE(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-    but (l_result != 0)
-        if (LayerManagerLogging__sget_removeFailed() != 0)
+        if ((l_layerInterface = 0) != 0)
             jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_v)))
             if (jexc != 0)
                 return 0
             ok
-            jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v)), LayerManagerLogging__uget_REMOVE_(this_v)), jm_getName_0(l_layerInterface))), this_v, LayerManagerLogging__uget_REMOVE(this_v))
+            jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v)), LayerManagerLogging__uget_REMOVE_(this_v)), jm_toString_1__hO__xAllBinaryLayer(StringUtil__s_getInstance_0(), l_layerInterface))), this_v, LayerManagerLogging__uget_REMOVE(this_v))
             if (jexc != 0)
                 return 0
             ok
+        but (l_result != 0)
+            if (LayerManagerLogging__sget_removeFailed() != 0)
+                jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_v)))
+                if (jexc != 0)
+                    return 0
+                ok
+                jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v)), LayerManagerLogging__uget_REMOVE_(this_v)), jm_getName_0(l_layerInterface))), this_v, LayerManagerLogging__uget_REMOVE(this_v))
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
+        else
+            jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v)), LayerManagerLogging__uget_DID_NOT_REMOVE(this_v)), jm_getName_0(l_layerInterface))), this_v, LayerManagerLogging__uget_REMOVE(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            LayerManagerLogging__sset_removeFailed(1)
         ok
-    else
-        jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_v)))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v)), LayerManagerLogging__uget_DID_NOT_REMOVE(this_v)), jm_getName_0(l_layerInterface))), this_v, LayerManagerLogging__uget_REMOVE(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-        LayerManagerLogging__sset_removeFailed(1)
-    ok
     return 0
     return 0
-func LayerManagerLogging__m_log_1__pO this_v, p_layerManager
+func LayerManagerLogging__m_log_1__pO__xLayerManager this_v, p_layerManager
     l_layerManager = 0
     l_size = 0
     l_commonSeps = 0
     l_allBinaryLayer = 0
     l_index = 0
-    jfirst_N72931 = 0
+    jfirst_N72946 = 0
     l_layerManager = p_layerManager
-    jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jm_getSize_0(l_layerManager)
-    if (jexc != 0)
-        return 0
-    ok
-    l_commonSeps = CommonSeps__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(jm_append_1__hS(LayerManagerLogging__uget_stringBuilder(this_v), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_layerManager))), jgetf_COLON_SEP(l_commonSeps))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), l_size), jgetf_COLON_SEP(l_commonSeps))
-    if (jexc != 0)
-        return 0
-    ok
-    l_allBinaryLayer = 0
-    l_index = 0
-    jfirst_N72931 = 1
-    while 1
-        if (not (jfirst_N72931 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N72931 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_allBinaryLayer = (jm_getLayerAt_1__hI(l_layerManager, l_index))
+        jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_v)))
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_append_1__hS(jm_append_1__hS(LayerManagerLogging__uget_stringBuilder(this_v), jm_getName_0(l_allBinaryLayer)), jgetf_COMMA(l_commonSeps))
+        l_size = jm_getSize_0(l_layerManager)
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(LayerManagerLogging__uget_stringBuilder(this_v)), this_v, LayerManagerLogging__uget_REMOVE(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        l_commonSeps = CommonSeps__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(jm_append_1__hS(LayerManagerLogging__uget_stringBuilder(this_v), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xLayerManager(TsUtil__s_getInstance_0(), l_layerManager))), jgetf_COLON_SEP(l_commonSeps))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), l_size), jgetf_COLON_SEP(l_commonSeps))
+        if (jexc != 0)
+            return 0
+        ok
+        l_allBinaryLayer = 0
+        l_index = 0
+        jfirst_N72946 = 1
+        while 1
+            if (not (jfirst_N72946 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N72946 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_allBinaryLayer = (jm_getLayerAt_1__hI(l_layerManager, l_index))
+            if (jexc != 0)
+                exit
+            ok
+            jm_append_1__hS(jm_append_1__hS(LayerManagerLogging__uget_stringBuilder(this_v), jm_getName_0(l_allBinaryLayer)), jgetf_COMMA(l_commonSeps))
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(LayerManagerLogging__uget_stringBuilder(this_v)), this_v, LayerManagerLogging__uget_REMOVE(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func LayerManagerLogging__m_clear_0 this_v
-    jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v)), LayerManagerLogging__uget_CLEAR(this_v))), this_v, LayerManagerLogging__uget_CLEAR(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_v)), LayerManagerLogging__uget_CLEAR(this_v))), this_v, LayerManagerLogging__uget_CLEAR(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

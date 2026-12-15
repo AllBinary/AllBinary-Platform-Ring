@@ -36,7 +36,7 @@ func PickedUpLayerType__init_1 this_v, p_name
         return 0
     ok
     PickedUpLayerType__initFields(this_v)
-    PickedUpLayerType__uset_name(this_v, l_name)
+        PickedUpLayerType__uset_name(this_v, l_name)
     return 0
     return 0
 func PickedUpLayerType__new_1 p_name
@@ -50,7 +50,7 @@ func PickedUpLayerType__new_1 p_name
     return this_v
     return 0
 func PickedUpLayerType__m_toString_0 this_v
-    return PickedUpLayerType__uget_name(this_v)
+        return PickedUpLayerType__uget_name(this_v)
     return 0
     return 0
 

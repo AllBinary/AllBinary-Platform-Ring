@@ -49,7 +49,7 @@ func UniformTextureOpenGLProcessor__new_2 p_shaderComposite, p_handleIndex
     ok
     return this_v
     return 0
-func UniformTextureOpenGLProcessor__m_process_3__pOOI this_v, p_gl, p_unused, p_index
+func UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int this_v, p_gl, p_unused, p_index
     l_gl = 0
     l_unused = 0
     l_index = 0

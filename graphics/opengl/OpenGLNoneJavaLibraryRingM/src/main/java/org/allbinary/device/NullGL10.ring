@@ -45,7 +45,7 @@ func NullGL10__init_0 this_v
     ok
     return NullGL10__initFields(this_v)
     return 0
-func NullGL10__new_0
+func NullGL10__new_0 
     this_v = 0
     NullGL10__clinit()
     this_v = jnew(jcid_NullGL10, jsize_NullGL10)
@@ -58,7 +58,7 @@ func NullGL10__new_0
 func NullGL10__m_glActiveTexture_1__pI this_v, p_texture
     l_texture = 0
     l_texture = p_texture
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glAlphaFunc_2__pID this_v, p_func, p_ref
@@ -66,7 +66,7 @@ func NullGL10__m_glAlphaFunc_2__pID this_v, p_func, p_ref
     l_ref = 0
     l_func = p_func
     l_ref = p_ref
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glBindTexture_2__pII this_v, p_target, p_texture
@@ -74,7 +74,7 @@ func NullGL10__m_glBindTexture_2__pII this_v, p_target, p_texture
     l_texture = 0
     l_target = p_target
     l_texture = p_texture
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glBlendFunc_2__pII this_v, p_sfactor, p_dfactor
@@ -82,13 +82,13 @@ func NullGL10__m_glBlendFunc_2__pII this_v, p_sfactor, p_dfactor
     l_dfactor = 0
     l_sfactor = p_sfactor
     l_dfactor = p_dfactor
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glClear_1__pI this_v, p_mask
     l_mask = 0
     l_mask = p_mask
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glClearColor_4__pDDDD this_v, p_red, p_green, p_blue, p_alpha
@@ -100,25 +100,25 @@ func NullGL10__m_glClearColor_4__pDDDD this_v, p_red, p_green, p_blue, p_alpha
     l_green = p_green
     l_blue = p_blue
     l_alpha = p_alpha
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glClearDepthf_1__pD this_v, p_depth
     l_depth = 0
     l_depth = p_depth
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glClearStencil_1__pI this_v, p_s
     l_s = 0
     l_s = p_s
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glClientActiveTexture_1__pI this_v, p_texture
     l_texture = 0
     l_texture = p_texture
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glColor4f_4__pDDDD this_v, p_red, p_green, p_blue, p_alpha
@@ -130,7 +130,7 @@ func NullGL10__m_glColor4f_4__pDDDD this_v, p_red, p_green, p_blue, p_alpha
     l_green = p_green
     l_blue = p_blue
     l_alpha = p_alpha
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glColorMask_4__pZZZZ this_v, p_red, p_green, p_blue, p_alpha
@@ -142,10 +142,10 @@ func NullGL10__m_glColorMask_4__pZZZZ this_v, p_red, p_green, p_blue, p_alpha
     l_green = p_green
     l_blue = p_blue
     l_alpha = p_alpha
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glColorPointer_4__pIIIO this_v, p_size, p_type, p_stride, p_pointer
+func NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer this_v, p_size, p_type, p_stride, p_pointer
     l_size = 0
     l_type = 0
     l_stride = 0
@@ -154,10 +154,10 @@ func NullGL10__m_glColorPointer_4__pIIIO this_v, p_size, p_type, p_stride, p_poi
     l_type = p_type
     l_stride = p_stride
     l_pointer = p_pointer
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO this_v, p_target, p_level, p_internalformat, p_width, p_height, p_border, p_imageSize, p_data
+func NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer this_v, p_target, p_level, p_internalformat, p_width, p_height, p_border, p_imageSize, p_data
     l_target = 0
     l_level = 0
     l_internalformat = 0
@@ -174,10 +174,10 @@ func NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO this_v, p_target, p_level, 
     l_border = p_border
     l_imageSize = p_imageSize
     l_data = p_data
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO this_v, p_target, p_level, p_xoffset, p_yoffset, p_width, p_height, p_format, p_imageSize, p_data
+func NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer this_v, p_target, p_level, p_xoffset, p_yoffset, p_width, p_height, p_format, p_imageSize, p_data
     l_target = 0
     l_level = 0
     l_xoffset = 0
@@ -196,7 +196,7 @@ func NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO this_v, p_target, p_lev
     l_format = p_format
     l_imageSize = p_imageSize
     l_data = p_data
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glCopyTexImage2D_8__pIIIIIIII this_v, p_target, p_level, p_internalformat, p_x, p_y, p_width, p_height, p_border
@@ -216,7 +216,7 @@ func NullGL10__m_glCopyTexImage2D_8__pIIIIIIII this_v, p_target, p_level, p_inte
     l_width = p_width
     l_height = p_height
     l_border = p_border
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glCopyTexSubImage2D_8__pIIIIIIII this_v, p_target, p_level, p_xoffset, p_yoffset, p_x, p_y, p_width, p_height
@@ -236,43 +236,43 @@ func NullGL10__m_glCopyTexSubImage2D_8__pIIIIIIII this_v, p_target, p_level, p_x
     l_y = p_y
     l_width = p_width
     l_height = p_height
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glCullFace_1__pI this_v, p_mode
     l_mode = 0
     l_mode = p_mode
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glDeleteTextures_3__pIAI this_v, p_n, p_textures, p_offset
+func NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int this_v, p_n, p_textures, p_offset
     l_n = 0
     l_textures = 0
     l_offset = 0
     l_n = p_n
     l_textures = p_textures
     l_offset = p_offset
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glDeleteTextures_2__pIO this_v, p_n, p_textures
+func NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer this_v, p_n, p_textures
     l_n = 0
     l_textures = 0
     l_n = p_n
     l_textures = p_textures
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glDepthFunc_1__pI this_v, p_func
     l_func = 0
     l_func = p_func
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glDepthMask_1__pZ this_v, p_flag
     l_flag = 0
     l_flag = p_flag
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glDepthRangef_2__pDD this_v, p_zNear, p_zFar
@@ -280,19 +280,19 @@ func NullGL10__m_glDepthRangef_2__pDD this_v, p_zNear, p_zFar
     l_zFar = 0
     l_zNear = p_zNear
     l_zFar = p_zFar
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glDisable_1__pI this_v, p_cap
     l_cap = 0
     l_cap = p_cap
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glDisableClientState_1__pI this_v, p_array
     l_array = 0
     l_array = p_array
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glDrawArrays_3__pIII this_v, p_mode, p_first, p_count
@@ -302,10 +302,10 @@ func NullGL10__m_glDrawArrays_3__pIII this_v, p_mode, p_first, p_count
     l_mode = p_mode
     l_first = p_first
     l_count = p_count
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glDrawElements_4__pIIIO this_v, p_mode, p_count, p_type, p_indices
+func NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer this_v, p_mode, p_count, p_type, p_indices
     l_mode = 0
     l_count = 0
     l_type = 0
@@ -314,27 +314,27 @@ func NullGL10__m_glDrawElements_4__pIIIO this_v, p_mode, p_count, p_type, p_indi
     l_count = p_count
     l_type = p_type
     l_indices = p_indices
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glEnable_1__pI this_v, p_cap
     l_cap = 0
     l_cap = p_cap
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glEnableClientState_1__pI this_v, p_array
     l_array = 0
     l_array = p_array
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glFinish_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glFlush_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glFogf_2__pID this_v, p_pname, p_param
@@ -342,31 +342,31 @@ func NullGL10__m_glFogf_2__pID this_v, p_pname, p_param
     l_param = 0
     l_pname = p_pname
     l_param = p_param
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glFogfv_3__pIAI this_v, p_pname, p_params, p_offset
+func NullGL10__m_glFogfv_3__pIAI__xint_floatA_int this_v, p_pname, p_params, p_offset
     l_pname = 0
     l_params = 0
     l_offset = 0
     l_pname = p_pname
     l_params = p_params
     l_offset = p_offset
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glFogfv_2__pIO this_v, p_pname, p_params
+func NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer this_v, p_pname, p_params
     l_pname = 0
     l_params = 0
     l_pname = p_pname
     l_params = p_params
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glFrontFace_1__pI this_v, p_mode
     l_mode = 0
     l_mode = p_mode
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glFrustumf_6__pDDDDDD this_v, p_left, p_right, p_bottom, p_top, p_zNear, p_zFar
@@ -382,53 +382,53 @@ func NullGL10__m_glFrustumf_6__pDDDDDD this_v, p_left, p_right, p_bottom, p_top,
     l_top = p_top
     l_zNear = p_zNear
     l_zFar = p_zFar
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glGenTextures_3__pIAI this_v, p_n, p_textures, p_offset
+func NullGL10__m_glGenTextures_3__pIAI__xint_intA_int this_v, p_n, p_textures, p_offset
     l_n = 0
     l_textures = 0
     l_offset = 0
     l_n = p_n
     l_textures = p_textures
     l_offset = p_offset
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glGenTextures_2__pIO this_v, p_n, p_textures
+func NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer this_v, p_n, p_textures
     l_n = 0
     l_textures = 0
     l_n = p_n
     l_textures = p_textures
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glGetError_0 this_v
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glGetIntegerv_3__pIAI this_v, p_pname, p_params, p_offset
+func NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int this_v, p_pname, p_params, p_offset
     l_pname = 0
     l_params = 0
     l_offset = 0
     l_pname = p_pname
     l_params = p_params
     l_offset = p_offset
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glGetIntegerv_2__pIO this_v, p_pname, p_params
+func NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer this_v, p_pname, p_params
     l_pname = 0
     l_params = 0
     l_pname = p_pname
     l_params = p_params
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glGetString_1__pI this_v, p_name
     l_name = 0
     l_name = p_name
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 func NullGL10__m_glHint_2__pII this_v, p_target, p_mode
@@ -436,7 +436,7 @@ func NullGL10__m_glHint_2__pII this_v, p_target, p_mode
     l_mode = 0
     l_target = p_target
     l_mode = p_mode
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glLightModelf_2__pID this_v, p_pname, p_param
@@ -444,25 +444,25 @@ func NullGL10__m_glLightModelf_2__pID this_v, p_pname, p_param
     l_param = 0
     l_pname = p_pname
     l_param = p_param
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glLightModelfv_3__pIAI this_v, p_pname, p_params, p_offset
+func NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int this_v, p_pname, p_params, p_offset
     l_pname = 0
     l_params = 0
     l_offset = 0
     l_pname = p_pname
     l_params = p_params
     l_offset = p_offset
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glLightModelfv_2__pIO this_v, p_pname, p_params
+func NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer this_v, p_pname, p_params
     l_pname = 0
     l_params = 0
     l_pname = p_pname
     l_params = p_params
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glLightf_3__pIID this_v, p_light, p_pname, p_param
@@ -472,10 +472,10 @@ func NullGL10__m_glLightf_3__pIID this_v, p_light, p_pname, p_param
     l_light = p_light
     l_pname = p_pname
     l_param = p_param
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glLightfv_4__pIIAI this_v, p_light, p_pname, p_params, p_offset
+func NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int this_v, p_light, p_pname, p_params, p_offset
     l_light = 0
     l_pname = 0
     l_params = 0
@@ -484,47 +484,47 @@ func NullGL10__m_glLightfv_4__pIIAI this_v, p_light, p_pname, p_params, p_offset
     l_pname = p_pname
     l_params = p_params
     l_offset = p_offset
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glLightfv_3__pIIO this_v, p_light, p_pname, p_params
+func NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer this_v, p_light, p_pname, p_params
     l_light = 0
     l_pname = 0
     l_params = 0
     l_light = p_light
     l_pname = p_pname
     l_params = p_params
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glLineWidth_1__pD this_v, p_width
     l_width = 0
     l_width = p_width
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glLoadIdentity_0 this_v
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glLoadMatrixf_2__pAI this_v, p_m, p_offset
+func NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int this_v, p_m, p_offset
     l_m = 0
     l_offset = 0
     l_m = p_m
     l_offset = p_offset
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glLoadMatrixf_1__pO this_v, p_m
+func NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer this_v, p_m
     l_m = 0
     l_m = p_m
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glLogicOp_1__pI this_v, p_opcode
     l_opcode = 0
     l_opcode = p_opcode
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glMaterialf_3__pIID this_v, p_face, p_pname, p_param
@@ -534,10 +534,10 @@ func NullGL10__m_glMaterialf_3__pIID this_v, p_face, p_pname, p_param
     l_face = p_face
     l_pname = p_pname
     l_param = p_param
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glMaterialfv_4__pIIAI this_v, p_face, p_pname, p_params, p_offset
+func NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int this_v, p_face, p_pname, p_params, p_offset
     l_face = 0
     l_pname = 0
     l_params = 0
@@ -546,37 +546,37 @@ func NullGL10__m_glMaterialfv_4__pIIAI this_v, p_face, p_pname, p_params, p_offs
     l_pname = p_pname
     l_params = p_params
     l_offset = p_offset
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glMaterialfv_3__pIIO this_v, p_face, p_pname, p_params
+func NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer this_v, p_face, p_pname, p_params
     l_face = 0
     l_pname = 0
     l_params = 0
     l_face = p_face
     l_pname = p_pname
     l_params = p_params
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glMatrixMode_1__pI this_v, p_mode
     l_mode = 0
     l_mode = p_mode
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glMultMatrixf_2__pAI this_v, p_m, p_offset
+func NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int this_v, p_m, p_offset
     l_m = 0
     l_offset = 0
     l_m = p_m
     l_offset = p_offset
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glMultMatrixf_1__pO this_v, p_m
+func NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer this_v, p_m
     l_m = 0
     l_m = p_m
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glMultiTexCoord4f_5__pIDDDD this_v, p_target, p_s, p_t, p_r, p_q
@@ -590,7 +590,7 @@ func NullGL10__m_glMultiTexCoord4f_5__pIDDDD this_v, p_target, p_s, p_t, p_r, p_
     l_t = p_t
     l_r = p_r
     l_q = p_q
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glNormal3f_3__pDDD this_v, p_nx, p_ny, p_nz
@@ -600,17 +600,17 @@ func NullGL10__m_glNormal3f_3__pDDD this_v, p_nx, p_ny, p_nz
     l_nx = p_nx
     l_ny = p_ny
     l_nz = p_nz
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glNormalPointer_3__pIIO this_v, p_type, p_stride, p_pointer
+func NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer this_v, p_type, p_stride, p_pointer
     l_type = 0
     l_stride = 0
     l_pointer = 0
     l_type = p_type
     l_stride = p_stride
     l_pointer = p_pointer
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glOrthof_6__pDDDDDD this_v, p_left, p_right, p_bottom, p_top, p_zNear, p_zFar
@@ -626,7 +626,7 @@ func NullGL10__m_glOrthof_6__pDDDDDD this_v, p_left, p_right, p_bottom, p_top, p
     l_top = p_top
     l_zNear = p_zNear
     l_zFar = p_zFar
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glPixelStorei_2__pII this_v, p_pname, p_param
@@ -634,13 +634,13 @@ func NullGL10__m_glPixelStorei_2__pII this_v, p_pname, p_param
     l_param = 0
     l_pname = p_pname
     l_param = p_param
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glPointSize_1__pD this_v, p_size
     l_size = 0
     l_size = p_size
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glPolygonOffset_2__pDD this_v, p_factor, p_units
@@ -648,18 +648,18 @@ func NullGL10__m_glPolygonOffset_2__pDD this_v, p_factor, p_units
     l_units = 0
     l_factor = p_factor
     l_units = p_units
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glPopMatrix_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glPushMatrix_0 this_v
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glReadPixels_7__pIIIIIIO this_v, p_x, p_y, p_width, p_height, p_format, p_type, p_pixels
+func NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer this_v, p_x, p_y, p_width, p_height, p_format, p_type, p_pixels
     l_x = 0
     l_y = 0
     l_width = 0
@@ -674,7 +674,7 @@ func NullGL10__m_glReadPixels_7__pIIIIIIO this_v, p_x, p_y, p_width, p_height, p
     l_format = p_format
     l_type = p_type
     l_pixels = p_pixels
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glRotatef_4__pDDDD this_v, p_angle, p_x, p_y, p_z
@@ -686,7 +686,7 @@ func NullGL10__m_glRotatef_4__pDDDD this_v, p_angle, p_x, p_y, p_z
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glRotatex_4__pIIII this_v, p_angle, p_x, p_y, p_z
@@ -698,7 +698,7 @@ func NullGL10__m_glRotatex_4__pIIII this_v, p_angle, p_x, p_y, p_z
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glSampleCoverage_2__pDZ this_v, p_value, p_invert
@@ -706,7 +706,7 @@ func NullGL10__m_glSampleCoverage_2__pDZ this_v, p_value, p_invert
     l_invert = 0
     l_value = p_value
     l_invert = p_invert
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glScalef_3__pDDD this_v, p_x, p_y, p_z
@@ -716,7 +716,7 @@ func NullGL10__m_glScalef_3__pDDD this_v, p_x, p_y, p_z
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glScalex_3__pIII this_v, p_x, p_y, p_z
@@ -726,7 +726,7 @@ func NullGL10__m_glScalex_3__pIII this_v, p_x, p_y, p_z
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glScissor_4__pIIII this_v, p_x, p_y, p_width, p_height
@@ -738,13 +738,13 @@ func NullGL10__m_glScissor_4__pIIII this_v, p_x, p_y, p_width, p_height
     l_y = p_y
     l_width = p_width
     l_height = p_height
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glShadeModel_1__pI this_v, p_mode
     l_mode = 0
     l_mode = p_mode
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glStencilFunc_3__pIII this_v, p_func, p_ref, p_mask
@@ -754,13 +754,13 @@ func NullGL10__m_glStencilFunc_3__pIII this_v, p_func, p_ref, p_mask
     l_func = p_func
     l_ref = p_ref
     l_mask = p_mask
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glStencilMask_1__pI this_v, p_mask
     l_mask = 0
     l_mask = p_mask
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glStencilOp_3__pIII this_v, p_fail, p_zfail, p_zpass
@@ -770,10 +770,10 @@ func NullGL10__m_glStencilOp_3__pIII this_v, p_fail, p_zfail, p_zpass
     l_fail = p_fail
     l_zfail = p_zfail
     l_zpass = p_zpass
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glTexCoordPointer_4__pIIIO this_v, p_size, p_type, p_stride, p_pointer
+func NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer this_v, p_size, p_type, p_stride, p_pointer
     l_size = 0
     l_type = 0
     l_stride = 0
@@ -782,7 +782,7 @@ func NullGL10__m_glTexCoordPointer_4__pIIIO this_v, p_size, p_type, p_stride, p_
     l_type = p_type
     l_stride = p_stride
     l_pointer = p_pointer
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glTexEnvf_3__pIID this_v, p_target, p_pname, p_param
@@ -792,10 +792,10 @@ func NullGL10__m_glTexEnvf_3__pIID this_v, p_target, p_pname, p_param
     l_target = p_target
     l_pname = p_pname
     l_param = p_param
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glTexEnvfv_4__pIIAI this_v, p_target, p_pname, p_params, p_offset
+func NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int this_v, p_target, p_pname, p_params, p_offset
     l_target = 0
     l_pname = 0
     l_params = 0
@@ -804,20 +804,20 @@ func NullGL10__m_glTexEnvfv_4__pIIAI this_v, p_target, p_pname, p_params, p_offs
     l_pname = p_pname
     l_params = p_params
     l_offset = p_offset
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glTexEnvfv_3__pIIO this_v, p_target, p_pname, p_params
+func NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer this_v, p_target, p_pname, p_params
     l_target = 0
     l_pname = 0
     l_params = 0
     l_target = p_target
     l_pname = p_pname
     l_params = p_params
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glTexImage2D_9__pIIIIIIIIO this_v, p_target, p_level, p_internalformat, p_width, p_height, p_border, p_format, p_type, p_pixels
+func NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer this_v, p_target, p_level, p_internalformat, p_width, p_height, p_border, p_format, p_type, p_pixels
     l_target = 0
     l_level = 0
     l_internalformat = 0
@@ -836,7 +836,7 @@ func NullGL10__m_glTexImage2D_9__pIIIIIIIIO this_v, p_target, p_level, p_interna
     l_format = p_format
     l_type = p_type
     l_pixels = p_pixels
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glTexParameterf_3__pIID this_v, p_target, p_pname, p_param
@@ -846,7 +846,7 @@ func NullGL10__m_glTexParameterf_3__pIID this_v, p_target, p_pname, p_param
     l_target = p_target
     l_pname = p_pname
     l_param = p_param
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glTexParameteri_3__pIII this_v, p_target, p_pname, p_param
@@ -856,10 +856,10 @@ func NullGL10__m_glTexParameteri_3__pIII this_v, p_target, p_pname, p_param
     l_target = p_target
     l_pname = p_pname
     l_param = p_param
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO this_v, p_target, p_level, p_xoffset, p_yoffset, p_width, p_height, p_format, p_type, p_pixels
+func NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer this_v, p_target, p_level, p_xoffset, p_yoffset, p_width, p_height, p_format, p_type, p_pixels
     l_target = 0
     l_level = 0
     l_xoffset = 0
@@ -878,7 +878,7 @@ func NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO this_v, p_target, p_level, p_xoff
     l_format = p_format
     l_type = p_type
     l_pixels = p_pixels
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glTranslatef_3__pDDD this_v, p_x, p_y, p_z
@@ -888,10 +888,10 @@ func NullGL10__m_glTranslatef_3__pDDD this_v, p_x, p_y, p_z
     l_x = p_x
     l_y = p_y
     l_z = p_z
+        return 0
     return 0
     return 0
-    return 0
-func NullGL10__m_glVertexPointer_4__pIIIO this_v, p_size, p_type, p_stride, p_pointer
+func NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer this_v, p_size, p_type, p_stride, p_pointer
     l_size = 0
     l_type = 0
     l_stride = 0
@@ -900,7 +900,7 @@ func NullGL10__m_glVertexPointer_4__pIIIO this_v, p_size, p_type, p_stride, p_po
     l_type = p_type
     l_stride = p_stride
     l_pointer = p_pointer
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glViewport_4__pIIII this_v, p_x, p_y, p_width, p_height
@@ -912,17 +912,17 @@ func NullGL10__m_glViewport_4__pIIII this_v, p_x, p_y, p_width, p_height
     l_y = p_y
     l_width = p_width
     l_height = p_height
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glBegin_1__pI this_v, p_i
     l_i = 0
     l_i = p_i
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glEnd_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glVertex3f_3__pDDD this_v, p_f, p_f2, p_f3
@@ -932,7 +932,7 @@ func NullGL10__m_glVertex3f_3__pDDD this_v, p_f, p_f2, p_f3
     l_f = p_f
     l_f2 = p_f2
     l_f3 = p_f3
-    return 0
+        return 0
     return 0
     return 0
 func NullGL10__m_glPolygonMode_2__pII this_v, p_i, p_i1
@@ -940,7 +940,7 @@ func NullGL10__m_glPolygonMode_2__pII this_v, p_i, p_i1
     l_i1 = 0
     l_i = p_i
     l_i1 = p_i1
-    return 0
+        return 0
     return 0
     return 0
 

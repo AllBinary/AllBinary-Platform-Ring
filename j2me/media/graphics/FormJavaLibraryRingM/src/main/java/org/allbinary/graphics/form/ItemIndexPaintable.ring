@@ -45,7 +45,7 @@ func ItemIndexPaintable__init_0 this_v
     ok
     return ItemIndexPaintable__initFields(this_v)
     return 0
-func ItemIndexPaintable__new_0
+func ItemIndexPaintable__new_0 
     this_v = 0
     ItemIndexPaintable__clinit()
     this_v = jnew(jcid_ItemIndexPaintable, jsize_ItemIndexPaintable)
@@ -57,10 +57,10 @@ func ItemIndexPaintable__new_0
     return 0
 func ItemIndexPaintable__s_getInstance_0
     ItemIndexPaintable__clinit()
-    return ItemIndexPaintable__sget_instance()
+        return ItemIndexPaintable__sget_instance()
     return 0
     return 0
-func ItemIndexPaintable__m_paint_5__pOIOII this_v, p_graphics, p_index, p_item, p_dx, p_dy
+func ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int this_v, p_graphics, p_index, p_item, p_dx, p_dy
     l_graphics = 0
     l_index = 0
     l_item = 0
@@ -71,7 +71,7 @@ func ItemIndexPaintable__m_paint_5__pOIOII this_v, p_graphics, p_index, p_item, 
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    return 0
+        return 0
     return 0
     return 0
 

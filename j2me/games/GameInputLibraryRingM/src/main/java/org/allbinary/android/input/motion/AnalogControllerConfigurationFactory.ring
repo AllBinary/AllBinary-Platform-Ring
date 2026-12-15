@@ -53,7 +53,7 @@ func AnalogControllerConfigurationFactory__initFields this_v
     return 0
 func AnalogControllerConfigurationFactory__s_getInstance_0
     AnalogControllerConfigurationFactory__clinit()
-    return AnalogControllerConfigurationFactory__sget_instance()
+        return AnalogControllerConfigurationFactory__sget_instance()
     return 0
     return 0
 func AnalogControllerConfigurationFactory__init_0 this_v
@@ -64,7 +64,7 @@ func AnalogControllerConfigurationFactory__init_0 this_v
     AnalogControllerConfigurationFactory__initFields(this_v)
     return 0
     return 0
-func AnalogControllerConfigurationFactory__new_0
+func AnalogControllerConfigurationFactory__new_0 
     this_v = 0
     AnalogControllerConfigurationFactory__clinit()
     this_v = jnew(jcid_AnalogControllerConfigurationFactory, jsize_AnalogControllerConfigurationFactory)
@@ -75,17 +75,17 @@ func AnalogControllerConfigurationFactory__new_0
     return this_v
     return 0
 func AnalogControllerConfigurationFactory__m_isAvailable_0 this_v
-    return AnalogControllerConfigurationFactory__uget_available(this_v)
+        return AnalogControllerConfigurationFactory__uget_available(this_v)
     return 0
     return 0
 func AnalogControllerConfigurationFactory__m_setAvailable_1__pZ this_v, p_available
     l_available = 0
     l_available = p_available
-    AnalogControllerConfigurationFactory__uset_available(this_v, l_available)
-    jm_fireEvent_1__hO(AnalogControllerConfigurationEventHandler__s_getInstance_0(), AnalogControllerConfigurationFactory__uget_analogControllerConfigurationEvent(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        AnalogControllerConfigurationFactory__uset_available(this_v, l_available)
+        jm_fireEvent_1__hO(AnalogControllerConfigurationEventHandler__s_getInstance_0(), AnalogControllerConfigurationFactory__uget_analogControllerConfigurationEvent(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

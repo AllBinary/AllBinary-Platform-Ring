@@ -36,7 +36,7 @@ func LockableFormPaintableFactory__init_1 this_v, p_lockedIndex
         return 0
     ok
     LockableFormPaintableFactory__initFields(this_v)
-    LockableFormPaintableFactory__uset_lockedIndex(this_v, l_lockedIndex)
+        LockableFormPaintableFactory__uset_lockedIndex(this_v, l_lockedIndex)
     return 0
     return 0
 func LockableFormPaintableFactory__new_1 p_lockedIndex
@@ -49,10 +49,10 @@ func LockableFormPaintableFactory__new_1 p_lockedIndex
     ok
     return this_v
     return 0
-func LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO this_v, p_paintableForm
+func LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm this_v, p_paintableForm
     l_paintableForm = 0
     l_paintableForm = p_paintableForm
-    return LockablePaintable__new_1(LockableFormPaintableFactory__uget_lockedIndex(this_v))
+        return LockablePaintable__new_1(LockableFormPaintableFactory__uget_lockedIndex(this_v))
     return 0
     return 0
 

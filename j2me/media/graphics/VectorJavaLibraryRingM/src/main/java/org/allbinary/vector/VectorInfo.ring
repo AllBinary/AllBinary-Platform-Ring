@@ -42,10 +42,10 @@ func VectorInfo__init_4 this_v, p_width, p_height, p_points, p_totalFrames
         return 0
     ok
     VectorInfo__initFields(this_v)
-    VectorInfo__uset_width(this_v, l_width)
-    VectorInfo__uset_height(this_v, l_height)
-    VectorInfo__uset_points(this_v, l_points)
-    VectorInfo__uset_totalFrames(this_v, l_totalFrames)
+        VectorInfo__uset_width(this_v, l_width)
+        VectorInfo__uset_height(this_v, l_height)
+        VectorInfo__uset_points(this_v, l_points)
+        VectorInfo__uset_totalFrames(this_v, l_totalFrames)
     return 0
     return 0
 func VectorInfo__new_4 p_width, p_height, p_points, p_totalFrames
@@ -59,43 +59,43 @@ func VectorInfo__new_4 p_width, p_height, p_points, p_totalFrames
     return this_v
     return 0
 func VectorInfo__m_getWidth_0 this_v
-    return VectorInfo__uget_width(this_v)
+        return VectorInfo__uget_width(this_v)
     return 0
     return 0
 func VectorInfo__m_setWidth_1__pI this_v, p_width
     l_width = 0
     l_width = p_width
-    VectorInfo__uset_width(this_v, l_width)
+        VectorInfo__uset_width(this_v, l_width)
     return 0
     return 0
 func VectorInfo__m_getHeight_0 this_v
-    return VectorInfo__uget_height(this_v)
+        return VectorInfo__uget_height(this_v)
     return 0
     return 0
 func VectorInfo__m_setHeight_1__pI this_v, p_height
     l_height = 0
     l_height = p_height
-    VectorInfo__uset_height(this_v, l_height)
+        VectorInfo__uset_height(this_v, l_height)
     return 0
     return 0
 func VectorInfo__m_getPoints_0 this_v
-    return VectorInfo__uget_points(this_v)
+        return VectorInfo__uget_points(this_v)
     return 0
     return 0
-func VectorInfo__m_setPoints_1__pA this_v, p_points
+func VectorInfo__m_setPoints_1__pA__xintAA this_v, p_points
     l_points = 0
     l_points = p_points
-    VectorInfo__uset_points(this_v, l_points)
+        VectorInfo__uset_points(this_v, l_points)
     return 0
     return 0
 func VectorInfo__m_getTotalFrames_0 this_v
-    return VectorInfo__uget_totalFrames(this_v)
+        return VectorInfo__uget_totalFrames(this_v)
     return 0
     return 0
 func VectorInfo__m_setTotalFrames_1__pI this_v, p_totalFrames
     l_totalFrames = 0
     l_totalFrames = p_totalFrames
-    VectorInfo__uset_totalFrames(this_v, l_totalFrames)
+        VectorInfo__uset_totalFrames(this_v, l_totalFrames)
     return 0
     return 0
 

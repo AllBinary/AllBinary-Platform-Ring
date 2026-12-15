@@ -34,7 +34,7 @@ func VelocityBehaviorBase__init_0 this_v
     ok
     return VelocityBehaviorBase__initFields(this_v)
     return 0
-func VelocityBehaviorBase__new_0
+func VelocityBehaviorBase__new_0 
     this_v = 0
     VelocityBehaviorBase__clinit()
     this_v = jnew(jcid_VelocityBehaviorBase, jsize_VelocityBehaviorBase)
@@ -44,7 +44,7 @@ func VelocityBehaviorBase__new_0
     ok
     return this_v
     return 0
-func VelocityBehaviorBase__m_reduce_3__pOII this_v, p_velocityProperties, p_nominator, p_denominator
+func VelocityBehaviorBase__m_reduce_3__pOII__xBasicVelocityProperties_int_int this_v, p_velocityProperties, p_nominator, p_denominator
     l_velocityProperties = 0
     l_nominator = 0
     l_denominator = 0
@@ -53,7 +53,7 @@ func VelocityBehaviorBase__m_reduce_3__pOII this_v, p_velocityProperties, p_nomi
     l_denominator = p_denominator
     return 0
     return 0
-func VelocityBehaviorBase__m_reduceX_3__pOII this_v, p_velocityProperties, p_nominator, p_denominator
+func VelocityBehaviorBase__m_reduceX_3__pOII__xBasicVelocityProperties_int_int this_v, p_velocityProperties, p_nominator, p_denominator
     l_velocityProperties = 0
     l_nominator = 0
     l_denominator = 0
@@ -62,7 +62,7 @@ func VelocityBehaviorBase__m_reduceX_3__pOII this_v, p_velocityProperties, p_nom
     l_denominator = p_denominator
     return 0
     return 0
-func VelocityBehaviorBase__m_reduceY_3__pOII this_v, p_velocityProperties, p_nominator, p_denominator
+func VelocityBehaviorBase__m_reduceY_3__pOII__xBasicVelocityProperties_int_int this_v, p_velocityProperties, p_nominator, p_denominator
     l_velocityProperties = 0
     l_nominator = 0
     l_denominator = 0

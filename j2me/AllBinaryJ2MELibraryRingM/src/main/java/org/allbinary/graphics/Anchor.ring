@@ -45,7 +45,7 @@ func Anchor__init_0 this_v
     ok
     return Anchor__initFields(this_v)
     return 0
-func Anchor__new_0
+func Anchor__new_0 
     this_v = 0
     Anchor__clinit()
     this_v = jnew(jcid_Anchor, jsize_Anchor)

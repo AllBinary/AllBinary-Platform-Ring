@@ -28,14 +28,14 @@ func NoThirdPartyStore__initFields this_v
     return 0
     return 0
 func NoThirdPartyStore__init_0 this_v
-    ThirdPartyStore__init_1(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    NoThirdPartyStore__initFields(this_v)
+        ThirdPartyStore__init_1(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        NoThirdPartyStore__initFields(this_v)
     return 0
     return 0
-func NoThirdPartyStore__new_0
+func NoThirdPartyStore__new_0 
     this_v = 0
     NoThirdPartyStore__clinit()
     this_v = jnew(jcid_NoThirdPartyStore, jsize_NoThirdPartyStore)
@@ -45,13 +45,13 @@ func NoThirdPartyStore__new_0
     ok
     return this_v
     return 0
-func NoThirdPartyStore__m_authorize_1__pO this_v, p_clientInformationInterface
+func NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface this_v, p_clientInformationInterface
     l_clientInformationInterface = 0
     l_clientInformationInterface = p_clientInformationInterface
-    jm_setAuthorized_1__hZ(this_v, 1)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setAuthorized_1__hZ(this_v, 1)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

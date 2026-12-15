@@ -142,7 +142,7 @@ func GameKeyFactory__init_0 this_v
     ok
     return GameKeyFactory__initFields(this_v)
     return 0
-func GameKeyFactory__new_0
+func GameKeyFactory__new_0 
     this_v = 0
     GameKeyFactory__clinit()
     this_v = jnew(jcid_GameKeyFactory, jsize_GameKeyFactory)
@@ -154,13 +154,13 @@ func GameKeyFactory__new_0
     return 0
 func GameKeyFactory__s_getInstance_0
     GameKeyFactory__clinit()
-    if ((GameKeyFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        GameKeyFactory__sset_instance(GameKeyFactory__new_0())
-        if (jexc != 0)
-            return 0
+        if ((GameKeyFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            GameKeyFactory__sset_instance(GameKeyFactory__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return GameKeyFactory__sget_instance()
+        return GameKeyFactory__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -36,7 +36,7 @@ func NextUnremoveableProcessor__init_1 this_v, p_updateMeasurementProcessor
         return 0
     ok
     NextUnremoveableProcessor__initFields(this_v)
-    NextUnremoveableProcessor__uset_updateMeasurementProcessor(this_v, l_updateMeasurementProcessor)
+        NextUnremoveableProcessor__uset_updateMeasurementProcessor(this_v, l_updateMeasurementProcessor)
     return 0
     return 0
 func NextUnremoveableProcessor__new_1 p_updateMeasurementProcessor
@@ -50,10 +50,10 @@ func NextUnremoveableProcessor__new_1 p_updateMeasurementProcessor
     return this_v
     return 0
 func NextUnremoveableProcessor__m_process_0 this_v
-    jm_setNextUnremoveableProcess_0(NextUnremoveableProcessor__uget_updateMeasurementProcessor(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setNextUnremoveableProcess_0(NextUnremoveableProcessor__uget_updateMeasurementProcessor(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

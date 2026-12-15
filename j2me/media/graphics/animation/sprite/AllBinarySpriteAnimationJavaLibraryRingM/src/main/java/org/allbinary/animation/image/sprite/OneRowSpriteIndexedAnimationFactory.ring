@@ -41,15 +41,15 @@ func OneRowSpriteIndexedAnimationFactory__s_createFactoryDX_3__pOIO p_image, p_d
     l_image = p_image
     l_dx = p_dx
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    l_oneRowSpriteIndexedAnimationFactory = OneRowSpriteIndexedAnimationFactory__new_7(l_image, PrimitiveIntUtil__s_getArrayInstance_0(), jm_getHeight_0(l_image), jm_getHeight_0(l_image), 0, 0, l_animationBehaviorFactory)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_initW_1__hI(l_oneRowSpriteIndexedAnimationFactory, l_dx)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_oneRowSpriteIndexedAnimationFactory
+        l_oneRowSpriteIndexedAnimationFactory = OneRowSpriteIndexedAnimationFactory__new_7(l_image, PrimitiveIntUtil__s_getArrayInstance_0(), jm_getHeight_0(l_image), jm_getHeight_0(l_image), 0, 0, l_animationBehaviorFactory)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_initW_1__hI(l_oneRowSpriteIndexedAnimationFactory, l_dx)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_oneRowSpriteIndexedAnimationFactory
     return 0
     return 0
 func OneRowSpriteIndexedAnimationFactory__s_createFactoryDXY_4__pOIIO p_image, p_dx, p_dy, p_animationBehaviorFactory
@@ -63,15 +63,15 @@ func OneRowSpriteIndexedAnimationFactory__s_createFactoryDXY_4__pOIIO p_image, p
     l_dx = p_dx
     l_dy = p_dy
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    l_oneRowSpriteIndexedAnimationFactory = OneRowSpriteIndexedAnimationFactory__new_7(l_image, PrimitiveIntUtil__s_getArrayInstance_0(), jm_getHeight_0(l_image), jm_getHeight_0(l_image), 0, 0, l_animationBehaviorFactory)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_2__hII(l_oneRowSpriteIndexedAnimationFactory, l_dx, l_dy)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_oneRowSpriteIndexedAnimationFactory
+        l_oneRowSpriteIndexedAnimationFactory = OneRowSpriteIndexedAnimationFactory__new_7(l_image, PrimitiveIntUtil__s_getArrayInstance_0(), jm_getHeight_0(l_image), jm_getHeight_0(l_image), 0, 0, l_animationBehaviorFactory)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_init_2__hII(l_oneRowSpriteIndexedAnimationFactory, l_dx, l_dy)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_oneRowSpriteIndexedAnimationFactory
     return 0
     return 0
 func OneRowSpriteIndexedAnimationFactory__s_createFactoryWH_4__pOIIO p_image, p_width, p_height, p_animationBehaviorFactory
@@ -84,7 +84,7 @@ func OneRowSpriteIndexedAnimationFactory__s_createFactoryWH_4__pOIIO p_image, p_
     l_width = p_width
     l_height = p_height
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    return OneRowSpriteIndexedAnimationFactory__new_7(l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_width, l_height, 0, 0, l_animationBehaviorFactory)
+        return OneRowSpriteIndexedAnimationFactory__new_7(l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_width, l_height, 0, 0, l_animationBehaviorFactory)
     return 0
     return 0
 func OneRowSpriteIndexedAnimationFactory__s_createFactory_2__pOO p_image, p_animationBehaviorFactory
@@ -93,7 +93,7 @@ func OneRowSpriteIndexedAnimationFactory__s_createFactory_2__pOO p_image, p_anim
     OneRowSpriteIndexedAnimationFactory__clinit()
     l_image = p_image
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    return OneRowSpriteIndexedAnimationFactory__new_7(l_image, PrimitiveIntUtil__s_getArrayInstance_0(), jm_getHeight_0(l_image), jm_getHeight_0(l_image), 0, 0, l_animationBehaviorFactory)
+        return OneRowSpriteIndexedAnimationFactory__new_7(l_image, PrimitiveIntUtil__s_getArrayInstance_0(), jm_getHeight_0(l_image), jm_getHeight_0(l_image), 0, 0, l_animationBehaviorFactory)
     return 0
     return 0
 func OneRowSpriteIndexedAnimationFactory__init_7 this_v, p_image, p_sequenceArray, p_width, p_height, p_dx, p_dy, p_animationBehaviorFactory
@@ -111,11 +111,11 @@ func OneRowSpriteIndexedAnimationFactory__init_7 this_v, p_image, p_sequenceArra
     l_dx = p_dx
     l_dy = p_dy
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    BaseImageAnimationFactory__init_7(this_v, l_image, l_sequenceArray, l_width, l_height, l_dx, l_dy, l_animationBehaviorFactory)
-    if (jexc != 0)
-        return 0
-    ok
-    OneRowSpriteIndexedAnimationFactory__initFields(this_v)
+        BaseImageAnimationFactory__init_7(this_v, l_image, l_sequenceArray, l_width, l_height, l_dx, l_dy, l_animationBehaviorFactory)
+        if (jexc != 0)
+            return 0
+        ok
+        OneRowSpriteIndexedAnimationFactory__initFields(this_v)
     return 0
     return 0
 func OneRowSpriteIndexedAnimationFactory__new_7 p_image, p_sequenceArray, p_width, p_height, p_dx, p_dy, p_animationBehaviorFactory
@@ -133,33 +133,33 @@ func OneRowSpriteIndexedAnimationFactory__m_init_2__pII this_v, p_dx, p_dy
     l_dy = 0
     l_dx = p_dx
     l_dy = p_dy
-    jsetf_dx(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v), l_dx)
-    jsetf_dy(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v), l_dy)
+        jsetf_dx(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v), l_dx)
+        jsetf_dy(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v), l_dy)
     return 0
     return 0
 func OneRowSpriteIndexedAnimationFactory__m_initW_1__pI this_v, p_dx
     l_dx = 0
     l_dx = p_dx
-    jm_init_2__hII(this_v, l_dx, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jsetf_dx(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v), ji((jgetf_dx(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)) + ji((0 - (jishr(jgetf_width(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), 2)))))))
+        jm_init_2__hII(this_v, l_dx, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        jsetf_dx(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v), ji((jgetf_dx(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)) + ji((0 - (jishr(jgetf_width(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), 2)))))))
     return 0
     return 0
 func OneRowSpriteIndexedAnimationFactory__m_getInstance_1__pI this_v, p_instanceId
     l_instanceId = 0
     l_sprite = 0
     l_instanceId = p_instanceId
-    l_sprite = jm_createImage_5__hUIIII(OneRowSpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this_v), jm_getImage_0(this_v), jgetf_width(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_height(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_scaleWidth(OneRowSpriteIndexedAnimationFactory__uget_scaleProperties(this_v)), jgetf_scaleHeight(OneRowSpriteIndexedAnimationFactory__uget_scaleProperties(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((((jgetf_dx(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)) != 0) != 0) or ((jgetf_dy(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)) != 0) != 0)) != 0)
-        return AdjustedSpriteIndexedAnimation__new_6(l_sprite, jm_getImage_0(this_v), jgetf_ZERO_ARRAY(BasicColorUtil__s_getInstance_0()), jgetf_dx(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_dy(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jm_getOrCreateInstance_0(OneRowSpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this_v)))
-    else
-        return SpriteIndexedAnimation__new_4(l_sprite, jm_getImage_0(this_v), jgetf_ZERO_ARRAY(BasicColorUtil__s_getInstance_0()), jm_getOrCreateInstance_0(OneRowSpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this_v)))
-    ok
+        l_sprite = jm_createImage_5__hUIIII(OneRowSpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this_v), jm_getImage_0(this_v), jgetf_width(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_height(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_scaleWidth(OneRowSpriteIndexedAnimationFactory__uget_scaleProperties(this_v)), jgetf_scaleHeight(OneRowSpriteIndexedAnimationFactory__uget_scaleProperties(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((((jgetf_dx(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)) != 0) != 0) or ((jgetf_dy(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)) != 0) != 0)) != 0)
+            return AdjustedSpriteIndexedAnimation__new_6(l_sprite, jm_getImage_0(this_v), jgetf_ZERO_ARRAY(BasicColorUtil__s_getInstance_0()), jgetf_dx(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jgetf_dy(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this_v)), jm_getOrCreateInstance_0(OneRowSpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this_v)))
+        else
+            return SpriteIndexedAnimation__new_4(l_sprite, jm_getImage_0(this_v), jgetf_ZERO_ARRAY(BasicColorUtil__s_getInstance_0()), jm_getOrCreateInstance_0(OneRowSpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this_v)))
+        ok
     return 0
     return 0
 

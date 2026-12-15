@@ -45,7 +45,7 @@ func NoShakeAnimationListener__init_0 this_v
     ok
     return NoShakeAnimationListener__initFields(this_v)
     return 0
-func NoShakeAnimationListener__new_0
+func NoShakeAnimationListener__new_0 
     this_v = 0
     NoShakeAnimationListener__clinit()
     this_v = jnew(jcid_NoShakeAnimationListener, jsize_NoShakeAnimationListener)

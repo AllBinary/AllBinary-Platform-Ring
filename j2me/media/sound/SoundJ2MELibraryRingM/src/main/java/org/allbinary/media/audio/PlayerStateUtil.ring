@@ -70,7 +70,7 @@ func PlayerStateUtil__init_0 this_v
     ok
     return PlayerStateUtil__initFields(this_v)
     return 0
-func PlayerStateUtil__new_0
+func PlayerStateUtil__new_0 
     this_v = 0
     PlayerStateUtil__clinit()
     this_v = jnew(jcid_PlayerStateUtil, jsize_PlayerStateUtil)
@@ -82,24 +82,24 @@ func PlayerStateUtil__new_0
     return 0
 func PlayerStateUtil__s_getInstance_0
     PlayerStateUtil__clinit()
-    return PlayerStateUtil__sget_instance()
+        return PlayerStateUtil__sget_instance()
     return 0
     return 0
 func PlayerStateUtil__m_convert_1__pI this_v, p_state
     l_state = 0
     l_state = p_state
-    if ((l_state = Player__sget_UNREALIZED()) != 0)
-        return PlayerStateUtil__uget_UNREALIZED(this_v)
-    but ((l_state = Player__sget_REALIZED()) != 0)
-        return PlayerStateUtil__uget_REALIZED(this_v)
-    but ((l_state = Player__sget_PREFETCHED()) != 0)
-        return PlayerStateUtil__uget_PREFETCHED(this_v)
-    but ((l_state = Player__sget_STARTED()) != 0)
-        return PlayerStateUtil__uget_STARTED(this_v)
-    but ((l_state = Player__sget_CLOSED()) != 0)
-        return PlayerStateUtil__uget_CLOSED(this_v)
-    ok
-    return jgetf_UNKNOWN(PlayerStateUtil__uget_commonStrings(this_v))
+        if ((l_state = Player__sget_UNREALIZED()) != 0)
+            return PlayerStateUtil__uget_UNREALIZED(this_v)
+        but ((l_state = Player__sget_REALIZED()) != 0)
+            return PlayerStateUtil__uget_REALIZED(this_v)
+        but ((l_state = Player__sget_PREFETCHED()) != 0)
+            return PlayerStateUtil__uget_PREFETCHED(this_v)
+        but ((l_state = Player__sget_STARTED()) != 0)
+            return PlayerStateUtil__uget_STARTED(this_v)
+        but ((l_state = Player__sget_CLOSED()) != 0)
+            return PlayerStateUtil__uget_CLOSED(this_v)
+        ok
+        return jgetf_UNKNOWN(PlayerStateUtil__uget_commonStrings(this_v))
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -35,12 +35,12 @@ func ABTextFieldItem__init_10 this_v, p_canvas, p_visitor, p_label, p_value, p_m
     l_font = p_font
     l_backgroundBasicColor = p_backgroundBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-    ABTextItem__init_5(this_v, l_label, l_layout, l_altText, l_backgroundBasicColor, l_foregroundBasicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    ABTextFieldItem__initFields(this_v)
-    ABTextFieldItem__uset_font(this_v, l_font)
+        ABTextItem__init_5(this_v, l_label, l_layout, l_altText, l_backgroundBasicColor, l_foregroundBasicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        ABTextFieldItem__initFields(this_v)
+        ABTextFieldItem__uset_font(this_v, l_font)
     return 0
     return 0
 func ABTextFieldItem__new_10 p_canvas, p_visitor, p_label, p_value, p_maxSize, p_layout, p_altText, p_font, p_backgroundBasicColor, p_foregroundBasicColor
@@ -54,7 +54,7 @@ func ABTextFieldItem__new_10 p_canvas, p_visitor, p_label, p_value, p_maxSize, p
     return this_v
     return 0
 func ABTextFieldItem__m_getLabel_0 this_v
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 func ABTextFieldItem__m_setLabel_1__pS this_v, p_label
@@ -63,7 +63,7 @@ func ABTextFieldItem__m_setLabel_1__pS this_v, p_label
     return 0
     return 0
 func ABTextFieldItem__m_getString_0 this_v
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 func ABTextFieldItem__m_setString_1__pS this_v, p_string
@@ -77,15 +77,15 @@ func ABTextFieldItem__m_setFocus_1__pZ this_v, p_state
     return 0
     return 0
 func ABTextFieldItem__m_getFontHeight_0 this_v
-    return jm_getHeight_0(ABTextFieldItem__uget_font(this_v))
+        return jm_getHeight_0(ABTextFieldItem__uget_font(this_v))
     return 0
     return 0
-func ABTextFieldItem__m_setBackgroundBasicColorP_1__pO this_v, p_basicColor
+func ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor this_v, p_basicColor
     l_basicColor = 0
     l_basicColor = p_basicColor
     return 0
     return 0
-func ABTextFieldItem__m_setForegroundBasicColorP_1__pO this_v, p_basicColor
+func ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor this_v, p_basicColor
     l_basicColor = 0
     l_basicColor = p_basicColor
     return 0

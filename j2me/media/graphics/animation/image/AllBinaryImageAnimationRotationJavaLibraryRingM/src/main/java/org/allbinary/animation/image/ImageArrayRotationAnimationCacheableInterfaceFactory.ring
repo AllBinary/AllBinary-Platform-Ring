@@ -34,7 +34,7 @@ func ImageArrayRotationAnimationCacheableInterfaceFactory__init_0 this_v
     ok
     return ImageArrayRotationAnimationCacheableInterfaceFactory__initFields(this_v)
     return 0
-func ImageArrayRotationAnimationCacheableInterfaceFactory__new_0
+func ImageArrayRotationAnimationCacheableInterfaceFactory__new_0 
     this_v = 0
     ImageArrayRotationAnimationCacheableInterfaceFactory__clinit()
     this_v = jnew(jcid_ImageArrayRotationAnimationCacheableInterfaceFactory, jsize_ImageArrayRotationAnimationCacheableInterfaceFactory)
@@ -44,10 +44,10 @@ func ImageArrayRotationAnimationCacheableInterfaceFactory__new_0
     ok
     return this_v
     return 0
-func ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO this_v, p_key
+func ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO__xAny this_v, p_key
     l_key = 0
     l_key = p_key
-    return ImageArrayRotationAnimationCacheable__new_2(l_key, AnimationBehavior__s_getInstance_0())
+        return ImageArrayRotationAnimationCacheable__new_2(l_key, AnimationBehavior__s_getInstance_0())
     return 0
     return 0
 

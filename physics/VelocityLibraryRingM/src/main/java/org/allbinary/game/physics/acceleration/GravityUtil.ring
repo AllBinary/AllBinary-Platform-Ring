@@ -54,7 +54,7 @@ func GravityUtil__init_0 this_v
     ok
     return GravityUtil__initFields(this_v)
     return 0
-func GravityUtil__new_0
+func GravityUtil__new_0 
     this_v = 0
     GravityUtil__clinit()
     this_v = jnew(jcid_GravityUtil, jsize_GravityUtil)
@@ -66,18 +66,18 @@ func GravityUtil__new_0
     return 0
 func GravityUtil__s_getInstance_0
     GravityUtil__clinit()
-    return GravityUtil__sget_instance()
+        return GravityUtil__sget_instance()
     return 0
     return 0
-func GravityUtil__m_process_2__pOI this_v, p_velocityProperties, p_customGravity
+func GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int this_v, p_velocityProperties, p_customGravity
     l_velocityProperties = 0
     l_customGravity = 0
     l_velocityProperties = p_velocityProperties
     l_customGravity = p_customGravity
-    jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

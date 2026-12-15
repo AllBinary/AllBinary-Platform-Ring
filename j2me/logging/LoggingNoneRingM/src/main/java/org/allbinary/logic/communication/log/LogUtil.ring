@@ -40,7 +40,7 @@ func LogUtil__initFields this_v
     return 0
 func LogUtil__s_getInstance_0
     LogUtil__clinit()
-    return LogUtil__sget_instance()
+        return LogUtil__sget_instance()
     return 0
     return 0
 func LogUtil__init_0 this_v
@@ -51,7 +51,7 @@ func LogUtil__init_0 this_v
     LogUtil__initFields(this_v)
     return 0
     return 0
-func LogUtil__new_0
+func LogUtil__new_0 
     this_v = 0
     LogUtil__clinit()
     this_v = jnew(jcid_LogUtil, jsize_LogUtil)
@@ -61,12 +61,12 @@ func LogUtil__new_0
     ok
     return this_v
     return 0
-func LogUtil__m_putP_1__pO this_v, p_log
+func LogUtil__m_putP_1__pO__xLog this_v, p_log
     l_log = 0
     l_log = p_log
     return 0
     return 0
-func LogUtil__m_putF_3__pSOS this_v, p_specialMessage, p_anyType, p_functionName
+func LogUtil__m_putF_3__pSOS__xString_Any_String this_v, p_specialMessage, p_anyType, p_functionName
     l_specialMessage = 0
     l_anyType = 0
     l_functionName = 0
@@ -84,7 +84,7 @@ func LogUtil__m_putFS_3__pSSS this_v, p_specialMessage, p_className, p_functionN
     l_functionName = p_functionName
     return 0
     return 0
-func LogUtil__m_put_4__pSOSO this_v, p_specialMessage, p_anyType, p_functionName, p_exception
+func LogUtil__m_put_4__pSOSO__xString_Any_String_Any this_v, p_specialMessage, p_anyType, p_functionName, p_exception
     l_specialMessage = 0
     l_anyType = 0
     l_functionName = 0

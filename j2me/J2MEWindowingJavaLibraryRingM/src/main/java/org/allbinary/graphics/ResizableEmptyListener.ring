@@ -34,7 +34,7 @@ func ResizableEmptyListener__init_0 this_v
     ok
     return ResizableEmptyListener__initFields(this_v)
     return 0
-func ResizableEmptyListener__new_0
+func ResizableEmptyListener__new_0 
     this_v = 0
     ResizableEmptyListener__clinit()
     this_v = jnew(jcid_ResizableEmptyListener, jsize_ResizableEmptyListener)

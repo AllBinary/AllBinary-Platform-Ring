@@ -41,13 +41,13 @@ func TrackballMotionGestureFactory__initFields this_v
     return 0
 func TrackballMotionGestureFactory__s_getInstance_0
     TrackballMotionGestureFactory__clinit()
-    if ((TrackballMotionGestureFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        TrackballMotionGestureFactory__sset_instance(TrackballMotionGestureFactory__new_0())
-        if (jexc != 0)
-            return 0
+        if ((TrackballMotionGestureFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            TrackballMotionGestureFactory__sset_instance(TrackballMotionGestureFactory__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return TrackballMotionGestureFactory__sget_instance()
+        return TrackballMotionGestureFactory__sget_instance()
     return 0
     return 0
 func TrackballMotionGestureFactory__init_0 this_v
@@ -57,29 +57,29 @@ func TrackballMotionGestureFactory__init_0 this_v
         return 0
     ok
     TrackballMotionGestureFactory__initFields(this_v)
-    l_MAX = jgetf_MAX(InputFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    TrackballMotionGestureFactory__uset_LEFT(this_v, MotionGestureInput__new_2(ji((l_MAX - 26)), jr_str(jr_lit("jls_65408c528d849a21"))))
-    if (jexc != 0)
-        return 0
-    ok
-    TrackballMotionGestureFactory__uset_RIGHT(this_v, MotionGestureInput__new_2(ji((l_MAX - 27)), jr_str(jr_lit("jls_77fcebc7afc6e46e"))))
-    if (jexc != 0)
-        return 0
-    ok
-    TrackballMotionGestureFactory__uset_UP(this_v, MotionGestureInput__new_2(ji((l_MAX - 28)), jr_str(jr_lit("jls_e6cb007f5308ed65"))))
-    if (jexc != 0)
-        return 0
-    ok
-    TrackballMotionGestureFactory__uset_DOWN(this_v, MotionGestureInput__new_2(ji((l_MAX - 29)), jr_str(jr_lit("jls_4f3ee924fa67ad4a"))))
-    if (jexc != 0)
-        return 0
-    ok
+        l_MAX = jgetf_MAX(InputFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        TrackballMotionGestureFactory__uset_LEFT(this_v, MotionGestureInput__new_2(ji((l_MAX - 26)), jr_str(jr_lit("jls_65408c528d849a21"))))
+        if (jexc != 0)
+            return 0
+        ok
+        TrackballMotionGestureFactory__uset_RIGHT(this_v, MotionGestureInput__new_2(ji((l_MAX - 27)), jr_str(jr_lit("jls_77fcebc7afc6e46e"))))
+        if (jexc != 0)
+            return 0
+        ok
+        TrackballMotionGestureFactory__uset_UP(this_v, MotionGestureInput__new_2(ji((l_MAX - 28)), jr_str(jr_lit("jls_e6cb007f5308ed65"))))
+        if (jexc != 0)
+            return 0
+        ok
+        TrackballMotionGestureFactory__uset_DOWN(this_v, MotionGestureInput__new_2(ji((l_MAX - 29)), jr_str(jr_lit("jls_4f3ee924fa67ad4a"))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func TrackballMotionGestureFactory__new_0
+func TrackballMotionGestureFactory__new_0 
     this_v = 0
     TrackballMotionGestureFactory__clinit()
     this_v = jnew(jcid_TrackballMotionGestureFactory, jsize_TrackballMotionGestureFactory)

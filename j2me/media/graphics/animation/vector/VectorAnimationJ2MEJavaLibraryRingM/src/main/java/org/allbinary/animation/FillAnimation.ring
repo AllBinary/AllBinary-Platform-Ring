@@ -23,14 +23,14 @@ func FillAnimation__init_4 this_v, p_pixelBuffer, p_width, p_height, p_animation
     l_width = p_width
     l_height = p_height
     l_animationBehavior = p_animationBehavior
-    IndexedAnimation__init_1(this_v, l_animationBehavior)
-    if (jexc != 0)
-        return 0
-    ok
-    FillAnimation__initFields(this_v)
-    FillAnimation__uset_width(this_v, 100)
-    FillAnimation__uset_height(this_v, 100)
-    FillAnimation__uset_pixelBuffer(this_v, l_pixelBuffer)
+        IndexedAnimation__init_1(this_v, l_animationBehavior)
+        if (jexc != 0)
+            return 0
+        ok
+        FillAnimation__initFields(this_v)
+        FillAnimation__uset_width(this_v, 100)
+        FillAnimation__uset_height(this_v, 100)
+        FillAnimation__uset_pixelBuffer(this_v, l_pixelBuffer)
     return 0
     return 0
 func FillAnimation__new_4 p_pixelBuffer, p_width, p_height, p_animationBehavior
@@ -43,64 +43,64 @@ func FillAnimation__new_4 p_pixelBuffer, p_width, p_height, p_animationBehavior
     ok
     return this_v
     return 0
-func FillAnimation__m_setBasicColorP_1__pO this_v, p_basicColor
+func FillAnimation__m_setBasicColorP_1__pO__xBasicColor this_v, p_basicColor
     l_basicColor = 0
     l_changed = 0
     l_basicColor = p_basicColor
-    l_changed = 0
-    if ((((jm_getBasicColorP_0(this_v) = 0) != 0) or ((jm_intValue_0(jm_getBasicColorP_0(this_v)) != jm_intValue_0(l_basicColor)) != 0)) != 0)
-        l_changed = 1
-    ok
-    IndexedAnimation__m_setBasicColorP_1__hO(this_v, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    if (l_changed != 0)
-        jm_updateModifiers_0(this_v)
+        l_changed = 0
+        if ((((jm_getBasicColorP_0(this_v) = 0) != 0) or ((jm_intValue_0(jm_getBasicColorP_0(this_v)) != jm_intValue_0(l_basicColor)) != 0)) != 0)
+            l_changed = 1
+        ok
+        IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this_v, l_basicColor)
         if (jexc != 0)
             return 0
         ok
-    ok
+        if (l_changed != 0)
+            jm_updateModifiers_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
-func FillAnimation__m_changeBasicColor_1__pO this_v, p_basicColor
+func FillAnimation__m_changeBasicColor_1__pO__xBasicColor this_v, p_basicColor
     l_basicColor = 0
     l_changed = 0
     l_basicColor = p_basicColor
-    l_changed = 0
-    if ((((jm_getChangeBasicColor_0(this_v) = 0) != 0) or ((jm_intValue_0(jm_getChangeBasicColor_0(this_v)) != jm_intValue_0(l_basicColor)) != 0)) != 0)
-        l_changed = 1
-    ok
-    IndexedAnimation__m_changeBasicColor_1__hO(this_v, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    if (l_changed != 0)
-        jm_updateModifiers_0(this_v)
+        l_changed = 0
+        if ((((jm_getChangeBasicColor_0(this_v) = 0) != 0) or ((jm_intValue_0(jm_getChangeBasicColor_0(this_v)) != jm_intValue_0(l_basicColor)) != 0)) != 0)
+            l_changed = 1
+        ok
+        IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this_v, l_basicColor)
         if (jexc != 0)
             return 0
         ok
-    ok
+        if (l_changed != 0)
+            jm_updateModifiers_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func FillAnimation__m_setAlpha_1__pI this_v, p_alpha
     l_alpha = 0
     l_changed = 0
     l_alpha = p_alpha
-    l_changed = 0
-    if ((FillAnimation__uget_alphaP(this_v) != l_alpha) != 0)
-        l_changed = 1
-    ok
-    IndexedAnimation__m_setAlpha_1__hI(this_v, l_alpha)
-    if (jexc != 0)
-        return 0
-    ok
-    if (l_changed != 0)
-        jm_updateModifiers_0(this_v)
+        l_changed = 0
+        if ((FillAnimation__uget_alphaP(this_v) != l_alpha) != 0)
+            l_changed = 1
+        ok
+        IndexedAnimation__m_setAlpha_1__hI(this_v, l_alpha)
         if (jexc != 0)
             return 0
         ok
-    ok
+        if (l_changed != 0)
+            jm_updateModifiers_0(this_v)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func FillAnimation__m_setScale_2__pDD this_v, p_scaleX, p_scaleY
@@ -120,13 +120,13 @@ func FillAnimation__m_setMaxScale_2__pDD this_v, p_maxScaleX, p_maxScaleY
 func FillAnimation__m_updateModifiers_0 this_v
     return 0
     return 0
-func FillAnimation__m_paint_1__pO this_v, p_g
+func FillAnimation__m_paint_1__pO__xGraphics this_v, p_g
     l_g = 0
     l_g = p_g
-    jm_drawRGB_8__hAIIIIIIZ(l_g, FillAnimation__uget_pixelBuffer(this_v), 0, FillAnimation__uget_width(this_v), 0, 0, FillAnimation__uget_width(this_v), FillAnimation__uget_height(this_v), 1)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_drawRGB_8__hAIIIIIIZ(l_g, FillAnimation__uget_pixelBuffer(this_v), 0, FillAnimation__uget_width(this_v), 0, 0, FillAnimation__uget_width(this_v), FillAnimation__uget_height(this_v), 1)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

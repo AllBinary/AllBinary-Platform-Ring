@@ -39,15 +39,15 @@ func AdjustedLeftToRightImageAnimation__init_5 this_v, p_image, p_sequenceArray,
     l_dx = p_dx
     l_dy = p_dy
     l_animationBehavior = p_animationBehavior
-    LeftToRightImageAnimation__init_3(this_v, l_image, l_sequenceArray, l_animationBehavior)
-    if (jexc != 0)
-        return 0
-    ok
-    AdjustedLeftToRightImageAnimation__initFields(this_v)
-    jm_init_2__hII(this_v, l_dx, l_dy)
-    if (jexc != 0)
-        return 0
-    ok
+        LeftToRightImageAnimation__init_3(this_v, l_image, l_sequenceArray, l_animationBehavior)
+        if (jexc != 0)
+            return 0
+        ok
+        AdjustedLeftToRightImageAnimation__initFields(this_v)
+        jm_init_2__hII(this_v, l_dx, l_dy)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func AdjustedLeftToRightImageAnimation__new_5 p_image, p_sequenceArray, p_dx, p_dy, p_animationBehavior
@@ -65,21 +65,21 @@ func AdjustedLeftToRightImageAnimation__m_init_2__pII this_v, p_dx, p_dy
     l_dy = 0
     l_dx = p_dx
     l_dy = p_dy
-    AdjustedLeftToRightImageAnimation__uset_dx(this_v, l_dx)
-    AdjustedLeftToRightImageAnimation__uset_dy(this_v, l_dy)
+        AdjustedLeftToRightImageAnimation__uset_dx(this_v, l_dx)
+        AdjustedLeftToRightImageAnimation__uset_dy(this_v, l_dy)
     return 0
     return 0
-func AdjustedLeftToRightImageAnimation__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
+func AdjustedLeftToRightImageAnimation__m_paintXY_3__pOII__xGraphics_int_int this_v, p_graphics, p_x, p_y
     l_graphics = 0
     l_x = 0
     l_y = 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    LeftToRightImageAnimation__m_paintXY_3__hOII(this_v, l_graphics, ji((l_x + AdjustedLeftToRightImageAnimation__uget_dx(this_v))), ji((l_y + AdjustedLeftToRightImageAnimation__uget_dy(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        LeftToRightImageAnimation__m_paintXY_3__hOII__xGraphics_int_int(this_v, l_graphics, ji((l_x + AdjustedLeftToRightImageAnimation__uget_dx(this_v))), ji((l_y + AdjustedLeftToRightImageAnimation__uget_dy(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

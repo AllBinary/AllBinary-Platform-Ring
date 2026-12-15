@@ -39,14 +39,14 @@ func DropWeaponSound__initFields this_v
     return 0
     return 0
 func DropWeaponSound__init_0 this_v
-    CompositeSound__init_1(this_v, jr_str(jr_lit("jls_b5dc2d514f7cb4f5")))
-    if (jexc != 0)
-        return 0
-    ok
-    DropWeaponSound__initFields(this_v)
+        CompositeSound__init_1(this_v, jr_str(jr_lit("jls_b5dc2d514f7cb4f5")))
+        if (jexc != 0)
+            return 0
+        ok
+        DropWeaponSound__initFields(this_v)
     return 0
     return 0
-func DropWeaponSound__new_0
+func DropWeaponSound__new_0 
     this_v = 0
     DropWeaponSound__clinit()
     this_v = jnew(jcid_DropWeaponSound, jsize_DropWeaponSound)
@@ -58,7 +58,7 @@ func DropWeaponSound__new_0
     return 0
 func DropWeaponSound__s_getInstance_0
     DropWeaponSound__clinit()
-    return DropWeaponSound__sget_soundInterface()
+        return DropWeaponSound__sget_soundInterface()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

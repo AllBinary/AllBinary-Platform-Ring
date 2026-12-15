@@ -63,7 +63,7 @@ func DemoGameMidletStateFactory__init_0 this_v
     DemoGameMidletStateFactory__initFields(this_v)
     return 0
     return 0
-func DemoGameMidletStateFactory__new_0
+func DemoGameMidletStateFactory__new_0 
     this_v = 0
     DemoGameMidletStateFactory__clinit()
     this_v = jnew(jcid_DemoGameMidletStateFactory, jsize_DemoGameMidletStateFactory)
@@ -75,7 +75,7 @@ func DemoGameMidletStateFactory__new_0
     return 0
 func DemoGameMidletStateFactory__s_getInstance_0
     DemoGameMidletStateFactory__clinit()
-    return DemoGameMidletStateFactory__sget_STATE()
+        return DemoGameMidletStateFactory__sget_STATE()
     return 0
     return 0
 

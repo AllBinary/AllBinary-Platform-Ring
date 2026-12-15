@@ -45,7 +45,7 @@ func NullXmlRpcHandler__init_0 this_v
     ok
     return NullXmlRpcHandler__initFields(this_v)
     return 0
-func NullXmlRpcHandler__new_0
+func NullXmlRpcHandler__new_0 
     this_v = 0
     NullXmlRpcHandler__clinit()
     this_v = jnew(jcid_NullXmlRpcHandler, jsize_NullXmlRpcHandler)
@@ -55,12 +55,12 @@ func NullXmlRpcHandler__new_0
     ok
     return this_v
     return 0
-func NullXmlRpcHandler__m_execute_2__pSO this_v, p_method, p_params
+func NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList this_v, p_method, p_params
     l_method = 0
     l_params = 0
     l_method = p_method
     l_params = p_params
-    return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+        return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
     return 0
     return 0
 

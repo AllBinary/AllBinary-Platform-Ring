@@ -51,7 +51,7 @@ func HealthResources__init_0 this_v
     HealthResources__initFields(this_v)
     return 0
     return 0
-func HealthResources__new_0
+func HealthResources__new_0 
     this_v = 0
     HealthResources__clinit()
     this_v = jnew(jcid_HealthResources, jsize_HealthResources)
@@ -63,7 +63,7 @@ func HealthResources__new_0
     return 0
 func HealthResources__s_getInstance_0
     HealthResources__clinit()
-    return HealthResources__sget_SINGLETON()
+        return HealthResources__sget_SINGLETON()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

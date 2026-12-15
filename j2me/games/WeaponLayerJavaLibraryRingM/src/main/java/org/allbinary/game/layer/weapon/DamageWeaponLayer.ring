@@ -50,15 +50,15 @@ func DamageWeaponLayer__init_11 this_v, p_name, p_remoteInfo, p_movement, p_anim
     l_actorSessionId = p_actorSessionId
     l_id = p_id
     l_multiPlayerType = p_multiPlayerType
-    WeaponLayer__init_8(this_v, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    DamageWeaponLayer__initFields(this_v)
-    jm_setCollidableInferface_1__hO(this_v, CollidableDamageWeaponBehavior__new_1(1))
-    if (jexc != 0)
-        return 0
-    ok
+        WeaponLayer__init_8(this_v, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        DamageWeaponLayer__initFields(this_v)
+        jm_setCollidableInferface_1__hO__xCollidableDamageWeaponBehavior(this_v, CollidableDamageWeaponBehavior__new_1(1))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func DamageWeaponLayer__new_11 p_name, p_remoteInfo, p_movement, p_animationInterface, p_destroyedAnimationInterface, p_rectangle, p_viewPosition, p_username, p_actorSessionId, p_id, p_multiPlayerType

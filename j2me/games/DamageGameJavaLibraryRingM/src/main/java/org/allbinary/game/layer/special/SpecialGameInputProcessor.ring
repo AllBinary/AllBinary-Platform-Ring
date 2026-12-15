@@ -36,7 +36,7 @@ func SpecialGameInputProcessor__init_1 this_v, p_collidableDestroyableDamageable
         return 0
     ok
     SpecialGameInputProcessor__initFields(this_v)
-    SpecialGameInputProcessor__uset_collidableDestroyableDamageableLayer(this_v, l_collidableDestroyableDamageableLayer)
+        SpecialGameInputProcessor__uset_collidableDestroyableDamageableLayer(this_v, l_collidableDestroyableDamageableLayer)
     return 0
     return 0
 func SpecialGameInputProcessor__new_1 p_collidableDestroyableDamageableLayer

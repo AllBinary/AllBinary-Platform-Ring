@@ -40,7 +40,7 @@ func MotionEventCircularPool__s_createPool_1__pI p_id
     l_id = 0
     MotionEventCircularPool__clinit()
     l_id = p_id
-    return MotionEventCircularPool__new_1(l_id)
+        return MotionEventCircularPool__new_1(l_id)
     return 0
     return 0
 func MotionEventCircularPool__init_1 this_v, p_id
@@ -51,10 +51,10 @@ func MotionEventCircularPool__init_1 this_v, p_id
         return 0
     ok
     MotionEventCircularPool__initFields(this_v)
-    jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(this_v), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this_v), l_id))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory(MotionEventCircularPool__uget_eventPool(this_v), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this_v), l_id))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func MotionEventCircularPool__new_1 p_id
@@ -67,10 +67,10 @@ func MotionEventCircularPool__new_1 p_id
     ok
     return this_v
     return 0
-func MotionEventCircularPool__m_getInstance_1__pO this_v, p_motionGestureInput
+func MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput this_v, p_motionGestureInput
     l_motionGestureInput = 0
     l_motionGestureInput = p_motionGestureInput
-    return jm_getInstance_1__hI(MotionEventCircularPool__uget_eventPool(this_v), ji((jm_getId_0(l_motionGestureInput) - MotionEventCircularPool__uget_MIN(this_v))))
+        return jm_getInstance_1__hI(MotionEventCircularPool__uget_eventPool(this_v), ji((jm_getId_0(l_motionGestureInput) - MotionEventCircularPool__uget_MIN(this_v))))
     return 0
     return 0
 

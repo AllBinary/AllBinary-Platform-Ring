@@ -95,7 +95,7 @@ func OperatingSystems__init_0 this_v
     OperatingSystems__initFields(this_v)
     return 0
     return 0
-func OperatingSystems__new_0
+func OperatingSystems__new_0 
     this_v = 0
     OperatingSystems__clinit()
     this_v = jnew(jcid_OperatingSystems, jsize_OperatingSystems)
@@ -106,18 +106,18 @@ func OperatingSystems__new_0
     return this_v
     return 0
 func OperatingSystems__m_isUnknownSpecificOSAllowed_0 this_v
-    return OperatingSystems__uget_unknownSpecificOSAllowed(this_v)
+        return OperatingSystems__uget_unknownSpecificOSAllowed(this_v)
     return 0
     return 0
 func OperatingSystems__m_setUnknownSpecificOSAllowed_1__pZ this_v, p_aUnknownSpecificOSAllowed
     l_aUnknownSpecificOSAllowed = 0
     l_aUnknownSpecificOSAllowed = p_aUnknownSpecificOSAllowed
-    OperatingSystems__uset_unknownSpecificOSAllowed(this_v, l_aUnknownSpecificOSAllowed)
+        OperatingSystems__uset_unknownSpecificOSAllowed(this_v, l_aUnknownSpecificOSAllowed)
     return 0
     return 0
 func OperatingSystems__s_getInstance_0
     OperatingSystems__clinit()
-    return OperatingSystems__sget_instance()
+        return OperatingSystems__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -66,7 +66,7 @@ func LayerPlacementTypeFactory__init_0 this_v
     ok
     return LayerPlacementTypeFactory__initFields(this_v)
     return 0
-func LayerPlacementTypeFactory__new_0
+func LayerPlacementTypeFactory__new_0 
     this_v = 0
     LayerPlacementTypeFactory__clinit()
     this_v = jnew(jcid_LayerPlacementTypeFactory, jsize_LayerPlacementTypeFactory)
@@ -78,7 +78,7 @@ func LayerPlacementTypeFactory__new_0
     return 0
 func LayerPlacementTypeFactory__s_getInstance_0
     LayerPlacementTypeFactory__clinit()
-    return LayerPlacementTypeFactory__sget_instance()
+        return LayerPlacementTypeFactory__sget_instance()
     return 0
     return 0
 

@@ -35,7 +35,7 @@ func WeaponLayerCircularPool__init_0 this_v
     WeaponLayerCircularPool__initFields(this_v)
     return 0
     return 0
-func WeaponLayerCircularPool__new_0
+func WeaponLayerCircularPool__new_0 
     this_v = 0
     WeaponLayerCircularPool__clinit()
     this_v = jnew(jcid_WeaponLayerCircularPool, jsize_WeaponLayerCircularPool)
@@ -45,7 +45,7 @@ func WeaponLayerCircularPool__new_0
     ok
     return this_v
     return 0
-func WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO this_v, p_sourceLayerInterface, p_x, p_y, p_z, p_angle, p_otherAngle, p_weaponProperties, p_scoreable
+func WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface this_v, p_sourceLayerInterface, p_x, p_y, p_z, p_angle, p_otherAngle, p_weaponProperties, p_scoreable
     l_sourceLayerInterface = 0
     l_x = 0
     l_y = 0
@@ -63,19 +63,19 @@ func WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO this_v, p_so
     l_otherAngle = p_otherAngle
     l_weaponProperties = p_weaponProperties
     l_scoreable = p_scoreable
-    l_weaponLayer = AllBinaryLayerCircularPool__m_getNextInstance_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_initXYZ_3__hIII(l_weaponLayer, l_x, l_y, l_z)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_5__hOIIOO(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_weaponLayer
+        l_weaponLayer = AllBinaryLayerCircularPool__m_getNextInstance_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_initXYZ_3__hIII(l_weaponLayer, l_x, l_y, l_z)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_weaponLayer
     return 0
     return 0
 

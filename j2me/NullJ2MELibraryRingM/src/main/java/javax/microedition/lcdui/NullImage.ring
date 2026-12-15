@@ -56,7 +56,7 @@ func NullImage__init_0 this_v
     ok
     return NullImage__initFields(this_v)
     return 0
-func NullImage__new_0
+func NullImage__new_0 
     this_v = 0
     NullImage__clinit()
     this_v = jnew(jcid_NullImage, jsize_NullImage)

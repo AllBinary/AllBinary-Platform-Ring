@@ -40,7 +40,7 @@ func TrackingEventHandler__initFields this_v
     return 0
 func TrackingEventHandler__s_getInstance_0
     TrackingEventHandler__clinit()
-    return TrackingEventHandler__sget_instance()
+        return TrackingEventHandler__sget_instance()
     return 0
     return 0
 func TrackingEventHandler__init_0 this_v
@@ -51,7 +51,7 @@ func TrackingEventHandler__init_0 this_v
     TrackingEventHandler__initFields(this_v)
     return 0
     return 0
-func TrackingEventHandler__new_0
+func TrackingEventHandler__new_0 
     this_v = 0
     TrackingEventHandler__clinit()
     this_v = jnew(jcid_TrackingEventHandler, jsize_TrackingEventHandler)
@@ -61,17 +61,17 @@ func TrackingEventHandler__new_0
     ok
     return this_v
     return 0
-func TrackingEventHandler__m_process_2__pOO this_v, p_eventObject, p_eventListenerInterface
+func TrackingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface this_v, p_eventObject, p_eventListenerInterface
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_trackingEventListenerInterface = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    l_trackingEventListenerInterface = l_eventListenerInterface
-    jm_onMovement_1__hO(l_trackingEventListenerInterface, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        l_trackingEventListenerInterface = l_eventListenerInterface
+        jm_onMovement_1__hO__xTrackingEvent(l_trackingEventListenerInterface, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

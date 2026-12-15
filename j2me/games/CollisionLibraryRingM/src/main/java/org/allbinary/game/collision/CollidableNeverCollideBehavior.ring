@@ -30,11 +30,11 @@ func CollidableNeverCollideBehavior__initFields this_v
 func CollidableNeverCollideBehavior__init_1 this_v, p_isCollidable
     l_isCollidable = 0
     l_isCollidable = p_isCollidable
-    CollidableBaseBehavior__init_1(this_v, l_isCollidable)
-    if (jexc != 0)
-        return 0
-    ok
-    CollidableNeverCollideBehavior__initFields(this_v)
+        CollidableBaseBehavior__init_1(this_v, l_isCollidable)
+        if (jexc != 0)
+            return 0
+        ok
+        CollidableNeverCollideBehavior__initFields(this_v)
     return 0
     return 0
 func CollidableNeverCollideBehavior__new_1 p_isCollidable
@@ -47,34 +47,34 @@ func CollidableNeverCollideBehavior__new_1 p_isCollidable
     ok
     return this_v
     return 0
-func CollidableNeverCollideBehavior__m_isCollision_2__pOO this_v, p_ownerLayer, p_allbinaryCollidableLayer
+func CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer this_v, p_ownerLayer, p_allbinaryCollidableLayer
+    l_ownerLayer = 0
+    l_allbinaryCollidableLayer = 0
+    l_ownerLayer = p_ownerLayer
+    l_allbinaryCollidableLayer = p_allbinaryCollidableLayer
+        return 0
+    return 0
+    return 0
+func CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer this_v, p_ownerLayer, p_allbinaryCollidableLayer
     l_ownerLayer = 0
     l_allbinaryCollidableLayer = 0
     l_ownerLayer = p_ownerLayer
     l_allbinaryCollidableLayer = p_allbinaryCollidableLayer
     return 0
     return 0
-    return 0
-func CollidableNeverCollideBehavior__m_collide_2__pOO this_v, p_ownerLayer, p_allbinaryCollidableLayer
-    l_ownerLayer = 0
-    l_allbinaryCollidableLayer = 0
-    l_ownerLayer = p_ownerLayer
-    l_allbinaryCollidableLayer = p_allbinaryCollidableLayer
-    return 0
-    return 0
-func CollidableNeverCollideBehavior__m_collideInterface_2__pOO this_v, p_ownerLayer, p_collidableInterfaceCompositeInterface
+func CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface this_v, p_ownerLayer, p_collidableInterfaceCompositeInterface
     l_ownerLayer = 0
     l_collidableInterfaceCompositeInterface = 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
     return 0
     return 0
-func CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO this_v, p_ownerLayer, p_collidableInterfaceCompositeInterface
+func CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface this_v, p_ownerLayer, p_collidableInterfaceCompositeInterface
     l_ownerLayer = 0
     l_collidableInterfaceCompositeInterface = 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
-    return 0
+        return 0
     return 0
     return 0
 

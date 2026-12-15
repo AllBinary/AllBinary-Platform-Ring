@@ -34,7 +34,7 @@ func GameLayerBehavior__init_0 this_v
     ok
     return GameLayerBehavior__initFields(this_v)
     return 0
-func GameLayerBehavior__new_0
+func GameLayerBehavior__new_0 
     this_v = 0
     GameLayerBehavior__clinit()
     this_v = jnew(jcid_GameLayerBehavior, jsize_GameLayerBehavior)

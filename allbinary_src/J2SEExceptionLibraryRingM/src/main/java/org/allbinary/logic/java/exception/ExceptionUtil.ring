@@ -56,7 +56,7 @@ func ExceptionUtil__initFields this_v
     return 0
 func ExceptionUtil__s_getInstance_0
     ExceptionUtil__clinit()
-    return ExceptionUtil__sget_instance()
+        return ExceptionUtil__sget_instance()
     return 0
     return 0
 func ExceptionUtil__init_0 this_v
@@ -67,7 +67,7 @@ func ExceptionUtil__init_0 this_v
     ExceptionUtil__initFields(this_v)
     return 0
     return 0
-func ExceptionUtil__new_0
+func ExceptionUtil__new_0 
     this_v = 0
     ExceptionUtil__clinit()
     this_v = jnew(jcid_ExceptionUtil, jsize_ExceptionUtil)
@@ -77,32 +77,32 @@ func ExceptionUtil__new_0
     ok
     return this_v
     return 0
-func ExceptionUtil__m_getStackTrace_1__pO this_v, p_e
+func ExceptionUtil__m_getStackTrace_1__pO__xThrowable this_v, p_e
     l_e = 0
     l_byteArrayOutputStream = 0
     l_printStream = 0
     l_output = 0
     l_e = p_e
-    if ((l_e != 0) != 0)
-        l_byteArrayOutputStream = ByteArrayOutputStream__new_0()
-        if (jexc != 0)
-            return 0
+        if ((l_e != 0) != 0)
+            l_byteArrayOutputStream = ByteArrayOutputStream__new_0()
+            if (jexc != 0)
+                return 0
+            ok
+            l_printStream = PrintStream__new_1(l_byteArrayOutputStream)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_printStackTrace_1__hO__xPrintStream(l_e, l_printStream)
+            if (jexc != 0)
+                return 0
+            ok
+            l_output = jm_toString_0(l_byteArrayOutputStream)
+            if (jexc != 0)
+                return 0
+            ok
+            return jr_newString1(l_output)
         ok
-        l_printStream = PrintStream__new_1(l_byteArrayOutputStream)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_printStackTrace_1__hO(l_e, l_printStream)
-        if (jexc != 0)
-            return 0
-        ok
-        l_output = jm_toString_0(l_byteArrayOutputStream)
-        if (jexc != 0)
-            return 0
-        ok
-        return jr_newString1(l_output)
-    ok
-    return ExceptionUtil__uget_NONE(this_v)
+        return ExceptionUtil__uget_NONE(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

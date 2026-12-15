@@ -45,7 +45,7 @@ func ResizableListenerHandler__init_0 this_v
     ok
     return ResizableListenerHandler__initFields(this_v)
     return 0
-func ResizableListenerHandler__new_0
+func ResizableListenerHandler__new_0 
     this_v = 0
     ResizableListenerHandler__clinit()
     this_v = jnew(jcid_ResizableListenerHandler, jsize_ResizableListenerHandler)
@@ -57,10 +57,10 @@ func ResizableListenerHandler__new_0
     return 0
 func ResizableListenerHandler__s_getInstance_0
     ResizableListenerHandler__clinit()
-    return ResizableListenerHandler__sget_instance()
+        return ResizableListenerHandler__sget_instance()
     return 0
     return 0
-func ResizableListenerHandler__m_setListener_1__pO this_v, p_resizableListenerInterface
+func ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface this_v, p_resizableListenerInterface
     l_resizableListenerInterface = 0
     l_resizableListenerInterface = p_resizableListenerInterface
     return 0

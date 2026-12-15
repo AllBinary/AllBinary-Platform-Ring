@@ -46,7 +46,7 @@ func GameMidletEventHandler__init_0 this_v
     GameMidletEventHandler__initFields(this_v)
     return 0
     return 0
-func GameMidletEventHandler__new_0
+func GameMidletEventHandler__new_0 
     this_v = 0
     GameMidletEventHandler__clinit()
     this_v = jnew(jcid_GameMidletEventHandler, jsize_GameMidletEventHandler)
@@ -58,20 +58,20 @@ func GameMidletEventHandler__new_0
     return 0
 func GameMidletEventHandler__s_getInstance_0
     GameMidletEventHandler__clinit()
-    return GameMidletEventHandler__sget_gameKeyEventHandler()
+        return GameMidletEventHandler__sget_gameKeyEventHandler()
     return 0
     return 0
-func GameMidletEventHandler__m_process_2__pOO this_v, p_eventObject, p_eventListenerInterface
+func GameMidletEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface this_v, p_eventObject, p_eventListenerInterface
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_gameMidletEventListener = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    l_gameMidletEventListener = l_eventListenerInterface
-    jm_onGameEnd_1__hO(l_gameMidletEventListener, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        l_gameMidletEventListener = l_eventListenerInterface
+        jm_onGameEnd_1__hO__xAllBinaryEventObject(l_gameMidletEventListener, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

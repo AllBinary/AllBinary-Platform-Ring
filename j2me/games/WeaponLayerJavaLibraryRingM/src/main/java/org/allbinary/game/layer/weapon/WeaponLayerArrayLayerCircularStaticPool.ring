@@ -66,7 +66,7 @@ func WeaponLayerArrayLayerCircularStaticPool__init_0 this_v
     ok
     return WeaponLayerArrayLayerCircularStaticPool__initFields(this_v)
     return 0
-func WeaponLayerArrayLayerCircularStaticPool__new_0
+func WeaponLayerArrayLayerCircularStaticPool__new_0 
     this_v = 0
     WeaponLayerArrayLayerCircularStaticPool__clinit()
     this_v = jnew(jcid_WeaponLayerArrayLayerCircularStaticPool, jsize_WeaponLayerArrayLayerCircularStaticPool)
@@ -78,72 +78,72 @@ func WeaponLayerArrayLayerCircularStaticPool__new_0
     return 0
 func WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0
     WeaponLayerArrayLayerCircularStaticPool__clinit()
-    return WeaponLayerArrayLayerCircularStaticPool__sget_instance()
+        return WeaponLayerArrayLayerCircularStaticPool__sget_instance()
     return 0
     return 0
 func WeaponLayerArrayLayerCircularStaticPool__m_init_0 this_v
     l_index = 0
-    jfirst_N72117 = 0
-    l_index = 0
-    jfirst_N72117 = 1
-    while 1
-        if (not (jfirst_N72117 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N72117 = 0
-        if (not ((l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this_v)) != 0))
-            exit
-        ok
-        jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this_v), l_index, jr_newArray(1))
+    jfirst_N72132 = 0
+        l_index = 0
+        jfirst_N72132 = 1
+        while 1
+            if (not (jfirst_N72132 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N72132 = 0
+            if (not ((l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this_v)) != 0))
+                exit
+            ok
+            jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this_v), l_index, jr_newArray(1))
+            if (jexc != 0)
+                exit
+            ok
+            jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_TWO_WEAPONLAYER_ARRAY(this_v), l_index, jr_newArray(2))
+            if (jexc != 0)
+                exit
+            ok
+            jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_THREE_WEAPONLAYER_ARRAY(this_v), l_index, jr_newArray(3))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_TWO_WEAPONLAYER_ARRAY(this_v), l_index, jr_newArray(2))
-        if (jexc != 0)
-            exit
-        ok
-        jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_THREE_WEAPONLAYER_ARRAY(this_v), l_index, jr_newArray(3))
-        if (jexc != 0)
-            exit
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    WeaponLayerArrayLayerCircularStaticPool__uset_WEAPONLAYER_ARRAY(this_v, WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this_v))
-    WeaponLayerArrayLayerCircularStaticPool__uset_TWO_WEAPONLAYER_ARRAY(this_v, WeaponLayerArrayLayerCircularStaticPool__uget_TWO_WEAPONLAYER_ARRAY(this_v))
-    WeaponLayerArrayLayerCircularStaticPool__uset_THREE_WEAPONLAYER_ARRAY(this_v, WeaponLayerArrayLayerCircularStaticPool__uget_THREE_WEAPONLAYER_ARRAY(this_v))
+        WeaponLayerArrayLayerCircularStaticPool__uset_WEAPONLAYER_ARRAY(this_v, WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this_v))
+        WeaponLayerArrayLayerCircularStaticPool__uset_TWO_WEAPONLAYER_ARRAY(this_v, WeaponLayerArrayLayerCircularStaticPool__uget_TWO_WEAPONLAYER_ARRAY(this_v))
+        WeaponLayerArrayLayerCircularStaticPool__uset_THREE_WEAPONLAYER_ARRAY(this_v, WeaponLayerArrayLayerCircularStaticPool__uget_THREE_WEAPONLAYER_ARRAY(this_v))
     return 0
     return 0
 func WeaponLayerArrayLayerCircularStaticPool__m_getWeaponLayerArrays_1__pI this_v, p_size
     l_size = 0
     l_size = p_size
-    if ((l_size = 1) != 0)
-        return WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this_v)
-    but ((l_size = 2) != 0)
-        return WeaponLayerArrayLayerCircularStaticPool__uget_TWO_WEAPONLAYER_ARRAY(this_v)
-    but ((l_size = 3) != 0)
-        return WeaponLayerArrayLayerCircularStaticPool__uget_THREE_WEAPONLAYER_ARRAY(this_v)
-    ok
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        if ((l_size = 1) != 0)
+            return WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this_v)
+        but ((l_size = 2) != 0)
+            return WeaponLayerArrayLayerCircularStaticPool__uget_TWO_WEAPONLAYER_ARRAY(this_v)
+        but ((l_size = 3) != 0)
+            return WeaponLayerArrayLayerCircularStaticPool__uget_THREE_WEAPONLAYER_ARRAY(this_v)
+        ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func WeaponLayerArrayLayerCircularStaticPool__m_getInstanceArray_1__pI this_v, p_size
     l_size = 0
     l_weaponLayerArray = 0
     l_size = p_size
-    l_weaponLayerArray = jr_aget(jm_getWeaponLayerArrays_1__hI(this_v, l_size), jm_getIndex_0(WeaponLayerArrayLayerCircularStaticPool__uget_circularIndexUtil(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_next_0(WeaponLayerArrayLayerCircularStaticPool__uget_circularIndexUtil(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return l_weaponLayerArray
+        l_weaponLayerArray = jr_aget(jm_getWeaponLayerArrays_1__hI(this_v, l_size), jm_getIndex_0(WeaponLayerArrayLayerCircularStaticPool__uget_circularIndexUtil(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_next_0(WeaponLayerArrayLayerCircularStaticPool__uget_circularIndexUtil(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        return l_weaponLayerArray
     return 0
     return 0
 

@@ -54,7 +54,7 @@ func TouchButton__s_createButton_6__pOOOOII p_touchButtonInput, p_touchButtonRes
     l_cellPosition = p_cellPosition
     l_xBorder = p_xBorder
     l_yBorder = p_yBorder
-    return TouchButton__new_7(l_touchButtonInput, jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(l_touchButtonResource)), 0), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_HINT(l_touchButtonResource)), 0), l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder)
+        return TouchButton__new_7(l_touchButtonInput, jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(l_touchButtonResource)), 0), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_HINT(l_touchButtonResource)), 0), l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder)
     return 0
     return 0
 func TouchButton__init_7 this_v, p_touchButtonInput, p_animationInterface, p_hintAnimationInterface, p_rawRectangle, p_cellPosition, p_xBorder, p_yBorder
@@ -77,21 +77,21 @@ func TouchButton__init_7 this_v, p_touchButtonInput, p_animationInterface, p_hin
         return 0
     ok
     TouchButton__initFields(this_v)
-    TouchButton__uset_touchButtonInput(this_v, l_touchButtonInput)
-    TouchButton__uset_animationInterface(this_v, l_animationInterface)
-    TouchButton__uset_hintAnimationInterface(this_v, l_hintAnimationInterface)
-    TouchButton__uset_rawRectangle(this_v, l_rawRectangle)
-    TouchButton__uset_cellPositionP(this_v, l_cellPosition)
-    TouchButton__uset_xBorder(this_v, l_xBorder)
-    TouchButton__uset_yBorder(this_v, l_yBorder)
-    jm_updateRectangle_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(TouchButton__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_e7d3c9212ebe9985"))), jm_toString_0(this_v))), this_v, jgetf_CONSTRUCTOR(TouchButton__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        TouchButton__uset_touchButtonInput(this_v, l_touchButtonInput)
+        TouchButton__uset_animationInterface(this_v, l_animationInterface)
+        TouchButton__uset_hintAnimationInterface(this_v, l_hintAnimationInterface)
+        TouchButton__uset_rawRectangle(this_v, l_rawRectangle)
+        TouchButton__uset_cellPositionP(this_v, l_cellPosition)
+        TouchButton__uset_xBorder(this_v, l_xBorder)
+        TouchButton__uset_yBorder(this_v, l_yBorder)
+        jm_updateRectangle_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(TouchButton__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_e7d3c9212ebe9985"))), jm_toString_0(this_v))), this_v, jgetf_CONSTRUCTOR(TouchButton__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TouchButton__new_7 p_touchButtonInput, p_animationInterface, p_hintAnimationInterface, p_rawRectangle, p_cellPosition, p_xBorder, p_yBorder
@@ -104,22 +104,22 @@ func TouchButton__new_7 p_touchButtonInput, p_animationInterface, p_hintAnimatio
     ok
     return this_v
     return 0
-func TouchButton__m_paintHint_1__pO this_v, p_graphics
+func TouchButton__m_paintHint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paintXY_3__hOII(TouchButton__uget_hintAnimationInterface(this_v), l_graphics, TouchButton__uget_animationX(this_v), TouchButton__uget_hintAnimationY(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paintXY_3__hOII__xGraphics_int_int(TouchButton__uget_hintAnimationInterface(this_v), l_graphics, TouchButton__uget_animationX(this_v), TouchButton__uget_hintAnimationY(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func TouchButton__m_paint_1__pO this_v, p_graphics
+func TouchButton__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paintXY_3__hOII(TouchButton__uget_animationInterface(this_v), l_graphics, TouchButton__uget_animationX(this_v), TouchButton__uget_animationY(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_paintXY_3__hOII__xGraphics_int_int(TouchButton__uget_animationInterface(this_v), l_graphics, TouchButton__uget_animationX(this_v), TouchButton__uget_animationY(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TouchButton__m_updateRectangle_0 this_v
@@ -128,107 +128,107 @@ func TouchButton__m_updateRectangle_0 this_v
     l_y = 0
     l_point = 0
     l_e = 0
-    while 1
-        l_pointFactory = PointFactory__s_getInstance_0()
-        if (jexc != 0)
+        while 1
+            l_pointFactory = PointFactory__s_getInstance_0()
+            if (jexc != 0)
+                exit
+            ok
+            l_x = ji(jr_imul(jm_getWidth_0(TouchButton__uget_rawRectangle(this_v)), jm_getColumn_0(TouchButton__uget_cellPositionP(this_v))))
+            if (jexc != 0)
+                exit
+            ok
+            l_y = ji(jr_imul(jm_getHeight_0(TouchButton__uget_rawRectangle(this_v)), jm_getRow_0(TouchButton__uget_cellPositionP(this_v))))
+            if (jexc != 0)
+                exit
+            ok
+            TouchButton__uset_rectangleP(this_v, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, ji((l_x + TouchButton__uget_xBorder(this_v))), ji((l_y + TouchButton__uget_yBorder(this_v)))), jm_getWidth_0(TouchButton__uget_rawRectangle(this_v)), jm_getHeight_0(TouchButton__uget_rawRectangle(this_v))))
+            if (jexc != 0)
+                exit
+            ok
+            l_point = jm_getPoint_0(TouchButton__uget_rectangleP(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            TouchButton__uset_animationX(this_v, jm_getX_0(l_point))
+            if (jexc != 0)
+                exit
+            ok
+            TouchButton__uset_animationY(this_v, jm_getY_0(l_point))
+            if (jexc != 0)
+                exit
+            ok
+            TouchButton__uset_hintAnimationY(this_v, ji((TouchButton__uget_animationY(this_v) - 32)))
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(TouchButton__uget_logUtil(this_v), jgetf_EXCEPTION(TouchButton__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_fe19d3efba193b9e")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        l_x = ji(jr_imul(jm_getWidth_0(TouchButton__uget_rawRectangle(this_v)), jm_getColumn_0(TouchButton__uget_cellPositionP(this_v))))
-        if (jexc != 0)
-            exit
-        ok
-        l_y = ji(jr_imul(jm_getHeight_0(TouchButton__uget_rawRectangle(this_v)), jm_getRow_0(TouchButton__uget_cellPositionP(this_v))))
-        if (jexc != 0)
-            exit
-        ok
-        TouchButton__uset_rectangleP(this_v, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, ji((l_x + TouchButton__uget_xBorder(this_v))), ji((l_y + TouchButton__uget_yBorder(this_v)))), jm_getWidth_0(TouchButton__uget_rawRectangle(this_v)), jm_getHeight_0(TouchButton__uget_rawRectangle(this_v))))
-        if (jexc != 0)
-            exit
-        ok
-        l_point = jm_getPoint_0(TouchButton__uget_rectangleP(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        TouchButton__uset_animationX(this_v, jm_getX_0(l_point))
-        if (jexc != 0)
-            exit
-        ok
-        TouchButton__uset_animationY(this_v, jm_getY_0(l_point))
-        if (jexc != 0)
-            exit
-        ok
-        TouchButton__uset_hintAnimationY(this_v, ji((TouchButton__uget_animationY(this_v) - 32)))
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(TouchButton__uget_logUtil(this_v), jgetf_EXCEPTION(TouchButton__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_fe19d3efba193b9e")), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func TouchButton__m_getCellPosition_0 this_v
-    return TouchButton__uget_cellPositionP(this_v)
+        return TouchButton__uget_cellPositionP(this_v)
     return 0
     return 0
 func TouchButton__m_getRectangle_0 this_v
-    return TouchButton__uget_rectangleP(this_v)
+        return TouchButton__uget_rectangleP(this_v)
     return 0
     return 0
 func TouchButton__m_getTouchButtonInput_0 this_v
-    return TouchButton__uget_touchButtonInput(this_v)
+        return TouchButton__uget_touchButtonInput(this_v)
     return 0
     return 0
 func TouchButton__m_toString_0 this_v
     l_stringBuffer = 0
     l_stringUtil = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_stringUtil = StringUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5ec132c2d47bae1d")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, jm_getRectangle_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_9e01a3a2254679a4")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, TouchButton__uget_cellPositionP(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4d1c99e4099b85af")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, TouchButton__uget_xBorder(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1a723779e9c5a21e")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, TouchButton__uget_yBorder(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_stringUtil = StringUtil__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5ec132c2d47bae1d")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, jm_getRectangle_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_9e01a3a2254679a4")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, TouchButton__uget_cellPositionP(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4d1c99e4099b85af")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, TouchButton__uget_xBorder(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1a723779e9c5a21e")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, TouchButton__uget_yBorder(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

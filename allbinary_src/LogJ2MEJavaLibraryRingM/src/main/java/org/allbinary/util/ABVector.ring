@@ -34,7 +34,7 @@ func ABVector__init_0 this_v
     ok
     return ABVector__initFields(this_v)
     return 0
-func ABVector__new_0
+func ABVector__new_0 
     this_v = 0
     ABVector__clinit()
     this_v = jnew(jcid_ABVector, jsize_ABVector)

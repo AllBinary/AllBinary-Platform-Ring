@@ -54,7 +54,7 @@ func PartnerIdentifierFileUtil__init_0 this_v
     ok
     return PartnerIdentifierFileUtil__initFields(this_v)
     return 0
-func PartnerIdentifierFileUtil__new_0
+func PartnerIdentifierFileUtil__new_0 
     this_v = 0
     PartnerIdentifierFileUtil__clinit()
     this_v = jnew(jcid_PartnerIdentifierFileUtil, jsize_PartnerIdentifierFileUtil)
@@ -66,7 +66,7 @@ func PartnerIdentifierFileUtil__new_0
     return 0
 func PartnerIdentifierFileUtil__s_getInstance_0
     PartnerIdentifierFileUtil__clinit()
-    return PartnerIdentifierFileUtil__sget_instance()
+        return PartnerIdentifierFileUtil__sget_instance()
     return 0
     return 0
 func PartnerIdentifierFileUtil__m_get_0 this_v
@@ -78,60 +78,60 @@ func PartnerIdentifierFileUtil__m_get_0 this_v
     l_partnerString = 0
     l_e = 0
     l_commonStrings = 0
-    while 1
-        l_resourceUtil = ResourceUtil__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        l_inputStream = jm_getResourceAsStream_1__hS(l_resourceUtil, PartnerIdentifierFileUtil__uget_FILE_NAME(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        l_inputStreamReader = InputStreamReader__new_1(l_inputStream)
-        if (jexc != 0)
-            exit
-        ok
-        l_chars = jr_newArray(30)
-        if (jexc != 0)
-            exit
-        ok
-        l_size = jm_read_1__hA(l_inputStreamReader, l_chars)
-        if (jexc != 0)
-            exit
-        ok
-        l_partnerString = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-        if (jexc != 0)
-            exit
-        ok
-        if ((l_size > 0) != 0)
-            l_partnerString = jr_newString3(l_chars, 0, l_size)
+        while 1
+            l_resourceUtil = ResourceUtil__s_getInstance_0()
             if (jexc != 0)
                 exit
             ok
-        ok
-        jm_close_0(l_inputStreamReader)
-        if (jexc != 0)
+            l_inputStream = jm_getResourceAsStream_1__hS(l_resourceUtil, PartnerIdentifierFileUtil__uget_FILE_NAME(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            l_inputStreamReader = InputStreamReader__new_1(l_inputStream)
+            if (jexc != 0)
+                exit
+            ok
+            l_chars = jr_newArray(30)
+            if (jexc != 0)
+                exit
+            ok
+            l_size = jm_read_1__hA(l_inputStreamReader, l_chars)
+            if (jexc != 0)
+                exit
+            ok
+            l_partnerString = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_size > 0) != 0)
+                l_partnerString = jr_newString3(l_chars, 0, l_size)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            jm_close_0(l_inputStreamReader)
+            if (jexc != 0)
+                exit
+            ok
+            return l_partnerString
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(PartnerIdentifierFileUtil__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_GET(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            return jgetf_NULL_STRING(StringUtil__s_getInstance_0())
         ok
-        return l_partnerString
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(PartnerIdentifierFileUtil__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_GET(l_commonStrings), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-        return jgetf_NULL_STRING(StringUtil__s_getInstance_0())
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

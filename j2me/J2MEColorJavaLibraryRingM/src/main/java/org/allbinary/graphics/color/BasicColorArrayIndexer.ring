@@ -36,11 +36,11 @@ func BasicColorArrayIndexer__init_1 this_v, p_basicColorArray
         return 0
     ok
     BasicColorArrayIndexer__initFields(this_v)
-    BasicColorArrayIndexer__uset_basicColorArray(this_v, l_basicColorArray)
-    BasicColorArrayIndexer__uset_circularIndexUtil(this_v, CircularIndexUtil__s_createInstance_1__hI(jr_alen(BasicColorArrayIndexer__uget_basicColorArray(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        BasicColorArrayIndexer__uset_basicColorArray(this_v, l_basicColorArray)
+        BasicColorArrayIndexer__uset_circularIndexUtil(this_v, CircularIndexUtil__s_createInstance_1__hI(jr_alen(BasicColorArrayIndexer__uget_basicColorArray(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicColorArrayIndexer__new_1 p_basicColorArray
@@ -54,18 +54,18 @@ func BasicColorArrayIndexer__new_1 p_basicColorArray
     return this_v
     return 0
 func BasicColorArrayIndexer__m_next_0 this_v
-    jm_next_0(BasicColorArrayIndexer__uget_circularIndexUtil(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_next_0(BasicColorArrayIndexer__uget_circularIndexUtil(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicColorArrayIndexer__m_get_0 this_v
-    return jr_aget(BasicColorArrayIndexer__uget_basicColorArray(this_v), jm_getIndex_0(BasicColorArrayIndexer__uget_circularIndexUtil(this_v)))
+        return jr_aget(BasicColorArrayIndexer__uget_basicColorArray(this_v), jm_getIndex_0(BasicColorArrayIndexer__uget_circularIndexUtil(this_v)))
     return 0
     return 0
 func BasicColorArrayIndexer__m_getBasicColorArray_0 this_v
-    return BasicColorArrayIndexer__uget_basicColorArray(this_v)
+        return BasicColorArrayIndexer__uget_basicColorArray(this_v)
     return 0
     return 0
 

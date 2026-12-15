@@ -45,7 +45,7 @@ func ThrustAIVisitorFactory__init_0 this_v
     ok
     return ThrustAIVisitorFactory__initFields(this_v)
     return 0
-func ThrustAIVisitorFactory__new_0
+func ThrustAIVisitorFactory__new_0 
     this_v = 0
     ThrustAIVisitorFactory__clinit()
     this_v = jnew(jcid_ThrustAIVisitorFactory, jsize_ThrustAIVisitorFactory)
@@ -57,7 +57,7 @@ func ThrustAIVisitorFactory__new_0
     return 0
 func ThrustAIVisitorFactory__s_getInstance_0
     ThrustAIVisitorFactory__clinit()
-    return ThrustAIVisitorFactory__sget_instance()
+        return ThrustAIVisitorFactory__sget_instance()
     return 0
     return 0
 

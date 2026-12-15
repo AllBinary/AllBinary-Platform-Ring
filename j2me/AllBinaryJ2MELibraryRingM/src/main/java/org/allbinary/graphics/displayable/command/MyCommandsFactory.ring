@@ -61,7 +61,7 @@ func MyCommandsFactory__initFields this_v
     return 0
 func MyCommandsFactory__s_getInstance_0
     MyCommandsFactory__clinit()
-    return MyCommandsFactory__sget_instance()
+        return MyCommandsFactory__sget_instance()
     return 0
     return 0
 func MyCommandsFactory__init_0 this_v
@@ -72,7 +72,7 @@ func MyCommandsFactory__init_0 this_v
     MyCommandsFactory__initFields(this_v)
     return 0
     return 0
-func MyCommandsFactory__new_0
+func MyCommandsFactory__new_0 
     this_v = 0
     MyCommandsFactory__clinit()
     this_v = jnew(jcid_MyCommandsFactory, jsize_MyCommandsFactory)

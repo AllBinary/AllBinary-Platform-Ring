@@ -66,7 +66,7 @@ func MainFeatureFactory__init_0 this_v
     ok
     return MainFeatureFactory__initFields(this_v)
     return 0
-func MainFeatureFactory__new_0
+func MainFeatureFactory__new_0 
     this_v = 0
     MainFeatureFactory__clinit()
     this_v = jnew(jcid_MainFeatureFactory, jsize_MainFeatureFactory)
@@ -78,7 +78,7 @@ func MainFeatureFactory__new_0
     return 0
 func MainFeatureFactory__s_getInstance_0
     MainFeatureFactory__clinit()
-    return MainFeatureFactory__sget_instance()
+        return MainFeatureFactory__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

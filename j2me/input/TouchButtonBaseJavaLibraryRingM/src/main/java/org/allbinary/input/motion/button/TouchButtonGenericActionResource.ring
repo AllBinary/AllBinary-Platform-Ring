@@ -40,18 +40,18 @@ func TouchButtonGenericActionResource__initFields this_v
     return 0
 func TouchButtonGenericActionResource__s_getInstance_0
     TouchButtonGenericActionResource__clinit()
-    return TouchButtonGenericActionResource__sget_instance()
+        return TouchButtonGenericActionResource__sget_instance()
     return 0
     return 0
 func TouchButtonGenericActionResource__init_0 this_v
-    TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_97757acf074350cb")), jr_str(jr_lit("jls_b63d96513ac67b94")))
-    if (jexc != 0)
-        return 0
-    ok
-    TouchButtonGenericActionResource__initFields(this_v)
+        TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_97757acf074350cb")), jr_str(jr_lit("jls_b63d96513ac67b94")))
+        if (jexc != 0)
+            return 0
+        ok
+        TouchButtonGenericActionResource__initFields(this_v)
     return 0
     return 0
-func TouchButtonGenericActionResource__new_0
+func TouchButtonGenericActionResource__new_0 
     this_v = 0
     TouchButtonGenericActionResource__clinit()
     this_v = jnew(jcid_TouchButtonGenericActionResource, jsize_TouchButtonGenericActionResource)

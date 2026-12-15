@@ -45,7 +45,7 @@ func PreLoadPlatformImage__init_0 this_v
     ok
     return PreLoadPlatformImage__initFields(this_v)
     return 0
-func PreLoadPlatformImage__new_0
+func PreLoadPlatformImage__new_0 
     this_v = 0
     PreLoadPlatformImage__clinit()
     this_v = jnew(jcid_PreLoadPlatformImage, jsize_PreLoadPlatformImage)
@@ -57,7 +57,7 @@ func PreLoadPlatformImage__new_0
     return 0
 func PreLoadPlatformImage__s_getInstance_0
     PreLoadPlatformImage__clinit()
-    return PreLoadPlatformImage__sget_instance()
+        return PreLoadPlatformImage__sget_instance()
     return 0
     return 0
 

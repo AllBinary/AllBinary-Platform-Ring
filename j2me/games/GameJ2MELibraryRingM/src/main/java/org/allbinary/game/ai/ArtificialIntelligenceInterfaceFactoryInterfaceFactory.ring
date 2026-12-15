@@ -50,7 +50,7 @@ func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__init_0 this_v
     ok
     return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__initFields(this_v)
     return 0
-func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__new_0
+func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__new_0 
     this_v = 0
     ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit()
     this_v = jnew(jcid_ArtificialIntelligenceInterfaceFactoryInterfaceFactory, jsize_ArtificialIntelligenceInterfaceFactoryInterfaceFactory)
@@ -61,45 +61,45 @@ func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__new_0
     return this_v
     return 0
 func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_clear_0 this_v
-    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uset_list(this_v, BasicArrayListD__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uset_list(this_v, BasicArrayListD__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0
     ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit()
-    return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON()
+        return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON()
     return 0
     return 0
-func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO this_v, p_hashtable
+func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable this_v, p_hashtable
     l_hashtable = 0
     l_typeInteger = 0
     l_type = 0
     l_artificialIntelligenceInterfaceFactoryInterface = 0
     l_hashtable = p_hashtable
-    l_typeInteger = jm_get_1__hO(l_hashtable, BasicAI__sget_ID())
-    if (jexc != 0)
-        return 0
-    ok
-    l_type = jm_intValue_0(l_typeInteger)
-    if (jexc != 0)
-        return 0
-    ok
-    l_artificialIntelligenceInterfaceFactoryInterface = jr_aget(jgetf_objectArray(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this_v)), ji((l_type - 1)))
-    if (jexc != 0)
-        return 0
-    ok
-    return l_artificialIntelligenceInterfaceFactoryInterface
+        l_typeInteger = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_ID())
+        if (jexc != 0)
+            return 0
+        ok
+        l_type = jm_intValue_0(l_typeInteger)
+        if (jexc != 0)
+            return 0
+        ok
+        l_artificialIntelligenceInterfaceFactoryInterface = jr_aget(jgetf_objectArray(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this_v)), ji((l_type - 1)))
+        if (jexc != 0)
+            return 0
+        ok
+        return l_artificialIntelligenceInterfaceFactoryInterface
     return 0
     return 0
-func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO this_v, p_artificialIntelligenceInterfaceFactoryInterface
+func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface this_v, p_artificialIntelligenceInterfaceFactoryInterface
     l_artificialIntelligenceInterfaceFactoryInterface = 0
     l_artificialIntelligenceInterfaceFactoryInterface = p_artificialIntelligenceInterfaceFactoryInterface
-    jm_add_1__hO(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this_v), l_artificialIntelligenceInterfaceFactoryInterface)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this_v), l_artificialIntelligenceInterfaceFactoryInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

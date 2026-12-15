@@ -46,7 +46,7 @@ func FrictionData__init_0 this_v
     FrictionData__initFields(this_v)
     return 0
     return 0
-func FrictionData__new_0
+func FrictionData__new_0 
     this_v = 0
     FrictionData__clinit()
     this_v = jnew(jcid_FrictionData, jsize_FrictionData)
@@ -58,7 +58,7 @@ func FrictionData__new_0
     return 0
 func FrictionData__s_getFrictionDenominator_0
     FrictionData__clinit()
-    return FrictionData__sget_FRICTION_DENOMINATOR()
+        return FrictionData__sget_FRICTION_DENOMINATOR()
     return 0
     return 0
 

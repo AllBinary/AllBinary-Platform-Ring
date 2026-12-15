@@ -38,7 +38,7 @@ func GameState__init_2 this_v, p_name, p_state
         return 0
     ok
     GameState__initFields(this_v)
-    GameState__uset_name(this_v, l_name)
+        GameState__uset_name(this_v, l_name)
     return 0
     return 0
 func GameState__new_2 p_name, p_state
@@ -52,7 +52,7 @@ func GameState__new_2 p_name, p_state
     return this_v
     return 0
 func GameState__m_toString_0 this_v
-    return GameState__uget_name(this_v)
+        return GameState__uget_name(this_v)
     return 0
     return 0
 

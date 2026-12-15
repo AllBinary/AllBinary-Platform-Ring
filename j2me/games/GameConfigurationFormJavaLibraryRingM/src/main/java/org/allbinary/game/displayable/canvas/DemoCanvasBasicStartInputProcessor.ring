@@ -32,11 +32,11 @@ func DemoCanvasBasicStartInputProcessor__init_2 this_v, p_gameKeyEventList, p_ga
     l_gameCanvas = 0
     l_gameKeyEventList = p_gameKeyEventList
     l_gameCanvas = p_gameCanvas
-    BasicMenuInputProcessor__init_3(this_v, l_gameKeyEventList, ((-1)), l_gameCanvas)
-    if (jexc != 0)
-        return 0
-    ok
-    DemoCanvasBasicStartInputProcessor__initFields(this_v)
+        BasicMenuInputProcessor__init_3(this_v, l_gameKeyEventList, ((-1)), l_gameCanvas)
+        if (jexc != 0)
+            return 0
+        ok
+        DemoCanvasBasicStartInputProcessor__initFields(this_v)
     return 0
     return 0
 func DemoCanvasBasicStartInputProcessor__new_2 p_gameKeyEventList, p_gameCanvas
@@ -54,43 +54,43 @@ func DemoCanvasBasicStartInputProcessor__m_processInputList_0 this_v
     l_size = 0
     l_gameKeyEvent = 0
     l_index = 0
-    jfirst_N76742 = 0
-    l_list = jm_getGameKeyEventList_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jm_size_0(l_list)
-    if (jexc != 0)
-        return 0
-    ok
-    l_gameKeyEvent = 0
-    l_index = 0
-    jfirst_N76742 = 1
-    while 1
-        if (not (jfirst_N76742 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N76742 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
+    jfirst_N76820 = 0
+        l_list = jm_getGameKeyEventList_0(this_v)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_a4f2ceaccb466e7b"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameKeyEvent))), this_v, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()))
+        l_size = jm_size_0(l_list)
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    jm_commandAction_2__hUU(jm_getCustomCommandListener_0(jm_getCanvas_0(this_v)), jgetf_START_COMMAND(GameCommandsFactory__s_getInstance_0()), NullCanvas__sget_NULL_CANVAS())
-    if (jexc != 0)
-        return 0
-    ok
-    return l_size
+        l_gameKeyEvent = 0
+        l_index = 0
+        jfirst_N76820 = 1
+        while 1
+            if (not (jfirst_N76820 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N76820 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_a4f2ceaccb466e7b"))), jm_toString_1__hO__xGameKeyEvent(StringUtil__s_getInstance_0(), l_gameKeyEvent))), this_v, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()))
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        jm_commandAction_2__hUU(jm_getCustomCommandListener_0(jm_getCanvas_0(this_v)), jgetf_START_COMMAND(GameCommandsFactory__s_getInstance_0()), NullCanvas__sget_NULL_CANVAS())
+        if (jexc != 0)
+            return 0
+        ok
+        return l_size
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

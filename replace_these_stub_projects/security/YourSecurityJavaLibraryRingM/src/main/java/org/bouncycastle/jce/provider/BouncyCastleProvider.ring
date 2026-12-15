@@ -36,14 +36,14 @@ func BouncyCastleProvider__initFields this_v
     return 0
     return 0
 func BouncyCastleProvider__init_0 this_v
-    Provider__init_3(this_v, BouncyCastleProvider__sget_PROVIDER_NAME(), 1.41, BouncyCastleProvider__sget_info())
-    if (jexc != 0)
-        return 0
-    ok
-    BouncyCastleProvider__initFields(this_v)
+        Provider__init_3(this_v, BouncyCastleProvider__sget_PROVIDER_NAME(), 1.41, BouncyCastleProvider__sget_info())
+        if (jexc != 0)
+            return 0
+        ok
+        BouncyCastleProvider__initFields(this_v)
     return 0
     return 0
-func BouncyCastleProvider__new_0
+func BouncyCastleProvider__new_0 
     this_v = 0
     BouncyCastleProvider__clinit()
     this_v = jnew(jcid_BouncyCastleProvider, jsize_BouncyCastleProvider)
@@ -53,7 +53,7 @@ func BouncyCastleProvider__new_0
     ok
     return this_v
     return 0
-func BouncyCastleProvider__m_setParameter_2__pSO this_v, p_parameterName, p_parameter
+func BouncyCastleProvider__m_setParameter_2__pSO__xString_Any this_v, p_parameterName, p_parameter
     l_parameterName = 0
     l_parameter = 0
     l_parameterName = p_parameterName

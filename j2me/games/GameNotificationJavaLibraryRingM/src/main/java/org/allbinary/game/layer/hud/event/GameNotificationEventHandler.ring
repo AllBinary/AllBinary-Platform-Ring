@@ -51,7 +51,7 @@ func GameNotificationEventHandler__init_0 this_v
     GameNotificationEventHandler__initFields(this_v)
     return 0
     return 0
-func GameNotificationEventHandler__new_0
+func GameNotificationEventHandler__new_0 
     this_v = 0
     GameNotificationEventHandler__clinit()
     this_v = jnew(jcid_GameNotificationEventHandler, jsize_GameNotificationEventHandler)
@@ -64,45 +64,45 @@ func GameNotificationEventHandler__new_0
 func GameNotificationEventHandler__m_removeAllListeners_0 this_v
     l_eventListenerInterface = 0
     l_list = 0
-    l_eventListenerInterface = NullEventListener__sget_NULL_EVENT_LISTENER()
-    l_list = GameNotificationEventHandler__uget_eventListenerInterfaceList(this_v)
-    if ((jm_size_0(l_list) > 0) != 0)
-        l_eventListenerInterface = jr_aget(jgetf_objectArray(l_list), 0)
+        l_eventListenerInterface = NullEventListener__sget_NULL_EVENT_LISTENER()
+        l_list = GameNotificationEventHandler__uget_eventListenerInterfaceList(this_v)
+        if ((jm_size_0(l_list) > 0) != 0)
+            l_eventListenerInterface = jr_aget(jgetf_objectArray(l_list), 0)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        BasicEventHandler__m_removeAllListeners_0(this_v)
         if (jexc != 0)
             return 0
         ok
-    ok
-    BasicEventHandler__m_removeAllListeners_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_eventListenerInterface != NullEventListener__sget_NULL_EVENT_LISTENER()) != 0)
-        jm_addListenerInterface_1__hO(this_v, l_eventListenerInterface)
-        if (jexc != 0)
-            return 0
+        if ((l_eventListenerInterface != NullEventListener__sget_NULL_EVENT_LISTENER()) != 0)
+            jm_addListenerInterface_1__hO__xEventListenerInterface(this_v, l_eventListenerInterface)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 func GameNotificationEventHandler__s_getInstance_0
     GameNotificationEventHandler__clinit()
-    return GameNotificationEventHandler__sget_instance()
+        return GameNotificationEventHandler__sget_instance()
     return 0
     return 0
-func GameNotificationEventHandler__m_process_2__pOO this_v, p_eventObject, p_eventListenerInterface
+func GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface this_v, p_eventObject, p_eventListenerInterface
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_gameNotificationListenerInterface = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    if ((not (GameNotificationEventHandler__uget_enabled(this_v) != 0)) != 0)
-        return 0
-    ok
-    l_gameNotificationListenerInterface = l_eventListenerInterface
-    jm_onGameNotificationEvent_1__hO(l_gameNotificationListenerInterface, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        if ((not (GameNotificationEventHandler__uget_enabled(this_v) != 0)) != 0)
+            return 0
+        ok
+        l_gameNotificationListenerInterface = l_eventListenerInterface
+        jm_onGameNotificationEvent_1__hO__xGameNotificationEvent(l_gameNotificationListenerInterface, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

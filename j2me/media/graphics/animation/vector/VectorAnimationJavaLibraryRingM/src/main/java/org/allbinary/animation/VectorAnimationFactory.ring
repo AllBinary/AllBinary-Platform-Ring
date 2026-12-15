@@ -34,7 +34,7 @@ func VectorAnimationFactory__init_0 this_v
     ok
     return VectorAnimationFactory__initFields(this_v)
     return 0
-func VectorAnimationFactory__new_0
+func VectorAnimationFactory__new_0 
     this_v = 0
     VectorAnimationFactory__clinit()
     this_v = jnew(jcid_VectorAnimationFactory, jsize_VectorAnimationFactory)
@@ -44,12 +44,12 @@ func VectorAnimationFactory__new_0
     ok
     return this_v
     return 0
-func VectorAnimationFactory__m_getInstance_2__pAO this_v, p_points, p_basicColor
+func VectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor this_v, p_points, p_basicColor
     l_points = 0
     l_basicColor = 0
     l_points = p_points
     l_basicColor = p_basicColor
-    return VectorAnimation__new_3(l_points, l_basicColor, AnimationBehavior__s_getInstance_0())
+        return VectorAnimation__new_3(l_points, l_basicColor, AnimationBehavior__s_getInstance_0())
     return 0
     return 0
 

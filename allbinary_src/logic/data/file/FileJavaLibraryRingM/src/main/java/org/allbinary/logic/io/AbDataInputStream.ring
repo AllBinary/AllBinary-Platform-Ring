@@ -30,11 +30,11 @@ func AbDataInputStream__initFields this_v
 func AbDataInputStream__init_1 this_v, p_out
     l_out = 0
     l_out = p_out
-    DataInputStream__init_1(this_v, l_out)
-    if (jexc != 0)
-        return 0
-    ok
-    AbDataInputStream__initFields(this_v)
+        DataInputStream__init_1(this_v, l_out)
+        if (jexc != 0)
+            return 0
+        ok
+        AbDataInputStream__initFields(this_v)
     return 0
     return 0
 func AbDataInputStream__new_1 p_out

@@ -39,14 +39,14 @@ func GameYouWinSound__initFields this_v
     return 0
     return 0
 func GameYouWinSound__init_0 this_v
-    CompositeSound__init_1(this_v, jr_str(jr_lit("jls_63e592f176086731")))
-    if (jexc != 0)
-        return 0
-    ok
-    GameYouWinSound__initFields(this_v)
+        CompositeSound__init_1(this_v, jr_str(jr_lit("jls_63e592f176086731")))
+        if (jexc != 0)
+            return 0
+        ok
+        GameYouWinSound__initFields(this_v)
     return 0
     return 0
-func GameYouWinSound__new_0
+func GameYouWinSound__new_0 
     this_v = 0
     GameYouWinSound__clinit()
     this_v = jnew(jcid_GameYouWinSound, jsize_GameYouWinSound)
@@ -58,7 +58,7 @@ func GameYouWinSound__new_0
     return 0
 func GameYouWinSound__s_getInstance_0
     GameYouWinSound__clinit()
-    return GameYouWinSound__sget_soundInterface()
+        return GameYouWinSound__sget_soundInterface()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

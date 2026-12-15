@@ -45,7 +45,7 @@ func LayerManagerNoDebug__init_0 this_v
     ok
     return LayerManagerNoDebug__initFields(this_v)
     return 0
-func LayerManagerNoDebug__new_0
+func LayerManagerNoDebug__new_0 
     this_v = 0
     LayerManagerNoDebug__clinit()
     this_v = jnew(jcid_LayerManagerNoDebug, jsize_LayerManagerNoDebug)
@@ -57,7 +57,7 @@ func LayerManagerNoDebug__new_0
     return 0
 func LayerManagerNoDebug__s_getInstance_0
     LayerManagerNoDebug__clinit()
-    return LayerManagerNoDebug__sget_instance()
+        return LayerManagerNoDebug__sget_instance()
     return 0
     return 0
 

@@ -34,7 +34,7 @@ func SpinnerAIFactory__init_0 this_v
     ok
     return SpinnerAIFactory__initFields(this_v)
     return 0
-func SpinnerAIFactory__new_0
+func SpinnerAIFactory__new_0 
     this_v = 0
     SpinnerAIFactory__clinit()
     this_v = jnew(jcid_SpinnerAIFactory, jsize_SpinnerAIFactory)
@@ -44,7 +44,7 @@ func SpinnerAIFactory__new_0
     ok
     return this_v
     return 0
-func SpinnerAIFactory__m_getInstance_3__pOOO this_v, p_hashtable, p_ownerLayerInterface, p_gameInput
+func SpinnerAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput this_v, p_hashtable, p_ownerLayerInterface, p_gameInput
     l_hashtable = 0
     l_ownerLayerInterface = 0
     l_gameInput = 0
@@ -52,8 +52,8 @@ func SpinnerAIFactory__m_getInstance_3__pOOO this_v, p_hashtable, p_ownerLayerIn
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    l_direction = jr_arrayOfL([Canvas__sget_LEFT()])
-    return SpinnerAI__new_3(l_direction, l_ownerLayerInterface, l_gameInput)
+        l_direction = jr_arrayOfL([Canvas__sget_LEFT()])
+        return SpinnerAI__new_3(l_direction, l_ownerLayerInterface, l_gameInput)
     return 0
     return 0
 

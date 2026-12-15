@@ -28,14 +28,14 @@ func TickableLayerProcessor__initFields this_v
     return 0
     return 0
 func TickableLayerProcessor__init_0 this_v
-    LayerProcessor__init_1(this_v, TickableLayerManager__new_0())
-    if (jexc != 0)
-        return 0
-    ok
-    TickableLayerProcessor__initFields(this_v)
+        LayerProcessor__init_1(this_v, TickableLayerManager__new_0())
+        if (jexc != 0)
+            return 0
+        ok
+        TickableLayerProcessor__initFields(this_v)
     return 0
     return 0
-func TickableLayerProcessor__new_0
+func TickableLayerProcessor__new_0 
     this_v = 0
     TickableLayerProcessor__clinit()
     this_v = jnew(jcid_TickableLayerProcessor, jsize_TickableLayerProcessor)
@@ -45,7 +45,7 @@ func TickableLayerProcessor__new_0
     ok
     return this_v
     return 0
-func TickableLayerProcessor__m_processAt_3__pOOI this_v, p_allBinaryLayerManager, p_layerInterface, p_index
+func TickableLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int this_v, p_allBinaryLayerManager, p_layerInterface, p_index
     l_allBinaryLayerManager = 0
     l_layerInterface = 0
     l_index = 0
@@ -53,21 +53,21 @@ func TickableLayerProcessor__m_processAt_3__pOOI this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_layerInterface = p_layerInterface
     l_index = p_index
-    l_tickableInterface = l_layerInterface
-    jm_processTick_1__hO(l_tickableInterface, l_allBinaryLayerManager)
-    if (jexc != 0)
-        return 0
-    ok
+        l_tickableInterface = l_layerInterface
+        jm_processTick_1__hO__xAllBinaryLayerManager(l_tickableInterface, l_allBinaryLayerManager)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func TickableLayerProcessor__m_isProcessorLayer_1__pO this_v, p_layerInterface
+func TickableLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer this_v, p_layerInterface
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    if (jm_implmentsTickableInterface_0(l_layerInterface) != 0)
-        return 1
-    else
-        return 0
-    ok
+        if (jm_implmentsTickableInterface_0(l_layerInterface) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
 

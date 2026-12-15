@@ -44,11 +44,11 @@ func ImageArrayRotationAnimationInfo__init_5 this_v, p_imageArray, p_angleIncrem
         return 0
     ok
     ImageArrayRotationAnimationInfo__initFields(this_v)
-    ImageArrayRotationAnimationInfo__uset_imageArray(this_v, l_imageArray)
-    ImageArrayRotationAnimationInfo__uset_angleIncrement(this_v, l_angleIncrement)
-    ImageArrayRotationAnimationInfo__uset_totalAngle(this_v, l_totalAngle)
-    ImageArrayRotationAnimationInfo__uset_dx(this_v, l_dx)
-    ImageArrayRotationAnimationInfo__uset_dy(this_v, l_dy)
+        ImageArrayRotationAnimationInfo__uset_imageArray(this_v, l_imageArray)
+        ImageArrayRotationAnimationInfo__uset_angleIncrement(this_v, l_angleIncrement)
+        ImageArrayRotationAnimationInfo__uset_totalAngle(this_v, l_totalAngle)
+        ImageArrayRotationAnimationInfo__uset_dx(this_v, l_dx)
+        ImageArrayRotationAnimationInfo__uset_dy(this_v, l_dy)
     return 0
     return 0
 func ImageArrayRotationAnimationInfo__new_5 p_imageArray, p_angleIncrement, p_totalAngle, p_dx, p_dy
@@ -61,48 +61,48 @@ func ImageArrayRotationAnimationInfo__new_5 p_imageArray, p_angleIncrement, p_to
     ok
     return this_v
     return 0
-func ImageArrayRotationAnimationInfo__m_setImageArray_1__pA this_v, p_imageArray
+func ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA this_v, p_imageArray
     l_imageArray = 0
     l_imageArray = p_imageArray
-    ImageArrayRotationAnimationInfo__uset_imageArray(this_v, l_imageArray)
+        ImageArrayRotationAnimationInfo__uset_imageArray(this_v, l_imageArray)
     return 0
     return 0
 func ImageArrayRotationAnimationInfo__m_getImageArray_0 this_v
-    return ImageArrayRotationAnimationInfo__uget_imageArray(this_v)
+        return ImageArrayRotationAnimationInfo__uget_imageArray(this_v)
     return 0
     return 0
 func ImageArrayRotationAnimationInfo__m_getAngleInfoP_0 this_v
-    return AngleInfo__s_getInstance_1__hI(jr_i16(ImageArrayRotationAnimationInfo__uget_angleIncrement(this_v)))
+        return AngleInfo__s_getInstance_1__hI(jr_i16(ImageArrayRotationAnimationInfo__uget_angleIncrement(this_v)))
     return 0
     return 0
 func ImageArrayRotationAnimationInfo__m_setTotalAngle_1__pI this_v, p_totalAngle
     l_totalAngle = 0
     l_totalAngle = p_totalAngle
-    ImageArrayRotationAnimationInfo__uset_totalAngle(this_v, l_totalAngle)
+        ImageArrayRotationAnimationInfo__uset_totalAngle(this_v, l_totalAngle)
     return 0
     return 0
 func ImageArrayRotationAnimationInfo__m_getTotalAngle_0 this_v
-    return ImageArrayRotationAnimationInfo__uget_totalAngle(this_v)
+        return ImageArrayRotationAnimationInfo__uget_totalAngle(this_v)
     return 0
     return 0
 func ImageArrayRotationAnimationInfo__m_setDx_1__pI this_v, p_dx
     l_dx = 0
     l_dx = p_dx
-    ImageArrayRotationAnimationInfo__uset_dx(this_v, l_dx)
+        ImageArrayRotationAnimationInfo__uset_dx(this_v, l_dx)
     return 0
     return 0
 func ImageArrayRotationAnimationInfo__m_getDx_0 this_v
-    return ImageArrayRotationAnimationInfo__uget_dx(this_v)
+        return ImageArrayRotationAnimationInfo__uget_dx(this_v)
     return 0
     return 0
 func ImageArrayRotationAnimationInfo__m_setDy_1__pI this_v, p_dy
     l_dy = 0
     l_dy = p_dy
-    ImageArrayRotationAnimationInfo__uset_dy(this_v, l_dy)
+        ImageArrayRotationAnimationInfo__uset_dy(this_v, l_dy)
     return 0
     return 0
 func ImageArrayRotationAnimationInfo__m_getDy_0 this_v
-    return ImageArrayRotationAnimationInfo__uget_dy(this_v)
+        return ImageArrayRotationAnimationInfo__uget_dy(this_v)
     return 0
     return 0
 

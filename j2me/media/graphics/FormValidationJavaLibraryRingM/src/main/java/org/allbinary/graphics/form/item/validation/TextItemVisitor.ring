@@ -35,7 +35,7 @@ func TextItemVisitor__init_0 this_v
     TextItemVisitor__initFields(this_v)
     return 0
     return 0
-func TextItemVisitor__new_0
+func TextItemVisitor__new_0 
     this_v = 0
     TextItemVisitor__clinit()
     this_v = jnew(jcid_TextItemVisitor, jsize_TextItemVisitor)
@@ -45,16 +45,16 @@ func TextItemVisitor__new_0
     ok
     return this_v
     return 0
-func TextItemVisitor__m_visit_1__pO this_v, p_anyType
+func TextItemVisitor__m_visit_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_value = 0
     l_anyType = p_anyType
-    l_value = l_anyType
-    if ((jm_length_0(l_value) < 2) != 0)
-        return jgetf_TRUE(BooleanFactory__s_getInstance_0())
-    else
-        return jgetf_FALSE(BooleanFactory__s_getInstance_0())
-    ok
+        l_value = l_anyType
+        if ((jm_length_0(l_value) < 2) != 0)
+            return jgetf_TRUE(BooleanFactory__s_getInstance_0())
+        else
+            return jgetf_FALSE(BooleanFactory__s_getInstance_0())
+        ok
     return 0
     return 0
 

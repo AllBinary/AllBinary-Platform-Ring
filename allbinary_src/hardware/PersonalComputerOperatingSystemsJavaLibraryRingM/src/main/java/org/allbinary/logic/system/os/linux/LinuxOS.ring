@@ -33,10 +33,10 @@ func LinuxOS__init_0 this_v
         return 0
     ok
     LinuxOS__initFields(this_v)
-    LinuxOS__uset_scalable(this_v, 1)
+        LinuxOS__uset_scalable(this_v, 1)
     return 0
     return 0
-func LinuxOS__new_0
+func LinuxOS__new_0 
     this_v = 0
     LinuxOS__clinit()
     this_v = jnew(jcid_LinuxOS, jsize_LinuxOS)
@@ -47,7 +47,7 @@ func LinuxOS__new_0
     return this_v
     return 0
 func LinuxOS__m_isAutoHide_0 this_v
-    return 1
+        return 1
     return 0
     return 0
 

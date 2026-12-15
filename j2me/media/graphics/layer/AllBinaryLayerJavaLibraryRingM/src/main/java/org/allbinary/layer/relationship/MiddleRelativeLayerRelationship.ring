@@ -30,11 +30,11 @@ func MiddleRelativeLayerRelationship__initFields this_v
 func MiddleRelativeLayerRelationship__init_1 this_v, p_layer
     l_layer = 0
     l_layer = p_layer
-    RelativeLayerRelationship__init_3(this_v, l_layer, jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getHalfWidth_0(l_layer), jm_getHalfHeight_0(l_layer)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    MiddleRelativeLayerRelationship__initFields(this_v)
+        RelativeLayerRelationship__init_3(this_v, l_layer, jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getHalfWidth_0(l_layer), jm_getHalfHeight_0(l_layer)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        MiddleRelativeLayerRelationship__initFields(this_v)
     return 0
     return 0
 func MiddleRelativeLayerRelationship__new_1 p_layer

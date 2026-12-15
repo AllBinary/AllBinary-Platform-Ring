@@ -52,43 +52,43 @@ func GameFeatureItemStateListener__init_1 this_v, p_gameOptionsForm
         return 0
     ok
     GameFeatureItemStateListener__initFields(this_v)
-    GameFeatureItemStateListener__uset_gameOptionsForm(this_v, l_gameOptionsForm)
-    l_gameFeatureFactory = GameFeatureFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    GameFeatureItemStateListener__s_add_1__hU(jgetf_ARTIFICIAL_INTELLEGENCE_PROCESSOR(l_gameFeatureFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    GameFeatureItemStateListener__s_add_1__hU(jgetf_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(l_gameFeatureFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    GameFeatureItemStateListener__s_add_1__hU(jgetf_DAMAGE_FLOATERS(l_gameFeatureFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    GameFeatureItemStateListener__s_add_1__hU(jgetf_DROPPED_ITEMS(l_gameFeatureFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    GameFeatureItemStateListener__s_add_1__hU(jgetf_GAME_INPUT_LAYER_PROCESSOR(l_gameFeatureFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    GameFeatureItemStateListener__s_add_1__hU(jgetf_HEALTH_BARS(l_gameFeatureFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    GameFeatureItemStateListener__s_add_1__hU(jgetf_SOUND(l_gameFeatureFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    GameFeatureItemStateListener__s_add_1__hU(jgetf_TICKABLE_LAYER_PROCESSOR(l_gameFeatureFactory))
-    if (jexc != 0)
-        return 0
-    ok
+        GameFeatureItemStateListener__uset_gameOptionsForm(this_v, l_gameOptionsForm)
+        l_gameFeatureFactory = GameFeatureFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        GameFeatureItemStateListener__s_add_1__hU(jgetf_ARTIFICIAL_INTELLEGENCE_PROCESSOR(l_gameFeatureFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        GameFeatureItemStateListener__s_add_1__hU(jgetf_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(l_gameFeatureFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        GameFeatureItemStateListener__s_add_1__hU(jgetf_DAMAGE_FLOATERS(l_gameFeatureFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        GameFeatureItemStateListener__s_add_1__hU(jgetf_DROPPED_ITEMS(l_gameFeatureFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        GameFeatureItemStateListener__s_add_1__hU(jgetf_GAME_INPUT_LAYER_PROCESSOR(l_gameFeatureFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        GameFeatureItemStateListener__s_add_1__hU(jgetf_HEALTH_BARS(l_gameFeatureFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        GameFeatureItemStateListener__s_add_1__hU(jgetf_SOUND(l_gameFeatureFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        GameFeatureItemStateListener__s_add_1__hU(jgetf_TICKABLE_LAYER_PROCESSOR(l_gameFeatureFactory))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GameFeatureItemStateListener__new_1 p_gameOptionsForm
@@ -105,69 +105,69 @@ func GameFeatureItemStateListener__s_add_1__pO p_gameFeature
     l_gameFeature = 0
     GameFeatureItemStateListener__clinit()
     l_gameFeature = p_gameFeature
-    if ((not (jm_contains_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature) != 0)) != 0)
-        jm_add_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature)
-        if (jexc != 0)
-            return 0
+        if ((not (jm_contains_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature) != 0)) != 0)
+            jm_add_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
-func GameFeatureItemStateListener__m_itemStateChanged_1__pO this_v, p_item
+func GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem this_v, p_item
     l_item = 0
     l_itemLabel = 0
     l_gameFeatureUtil = 0
     l_e = 0
     l_commonStrings = 0
     l_item = p_item
-    while 1
-        l_itemLabel = jm_getLabel_0(l_item)
-        if (jexc != 0)
-            exit
-        ok
-        jm_putF_3__hSOS(GameFeatureItemStateListener__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this_v, jr_str(jr_lit("jls_7d018ff03cd4a5d2")))
-        if (jexc != 0)
-            exit
-        ok
-        if (jisa(jclass(l_item), jcid_GameConfigurationGauge) != 0)
-            jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemStateListener__uget_gameOptionsForm(this_v), l_item)
+        while 1
+            l_itemLabel = jm_getLabel_0(l_item)
             if (jexc != 0)
                 exit
             ok
-        but (jisa(jclass(l_item), jcid_ChoiceGroup) != 0)
-            l_gameFeatureUtil = GameFeatureUtil__s_getInstance_0()
+            jm_putF_3__hSOS(GameFeatureItemStateListener__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this_v, jr_str(jr_lit("jls_7d018ff03cd4a5d2")))
             if (jexc != 0)
                 exit
             ok
-            if (jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel) != 0)
-                jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil, l_item)
+            if (jisa(jclass(l_item), jcid_GameConfigurationGauge) != 0)
+                jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemStateListener__uget_gameOptionsForm(this_v), l_item)
                 if (jexc != 0)
                     exit
                 ok
-            else
-                jm_updateMultiple_1__hO(l_gameFeatureUtil, l_item)
+            but (jisa(jclass(l_item), jcid_ChoiceGroup) != 0)
+                l_gameFeatureUtil = GameFeatureUtil__s_getInstance_0()
                 if (jexc != 0)
                     exit
+                ok
+                if (jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel) != 0)
+                    jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
+                    if (jexc != 0)
+                        exit
+                    ok
+                else
+                    jm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
+                    if (jexc != 0)
+                        exit
+                    ok
                 ok
             ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(GameFeatureItemStateListener__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_7d018ff03cd4a5d2")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(GameFeatureItemStateListener__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_7d018ff03cd4a5d2")), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -58,20 +58,20 @@ func TouchButtonRecognizer__init_0 this_v
         return 0
     ok
     TouchButtonRecognizer__initFields(this_v)
-    if (jm_isMultiTouch_0(TouchScreenFactory__s_getInstance_0()) != 0)
-        TouchButtonRecognizer__uset_releaseHelper(this_v, MultitouchReleaseHelper__new_1(this_v))
-        if (jexc != 0)
-            return 0
+        if (jm_isMultiTouch_0(TouchScreenFactory__s_getInstance_0()) != 0)
+            TouchButtonRecognizer__uset_releaseHelper(this_v, MultitouchReleaseHelper__new_1(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            TouchButtonRecognizer__uset_releaseHelper(this_v, ReleaseHelper__new_1(this_v))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    else
-        TouchButtonRecognizer__uset_releaseHelper(this_v, ReleaseHelper__new_1(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
-func TouchButtonRecognizer__new_0
+func TouchButtonRecognizer__new_0 
     this_v = 0
     TouchButtonRecognizer__clinit()
     this_v = jnew(jcid_TouchButtonRecognizer, jsize_TouchButtonRecognizer)
@@ -81,32 +81,32 @@ func TouchButtonRecognizer__new_0
     ok
     return this_v
     return 0
-func TouchButtonRecognizer__m_processRelease_2__pOI this_v, p_touchButtonInput, p_deviceId
+func TouchButtonRecognizer__m_processRelease_2__pOI__xTouchButtonInput_int this_v, p_touchButtonInput, p_deviceId
     l_touchButtonInput = 0
     l_deviceId = 0
     l_gameKeyEvent = 0
     l_touchButtonInput = p_touchButtonInput
     l_deviceId = p_deviceId
-    jm_release_2__hOI(TouchButtonRecognizer__uget_releaseHelper(this_v), l_touchButtonInput, l_deviceId)
-    if (jexc != 0)
-        return 0
-    ok
-    l_gameKeyEvent = jm_getGameKeyEvent_0(l_touchButtonInput)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_fireEvent_1__hO(TouchButtonRecognizer__uget_upGameKeyEventHandler(this_v), l_gameKeyEvent)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_upGameKeyEventHandler(this_v), l_deviceId), l_gameKeyEvent)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_remove_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this_v), l_touchButtonInput)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_release_2__hOI__xTouchButtonInput_int(TouchButtonRecognizer__uget_releaseHelper(this_v), l_touchButtonInput, l_deviceId)
+        if (jexc != 0)
+            return 0
+        ok
+        l_gameKeyEvent = jm_getGameKeyEvent_0(l_touchButtonInput)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_fireEvent_1__hO__xGameKeyEvent(TouchButtonRecognizer__uget_upGameKeyEventHandler(this_v), l_gameKeyEvent)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_upGameKeyEventHandler(this_v), l_deviceId), l_gameKeyEvent)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_remove_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this_v), l_touchButtonInput)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII this_v, p_x, p_y, p_deviceId
@@ -119,22 +119,85 @@ func TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII this_v, p_x, p_y, 
     l_point = 0
     l_touchButton = 0
     l_index = 0
-    jfirst_N70813 = 0
+    jfirst_N70825 = 0
     l_x = p_x
     l_y = p_y
     l_deviceId = p_deviceId
-    l_touchButtonInput = TouchButtonRecognizer__uget_lastPressedTouchButtonInput(this_v)
-    if (jm_contains_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this_v), l_touchButtonInput) != 0)
-        TouchButtonRecognizer__uset_lastPressedTouchButtonInput(this_v, jgetf_NONE(BasicTouchInputFactory__s_getInstance_0()))
-        if (jexc != 0)
-            return 0
+        l_touchButtonInput = TouchButtonRecognizer__uget_lastPressedTouchButtonInput(this_v)
+        if (jm_contains_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this_v), l_touchButtonInput) != 0)
+            TouchButtonRecognizer__uset_lastPressedTouchButtonInput(this_v, jgetf_NONE(BasicTouchInputFactory__s_getInstance_0()))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_processRelease_2__hOI__xTouchButtonInput_int(this_v, l_touchButtonInput, l_deviceId)
+            if (jexc != 0)
+                return 0
+            ok
+            return 1
+        else
+            l_list = jm_getList_0(TouchButtonFactory__s_getInstance_0())
+            if (jexc != 0)
+                return 0
+            ok
+            l_rectangle = 0
+            l_point = 0
+            l_touchButton = 0
+            l_index = ji((jm_size_0(l_list) - 1))
+            jfirst_N70825 = 1
+            while 1
+                if (not (jfirst_N70825 != 0))
+                    l_index = ji((l_index - 1))
+                ok
+                jfirst_N70825 = 0
+                if (not ((l_index >= 0) != 0))
+                    exit
+                ok
+                l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)
+                if (jexc != 0)
+                    exit
+                ok
+                l_rectangle = jm_getRectangle_0(l_touchButton)
+                if (jexc != 0)
+                    exit
+                ok
+                l_point = jm_getPoint_0(l_rectangle)
+                if (jexc != 0)
+                    exit
+                ok
+                if (jm_isInside_6__hIIIIII(TouchButtonRecognizer__uget_rectangleCollisionUtil(this_v), jm_getX_0(l_point), jm_getY_0(l_point), jm_getMaxX_0(l_rectangle), jm_getMaxY_0(l_rectangle), l_x, l_y) != 0)
+                    l_touchButtonInput = jm_getTouchButtonInput_0(l_touchButton)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_processRelease_2__hOI__xTouchButtonInput_int(this_v, l_touchButtonInput, l_deviceId)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    return 1
+                ok
+            end
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_processRelease_2__hOI(this_v, l_touchButtonInput, l_deviceId)
-        if (jexc != 0)
-            return 0
-        ok
-        return 1
-    else
+        return 0
+    return 0
+    return 0
+func TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII this_v, p_x, p_y, p_deviceId
+    l_x = 0
+    l_y = 0
+    l_deviceId = 0
+    l_list = 0
+    l_rectangle = 0
+    l_point = 0
+    l_touchButton = 0
+    l_touchButtonInput = 0
+    l_gameKeyEvent = 0
+    l_index = 0
+    jfirst_N71623 = 0
+    l_x = p_x
+    l_y = p_y
+    l_deviceId = p_deviceId
         l_list = jm_getList_0(TouchButtonFactory__s_getInstance_0())
         if (jexc != 0)
             return 0
@@ -142,13 +205,15 @@ func TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII this_v, p_x, p_y, 
         l_rectangle = 0
         l_point = 0
         l_touchButton = 0
+        l_touchButtonInput = 0
+        l_gameKeyEvent = 0
         l_index = ji((jm_size_0(l_list) - 1))
-        jfirst_N70813 = 1
+        jfirst_N71623 = 1
         while 1
-            if (not (jfirst_N70813 != 0))
+            if (not (jfirst_N71623 != 0))
                 l_index = ji((l_index - 1))
             ok
-            jfirst_N70813 = 0
+            jfirst_N71623 = 0
             if (not ((l_index >= 0) != 0))
                 exit
             ok
@@ -169,9 +234,28 @@ func TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII this_v, p_x, p_y, 
                 if (jexc != 0)
                     exit
                 ok
-                jm_processRelease_2__hOI(this_v, l_touchButtonInput, l_deviceId)
-                if (jexc != 0)
-                    exit
+                if ((not (jm_contains_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this_v), l_touchButtonInput) != 0)) != 0)
+                    jm_release_2__hOI__xTouchButtonInput_int(TouchButtonRecognizer__uget_releaseHelper(this_v), l_touchButtonInput, l_deviceId)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    TouchButtonRecognizer__uset_lastPressedTouchButtonInput(this_v, l_touchButtonInput)
+                    jm_add_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this_v), l_touchButtonInput)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    l_gameKeyEvent = jm_getGameKeyEvent_0(l_touchButtonInput)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_fireEvent_1__hO__xGameKeyEvent(TouchButtonRecognizer__uget_downGameKeyEventHandler(this_v), l_gameKeyEvent)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_downGameKeyEventHandler(this_v), l_deviceId), l_gameKeyEvent)
+                    if (jexc != 0)
+                        exit
+                    ok
                 ok
                 return 1
             ok
@@ -179,91 +263,7 @@ func TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII this_v, p_x, p_y, 
         if (jexc != 0)
             return 0
         ok
-    ok
-    return 0
-    return 0
-    return 0
-func TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII this_v, p_x, p_y, p_deviceId
-    l_x = 0
-    l_y = 0
-    l_deviceId = 0
-    l_list = 0
-    l_rectangle = 0
-    l_point = 0
-    l_touchButton = 0
-    l_touchButtonInput = 0
-    l_gameKeyEvent = 0
-    l_index = 0
-    jfirst_N71611 = 0
-    l_x = p_x
-    l_y = p_y
-    l_deviceId = p_deviceId
-    l_list = jm_getList_0(TouchButtonFactory__s_getInstance_0())
-    if (jexc != 0)
         return 0
-    ok
-    l_rectangle = 0
-    l_point = 0
-    l_touchButton = 0
-    l_touchButtonInput = 0
-    l_gameKeyEvent = 0
-    l_index = ji((jm_size_0(l_list) - 1))
-    jfirst_N71611 = 1
-    while 1
-        if (not (jfirst_N71611 != 0))
-            l_index = ji((l_index - 1))
-        ok
-        jfirst_N71611 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)
-        if (jexc != 0)
-            exit
-        ok
-        l_rectangle = jm_getRectangle_0(l_touchButton)
-        if (jexc != 0)
-            exit
-        ok
-        l_point = jm_getPoint_0(l_rectangle)
-        if (jexc != 0)
-            exit
-        ok
-        if (jm_isInside_6__hIIIIII(TouchButtonRecognizer__uget_rectangleCollisionUtil(this_v), jm_getX_0(l_point), jm_getY_0(l_point), jm_getMaxX_0(l_rectangle), jm_getMaxY_0(l_rectangle), l_x, l_y) != 0)
-            l_touchButtonInput = jm_getTouchButtonInput_0(l_touchButton)
-            if (jexc != 0)
-                exit
-            ok
-            if ((not (jm_contains_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this_v), l_touchButtonInput) != 0)) != 0)
-                jm_release_2__hOI(TouchButtonRecognizer__uget_releaseHelper(this_v), l_touchButtonInput, l_deviceId)
-                if (jexc != 0)
-                    exit
-                ok
-                TouchButtonRecognizer__uset_lastPressedTouchButtonInput(this_v, l_touchButtonInput)
-                jm_add_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this_v), l_touchButtonInput)
-                if (jexc != 0)
-                    exit
-                ok
-                l_gameKeyEvent = jm_getGameKeyEvent_0(l_touchButtonInput)
-                if (jexc != 0)
-                    exit
-                ok
-                jm_fireEvent_1__hO(TouchButtonRecognizer__uget_downGameKeyEventHandler(this_v), l_gameKeyEvent)
-                if (jexc != 0)
-                    exit
-                ok
-                jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_downGameKeyEventHandler(this_v), l_deviceId), l_gameKeyEvent)
-                if (jexc != 0)
-                    exit
-                ok
-            ok
-            return 1
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
     return 0
     return 0
 

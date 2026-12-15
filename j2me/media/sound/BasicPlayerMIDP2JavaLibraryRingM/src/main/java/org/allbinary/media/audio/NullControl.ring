@@ -34,7 +34,7 @@ func NullControl__init_0 this_v
     ok
     return NullControl__initFields(this_v)
     return 0
-func NullControl__new_0
+func NullControl__new_0 
     this_v = 0
     NullControl__clinit()
     this_v = jnew(jcid_NullControl, jsize_NullControl)

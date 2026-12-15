@@ -36,7 +36,7 @@ func MultipleScrollSelectionFormVerticalPaintable__init_1 this_v, p_multipleScro
         return 0
     ok
     MultipleScrollSelectionFormVerticalPaintable__initFields(this_v)
-    MultipleScrollSelectionFormVerticalPaintable__uset_multipleScrollSelectionForm(this_v, l_multipleScrollSelectionForm)
+        MultipleScrollSelectionFormVerticalPaintable__uset_multipleScrollSelectionForm(this_v, l_multipleScrollSelectionForm)
     return 0
     return 0
 func MultipleScrollSelectionFormVerticalPaintable__new_1 p_multipleScrollSelectionForm
@@ -49,7 +49,7 @@ func MultipleScrollSelectionFormVerticalPaintable__new_1 p_multipleScrollSelecti
     ok
     return this_v
     return 0
-func MultipleScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII this_v, p_graphics, p_index, p_item, p_dx, p_dy
+func MultipleScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int this_v, p_graphics, p_index, p_item, p_dx, p_dy
     l_graphics = 0
     l_index = 0
     l_item = 0
@@ -60,7 +60,7 @@ func MultipleScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII this_v, p_g
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    return jm_paintVertical_5__hOIOII(MultipleScrollSelectionFormVerticalPaintable__uget_multipleScrollSelectionForm(this_v), l_graphics, l_index, l_item, l_dx, l_dy)
+        return jm_paintVertical_5__hOIOII__xGraphics_int_ABCustomItem_int_int(MultipleScrollSelectionFormVerticalPaintable__uget_multipleScrollSelectionForm(this_v), l_graphics, l_index, l_item, l_dx, l_dy)
     return 0
     return 0
 

@@ -34,7 +34,7 @@ func GyroSensorUpdateProcessor__init_0 this_v
     ok
     return GyroSensorUpdateProcessor__initFields(this_v)
     return 0
-func GyroSensorUpdateProcessor__new_0
+func GyroSensorUpdateProcessor__new_0 
     this_v = 0
     GyroSensorUpdateProcessor__clinit()
     this_v = jnew(jcid_GyroSensorUpdateProcessor, jsize_GyroSensorUpdateProcessor)

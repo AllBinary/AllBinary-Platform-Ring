@@ -70,7 +70,7 @@ func LicenseInitInfoUtil__init_0 this_v
     ok
     return LicenseInitInfoUtil__initFields(this_v)
     return 0
-func LicenseInitInfoUtil__new_0
+func LicenseInitInfoUtil__new_0 
     this_v = 0
     LicenseInitInfoUtil__clinit()
     this_v = jnew(jcid_LicenseInitInfoUtil, jsize_LicenseInitInfoUtil)
@@ -82,16 +82,16 @@ func LicenseInitInfoUtil__new_0
     return 0
 func LicenseInitInfoUtil__s_getInstance_0
     LicenseInitInfoUtil__clinit()
-    return LicenseInitInfoUtil__sget_instance()
+        return LicenseInitInfoUtil__sget_instance()
     return 0
     return 0
 func LicenseInitInfoUtil__m_setFilePath_1__pS this_v, p_filePath
     l_filePath = 0
     l_filePath = p_filePath
-    LicenseInitInfoUtil__uset_filePath(this_v, l_filePath)
+        LicenseInitInfoUtil__uset_filePath(this_v, l_filePath)
     return 0
     return 0
-func LicenseInitInfoUtil__m_write_1__pO this_v, p_initData
+func LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo this_v, p_initData
     l_initData = 0
     l_tsUtil = 0
     l_dataOutputStream = 0
@@ -99,88 +99,88 @@ func LicenseInitInfoUtil__m_write_1__pO this_v, p_initData
     l_numberOfLicenseServers = 0
     l_licenseServerCrypted = 0
     l_index = 0
-    jfirst_N71528 = 0
+    jfirst_N71648 = 0
     l_e = 0
     l_initData = p_initData
-    if ((LicenseInitInfoUtil__uget_filePath(this_v) = jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this_v))) != 0)
-        LicenseInitInfoUtil__uset_filePath(this_v, jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())))
-        if (jexc != 0)
-            return 0
+        if ((LicenseInitInfoUtil__uget_filePath(this_v) = jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this_v))) != 0)
+            LicenseInitInfoUtil__uset_filePath(this_v, jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    while 1
-        l_tsUtil = TsUtil__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        l_dataOutputStream = jm_getInstance_2__hSS(DataOutputStreamFactory__s_getInstance_0(), LicenseInitInfoUtil__uget_filePath(this_v), LicenseInitInfoUtil__uget_INITFILENAME(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        l_licenseIdCrypted = jm_getByteArray_1__hU(l_tsUtil, jm_encrypt_1__hS(WeakCrypt__new_1(1), jm_getLicenseId_0(l_initData)))
-        if (jexc != 0)
-            exit
-        ok
-        jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_licenseIdCrypted))
-        if (jexc != 0)
-            exit
-        ok
-        l_numberOfLicenseServers = jm_getNumberOfServers_0(l_initData)
-        if (jexc != 0)
-            exit
-        ok
-        jm_writeInt_1__hI(l_dataOutputStream, l_numberOfLicenseServers)
-        if (jexc != 0)
-            exit
-        ok
-        l_licenseServerCrypted = 0
-        l_index = 0
-        jfirst_N71528 = 1
         while 1
-            if (not (jfirst_N71528 != 0))
-                l_index = ji((l_index + 1))
-            ok
-            jfirst_N71528 = 0
-            if (not ((l_index < l_numberOfLicenseServers) != 0))
-                exit
-            ok
-            l_licenseServerCrypted = jm_getByteArray_1__hU(l_tsUtil, jm_encrypt_1__hS(WeakCrypt__new_1(3), jm_getServer_1__hI(l_initData, l_index)))
+            l_tsUtil = TsUtil__s_getInstance_0()
             if (jexc != 0)
                 exit
             ok
-            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_licenseServerCrypted))
+            l_dataOutputStream = jm_getInstance_2__hSS(DataOutputStreamFactory__s_getInstance_0(), LicenseInitInfoUtil__uget_filePath(this_v), LicenseInitInfoUtil__uget_INITFILENAME(this_v))
             if (jexc != 0)
                 exit
             ok
-        end
-        if (jexc != 0)
+            l_licenseIdCrypted = jm_getByteArray_1__hU(l_tsUtil, jm_encrypt_1__hS(WeakCrypt__new_1(1), jm_getLicenseId_0(l_initData)))
+            if (jexc != 0)
+                exit
+            ok
+            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_licenseIdCrypted))
+            if (jexc != 0)
+                exit
+            ok
+            l_numberOfLicenseServers = jm_getNumberOfServers_0(l_initData)
+            if (jexc != 0)
+                exit
+            ok
+            jm_writeInt_1__hI(l_dataOutputStream, l_numberOfLicenseServers)
+            if (jexc != 0)
+                exit
+            ok
+            l_licenseServerCrypted = 0
+            l_index = 0
+            jfirst_N71648 = 1
+            while 1
+                if (not (jfirst_N71648 != 0))
+                    l_index = ji((l_index + 1))
+                ok
+                jfirst_N71648 = 0
+                if (not ((l_index < l_numberOfLicenseServers) != 0))
+                    exit
+                ok
+                l_licenseServerCrypted = jm_getByteArray_1__hU(l_tsUtil, jm_encrypt_1__hS(WeakCrypt__new_1(3), jm_getServer_1__hI(l_initData, l_index)))
+                if (jexc != 0)
+                    exit
+                ok
+                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_licenseServerCrypted))
+                if (jexc != 0)
+                    exit
+                ok
+            end
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(LicenseInitInfoUtil__uget_logUtil(this_v), jr_concat(jr_str(jr_lit("jls_3c5a15524b0c048b")), LicenseInitInfoUtil__uget_INITFILENAME(this_v)), this_v, jr_str(jr_lit("jls_80d0afcb851477df")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_delete_2__hSS(FileStreamFactory__s_getInstance_0(), LicenseInitInfoUtil__uget_filePath(this_v), LicenseInitInfoUtil__uget_INITFILENAME(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            jthrow(l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(LicenseInitInfoUtil__uget_logUtil(this_v), jr_concat(jr_str(jr_lit("jls_3c5a15524b0c048b")), LicenseInitInfoUtil__uget_INITFILENAME(this_v)), this_v, jr_str(jr_lit("jls_80d0afcb851477df")), l_e)
         if (jexc != 0)
             return 0
         ok
-        jm_delete_2__hSS(FileStreamFactory__s_getInstance_0(), LicenseInitInfoUtil__uget_filePath(this_v), LicenseInitInfoUtil__uget_INITFILENAME(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-        jthrow(l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func LicenseInitInfoUtil__m_read_0 this_v
-    return jm_readAgain_1__hI(this_v, 0)
+        return jm_readAgain_1__hI(this_v, 0)
     return 0
     return 0
 func LicenseInitInfoUtil__m_readAgain_1__pI this_v, p_initializeCounter
@@ -196,113 +196,121 @@ func LicenseInitInfoUtil__m_readAgain_1__pI this_v, p_initializeCounter
     l_NEXT_FILE = 0
     l_licenseServerDecoded = 0
     l_index = 0
-    jfirst_N72911 = 0
+    jfirst_N73031 = 0
     l_e = 0
     l_e2 = 0
     l_initializeCounter = p_initializeCounter
-    l_METHOD_NAME = jr_str(jr_lit("jls_68a525982e204dcf"))
-    if ((LicenseInitInfoUtil__uget_filePath(this_v) = jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this_v))) != 0)
-        LicenseInitInfoUtil__uset_filePath(this_v, jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())))
-        if (jexc != 0)
-            return 0
+        l_METHOD_NAME = jr_str(jr_lit("jls_68a525982e204dcf"))
+        if ((LicenseInitInfoUtil__uget_filePath(this_v) = jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this_v))) != 0)
+            LicenseInitInfoUtil__uset_filePath(this_v, jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    while 1
-        jm_putF_3__hSOS(LicenseInitInfoUtil__uget_logUtil(this_v), jr_concat(jr_str(jr_lit("jls_515a00c71bee3bca")), LicenseInitInfoUtil__uget_INITFILENAME(this_v)), this_v, l_METHOD_NAME)
-        if (jexc != 0)
-            exit
-        ok
-        l_fileStreamFactory = FileStreamFactory__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        l_iFile = jm_getFileInputStreamInstance_2__hSS(l_fileStreamFactory, LicenseInitInfoUtil__uget_filePath(this_v), LicenseInitInfoUtil__uget_INITFILENAME(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        if ((l_iFile != 0) != 0)
-            l_iData = AbDataInputStream__new_1(l_iFile)
+        while 1
+            jm_putF_3__hSOS(LicenseInitInfoUtil__uget_logUtil(this_v), jr_concat(jr_str(jr_lit("jls_515a00c71bee3bca")), LicenseInitInfoUtil__uget_INITFILENAME(this_v)), this_v, l_METHOD_NAME)
             if (jexc != 0)
                 exit
             ok
-            l_initInfo = LicenseInitInfo__new_0()
+            l_fileStreamFactory = FileStreamFactory__s_getInstance_0()
             if (jexc != 0)
                 exit
             ok
-            l_decodedByteArray = DatabaseEncoder__s_decode_1__hS(jm_readUTF_0(l_iData))
+            l_iFile = jm_getFileInputStreamInstance_2__hSS(l_fileStreamFactory, LicenseInitInfoUtil__uget_filePath(this_v), LicenseInitInfoUtil__uget_INITFILENAME(this_v))
             if (jexc != 0)
                 exit
             ok
-            l_licenseIdDecoded = jr_newString1(l_decodedByteArray)
-            if (jexc != 0)
-                exit
-            ok
-            jm_setLicenseId_1__hU(l_initInfo, jm_decrypt_1__hS(WeakCrypt__new_1(1), l_licenseIdDecoded))
-            if (jexc != 0)
-                exit
-            ok
-            l_numberOfLicenseServers = jm_readInt_0(l_iData)
-            if (jexc != 0)
-                exit
-            ok
-            l_NEXT_FILE = jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NEXT(CommonLabels__s_getInstance_0())), jr_str(jr_lit("jls_d6bc89abdd3d3554"))))
-            if (jexc != 0)
-                exit
-            ok
-            l_licenseServerDecoded = 0
-            l_index = 0
-            jfirst_N72911 = 1
-            while 1
-                if (not (jfirst_N72911 != 0))
-                    l_index = ji((l_index + 1))
+            if ((l_iFile != 0) != 0)
+                l_iData = AbDataInputStream__new_1(l_iFile)
+                if (jexc != 0)
+                    exit
                 ok
-                jfirst_N72911 = 0
-                if (not ((l_index < l_numberOfLicenseServers) != 0))
+                l_initInfo = LicenseInitInfo__new_0()
+                if (jexc != 0)
                     exit
                 ok
                 l_decodedByteArray = DatabaseEncoder__s_decode_1__hS(jm_readUTF_0(l_iData))
                 if (jexc != 0)
                     exit
                 ok
-                l_licenseServerDecoded = jr_newString1(l_decodedByteArray)
+                l_licenseIdDecoded = jr_newString1(l_decodedByteArray)
                 if (jexc != 0)
                     exit
                 ok
-                jm_setServer_2__hUI(l_initInfo, jm_decrypt_1__hS(WeakCrypt__new_1(3), l_licenseServerDecoded), l_index)
+                jm_setLicenseId_1__hU(l_initInfo, jm_decrypt_1__hS(WeakCrypt__new_1(1), l_licenseIdDecoded))
                 if (jexc != 0)
                     exit
                 ok
-                jm_putF_3__hSOS(LicenseInitInfoUtil__uget_logUtil(this_v), jr_concat(l_NEXT_FILE, jm_getServer_1__hI(l_initInfo, l_index)), this_v, l_METHOD_NAME)
+                l_numberOfLicenseServers = jm_readInt_0(l_iData)
                 if (jexc != 0)
                     exit
                 ok
-            end
-            if (jexc != 0)
-                exit
-            ok
-            return l_initInfo
-        else
-            jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_1ba1bdd1342d840d")), LicenseInitInfoUtil__uget_INITFILENAME(this_v))))
-            if (jexc != 0)
-                exit
-            ok
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        while 1
-            jm_put_4__hSOSU(LicenseInitInfoUtil__uget_logUtil(this_v), jr_concat(jr_str(jr_lit("jls_3c5a15524b0c048b")), LicenseInitInfoUtil__uget_INITFILENAME(this_v)), this_v, l_METHOD_NAME, l_e)
-            if (jexc != 0)
-                exit
+                l_NEXT_FILE = jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NEXT(CommonLabels__s_getInstance_0())), jr_str(jr_lit("jls_d6bc89abdd3d3554"))))
+                if (jexc != 0)
+                    exit
+                ok
+                l_licenseServerDecoded = 0
+                l_index = 0
+                jfirst_N73031 = 1
+                while 1
+                    if (not (jfirst_N73031 != 0))
+                        l_index = ji((l_index + 1))
+                    ok
+                    jfirst_N73031 = 0
+                    if (not ((l_index < l_numberOfLicenseServers) != 0))
+                        exit
+                    ok
+                    l_decodedByteArray = DatabaseEncoder__s_decode_1__hS(jm_readUTF_0(l_iData))
+                    if (jexc != 0)
+                        exit
+                    ok
+                    l_licenseServerDecoded = jr_newString1(l_decodedByteArray)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_setServer_2__hUI(l_initInfo, jm_decrypt_1__hS(WeakCrypt__new_1(3), l_licenseServerDecoded), l_index)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_putF_3__hSOS(LicenseInitInfoUtil__uget_logUtil(this_v), jr_concat(l_NEXT_FILE, jm_getServer_1__hI(l_initInfo, l_index)), this_v, l_METHOD_NAME)
+                    if (jexc != 0)
+                        exit
+                    ok
+                end
+                if (jexc != 0)
+                    exit
+                ok
+                return l_initInfo
+            else
+                jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_1ba1bdd1342d840d")), LicenseInitInfoUtil__uget_INITFILENAME(this_v))))
+                if (jexc != 0)
+                    exit
+                ok
             ok
             exit
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-            l_e2 = jexc
+            l_e = jexc
             jexc = 0
-            jm_put_4__hSOSU(LicenseInitInfoUtil__uget_logUtil(this_v), jr_concat(jr_str(jr_lit("jls_52c1980cd95d49b8")), LicenseInitInfoUtil__uget_INITFILENAME(this_v)), this_v, jr_str(jr_lit("jls_d117b04a996ec504")), l_e2)
+            while 1
+                jm_put_4__hSOSU(LicenseInitInfoUtil__uget_logUtil(this_v), jr_concat(jr_str(jr_lit("jls_3c5a15524b0c048b")), LicenseInitInfoUtil__uget_INITFILENAME(this_v)), this_v, l_METHOD_NAME, l_e)
+                if (jexc != 0)
+                    exit
+                ok
+                exit
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+                l_e2 = jexc
+                jexc = 0
+                jm_put_4__hSOSU(LicenseInitInfoUtil__uget_logUtil(this_v), jr_concat(jr_str(jr_lit("jls_52c1980cd95d49b8")), LicenseInitInfoUtil__uget_INITFILENAME(this_v)), this_v, jr_str(jr_lit("jls_d117b04a996ec504")), l_e2)
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
+            if (jexc != 0)
+                return 0
+            ok
+            jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_7415e5e78629010f")), LicenseInitInfoUtil__uget_INITFILENAME(this_v))))
             if (jexc != 0)
                 return 0
             ok
@@ -310,18 +318,10 @@ func LicenseInitInfoUtil__m_readAgain_1__pI this_v, p_initializeCounter
         if (jexc != 0)
             return 0
         ok
-        jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_7415e5e78629010f")), LicenseInitInfoUtil__uget_INITFILENAME(this_v))))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func LicenseInitInfoUtil__m_getFilePath_0 this_v
-    return LicenseInitInfoUtil__uget_filePath(this_v)
+        return LicenseInitInfoUtil__uget_filePath(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

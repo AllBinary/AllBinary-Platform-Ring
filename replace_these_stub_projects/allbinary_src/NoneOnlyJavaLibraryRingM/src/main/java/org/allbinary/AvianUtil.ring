@@ -34,7 +34,7 @@ func AvianUtil__init_0 this_v
     ok
     return AvianUtil__initFields(this_v)
     return 0
-func AvianUtil__new_0
+func AvianUtil__new_0 
     this_v = 0
     AvianUtil__clinit()
     this_v = jnew(jcid_AvianUtil, jsize_AvianUtil)
@@ -46,7 +46,7 @@ func AvianUtil__new_0
     return 0
 func AvianUtil__s_isAvian_0
     AvianUtil__clinit()
-    return 0
+        return 0
     return 0
     return 0
 

@@ -70,34 +70,34 @@ func TrueTypeFontUtilBase__init_1 this_v, p_scale
         return 0
     ok
     TrueTypeFontUtilBase__initFields(this_v)
-    l_shortPattern = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    if (AvianUtil__s_isAvian_0() != 0)
-        l_shortPatterAsByteArray = jr_arrayOfL([32, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 46, 63, 33, 36, 37, 96, jr_i8(((-62))), jr_i8(((-84))), jr_i8(((-62))), jr_i8(((-84))), 34, jr_i8(((-62))), jr_i8(((-93))), jr_i8(((-62))), jr_i8(((-93))), 94, 38, 42, 40, 41, 95, 43, 45, 61, 91, 93, 123, 125, 59, 39, 35, 58, 64, 126, 44, 47, 60, 62, 92, 124, jr_i8(((-62))), jr_i8(((-82))), jr_i8(((-62))), jr_i8(((-82))), jr_i8(((-62))), jr_i8(((-87))), jr_i8(((-62))), jr_i8(((-87)))])
-        l_shortPattern = jr_newString1(l_shortPatterAsByteArray)
+        l_shortPattern = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
         if (jexc != 0)
             return 0
         ok
-    else
-        l_shortPatterAsByteArray = jr_arrayOfL([32, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 46, 63, 33, 36, 37, 96, jr_i8(((-62))), jr_i8(((-84))), 34, jr_i8(((-62))), jr_i8(((-93))), 94, 38, 42, 40, 41, 95, 43, 45, 61, 91, 93, 123, 125, 59, 39, 35, 58, 64, 126, 44, 47, 60, 62, 92, 124, jr_i8(((-62))), jr_i8(((-82))), jr_i8(((-62))), jr_i8(((-87)))])
-        l_shortPattern = jr_newString1(l_shortPatterAsByteArray)
+        if (AvianUtil__s_isAvian_0() != 0)
+            l_shortPatterAsByteArray = jr_arrayOfL([32, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 46, 63, 33, 36, 37, 96, jr_i8(((-62))), jr_i8(((-84))), jr_i8(((-62))), jr_i8(((-84))), 34, jr_i8(((-62))), jr_i8(((-93))), jr_i8(((-62))), jr_i8(((-93))), 94, 38, 42, 40, 41, 95, 43, 45, 61, 91, 93, 123, 125, 59, 39, 35, 58, 64, 126, 44, 47, 60, 62, 92, 124, jr_i8(((-62))), jr_i8(((-82))), jr_i8(((-62))), jr_i8(((-82))), jr_i8(((-62))), jr_i8(((-87))), jr_i8(((-62))), jr_i8(((-87)))])
+            l_shortPattern = jr_newString1(l_shortPatterAsByteArray)
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            l_shortPatterAsByteArray = jr_arrayOfL([32, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 46, 63, 33, 36, 37, 96, jr_i8(((-62))), jr_i8(((-84))), 34, jr_i8(((-62))), jr_i8(((-93))), 94, 38, 42, 40, 41, 95, 43, 45, 61, 91, 93, 123, 125, 59, 39, 35, 58, 64, 126, 44, 47, 60, 62, 92, 124, jr_i8(((-62))), jr_i8(((-82))), jr_i8(((-62))), jr_i8(((-87)))])
+            l_shortPattern = jr_newString1(l_shortPatterAsByteArray)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        TrueTypeFontUtilBase__uset_shortPattern(this_v, l_shortPattern)
+        TrueTypeFontUtilBase__uset_scale(this_v, l_scale)
+        TrueTypeFontUtilBase__uset_CELLS_PER_ROW(this_v, 16)
+        TrueTypeFontUtilBase__uset_fontSize(this_v, ji(jr_imul((ji((20 + 6))), TrueTypeFontUtilBase__uget_scale(this_v))))
+        TrueTypeFontUtilBase__uset_baseCharWidth(this_v, ji((TrueTypeFontUtilBase__uget_fontSize(this_v) + (ji(jr_imul(6, TrueTypeFontUtilBase__uget_scale(this_v)))))))
+        TrueTypeFontUtilBase__uset_cellSize(this_v, ji((TrueTypeFontUtilBase__uget_fontSize(this_v) + (ji(jr_imul(6, TrueTypeFontUtilBase__uget_scale(this_v)))))))
+        TrueTypeFontUtilBase__uset_textureSize(this_v, jm_getAsTextureSize_1__hI(this_v, ji(jr_imul(TrueTypeFontUtilBase__uget_CELLS_PER_ROW(this_v), TrueTypeFontUtilBase__uget_cellSize(this_v)))))
         if (jexc != 0)
             return 0
         ok
-    ok
-    TrueTypeFontUtilBase__uset_shortPattern(this_v, l_shortPattern)
-    TrueTypeFontUtilBase__uset_scale(this_v, l_scale)
-    TrueTypeFontUtilBase__uset_CELLS_PER_ROW(this_v, 16)
-    TrueTypeFontUtilBase__uset_fontSize(this_v, ji(jr_imul((ji((20 + 6))), TrueTypeFontUtilBase__uget_scale(this_v))))
-    TrueTypeFontUtilBase__uset_baseCharWidth(this_v, ji((TrueTypeFontUtilBase__uget_fontSize(this_v) + (ji(jr_imul(6, TrueTypeFontUtilBase__uget_scale(this_v)))))))
-    TrueTypeFontUtilBase__uset_cellSize(this_v, ji((TrueTypeFontUtilBase__uget_fontSize(this_v) + (ji(jr_imul(6, TrueTypeFontUtilBase__uget_scale(this_v)))))))
-    TrueTypeFontUtilBase__uset_textureSize(this_v, jm_getAsTextureSize_1__hI(this_v, ji(jr_imul(TrueTypeFontUtilBase__uget_CELLS_PER_ROW(this_v), TrueTypeFontUtilBase__uget_cellSize(this_v)))))
-    if (jexc != 0)
-        return 0
-    ok
-    TrueTypeFontUtilBase__uset_actualCellsPerRow(this_v, jidiv(TrueTypeFontUtilBase__uget_textureSize(this_v), TrueTypeFontUtilBase__uget_cellSize(this_v)))
+        TrueTypeFontUtilBase__uset_actualCellsPerRow(this_v, jidiv(TrueTypeFontUtilBase__uget_textureSize(this_v), TrueTypeFontUtilBase__uget_cellSize(this_v)))
     return 0
     return 0
 func TrueTypeFontUtilBase__new_1 p_scale
@@ -113,39 +113,39 @@ func TrueTypeFontUtilBase__new_1 p_scale
 func TrueTypeFontUtilBase__m_getAsTextureSize_1__pI this_v, p_textureSize
     l_textureSize = 0
     l_textureSize = p_textureSize
-    if ((l_textureSize <= 64) != 0)
-        l_textureSize = 64
-    but ((l_textureSize <= 128) != 0)
-        l_textureSize = 128
-    but ((l_textureSize <= 256) != 0)
-        l_textureSize = 256
-    but ((l_textureSize <= 512) != 0)
-        l_textureSize = 512
-    but ((l_textureSize <= 1024) != 0)
-        l_textureSize = 1024
-    ok
-    return l_textureSize
+        if ((l_textureSize <= 64) != 0)
+            l_textureSize = 64
+        but ((l_textureSize <= 128) != 0)
+            l_textureSize = 128
+        but ((l_textureSize <= 256) != 0)
+            l_textureSize = 256
+        but ((l_textureSize <= 512) != 0)
+            l_textureSize = 512
+        but ((l_textureSize <= 1024) != 0)
+            l_textureSize = 1024
+        ok
+        return l_textureSize
     return 0
     return 0
 func TrueTypeFontUtilBase__m_getCellSize_1__pI this_v, p_cellSize
     l_cellSize = 0
     l_cellSize = p_cellSize
-    if ((l_cellSize <= 16) != 0)
-        l_cellSize = 16
-    but ((l_cellSize <= 32) != 0)
-        l_cellSize = 32
-    but ((l_cellSize <= 64) != 0)
-        l_cellSize = 64
-    but ((l_cellSize <= 128) != 0)
-        l_cellSize = 128
-    but ((l_cellSize <= 256) != 0)
-        l_cellSize = 256
-    ok
-    return l_cellSize
+        if ((l_cellSize <= 16) != 0)
+            l_cellSize = 16
+        but ((l_cellSize <= 32) != 0)
+            l_cellSize = 32
+        but ((l_cellSize <= 64) != 0)
+            l_cellSize = 64
+        but ((l_cellSize <= 128) != 0)
+            l_cellSize = 128
+        but ((l_cellSize <= 256) != 0)
+            l_cellSize = 256
+        ok
+        return l_cellSize
     return 0
     return 0
 func TrueTypeFontUtilBase__m_getYOffset_0 this_v
-    return (ji(jr_imul((ji((TrueTypeFontUtilBase__uget_scale(this_v) - 1))), TrueTypeFontUtilBase__uget_cellSize(this_v))))
+        return (ji(jr_imul((ji((TrueTypeFontUtilBase__uget_scale(this_v) - 1))), TrueTypeFontUtilBase__uget_cellSize(this_v))))
     return 0
     return 0
 
