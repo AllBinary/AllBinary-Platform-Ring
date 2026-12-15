@@ -38,14 +38,14 @@ func RaceTrackFrictionProperties__init_2 this_v, p_roadFriction, p_groundFrictio
         return 0
     ok
     RaceTrackFrictionProperties__initFields(this_v)
-    RaceTrackFrictionProperties__uset_ROAD_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_roadFriction)))
-    if (jexc != 0)
-        return 0
-    ok
-    RaceTrackFrictionProperties__uset_GROUND_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_groundFriction)))
-    if (jexc != 0)
-        return 0
-    ok
+        RaceTrackFrictionProperties__uset_ROAD_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_roadFriction)))
+        if (jexc != 0)
+            return 0
+        ok
+        RaceTrackFrictionProperties__uset_GROUND_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_groundFriction)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func RaceTrackFrictionProperties__new_2 p_roadFriction, p_groundFriction
@@ -59,11 +59,11 @@ func RaceTrackFrictionProperties__new_2 p_roadFriction, p_groundFriction
     return this_v
     return 0
 func RaceTrackFrictionProperties__m_getRoadFrictionNominator_0 this_v
-    return RaceTrackFrictionProperties__uget_ROAD_FRICTION_NOMINATOR(this_v)
+        return RaceTrackFrictionProperties__uget_ROAD_FRICTION_NOMINATOR(this_v)
     return 0
     return 0
 func RaceTrackFrictionProperties__m_getGroundFrictionNominator_0 this_v
-    return RaceTrackFrictionProperties__uget_GROUND_FRICTION_NOMINATOR(this_v)
+        return RaceTrackFrictionProperties__uget_GROUND_FRICTION_NOMINATOR(this_v)
     return 0
     return 0
 

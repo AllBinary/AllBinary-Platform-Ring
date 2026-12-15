@@ -36,7 +36,7 @@ func SpeedTechnology__init_1 this_v, p_maxLevel
         return 0
     ok
     SpeedTechnology__initFields(this_v)
-    SpeedTechnology__uset_maxLevel(this_v, l_maxLevel)
+        SpeedTechnology__uset_maxLevel(this_v, l_maxLevel)
     return 0
     return 0
 func SpeedTechnology__new_1 p_maxLevel
@@ -50,63 +50,63 @@ func SpeedTechnology__new_1 p_maxLevel
     return this_v
     return 0
 func SpeedTechnology__m_isCompleted_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func SpeedTechnology__m_getPercentComplete_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func SpeedTechnology__m_getLevel_0 this_v
-    return SpeedTechnology__uget_level(this_v)
+        return SpeedTechnology__uget_level(this_v)
     return 0
     return 0
 func SpeedTechnology__m_getMaxLevel_0 this_v
-    return SpeedTechnology__uget_maxLevel(this_v)
+        return SpeedTechnology__uget_maxLevel(this_v)
     return 0
     return 0
 func SpeedTechnology__m_getCost_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func SpeedTechnology__m_downgrade_0 this_v
     return 0
     return 0
 func SpeedTechnology__m_getDowngradeCost_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func SpeedTechnology__m_isDowngradeable_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func SpeedTechnology__m_getUpgradeCost_0 this_v
-    return ji(jr_imul((ji(jr_imul(jm_getLevel_0(this_v), jm_getLevel_0(this_v)))), 1000))
+        return ji(jr_imul((ji(jr_imul(jm_getLevel_0(this_v), jm_getLevel_0(this_v)))), 1000))
     return 0
     return 0
 func SpeedTechnology__m_isUpgradeable_0 this_v
-    if ((jm_getLevel_0(this_v) < jm_getMaxLevel_0(this_v)) != 0)
-        return 1
-    else
-        return 0
-    ok
+        if ((jm_getLevel_0(this_v) < jm_getMaxLevel_0(this_v)) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
 func SpeedTechnology__m_upgrade_0 this_v
     l_unitTechnologySingletonFactory = 0
-    SpeedTechnology__uset_level(this_v, ji((SpeedTechnology__uget_level(this_v) + 1)))
-    l_unitTechnologySingletonFactory = UnitTechnologySingletonFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setSpeed_1__hI(l_unitTechnologySingletonFactory, ji((jm_getSpeed_0(l_unitTechnologySingletonFactory) + (ji(jr_imul(jm_getLevel_0(this_v), 100))))))
-    if (jexc != 0)
-        return 0
-    ok
+        SpeedTechnology__uset_level(this_v, ji((SpeedTechnology__uget_level(this_v) + 1)))
+        l_unitTechnologySingletonFactory = UnitTechnologySingletonFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setSpeed_1__hI(l_unitTechnologySingletonFactory, ji((jm_getSpeed_0(l_unitTechnologySingletonFactory) + (ji(jr_imul(jm_getLevel_0(this_v), 100))))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func SpeedTechnology__m_isSelfUpgradeable_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 

@@ -37,12 +37,12 @@ func GeographicMapCellPositionEvent__init_2 this_v, p_anyType, p_geographicMapCe
     l_geographicMapCellPosition = 0
     l_anyType = p_anyType
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    AllBinaryEventObject__init_1(this_v, l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
-    GeographicMapCellPositionEvent__initFields(this_v)
-    GeographicMapCellPositionEvent__uset_geographicMapCellPosition(this_v, l_geographicMapCellPosition)
+        AllBinaryEventObject__init_1(this_v, l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
+        GeographicMapCellPositionEvent__initFields(this_v)
+        GeographicMapCellPositionEvent__uset_geographicMapCellPosition(this_v, l_geographicMapCellPosition)
     return 0
     return 0
 func GeographicMapCellPositionEvent__new_2 p_anyType, p_geographicMapCellPosition
@@ -55,44 +55,44 @@ func GeographicMapCellPositionEvent__new_2 p_anyType, p_geographicMapCellPositio
     ok
     return this_v
     return 0
-func GeographicMapCellPositionEvent__m_init_1__pO this_v, p_anyType
+func GeographicMapCellPositionEvent__m_init_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    jm_setSource_1__hO(this_v, l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setSource_1__hO__xAny(this_v, l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO this_v, p_geographicMapCellPosition
+func GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition this_v, p_geographicMapCellPosition
     l_geographicMapCellPosition = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    GeographicMapCellPositionEvent__uset_geographicMapCellPosition(this_v, l_geographicMapCellPosition)
+        GeographicMapCellPositionEvent__uset_geographicMapCellPosition(this_v, l_geographicMapCellPosition)
     return 0
     return 0
 func GeographicMapCellPositionEvent__m_getGeographicMapCellPosition_0 this_v
-    return GeographicMapCellPositionEvent__uget_geographicMapCellPosition(this_v)
+        return GeographicMapCellPositionEvent__uget_geographicMapCellPosition(this_v)
     return 0
     return 0
 func GeographicMapCellPositionEvent__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_db6d81bf5d8a9f12")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_eddd79160433bfe2")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getGeographicMapCellPosition_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_db6d81bf5d8a9f12")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_eddd79160433bfe2")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getGeographicMapCellPosition_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

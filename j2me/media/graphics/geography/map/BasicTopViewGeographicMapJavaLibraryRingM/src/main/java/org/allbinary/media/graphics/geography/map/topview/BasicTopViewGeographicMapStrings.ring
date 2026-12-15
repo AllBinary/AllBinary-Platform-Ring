@@ -78,7 +78,7 @@ func BasicTopViewGeographicMapStrings__init_0 this_v
     ok
     return BasicTopViewGeographicMapStrings__initFields(this_v)
     return 0
-func BasicTopViewGeographicMapStrings__new_0
+func BasicTopViewGeographicMapStrings__new_0 
     this_v = 0
     BasicTopViewGeographicMapStrings__clinit()
     this_v = jnew(jcid_BasicTopViewGeographicMapStrings, jsize_BasicTopViewGeographicMapStrings)
@@ -90,7 +90,7 @@ func BasicTopViewGeographicMapStrings__new_0
     return 0
 func BasicTopViewGeographicMapStrings__s_getInstance_0
     BasicTopViewGeographicMapStrings__clinit()
-    return BasicTopViewGeographicMapStrings__sget_instance()
+        return BasicTopViewGeographicMapStrings__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

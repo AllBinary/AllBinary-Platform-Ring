@@ -45,7 +45,7 @@ func NullRTSFormInputFactory__init_0 this_v
     ok
     return NullRTSFormInputFactory__initFields(this_v)
     return 0
-func NullRTSFormInputFactory__new_0
+func NullRTSFormInputFactory__new_0 
     this_v = 0
     NullRTSFormInputFactory__clinit()
     this_v = jnew(jcid_NullRTSFormInputFactory, jsize_NullRTSFormInputFactory)
@@ -57,7 +57,7 @@ func NullRTSFormInputFactory__new_0
     return 0
 func NullRTSFormInputFactory__s_getInstance_0
     NullRTSFormInputFactory__clinit()
-    return NullRTSFormInputFactory__sget_SINGLETON()
+        return NullRTSFormInputFactory__sget_SINGLETON()
     return 0
     return 0
 

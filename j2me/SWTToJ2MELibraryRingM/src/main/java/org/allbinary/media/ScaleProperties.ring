@@ -46,7 +46,7 @@ func ScaleProperties__init_0 this_v
     ok
     return ScaleProperties__initFields(this_v)
     return 0
-func ScaleProperties__new_0
+func ScaleProperties__new_0 
     this_v = 0
     ScaleProperties__clinit()
     this_v = jnew(jcid_ScaleProperties, jsize_ScaleProperties)
@@ -57,7 +57,7 @@ func ScaleProperties__new_0
     return this_v
     return 0
 func ScaleProperties__m_toString_0 this_v
-    return jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), ScaleProperties__uget_shouldScale(this_v)), jr_str(jr_lit("jls_cab4ef3f0a27fc7b"))), ScaleProperties__uget_scaleX(this_v)), jr_str(jr_lit("jls_ceee2257abb89765"))), ScaleProperties__uget_scaleY(this_v)), jr_str(jr_lit("jls_118f849b5c3bfe98"))), ScaleProperties__uget_scaleWidth(this_v)), jr_str(jr_lit("jls_811486a1d5d4826a"))), ScaleProperties__uget_scaleHeight(this_v)))
+        return jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), ScaleProperties__uget_shouldScale(this_v)), jr_str(jr_lit("jls_cab4ef3f0a27fc7b"))), ScaleProperties__uget_scaleX(this_v)), jr_str(jr_lit("jls_ceee2257abb89765"))), ScaleProperties__uget_scaleY(this_v)), jr_str(jr_lit("jls_118f849b5c3bfe98"))), ScaleProperties__uget_scaleWidth(this_v)), jr_str(jr_lit("jls_811486a1d5d4826a"))), ScaleProperties__uget_scaleHeight(this_v)))
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

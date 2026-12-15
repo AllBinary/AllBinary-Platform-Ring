@@ -42,22 +42,22 @@ func VehicleFrictionProperties__init_4 this_v, p_tireFriction, p_brakeFriction, 
         return 0
     ok
     VehicleFrictionProperties__initFields(this_v)
-    VehicleFrictionProperties__uset_TIRE_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_tireFriction)))
-    if (jexc != 0)
-        return 0
-    ok
-    VehicleFrictionProperties__uset_BRAKE_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_brakeFriction)))
-    if (jexc != 0)
-        return 0
-    ok
-    VehicleFrictionProperties__uset_AIR_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_airFriction)))
-    if (jexc != 0)
-        return 0
-    ok
-    VehicleFrictionProperties__uset_CRASH_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_crashFriction)))
-    if (jexc != 0)
-        return 0
-    ok
+        VehicleFrictionProperties__uset_TIRE_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_tireFriction)))
+        if (jexc != 0)
+            return 0
+        ok
+        VehicleFrictionProperties__uset_BRAKE_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_brakeFriction)))
+        if (jexc != 0)
+            return 0
+        ok
+        VehicleFrictionProperties__uset_AIR_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_airFriction)))
+        if (jexc != 0)
+            return 0
+        ok
+        VehicleFrictionProperties__uset_CRASH_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_crashFriction)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func VehicleFrictionProperties__new_4 p_tireFriction, p_brakeFriction, p_airFriction, p_crashFriction
@@ -71,19 +71,19 @@ func VehicleFrictionProperties__new_4 p_tireFriction, p_brakeFriction, p_airFric
     return this_v
     return 0
 func VehicleFrictionProperties__m_getTireFrictionNominator_0 this_v
-    return VehicleFrictionProperties__uget_TIRE_FRICTION_NOMINATOR(this_v)
+        return VehicleFrictionProperties__uget_TIRE_FRICTION_NOMINATOR(this_v)
     return 0
     return 0
 func VehicleFrictionProperties__m_getBrakeFrictionNominator_0 this_v
-    return VehicleFrictionProperties__uget_BRAKE_FRICTION_NOMINATOR(this_v)
+        return VehicleFrictionProperties__uget_BRAKE_FRICTION_NOMINATOR(this_v)
     return 0
     return 0
 func VehicleFrictionProperties__m_getAirFrictionNominator_0 this_v
-    return VehicleFrictionProperties__uget_AIR_FRICTION_NOMINATOR(this_v)
+        return VehicleFrictionProperties__uget_AIR_FRICTION_NOMINATOR(this_v)
     return 0
     return 0
 func VehicleFrictionProperties__m_getCrashFrictionNominator_0 this_v
-    return VehicleFrictionProperties__uget_CRASH_FRICTION_NOMINATOR(this_v)
+        return VehicleFrictionProperties__uget_CRASH_FRICTION_NOMINATOR(this_v)
     return 0
     return 0
 

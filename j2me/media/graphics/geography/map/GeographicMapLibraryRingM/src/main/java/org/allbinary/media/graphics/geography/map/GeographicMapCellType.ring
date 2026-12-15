@@ -66,30 +66,30 @@ func GeographicMapCellType__init_2 this_v, p_type, p_reset
         return 0
     ok
     GeographicMapCellType__initFields(this_v)
-    GeographicMapCellType__uset_type(this_v, l_type)
-    if ((l_type != Integer__sget_MIN_VALUE()) != 0)
-        l_geographicMapCellTypeFactory = GeographicMapCellTypeFactory__s_getInstance_0()
-        if (jexc != 0)
-            return 0
-        ok
-        l_geographicMapCellTypeArray = jm_getGeographicMapCellTypeArray_0(l_geographicMapCellTypeFactory)
-        if (jexc != 0)
-            return 0
-        ok
-        if ((((jr_aget(l_geographicMapCellTypeArray, l_type) = 0) != 0) or ((l_reset = 1) != 0)) != 0)
-            jr_aset(l_geographicMapCellTypeArray, l_type, this_v)
+        GeographicMapCellType__uset_type(this_v, l_type)
+        if ((l_type != Integer__sget_MIN_VALUE()) != 0)
+            l_geographicMapCellTypeFactory = GeographicMapCellTypeFactory__s_getInstance_0()
             if (jexc != 0)
                 return 0
             ok
-        else
-            if ((l_reset != ((-1))) != 0)
-                jthrow(RuntimeException__new_0())
+            l_geographicMapCellTypeArray = jm_getGeographicMapCellTypeArray_0(l_geographicMapCellTypeFactory)
+            if (jexc != 0)
+                return 0
+            ok
+            if ((((jr_aget(l_geographicMapCellTypeArray, l_type) = 0) != 0) or ((l_reset = 1) != 0)) != 0)
+                jr_aset(l_geographicMapCellTypeArray, l_type, this_v)
                 if (jexc != 0)
                     return 0
                 ok
+            else
+                if ((l_reset != ((-1))) != 0)
+                    jthrow(RuntimeException__new_0())
+                    if (jexc != 0)
+                        return 0
+                    ok
+                ok
             ok
         ok
-    ok
     return 0
     return 0
 func GeographicMapCellType__new_2 p_type, p_reset
@@ -103,11 +103,11 @@ func GeographicMapCellType__new_2 p_type, p_reset
     return this_v
     return 0
 func GeographicMapCellType__m_getType_0 this_v
-    return GeographicMapCellType__uget_type(this_v)
+        return GeographicMapCellType__uget_type(this_v)
     return 0
     return 0
 func GeographicMapCellType__m_toString_0 this_v
-    return jm_toString_0(jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), GeographicMapCellType__uget_type(this_v)))
+        return jm_toString_0(jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), GeographicMapCellType__uget_type(this_v)))
     return 0
     return 0
 

@@ -47,7 +47,7 @@ func PathFindingNodeCostInfoFactory__new_1 p_max
     ok
     return this_v
     return 0
-func PathFindingNodeCostInfoFactory__m_create_5__pOOOLL this_v, p_geographicMapInterface, p_goingToGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd
+func PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long this_v, p_geographicMapInterface, p_goingToGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd
     l_geographicMapInterface = 0
     l_goingToGeographicMapCellPosition = 0
     l_geographicMapCellPosition = 0
@@ -60,7 +60,7 @@ func PathFindingNodeCostInfoFactory__m_create_5__pOOOLL this_v, p_geographicMapI
     l_costToEnd = p_costToEnd
     return 0
     return 0
-func PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO this_v, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition
+func PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition this_v, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition
     l_geographicMapInterface = 0
     l_comingFromGeographicMapCellPosition = 0
     l_geographicMapCellPosition = 0
@@ -71,17 +71,17 @@ func PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO this_v, p_geographic
     l_geographicMapInterface = p_geographicMapInterface
     l_comingFromGeographicMapCellPosition = p_comingFromGeographicMapCellPosition
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    l_geographicMapCellType = jm_getCellTypeAt_1__hO(l_geographicMapInterface, l_comingFromGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_geographicMapCellType2 = jm_getCellTypeAt_1__hO(l_geographicMapInterface, l_geographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_raceTrackGeographicMapCellType = l_geographicMapCellType
-    l_raceTrackGeographicMapCellType2 = l_geographicMapCellType2
-    return jladd(jm_getTravelCost_0(l_raceTrackGeographicMapCellType), jm_getTravelCost_0(l_raceTrackGeographicMapCellType2))
+        l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, l_comingFromGeographicMapCellPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        l_geographicMapCellType2 = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, l_geographicMapCellPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        l_raceTrackGeographicMapCellType = l_geographicMapCellType
+        l_raceTrackGeographicMapCellType2 = l_geographicMapCellType2
+        return jladd(jm_getTravelCost_0(l_raceTrackGeographicMapCellType), jm_getTravelCost_0(l_raceTrackGeographicMapCellType2))
     return 0
     return 0
 

@@ -59,15 +59,15 @@ func Driver__init_3 this_v, p_turnSpeed, p_trackPathSelectionSkill, p_aggression
         return 0
     ok
     Driver__initFields(this_v)
-    jm_setTurnSpeed_1__hO(this_v, l_turnSpeed)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setTrackPathSelectionSkill_1__hO(this_v, l_trackPathSelectionSkill)
-    if (jexc != 0)
-        return 0
-    ok
-    Driver__uset_aggression(this_v, l_aggression)
+        jm_setTurnSpeed_1__hO__xInteger(this_v, l_turnSpeed)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setTrackPathSelectionSkill_1__hO__xInteger(this_v, l_trackPathSelectionSkill)
+        if (jexc != 0)
+            return 0
+        ok
+        Driver__uset_aggression(this_v, l_aggression)
     return 0
     return 0
 func Driver__new_3 p_turnSpeed, p_trackPathSelectionSkill, p_aggression
@@ -81,33 +81,33 @@ func Driver__new_3 p_turnSpeed, p_trackPathSelectionSkill, p_aggression
     return this_v
     return 0
 func Driver__m_getTurnSpeed_0 this_v
-    return Driver__uget_turnSpeed(this_v)
+        return Driver__uget_turnSpeed(this_v)
     return 0
     return 0
-func Driver__m_setTurnSpeed_1__pO this_v, p_turnSpeed
+func Driver__m_setTurnSpeed_1__pO__xInteger this_v, p_turnSpeed
     l_turnSpeed = 0
     l_turnSpeed = p_turnSpeed
-    Driver__uset_turnSpeed(this_v, l_turnSpeed)
+        Driver__uset_turnSpeed(this_v, l_turnSpeed)
     return 0
     return 0
 func Driver__m_getTrackPathSelectionSkill_0 this_v
-    return Driver__uget_trackPathSelectionSkill(this_v)
+        return Driver__uget_trackPathSelectionSkill(this_v)
     return 0
     return 0
-func Driver__m_setTrackPathSelectionSkill_1__pO this_v, p_trackPathSelectionSkill
+func Driver__m_setTrackPathSelectionSkill_1__pO__xInteger this_v, p_trackPathSelectionSkill
     l_trackPathSelectionSkill = 0
     l_trackPathSelectionSkill = p_trackPathSelectionSkill
-    Driver__uset_trackPathSelectionSkill(this_v, l_trackPathSelectionSkill)
+        Driver__uset_trackPathSelectionSkill(this_v, l_trackPathSelectionSkill)
     return 0
     return 0
 func Driver__m_getAggression_0 this_v
-    return Driver__uget_aggression(this_v)
+        return Driver__uget_aggression(this_v)
     return 0
     return 0
-func Driver__m_setAggression_1__pO this_v, p_aggression
+func Driver__m_setAggression_1__pO__xAggression this_v, p_aggression
     l_aggression = 0
     l_aggression = p_aggression
-    Driver__uset_aggression(this_v, l_aggression)
+        Driver__uset_aggression(this_v, l_aggression)
     return 0
     return 0
 

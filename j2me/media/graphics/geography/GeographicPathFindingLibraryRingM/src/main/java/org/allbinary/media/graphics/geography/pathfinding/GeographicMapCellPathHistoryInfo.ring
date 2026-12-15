@@ -55,7 +55,7 @@ func GeographicMapCellPathHistoryInfo__init_0 this_v
     ok
     return GeographicMapCellPathHistoryInfo__initFields(this_v)
     return 0
-func GeographicMapCellPathHistoryInfo__new_0
+func GeographicMapCellPathHistoryInfo__new_0 
     this_v = 0
     GeographicMapCellPathHistoryInfo__clinit()
     this_v = jnew(jcid_GeographicMapCellPathHistoryInfo, jsize_GeographicMapCellPathHistoryInfo)
@@ -66,53 +66,53 @@ func GeographicMapCellPathHistoryInfo__new_0
     return this_v
     return 0
 func GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPosition_0 this_v
-    return GeographicMapCellPathHistoryInfo__uget_previousGeographicMapCellPosition(this_v)
+        return GeographicMapCellPathHistoryInfo__uget_previousGeographicMapCellPosition(this_v)
     return 0
     return 0
-func GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO this_v, p_previousGeographicMapCellPosition
+func GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition this_v, p_previousGeographicMapCellPosition
     l_previousGeographicMapCellPosition = 0
     l_previousGeographicMapCellPosition = p_previousGeographicMapCellPosition
-    GeographicMapCellPathHistoryInfo__uset_previousGeographicMapCellPosition(this_v, l_previousGeographicMapCellPosition)
+        GeographicMapCellPathHistoryInfo__uset_previousGeographicMapCellPosition(this_v, l_previousGeographicMapCellPosition)
     return 0
     return 0
 func GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCellPosition_0 this_v
-    return GeographicMapCellPathHistoryInfo__uget_previousOnPathGeographicMapCellPosition(this_v)
+        return GeographicMapCellPathHistoryInfo__uget_previousOnPathGeographicMapCellPosition(this_v)
     return 0
     return 0
-func GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO this_v, p_previousOnPathGeographicMapCellPosition
+func GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition this_v, p_previousOnPathGeographicMapCellPosition
     l_previousOnPathGeographicMapCellPosition = 0
     l_previousOnPathGeographicMapCellPosition = p_previousOnPathGeographicMapCellPosition
-    GeographicMapCellPathHistoryInfo__uset_previousOnPathGeographicMapCellPosition(this_v, l_previousOnPathGeographicMapCellPosition)
+        GeographicMapCellPathHistoryInfo__uset_previousOnPathGeographicMapCellPosition(this_v, l_previousOnPathGeographicMapCellPosition)
     return 0
     return 0
 func GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMapCellPosition_0 this_v
-    return GeographicMapCellPathHistoryInfo__uget_nextUnvisitedOnPathGeographicMapCellPosition(this_v)
+        return GeographicMapCellPathHistoryInfo__uget_nextUnvisitedOnPathGeographicMapCellPosition(this_v)
     return 0
     return 0
-func GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO this_v, p_nextUnvisitedOnPathGeographicMapCellPosition
+func GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition this_v, p_nextUnvisitedOnPathGeographicMapCellPosition
     l_nextUnvisitedOnPathGeographicMapCellPosition = 0
     l_nextUnvisitedOnPathGeographicMapCellPosition = p_nextUnvisitedOnPathGeographicMapCellPosition
-    GeographicMapCellPathHistoryInfo__uset_nextUnvisitedOnPathGeographicMapCellPosition(this_v, l_nextUnvisitedOnPathGeographicMapCellPosition)
+        GeographicMapCellPathHistoryInfo__uset_nextUnvisitedOnPathGeographicMapCellPosition(this_v, l_nextUnvisitedOnPathGeographicMapCellPosition)
     return 0
     return 0
 func GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosition_0 this_v
-    return GeographicMapCellPathHistoryInfo__uget_nextOnPathGeographicMapCellPosition(this_v)
+        return GeographicMapCellPathHistoryInfo__uget_nextOnPathGeographicMapCellPosition(this_v)
     return 0
     return 0
-func GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO this_v, p_nextOnPathGeographicMapCellPosition
+func GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition this_v, p_nextOnPathGeographicMapCellPosition
     l_nextOnPathGeographicMapCellPosition = 0
     l_nextOnPathGeographicMapCellPosition = p_nextOnPathGeographicMapCellPosition
-    GeographicMapCellPathHistoryInfo__uset_nextOnPathGeographicMapCellPosition(this_v, l_nextOnPathGeographicMapCellPosition)
+        GeographicMapCellPathHistoryInfo__uset_nextOnPathGeographicMapCellPosition(this_v, l_nextOnPathGeographicMapCellPosition)
     return 0
     return 0
 func GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCellPosition_0 this_v
-    return GeographicMapCellPathHistoryInfo__uget_nextChosenOnPathGeographicMapCellPosition(this_v)
+        return GeographicMapCellPathHistoryInfo__uget_nextChosenOnPathGeographicMapCellPosition(this_v)
     return 0
     return 0
-func GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO this_v, p_nextChosenOnPathGeographicMapCellPosition
+func GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition this_v, p_nextChosenOnPathGeographicMapCellPosition
     l_nextChosenOnPathGeographicMapCellPosition = 0
     l_nextChosenOnPathGeographicMapCellPosition = p_nextChosenOnPathGeographicMapCellPosition
-    GeographicMapCellPathHistoryInfo__uset_nextChosenOnPathGeographicMapCellPosition(this_v, l_nextChosenOnPathGeographicMapCellPosition)
+        GeographicMapCellPathHistoryInfo__uset_nextChosenOnPathGeographicMapCellPosition(this_v, l_nextChosenOnPathGeographicMapCellPosition)
     return 0
     return 0
 

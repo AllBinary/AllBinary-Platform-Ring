@@ -62,7 +62,7 @@ func ShaderStrings__init_0 this_v
     ok
     return ShaderStrings__initFields(this_v)
     return 0
-func ShaderStrings__new_0
+func ShaderStrings__new_0 
     this_v = 0
     ShaderStrings__clinit()
     this_v = jnew(jcid_ShaderStrings, jsize_ShaderStrings)
@@ -74,7 +74,7 @@ func ShaderStrings__new_0
     return 0
 func ShaderStrings__s_getInstance_0
     ShaderStrings__clinit()
-    return ShaderStrings__sget_instance()
+        return ShaderStrings__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

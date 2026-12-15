@@ -45,7 +45,7 @@ func AboutPaintableFactory__initFields this_v
     return 0
 func AboutPaintableFactory__s_getInstance_0
     AboutPaintableFactory__clinit()
-    return AboutPaintableFactory__sget_instance()
+        return AboutPaintableFactory__sget_instance()
     return 0
     return 0
 func AboutPaintableFactory__init_0 this_v
@@ -56,18 +56,18 @@ func AboutPaintableFactory__init_0 this_v
         return 0
     ok
     AboutPaintableFactory__initFields(this_v)
-    l_INFO = jr_arrayOfL([jr_str(jr_lit("jls_c5c8ecc0b105b8f0")), jr_str(jr_lit("jls_5bc16626a29ecc49")), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_str(jr_lit("jls_1eca7602cdd5ca0b")), jr_str(jr_lit("jls_3e12e9e2bf67b73a"))])
-    if (jexc != 0)
-        return 0
-    ok
-    l_DEVELOPERS = jr_arrayOfL([jr_str(jr_lit("jls_abe8ae2389e1b860")), jr_str(jr_lit("jls_e70c855a557ce186"))])
-    AboutPaintableFactory__uset_paintableArray(this_v, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA(l_INFO, l_DEVELOPERS)))
-    if (jexc != 0)
-        return 0
-    ok
+        l_INFO = jr_arrayOfL([jr_str(jr_lit("jls_c5c8ecc0b105b8f0")), jr_str(jr_lit("jls_5bc16626a29ecc49")), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_str(jr_lit("jls_1eca7602cdd5ca0b")), jr_str(jr_lit("jls_3e12e9e2bf67b73a"))])
+        if (jexc != 0)
+            return 0
+        ok
+        l_DEVELOPERS = jr_arrayOfL([jr_str(jr_lit("jls_abe8ae2389e1b860")), jr_str(jr_lit("jls_e70c855a557ce186"))])
+        AboutPaintableFactory__uset_paintableArray(this_v, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA(l_INFO, l_DEVELOPERS)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func AboutPaintableFactory__new_0
+func AboutPaintableFactory__new_0 
     this_v = 0
     AboutPaintableFactory__clinit()
     this_v = jnew(jcid_AboutPaintableFactory, jsize_AboutPaintableFactory)

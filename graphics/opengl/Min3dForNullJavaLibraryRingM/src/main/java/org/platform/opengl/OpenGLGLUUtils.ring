@@ -31,7 +31,7 @@ func OpenGLGLUUtils__init_0 this_v
     ok
     return OpenGLGLUUtils__initFields(this_v)
     return 0
-func OpenGLGLUUtils__new_0
+func OpenGLGLUUtils__new_0 
     this_v = 0
     OpenGLGLUUtils__clinit()
     this_v = jnew(jcid_OpenGLGLUUtils, jsize_OpenGLGLUUtils)
@@ -43,21 +43,21 @@ func OpenGLGLUUtils__new_0
     return 0
 func OpenGLGLUUtils__s_getInstance_0
     OpenGLGLUUtils__clinit()
-    return OpenGLGLUUtils__sget_instance()
+        return OpenGLGLUUtils__sget_instance()
     return 0
     return 0
-func OpenGLGLUUtils__m_makeByteBuffer_2__pOZ this_v, p_bmp, p_flip
+func OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean this_v, p_bmp, p_flip
     l_bmp = 0
     l_flip = 0
     l_bmp = p_bmp
     l_flip = p_flip
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ this_v, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_openGLESImage, p_border, p_flip
+func OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean this_v, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_openGLESImage, p_border, p_flip
     l_gl = 0
     l_glVersion = 0
     l_target = 0
@@ -74,13 +74,13 @@ func OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ this_v, p_gl, p_glVersion, p_targ
     l_openGLESImage = p_openGLESImage
     l_border = p_border
     l_flip = p_flip
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ this_v, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_bitmap, p_border, p_flip
+func OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean this_v, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_bitmap, p_border, p_flip
     l_gl = 0
     l_glVersion = 0
     l_target = 0
@@ -97,10 +97,10 @@ func OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ this_v, p_gl, p_glVersion, p_targ
     l_bitmap = p_bitmap
     l_border = p_border
     l_flip = p_flip
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

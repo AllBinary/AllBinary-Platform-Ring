@@ -47,8 +47,8 @@ func LapInfo__init_1 this_v, p_totalLaps
         return 0
     ok
     LapInfo__initFields(this_v)
-    LapInfo__uset_totalLaps(this_v, l_totalLaps)
-    LapInfo__uset_numberOfLaps(this_v, 1)
+        LapInfo__uset_totalLaps(this_v, l_totalLaps)
+        LapInfo__uset_numberOfLaps(this_v, 1)
     return 0
     return 0
 func LapInfo__new_1 p_totalLaps
@@ -62,55 +62,55 @@ func LapInfo__new_1 p_totalLaps
     return this_v
     return 0
 func LapInfo__m_add_0 this_v
-    LapInfo__uset_numberOfLaps(this_v, ji((LapInfo__uget_numberOfLaps(this_v) + 1)))
+        LapInfo__uset_numberOfLaps(this_v, ji((LapInfo__uget_numberOfLaps(this_v) + 1)))
     return 0
     return 0
 func LapInfo__m_getCurrentLap_0 this_v
-    return LapInfo__uget_numberOfLaps(this_v)
+        return LapInfo__uget_numberOfLaps(this_v)
     return 0
     return 0
 func LapInfo__m_getTotalLaps_0 this_v
-    return LapInfo__uget_totalLaps(this_v)
+        return LapInfo__uget_totalLaps(this_v)
     return 0
     return 0
 func LapInfo__m_isDone_0 this_v
-    if ((LapInfo__uget_numberOfLaps(this_v) >= LapInfo__uget_totalLaps(this_v)) != 0)
-        return 1
-    ok
-    return 0
+        if ((LapInfo__uget_numberOfLaps(this_v) >= LapInfo__uget_totalLaps(this_v)) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
 func LapInfo__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_ce8bef1691b92fba")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendboolean_1__hZ(l_stringBuffer, jm_isDone_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c1528bdd23c251f2")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jm_getCurrentLap_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_76d3065dc70aa564")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jm_getTotalLaps_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_ce8bef1691b92fba")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendboolean_1__hZ(l_stringBuffer, jm_isDone_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c1528bdd23c251f2")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jm_getCurrentLap_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_76d3065dc70aa564")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jm_getTotalLaps_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

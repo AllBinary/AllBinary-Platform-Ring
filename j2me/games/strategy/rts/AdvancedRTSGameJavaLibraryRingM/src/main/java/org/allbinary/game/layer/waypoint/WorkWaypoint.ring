@@ -41,11 +41,11 @@ func WorkWaypoint__initFields this_v
 func WorkWaypoint__init_1 this_v, p_ownerLayer
     l_ownerLayer = 0
     l_ownerLayer = p_ownerLayer
-    Waypoint__init_2(this_v, l_ownerLayer, WorkSound__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    WorkWaypoint__initFields(this_v)
+        Waypoint__init_2(this_v, l_ownerLayer, WorkSound__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        WorkWaypoint__initFields(this_v)
     return 0
     return 0
 func WorkWaypoint__new_1 p_ownerLayer
@@ -58,7 +58,7 @@ func WorkWaypoint__new_1 p_ownerLayer
     ok
     return this_v
     return 0
-func WorkWaypoint__m_visit_1__pO this_v, p_unitLayer
+func WorkWaypoint__m_visit_1__pO__xUnitLayer this_v, p_unitLayer
     l_unitLayer = 0
     l_size = 0
     l_occupyList = 0
@@ -66,105 +66,105 @@ func WorkWaypoint__m_visit_1__pO this_v, p_unitLayer
     l_geologicalGeographicMapCellPosition = 0
     l_geologicalResource = 0
     l_index = 0
-    jfirst_N79331 = 0
+    jfirst_N79346 = 0
     l_maxResourceLoad = 0
     l_waypointInfoHudPaintable = 0
     l_unitWaypointBehavior = 0
     l_rtsLayer = 0
     l_unitLayer = p_unitLayer
-    if ((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) != jr_aget(jm_getGroupInterface_0(WorkWaypoint__uget_ownerLayer(this_v)), 0)) != 0)
-        return 0
-    ok
-    l_size = jm_size_0(jm_getConnectedWaypointList_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_size > 0) != 0)
-        l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(jm_getGeographicMapCellPositionArea_0(WorkWaypoint__uget_ownerLayer(this_v)))
+        if ((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) != jr_aget(jm_getGroupInterface_0(WorkWaypoint__uget_ownerLayer(this_v)), 0)) != 0)
+            return 0
+        ok
+        l_size = jm_size_0(jm_getConnectedWaypointList_0(this_v))
         if (jexc != 0)
             return 0
         ok
-        l_outOfResources = 1
-        l_geologicalGeographicMapCellPosition = 0
-        l_geologicalResource = 0
-        l_index = jm_size_0(l_occupyList)
-        jfirst_N79331 = 1
-        while 1
-            jfirst_N79331 = 0
-            l_index = ji(l_index - 1)
-            if (not ((l_index >= 0) != 0))
-                exit
-            ok
-            l_geologicalGeographicMapCellPosition = jm_get_1__hI(l_occupyList, l_index)
-            if (jexc != 0)
-                exit
-            ok
-            l_geologicalResource = jm_getGeologicalResource_0(l_geologicalGeographicMapCellPosition)
-            if (jexc != 0)
-                exit
-            ok
-            if ((jm_getTotal_0(l_geologicalResource) >= 1) != 0)
-                l_outOfResources = 0
-                l_maxResourceLoad = jm_getMaxResourceLoad_0(l_unitLayer)
-                if (jexc != 0)
-                    exit
-                ok
-                jm_removeAt_1(l_geologicalResource, l_maxResourceLoad)
-                if (jexc != 0)
-                    exit
-                ok
-                jm_setLoad_1__hI(l_unitLayer, l_maxResourceLoad)
-                if (jexc != 0)
-                    exit
-                ok
-            ok
-        end
-        if (jexc != 0)
-            return 0
-        ok
-        l_waypointInfoHudPaintable = jm_getHudPaintable_0(WorkWaypoint__uget_ownerLayer(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-        if ((WorkWaypoint__uget_ownerLayer(this_v) = jm_getRtsLayer_0(l_waypointInfoHudPaintable)) != 0)
-            jm_updateSelectionInfo_0(l_waypointInfoHudPaintable)
+        if ((l_size > 0) != 0)
+            l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(jm_getGeographicMapCellPositionArea_0(WorkWaypoint__uget_ownerLayer(this_v)))
             if (jexc != 0)
                 return 0
             ok
-        ok
-        if ((not (l_outOfResources != 0)) != 0)
-            l_unitWaypointBehavior = jm_getWaypointBehavior_0(l_unitLayer)
-            if (jexc != 0)
-                return 0
-            ok
-            l_rtsLayer = 0
-            while ((jm_size_0(jm_getConnectedWaypointList_0(this_v)) > 0) != 0)
-                l_rtsLayer = jm_get_1__hI(jm_getConnectedWaypointList_0(this_v), 0)
+            l_outOfResources = 1
+            l_geologicalGeographicMapCellPosition = 0
+            l_geologicalResource = 0
+            l_index = jm_size_0(l_occupyList)
+            jfirst_N79346 = 1
+            while 1
+                jfirst_N79346 = 0
+                l_index = ji(l_index - 1)
+                if (not ((l_index >= 0) != 0))
+                    exit
+                ok
+                l_geologicalGeographicMapCellPosition = jm_get_1__hI(l_occupyList, l_index)
                 if (jexc != 0)
                     exit
                 ok
-                if (jm_isDestroyed_0(l_rtsLayer) != 0)
-                    jm_remove_1__hO(jm_getConnectedWaypointList_0(this_v), l_rtsLayer)
-                    if (jexc != 0)
-                        exit
-                    ok
-                else
-                    jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer)
-                    if (jexc != 0)
-                        exit
-                    ok
+                l_geologicalResource = jm_getGeologicalResource_0(l_geologicalGeographicMapCellPosition)
+                if (jexc != 0)
                     exit
+                ok
+                if ((jm_getTotal_0(l_geologicalResource) >= 1) != 0)
+                    l_outOfResources = 0
+                    l_maxResourceLoad = jm_getMaxResourceLoad_0(l_unitLayer)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_removeAt_1(l_geologicalResource, l_maxResourceLoad)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_setLoad_1__hI(l_unitLayer, l_maxResourceLoad)
+                    if (jexc != 0)
+                        exit
+                    ok
                 ok
             end
             if (jexc != 0)
                 return 0
             ok
+            l_waypointInfoHudPaintable = jm_getHudPaintable_0(WorkWaypoint__uget_ownerLayer(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            if ((WorkWaypoint__uget_ownerLayer(this_v) = jm_getRtsLayer_0(l_waypointInfoHudPaintable)) != 0)
+                jm_updateSelectionInfo_0(l_waypointInfoHudPaintable)
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
+            if ((not (l_outOfResources != 0)) != 0)
+                l_unitWaypointBehavior = jm_getWaypointBehavior_0(l_unitLayer)
+                if (jexc != 0)
+                    return 0
+                ok
+                l_rtsLayer = 0
+                while ((jm_size_0(jm_getConnectedWaypointList_0(this_v)) > 0) != 0)
+                    l_rtsLayer = jm_get_1__hI(jm_getConnectedWaypointList_0(this_v), 0)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    if (jm_isDestroyed_0(l_rtsLayer) != 0)
+                        jm_remove_1__hO__xRTSLayer(jm_getConnectedWaypointList_0(this_v), l_rtsLayer)
+                        if (jexc != 0)
+                            exit
+                        ok
+                    else
+                        jm_insertWaypoint_2__hIO__xint_RTSLayer(l_unitWaypointBehavior, 0, l_rtsLayer)
+                        if (jexc != 0)
+                            exit
+                        ok
+                        exit
+                    ok
+                end
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
         ok
-    ok
     return 0
     return 0
 func WorkWaypoint__m_getType_0 this_v
-    return 2
+        return 2
     return 0
     return 0
 

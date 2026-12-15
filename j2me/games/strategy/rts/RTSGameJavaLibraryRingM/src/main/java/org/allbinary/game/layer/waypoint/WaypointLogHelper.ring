@@ -45,7 +45,7 @@ func WaypointLogHelper__init_0 this_v
     ok
     return WaypointLogHelper__initFields(this_v)
     return 0
-func WaypointLogHelper__new_0
+func WaypointLogHelper__new_0 
     this_v = 0
     WaypointLogHelper__clinit()
     this_v = jnew(jcid_WaypointLogHelper, jsize_WaypointLogHelper)
@@ -57,24 +57,24 @@ func WaypointLogHelper__new_0
     return 0
 func WaypointLogHelper__s_getInstance_0
     WaypointLogHelper__clinit()
-    return WaypointLogHelper__sget_instance()
+        return WaypointLogHelper__sget_instance()
     return 0
     return 0
-func WaypointLogHelper__m_onWaypointEvent_2__pOO this_v, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer
+func WaypointLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface this_v, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer
     l_associatedAdvancedRTSGameLayer = 0
     l_advancedRTSGameLayer = 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_advancedRTSGameLayer = p_advancedRTSGameLayer
     return 0
     return 0
-func WaypointLogHelper__m_addWaypointFromBuilding_2__pOO this_v, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer
+func WaypointLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface this_v, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer
     l_associatedAdvancedRTSGameLayer = 0
     l_advancedRTSGameLayer = 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_advancedRTSGameLayer = p_advancedRTSGameLayer
     return 0
     return 0
-func WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO this_v, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer, p_list
+func WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList this_v, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer, p_list
     l_associatedAdvancedRTSGameLayer = 0
     l_advancedRTSGameLayer = 0
     l_list = 0
@@ -83,7 +83,7 @@ func WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO this_v, p_associat
     l_list = p_list
     return 0
     return 0
-func WaypointLogHelper__m_insertWaypoint_4__pOIOS this_v, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName
+func WaypointLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String this_v, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName
     l_associatedAdvancedRTSGameLayer = 0
     l_index = 0
     l_rtsLayer = 0
@@ -94,7 +94,7 @@ func WaypointLogHelper__m_insertWaypoint_4__pOIOS this_v, p_associatedAdvancedRT
     l_waypointName = p_waypointName
     return 0
     return 0
-func WaypointLogHelper__m_insertWaypointList_5__pOIOSO this_v, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName, p_list
+func WaypointLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList this_v, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName, p_list
     l_associatedAdvancedRTSGameLayer = 0
     l_index = 0
     l_rtsLayer = 0
@@ -107,31 +107,31 @@ func WaypointLogHelper__m_insertWaypointList_5__pOIOSO this_v, p_associatedAdvan
     l_list = p_list
     return 0
     return 0
-func WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO this_v, p_associatedAdvancedRTSGameLayer, p_pathsList
+func WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList this_v, p_associatedAdvancedRTSGameLayer, p_pathsList
     l_associatedAdvancedRTSGameLayer = 0
     l_pathsList = 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_pathsList = p_pathsList
     return 0
     return 0
-func WaypointLogHelper__m_moveAwayFromBuilding_1__pO this_v, p_associatedAdvancedRTSGameLayer
+func WaypointLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface this_v, p_associatedAdvancedRTSGameLayer
     l_associatedAdvancedRTSGameLayer = 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     return 0
     return 0
-func WaypointLogHelper__m_needToMove_2__pOO this_v, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior
+func WaypointLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase this_v, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior
     l_associatedAdvancedRTSGameLayer = 0
     l_unitWaypointBehavior = 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_unitWaypointBehavior = p_unitWaypointBehavior
     return 0
     return 0
-func WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO this_v, p_associatedAdvancedRTSGameLayer
+func WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface this_v, p_associatedAdvancedRTSGameLayer
     l_associatedAdvancedRTSGameLayer = 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     return 0
     return 0
-func WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO this_v, p_associatedAdvancedRTSGameLayer, p_existingCurrentPathGeographicMapCellPosition, p_currentPathGeographicMapCellPosition
+func WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition this_v, p_associatedAdvancedRTSGameLayer, p_existingCurrentPathGeographicMapCellPosition, p_currentPathGeographicMapCellPosition
     l_associatedAdvancedRTSGameLayer = 0
     l_existingCurrentPathGeographicMapCellPosition = 0
     l_currentPathGeographicMapCellPosition = 0
@@ -140,7 +140,7 @@ func WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO this_v
     l_currentPathGeographicMapCellPosition = p_currentPathGeographicMapCellPosition
     return 0
     return 0
-func WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO this_v, p_associatedAdvancedRTSGameLayer, p_existingNextUnvisitedPathGeographicMapCellPosition, p_nextUnvisitedPathGeographicMapCellPosition
+func WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition this_v, p_associatedAdvancedRTSGameLayer, p_existingNextUnvisitedPathGeographicMapCellPosition, p_nextUnvisitedPathGeographicMapCellPosition
     l_associatedAdvancedRTSGameLayer = 0
     l_existingNextUnvisitedPathGeographicMapCellPosition = 0
     l_nextUnvisitedPathGeographicMapCellPosition = 0

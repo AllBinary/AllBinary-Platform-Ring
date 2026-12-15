@@ -53,7 +53,7 @@ func RaceTrackGeographicMapCellTypeFactory__initFields this_v
     return 0
 func RaceTrackGeographicMapCellTypeFactory__s_getInstance_0
     RaceTrackGeographicMapCellTypeFactory__clinit()
-    return RaceTrackGeographicMapCellTypeFactory__sget_instanceC()
+        return RaceTrackGeographicMapCellTypeFactory__sget_instanceC()
     return 0
     return 0
 func RaceTrackGeographicMapCellTypeFactory__init_0 this_v
@@ -63,21 +63,21 @@ func RaceTrackGeographicMapCellTypeFactory__init_0 this_v
         return 0
     ok
     RaceTrackGeographicMapCellTypeFactory__initFields(this_v)
-    l_raceTrackGeographicMapCellTypes = RaceTrackGeographicMapCellTypes__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    RaceTrackGeographicMapCellTypeFactory__uset_BOTTOM_LEFT_TURN_ROAD_CELL_TYPE(this_v, jgetf_BOTTOM_LEFT_TURN_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes))
-    RaceTrackGeographicMapCellTypeFactory__uset_BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE(this_v, jgetf_BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes))
-    RaceTrackGeographicMapCellTypeFactory__uset_TOP_LEFT_TURN_ROAD_CELL_TYPE(this_v, jgetf_TOP_LEFT_TURN_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes))
-    RaceTrackGeographicMapCellTypeFactory__uset_TOP_RIGHT_TURN_ROAD_CELL_TYPE(this_v, jgetf_TOP_RIGHT_TURN_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes))
-    RaceTrackGeographicMapCellTypeFactory__uset_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE(this_v, jgetf_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes))
-    RaceTrackGeographicMapCellTypeFactory__uset_VERTICAL_STRAIGHT_ROAD_CELL_TYPE(this_v, jgetf_VERTICAL_STRAIGHT_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes))
-    RaceTrackGeographicMapCellTypeFactory__uset_START_LINE_ROAD_CELL_TYPE(this_v, jgetf_START_LINE_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes))
-    RaceTrackGeographicMapCellTypeFactory__uset_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE(this_v, jgetf_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes))
+        l_raceTrackGeographicMapCellTypes = RaceTrackGeographicMapCellTypes__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        RaceTrackGeographicMapCellTypeFactory__uset_BOTTOM_LEFT_TURN_ROAD_CELL_TYPE(this_v, jgetf_BOTTOM_LEFT_TURN_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes))
+        RaceTrackGeographicMapCellTypeFactory__uset_BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE(this_v, jgetf_BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes))
+        RaceTrackGeographicMapCellTypeFactory__uset_TOP_LEFT_TURN_ROAD_CELL_TYPE(this_v, jgetf_TOP_LEFT_TURN_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes))
+        RaceTrackGeographicMapCellTypeFactory__uset_TOP_RIGHT_TURN_ROAD_CELL_TYPE(this_v, jgetf_TOP_RIGHT_TURN_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes))
+        RaceTrackGeographicMapCellTypeFactory__uset_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE(this_v, jgetf_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes))
+        RaceTrackGeographicMapCellTypeFactory__uset_VERTICAL_STRAIGHT_ROAD_CELL_TYPE(this_v, jgetf_VERTICAL_STRAIGHT_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes))
+        RaceTrackGeographicMapCellTypeFactory__uset_START_LINE_ROAD_CELL_TYPE(this_v, jgetf_START_LINE_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes))
+        RaceTrackGeographicMapCellTypeFactory__uset_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE(this_v, jgetf_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes))
     return 0
     return 0
-func RaceTrackGeographicMapCellTypeFactory__new_0
+func RaceTrackGeographicMapCellTypeFactory__new_0 
     this_v = 0
     RaceTrackGeographicMapCellTypeFactory__clinit()
     this_v = jnew(jcid_RaceTrackGeographicMapCellTypeFactory, jsize_RaceTrackGeographicMapCellTypeFactory)
@@ -88,24 +88,24 @@ func RaceTrackGeographicMapCellTypeFactory__new_0
     return this_v
     return 0
 func RaceTrackGeographicMapCellTypeFactory__m_getStartType_0 this_v
-    return jm_getType_0(RaceTrackGeographicMapCellTypeFactory__uget_START_LINE_ROAD_CELL_TYPE(this_v))
+        return jm_getType_0(RaceTrackGeographicMapCellTypeFactory__uget_START_LINE_ROAD_CELL_TYPE(this_v))
     return 0
     return 0
 func RaceTrackGeographicMapCellTypeFactory__m_getEndType_0 this_v
-    return jm_getType_0(RaceTrackGeographicMapCellTypeFactory__uget_FINISH_LINE_ROAD_CELL_TYPE(this_v))
+        return jm_getType_0(RaceTrackGeographicMapCellTypeFactory__uget_FINISH_LINE_ROAD_CELL_TYPE(this_v))
     return 0
     return 0
 func RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0 this_v
-    return jm_getType_0(RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this_v))
+        return jm_getType_0(RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this_v))
     return 0
     return 0
-func RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO this_v, p_cellType
+func RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType this_v, p_cellType
     l_cellType = 0
     l_cellType = p_cellType
-    if ((((l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this_v)) != 0) and ((l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EASY_CELL_TYPE(this_v)) != 0)) != 0)
-        return 1
-    ok
-    return 0
+        if ((((l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this_v)) != 0) and ((l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EASY_CELL_TYPE(this_v)) != 0)) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
 

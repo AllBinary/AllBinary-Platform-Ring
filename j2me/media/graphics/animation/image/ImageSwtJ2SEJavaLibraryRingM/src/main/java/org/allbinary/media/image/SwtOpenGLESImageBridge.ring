@@ -21,7 +21,7 @@ func SwtOpenGLESImageBridge__init_0 this_v
     SwtOpenGLESImageBridge__initFields(this_v)
     return 0
     return 0
-func SwtOpenGLESImageBridge__new_0
+func SwtOpenGLESImageBridge__new_0 
     this_v = 0
     SwtOpenGLESImageBridge__clinit()
     this_v = jnew(jcid_SwtOpenGLESImageBridge, jsize_SwtOpenGLESImageBridge)
@@ -37,7 +37,7 @@ func SwtOpenGLESImageBridge__s_addImage_2__pOO p_util, p_image
     SwtOpenGLESImageBridge__clinit()
     l_util = p_util
     l_image = p_image
-    return jm_addImage_1__hO(l_util, l_image)
+        return jm_addImage_1__hO__xImage(l_util, l_image)
     return 0
     return 0
 func SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO p_util, p_image
@@ -46,28 +46,28 @@ func SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO p_util, p_image
     SwtOpenGLESImageBridge__clinit()
     l_util = p_util
     l_image = p_image
-    return jm_isCustomScaling_1__hO(l_util, l_image)
+        return jm_isCustomScaling_1__hO__xImage(l_util, l_image)
     return 0
     return 0
 func SwtOpenGLESImageBridge__s_getOpenGLESImage_1__pO p_image
     l_image = 0
     SwtOpenGLESImageBridge__clinit()
     l_image = p_image
-    return l_image
+        return l_image
     return 0
     return 0
 func SwtOpenGLESImageBridge__s_getBitmapImage_1__pO p_image
     l_image = 0
     SwtOpenGLESImageBridge__clinit()
     l_image = p_image
-    return jm_getImage_0(jgetf_openGLBitmap(l_image))
+        return jm_getImage_0(jgetf_openGLBitmap(l_image))
     return 0
     return 0
 func SwtOpenGLESImageBridge__s_asImage_1__pO p_image
     l_image = 0
     SwtOpenGLESImageBridge__clinit()
     l_image = p_image
-    return l_image
+        return l_image
     return 0
     return 0
 

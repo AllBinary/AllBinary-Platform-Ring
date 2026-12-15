@@ -54,7 +54,7 @@ func AssignWaypointsUtil__init_0 this_v
     ok
     return AssignWaypointsUtil__initFields(this_v)
     return 0
-func AssignWaypointsUtil__new_0
+func AssignWaypointsUtil__new_0 
     this_v = 0
     AssignWaypointsUtil__clinit()
     this_v = jnew(jcid_AssignWaypointsUtil, jsize_AssignWaypointsUtil)
@@ -66,88 +66,88 @@ func AssignWaypointsUtil__new_0
     return 0
 func AssignWaypointsUtil__s_getInstance_0
     AssignWaypointsUtil__clinit()
-    return AssignWaypointsUtil__sget_instance()
+        return AssignWaypointsUtil__sget_instance()
     return 0
     return 0
-func AssignWaypointsUtil__m_set_2__pOO this_v, p_unitLayer, p_ownerAdvancedRTSGameLayer
+func AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer this_v, p_unitLayer, p_ownerAdvancedRTSGameLayer
     l_unitLayer = 0
     l_ownerAdvancedRTSGameLayer = 0
     l_list = 0
     l_unitWaypointBehavior = 0
     l_index = 0
-    jfirst_N79143 = 0
+    jfirst_N79158 = 0
     l_ownedWaypointLayer = 0
     l_waypointLayer = 0
     l_e = 0
     l_commonStrings = 0
     l_unitLayer = p_unitLayer
     l_ownerAdvancedRTSGameLayer = p_ownerAdvancedRTSGameLayer
-    while 1
-        l_list = jm_getOwnedWaypointList_0(jm_getWaypointBehavior_0(l_ownerAdvancedRTSGameLayer))
-        if (jexc != 0)
-            exit
-        ok
-        l_unitWaypointBehavior = jm_getWaypointBehavior_0(l_unitLayer)
-        if (jexc != 0)
-            exit
-        ok
-        l_index = ji((jm_size_0(l_list) - 1))
-        jfirst_N79143 = 1
         while 1
-            if (not (jfirst_N79143 != 0))
-                l_index = ji((l_index - 1))
-            ok
-            jfirst_N79143 = 0
-            if (not ((l_index >= 0) != 0))
-                exit
-            ok
-            l_ownedWaypointLayer = jm_get_1__hI(l_list, l_index)
+            l_list = jm_getOwnedWaypointList_0(jm_getWaypointBehavior_0(l_ownerAdvancedRTSGameLayer))
             if (jexc != 0)
                 exit
             ok
-            jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this_v), l_ownedWaypointLayer)
+            l_unitWaypointBehavior = jm_getWaypointBehavior_0(l_unitLayer)
             if (jexc != 0)
                 exit
             ok
-            jm_onWaypointEvent_1__hO(l_unitWaypointBehavior, AssignWaypointsUtil__uget_WAYPOINT_EVENT(this_v))
+            l_index = ji((jm_size_0(l_list) - 1))
+            jfirst_N79158 = 1
+            while 1
+                if (not (jfirst_N79158 != 0))
+                    l_index = ji((l_index - 1))
+                ok
+                jfirst_N79158 = 0
+                if (not ((l_index >= 0) != 0))
+                    exit
+                ok
+                l_ownedWaypointLayer = jm_get_1__hI(l_list, l_index)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_setRtsLayer_1__hO__xRTSLayer(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this_v), l_ownedWaypointLayer)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_onWaypointEvent_1__hO(l_unitWaypointBehavior, AssignWaypointsUtil__uget_WAYPOINT_EVENT(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+            end
             if (jexc != 0)
                 exit
             ok
+            l_waypointLayer = jm_getWaypointLayer_0(PrimaryWaypointHelper__s_getInstance_0())
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_waypointLayer != NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER()) != 0)
+                jm_setRtsLayer_1__hO__xPathFindingLayerInterface(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this_v), l_waypointLayer)
+                if (jexc != 0)
+                    exit
+                ok
+                jm_onWaypointEvent_1__hO(l_unitWaypointBehavior, AssignWaypointsUtil__uget_WAYPOINT_EVENT(this_v))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            exit
         end
-        if (jexc != 0)
-            exit
-        ok
-        l_waypointLayer = jm_getWaypointLayer_0(PrimaryWaypointHelper__s_getInstance_0())
-        if (jexc != 0)
-            exit
-        ok
-        if ((l_waypointLayer != NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER()) != 0)
-            jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this_v), l_waypointLayer)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0)
-                exit
+                return 0
             ok
-            jm_onWaypointEvent_1__hO(l_unitWaypointBehavior, AssignWaypointsUtil__uget_WAYPOINT_EVENT(this_v))
+            jm_put_4__hSOSU(AssignWaypointsUtil__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_88086a3f729e44aa")), l_e)
             if (jexc != 0)
-                exit
+                return 0
             ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(AssignWaypointsUtil__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jr_str(jr_lit("jls_88086a3f729e44aa")), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

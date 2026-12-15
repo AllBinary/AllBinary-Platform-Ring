@@ -50,14 +50,14 @@ func RaceTrackInfo__init_8 this_v, p_id, p_name, p_raceTrackFrictionProperties, 
         return 0
     ok
     RaceTrackInfo__initFields(this_v)
-    RaceTrackInfo__uset_id(this_v, l_id)
-    RaceTrackInfo__uset_name(this_v, l_name)
-    RaceTrackInfo__uset_raceTrackFrictionProperties(this_v, l_raceTrackFrictionProperties)
-    RaceTrackInfo__uset_backgroundBasicColor(this_v, l_backgroundBasicColor)
-    RaceTrackInfo__uset_foregroundBasicColor(this_v, l_foregroundBasicColor)
-    RaceTrackInfo__uset_qualifyTime(this_v, l_qualifyTime)
-    RaceTrackInfo__uset_worstContinuePosition(this_v, l_worstContinuePosition)
-    RaceTrackInfo__uset_totalLaps(this_v, l_totalLaps)
+        RaceTrackInfo__uset_id(this_v, l_id)
+        RaceTrackInfo__uset_name(this_v, l_name)
+        RaceTrackInfo__uset_raceTrackFrictionProperties(this_v, l_raceTrackFrictionProperties)
+        RaceTrackInfo__uset_backgroundBasicColor(this_v, l_backgroundBasicColor)
+        RaceTrackInfo__uset_foregroundBasicColor(this_v, l_foregroundBasicColor)
+        RaceTrackInfo__uset_qualifyTime(this_v, l_qualifyTime)
+        RaceTrackInfo__uset_worstContinuePosition(this_v, l_worstContinuePosition)
+        RaceTrackInfo__uset_totalLaps(this_v, l_totalLaps)
     return 0
     return 0
 func RaceTrackInfo__new_8 p_id, p_name, p_raceTrackFrictionProperties, p_foregroundBasicColor, p_backgroundBasicColor, p_qualifyTime, p_worstContinuePosition, p_totalLaps
@@ -71,83 +71,83 @@ func RaceTrackInfo__new_8 p_id, p_name, p_raceTrackFrictionProperties, p_foregro
     return this_v
     return 0
 func RaceTrackInfo__m_getId_0 this_v
-    return RaceTrackInfo__uget_id(this_v)
+        return RaceTrackInfo__uget_id(this_v)
     return 0
     return 0
-func RaceTrackInfo__m_setId_1__pO this_v, p_id
+func RaceTrackInfo__m_setId_1__pO__xInteger this_v, p_id
     l_id = 0
     l_id = p_id
-    RaceTrackInfo__uset_id(this_v, l_id)
+        RaceTrackInfo__uset_id(this_v, l_id)
     return 0
     return 0
 func RaceTrackInfo__m_getName_0 this_v
-    return RaceTrackInfo__uget_name(this_v)
+        return RaceTrackInfo__uget_name(this_v)
     return 0
     return 0
 func RaceTrackInfo__m_setName_1__pS this_v, p_name
     l_name = 0
     l_name = p_name
-    RaceTrackInfo__uset_name(this_v, l_name)
+        RaceTrackInfo__uset_name(this_v, l_name)
     return 0
     return 0
 func RaceTrackInfo__m_getQualifyTime_0 this_v
-    return RaceTrackInfo__uget_qualifyTime(this_v)
+        return RaceTrackInfo__uget_qualifyTime(this_v)
     return 0
     return 0
 func RaceTrackInfo__m_setQualifyTime_1__pI this_v, p_qualifyTime
     l_qualifyTime = 0
     l_qualifyTime = p_qualifyTime
-    RaceTrackInfo__uset_qualifyTime(this_v, l_qualifyTime)
+        RaceTrackInfo__uset_qualifyTime(this_v, l_qualifyTime)
     return 0
     return 0
 func RaceTrackInfo__m_getWorstContinuePosition_0 this_v
-    return RaceTrackInfo__uget_worstContinuePosition(this_v)
+        return RaceTrackInfo__uget_worstContinuePosition(this_v)
     return 0
     return 0
 func RaceTrackInfo__m_setWorstContinuePosition_1__pI this_v, p_worstContinuePosition
     l_worstContinuePosition = 0
     l_worstContinuePosition = p_worstContinuePosition
-    RaceTrackInfo__uset_worstContinuePosition(this_v, l_worstContinuePosition)
+        RaceTrackInfo__uset_worstContinuePosition(this_v, l_worstContinuePosition)
     return 0
     return 0
 func RaceTrackInfo__m_getTotalLaps_0 this_v
-    return RaceTrackInfo__uget_totalLaps(this_v)
+        return RaceTrackInfo__uget_totalLaps(this_v)
     return 0
     return 0
 func RaceTrackInfo__m_setTotalLaps_1__pI this_v, p_totalLaps
     l_totalLaps = 0
     l_totalLaps = p_totalLaps
-    RaceTrackInfo__uset_totalLaps(this_v, l_totalLaps)
+        RaceTrackInfo__uset_totalLaps(this_v, l_totalLaps)
     return 0
     return 0
 func RaceTrackInfo__m_getForegroundBasicColor_0 this_v
-    return RaceTrackInfo__uget_foregroundBasicColor(this_v)
+        return RaceTrackInfo__uget_foregroundBasicColor(this_v)
     return 0
     return 0
-func RaceTrackInfo__m_setForegroundBasicColor_1__pO this_v, p_foregroundBasicColor
+func RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor this_v, p_foregroundBasicColor
     l_foregroundBasicColor = 0
     l_foregroundBasicColor = p_foregroundBasicColor
-    RaceTrackInfo__uset_foregroundBasicColor(this_v, l_foregroundBasicColor)
+        RaceTrackInfo__uset_foregroundBasicColor(this_v, l_foregroundBasicColor)
     return 0
     return 0
 func RaceTrackInfo__m_getBackgroundBasicColor_0 this_v
-    return RaceTrackInfo__uget_backgroundBasicColor(this_v)
+        return RaceTrackInfo__uget_backgroundBasicColor(this_v)
     return 0
     return 0
-func RaceTrackInfo__m_setBackgroundBasicColor_1__pO this_v, p_backgroundBasicColor
+func RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor this_v, p_backgroundBasicColor
     l_backgroundBasicColor = 0
     l_backgroundBasicColor = p_backgroundBasicColor
-    RaceTrackInfo__uset_backgroundBasicColor(this_v, l_backgroundBasicColor)
+        RaceTrackInfo__uset_backgroundBasicColor(this_v, l_backgroundBasicColor)
     return 0
     return 0
 func RaceTrackInfo__m_getRaceTrackFrictionProperties_0 this_v
-    return RaceTrackInfo__uget_raceTrackFrictionProperties(this_v)
+        return RaceTrackInfo__uget_raceTrackFrictionProperties(this_v)
     return 0
     return 0
-func RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO this_v, p_raceTrackFrictionProperties
+func RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties this_v, p_raceTrackFrictionProperties
     l_raceTrackFrictionProperties = 0
     l_raceTrackFrictionProperties = p_raceTrackFrictionProperties
-    RaceTrackInfo__uset_raceTrackFrictionProperties(this_v, l_raceTrackFrictionProperties)
+        RaceTrackInfo__uset_raceTrackFrictionProperties(this_v, l_raceTrackFrictionProperties)
     return 0
     return 0
 

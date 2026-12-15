@@ -118,7 +118,7 @@ func UnitWaypointStrings__init_0 this_v
     ok
     return UnitWaypointStrings__initFields(this_v)
     return 0
-func UnitWaypointStrings__new_0
+func UnitWaypointStrings__new_0 
     this_v = 0
     UnitWaypointStrings__clinit()
     this_v = jnew(jcid_UnitWaypointStrings, jsize_UnitWaypointStrings)
@@ -130,7 +130,7 @@ func UnitWaypointStrings__new_0
     return 0
 func UnitWaypointStrings__s_getInstance_0
     UnitWaypointStrings__clinit()
-    return UnitWaypointStrings__sget_instance()
+        return UnitWaypointStrings__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

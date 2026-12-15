@@ -34,7 +34,7 @@ func NoGeographicMapCellPositionFactoryInitVisitor__init_0 this_v
     ok
     return NoGeographicMapCellPositionFactoryInitVisitor__initFields(this_v)
     return 0
-func NoGeographicMapCellPositionFactoryInitVisitor__new_0
+func NoGeographicMapCellPositionFactoryInitVisitor__new_0 
     this_v = 0
     NoGeographicMapCellPositionFactoryInitVisitor__clinit()
     this_v = jnew(jcid_NoGeographicMapCellPositionFactoryInitVisitor, jsize_NoGeographicMapCellPositionFactoryInitVisitor)
@@ -44,7 +44,7 @@ func NoGeographicMapCellPositionFactoryInitVisitor__new_0
     ok
     return this_v
     return 0
-func NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO this_v, p_tiledLayer, p_cellPosition
+func NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition this_v, p_tiledLayer, p_cellPosition
     l_tiledLayer = 0
     l_cellPosition = 0
     l_tiledLayer = p_tiledLayer

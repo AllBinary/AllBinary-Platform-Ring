@@ -58,7 +58,7 @@ func GDLazyResources__init_0 this_v
     ok
     return GDLazyResources__initFields(this_v)
     return 0
-func GDLazyResources__new_0
+func GDLazyResources__new_0 
     this_v = 0
     GDLazyResources__clinit()
     this_v = jnew(jcid_GDLazyResources, jsize_GDLazyResources)
@@ -70,7 +70,7 @@ func GDLazyResources__new_0
     return 0
 func GDLazyResources__s_getInstance_0
     GDLazyResources__clinit()
-    return GDLazyResources__sget_instance()
+        return GDLazyResources__sget_instance()
     return 0
     return 0
 

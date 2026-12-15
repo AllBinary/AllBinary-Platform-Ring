@@ -45,7 +45,7 @@ func SimpleGeographicMapCellPositionFactory__init_0 this_v
     ok
     return SimpleGeographicMapCellPositionFactory__initFields(this_v)
     return 0
-func SimpleGeographicMapCellPositionFactory__new_0
+func SimpleGeographicMapCellPositionFactory__new_0 
     this_v = 0
     SimpleGeographicMapCellPositionFactory__clinit()
     this_v = jnew(jcid_SimpleGeographicMapCellPositionFactory, jsize_SimpleGeographicMapCellPositionFactory)
@@ -55,7 +55,7 @@ func SimpleGeographicMapCellPositionFactory__new_0
     ok
     return this_v
     return 0
-func SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII this_v, p_geographicMapInterface, p_i_column, p_i_row, p_columns, p_rows, p_width, p_height
+func SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int this_v, p_geographicMapInterface, p_i_column, p_i_row, p_columns, p_rows, p_width, p_height
     l_geographicMapInterface = 0
     l_i_column = 0
     l_i_row = 0
@@ -70,7 +70,7 @@ func SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII this_v, p
     l_rows = p_rows
     l_width = p_width
     l_height = p_height
-    return GeographicMapCellPosition__new_6(l_i_column, l_i_row, l_columns, l_rows, l_width, l_height)
+        return GeographicMapCellPosition__new_6(l_i_column, l_i_row, l_columns, l_rows, l_width, l_height)
     return 0
     return 0
 

@@ -45,7 +45,7 @@ func LoadedShaderManager__init_0 this_v
     ok
     return LoadedShaderManager__initFields(this_v)
     return 0
-func LoadedShaderManager__new_0
+func LoadedShaderManager__new_0 
     this_v = 0
     LoadedShaderManager__clinit()
     this_v = jnew(jcid_LoadedShaderManager, jsize_LoadedShaderManager)
@@ -57,7 +57,7 @@ func LoadedShaderManager__new_0
     return 0
 func LoadedShaderManager__s_getInstance_0
     LoadedShaderManager__clinit()
-    return LoadedShaderManager__sget_instance()
+        return LoadedShaderManager__sget_instance()
     return 0
     return 0
 

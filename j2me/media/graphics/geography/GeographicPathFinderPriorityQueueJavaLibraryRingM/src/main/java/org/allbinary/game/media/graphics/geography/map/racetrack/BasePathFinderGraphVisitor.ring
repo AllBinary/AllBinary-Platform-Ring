@@ -42,10 +42,10 @@ func BasePathFinderGraphVisitor__init_4 this_v, p_geographicMapInterface, p_edge
         return 0
     ok
     BasePathFinderGraphVisitor__initFields(this_v)
-    BasePathFinderGraphVisitor__uset_geographicMapInterface(this_v, l_geographicMapInterface)
-    BasePathFinderGraphVisitor__uset_edgeMinimum(this_v, l_edgeMinimum)
-    BasePathFinderGraphVisitor__uset_minPathWeight(this_v, l_minPathWeight)
-    BasePathFinderGraphVisitor__uset_maxPathWeight(this_v, l_maxPathWeight)
+        BasePathFinderGraphVisitor__uset_geographicMapInterface(this_v, l_geographicMapInterface)
+        BasePathFinderGraphVisitor__uset_edgeMinimum(this_v, l_edgeMinimum)
+        BasePathFinderGraphVisitor__uset_minPathWeight(this_v, l_minPathWeight)
+        BasePathFinderGraphVisitor__uset_maxPathWeight(this_v, l_maxPathWeight)
     return 0
     return 0
 func BasePathFinderGraphVisitor__new_4 p_geographicMapInterface, p_edgeMinimum, p_minPathWeight, p_maxPathWeight
@@ -58,7 +58,7 @@ func BasePathFinderGraphVisitor__new_4 p_geographicMapInterface, p_edgeMinimum, 
     ok
     return this_v
     return 0
-func BasePathFinderGraphVisitor__m_visit_3__pOOO this_v, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList
+func BasePathFinderGraphVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList this_v, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList
     l_graph = 0
     l_startPathFindingNodeList = 0
     l_endPathFindingNodeList = 0
@@ -67,7 +67,7 @@ func BasePathFinderGraphVisitor__m_visit_3__pOOO this_v, p_graph, p_startPathFin
     l_endPathFindingNodeList = p_endPathFindingNodeList
     return 0
     return 0
-func BasePathFinderGraphVisitor__m_fixPath_3__pOOO this_v, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList
+func BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList this_v, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList
     l_startPathFindingNodeList = 0
     l_endPathFindingNodeList = 0
     l_pathList = 0
@@ -77,45 +77,45 @@ func BasePathFinderGraphVisitor__m_fixPath_3__pOOO this_v, p_startPathFindingNod
     l_startPathFindingNodeList = p_startPathFindingNodeList
     l_endPathFindingNodeList = p_endPathFindingNodeList
     l_pathList = p_pathList
-    l_startPathFindingNode = 0
-    l_index = ji((jm_size_0(l_startPathFindingNodeList) - 1))
-    jfirst_N68980 = 1
-    while 1
-        if (not (jfirst_N68980 != 0))
-            l_index = ji((l_index - 1))
-        ok
-        jfirst_N68980 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_startPathFindingNode = jm_get_1__hI(l_startPathFindingNodeList, l_index)
+        l_startPathFindingNode = 0
+        l_index = ji((jm_size_0(l_startPathFindingNodeList) - 1))
+        jfirst_N68980 = 1
+        while 1
+            if (not (jfirst_N68980 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N68980 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_startPathFindingNode = jm_get_1__hI(l_startPathFindingNodeList, l_index)
+            if (jexc != 0)
+                exit
+            ok
+            jm_remove_1__hU(l_pathList, jgetf_geographicMapCellPosition(l_startPathFindingNode))
+            if (jexc != 0)
+                exit
+            ok
+            jm_addAt_2__hIU(l_pathList, 0, jgetf_geographicMapCellPosition(l_startPathFindingNode))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_remove_1__hU(l_pathList, jgetf_geographicMapCellPosition(l_startPathFindingNode))
-        if (jexc != 0)
-            exit
-        ok
-        jm_addAt_2__hIU(l_pathList, 0, jgetf_geographicMapCellPosition(l_startPathFindingNode))
-        if (jexc != 0)
-            exit
-        ok
-    end
-    if (jexc != 0)
+    return 0
+    return 0
+func BasePathFinderGraphVisitor__m_isValid_1__pO__xAny this_v, p_graphPath
+    l_graphPath = 0
+    l_graphPath = p_graphPath
         return 0
-    ok
     return 0
     return 0
-func BasePathFinderGraphVisitor__m_isValid_1__pO this_v, p_graphPath
+func BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xAny this_v, p_graphPath
     l_graphPath = 0
     l_graphPath = p_graphPath
-    return 0
-    return 0
-    return 0
-func BasePathFinderGraphVisitor__m_getInvalidReason_1__pO this_v, p_graphPath
-    l_graphPath = 0
-    l_graphPath = p_graphPath
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 

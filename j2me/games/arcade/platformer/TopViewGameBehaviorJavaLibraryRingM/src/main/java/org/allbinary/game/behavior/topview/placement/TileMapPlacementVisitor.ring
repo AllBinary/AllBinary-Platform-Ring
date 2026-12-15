@@ -34,7 +34,7 @@ func TileMapPlacementVisitor__init_0 this_v
     ok
     return TileMapPlacementVisitor__initFields(this_v)
     return 0
-func TileMapPlacementVisitor__new_0
+func TileMapPlacementVisitor__new_0 
     this_v = 0
     TileMapPlacementVisitor__clinit()
     this_v = jnew(jcid_TileMapPlacementVisitor, jsize_TileMapPlacementVisitor)
@@ -44,7 +44,7 @@ func TileMapPlacementVisitor__new_0
     ok
     return this_v
     return 0
-func TileMapPlacementVisitor__m_visit_2__pOA this_v, p_lastMap, p_mapData
+func TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA this_v, p_lastMap, p_mapData
     l_lastMap = 0
     l_mapData = 0
     l_lastMap = p_lastMap

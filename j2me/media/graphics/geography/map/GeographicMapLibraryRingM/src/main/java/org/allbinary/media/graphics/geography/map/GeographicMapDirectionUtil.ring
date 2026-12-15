@@ -53,7 +53,7 @@ func GeographicMapDirectionUtil__initFields this_v
     return 0
 func GeographicMapDirectionUtil__s_getInstance_0
     GeographicMapDirectionUtil__clinit()
-    return GeographicMapDirectionUtil__sget_instance()
+        return GeographicMapDirectionUtil__sget_instance()
     return 0
     return 0
 func GeographicMapDirectionUtil__init_0 this_v
@@ -64,7 +64,7 @@ func GeographicMapDirectionUtil__init_0 this_v
     GeographicMapDirectionUtil__initFields(this_v)
     return 0
     return 0
-func GeographicMapDirectionUtil__new_0
+func GeographicMapDirectionUtil__new_0 
     this_v = 0
     GeographicMapDirectionUtil__clinit()
     this_v = jnew(jcid_GeographicMapDirectionUtil, jsize_GeographicMapDirectionUtil)
@@ -74,7 +74,7 @@ func GeographicMapDirectionUtil__new_0
     ok
     return this_v
     return 0
-func GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO this_v, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition
+func GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition this_v, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition
     l_fromGeographicMapCellPosition = 0
     l_toGeographicMapCellPosition = 0
     l_fromColumn = 0
@@ -84,111 +84,111 @@ func GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPos
     l_directionFactory = 0
     l_fromGeographicMapCellPosition = p_fromGeographicMapCellPosition
     l_toGeographicMapCellPosition = p_toGeographicMapCellPosition
-    l_fromColumn = jm_getColumn_0(l_fromGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_fromRow = jm_getRow_0(l_fromGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_goColumn = jm_getColumn_0(l_toGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_goRow = jm_getRow_0(l_toGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_directionFactory = DirectionFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if ((ji((l_fromColumn - 1)) = l_goColumn) != 0)
-        return jgetf_LEFT(l_directionFactory)
-    but ((ji((l_fromColumn + 1)) = l_goColumn) != 0)
-        return jgetf_RIGHT(l_directionFactory)
-    but ((ji((l_fromRow - 1)) = l_goRow) != 0)
-        return jgetf_UP(l_directionFactory)
-    but ((ji((l_fromRow + 1)) = l_goRow) != 0)
-        return jgetf_DOWN(l_directionFactory)
-    but ((l_fromGeographicMapCellPosition = l_toGeographicMapCellPosition) != 0)
-        return jgetf_NO_DIRECTION(l_directionFactory)
-    but ((((l_fromRow = l_goRow) != 0) and ((l_fromColumn = l_goColumn) != 0)) != 0)
-        jthrow(Exception__new_1(GeographicMapDirectionUtil__uget_MESSAGE(this_v)))
+        l_fromColumn = jm_getColumn_0(l_fromGeographicMapCellPosition)
         if (jexc != 0)
             return 0
         ok
-    ok
-    return jgetf_NOT_BORDERED_WITH(l_directionFactory)
-    return 0
-    return 0
-func GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO this_v, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition
-    l_fromGeographicMapCellPosition = 0
-    l_toGeographicMapCellPosition = 0
-    l_fromColumn = 0
-    l_fromRow = 0
-    l_goColumn = 0
-    l_goRow = 0
-    l_directionFactory = 0
-    l_fromGeographicMapCellPosition = p_fromGeographicMapCellPosition
-    l_toGeographicMapCellPosition = p_toGeographicMapCellPosition
-    l_fromColumn = jm_getColumn_0(l_fromGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_fromRow = jm_getRow_0(l_fromGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_goColumn = jm_getColumn_0(l_toGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_goRow = jm_getRow_0(l_toGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_directionFactory = DirectionFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_fromRow = l_goRow) != 0)
+        l_fromRow = jm_getRow_0(l_fromGeographicMapCellPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        l_goColumn = jm_getColumn_0(l_toGeographicMapCellPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        l_goRow = jm_getRow_0(l_toGeographicMapCellPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        l_directionFactory = DirectionFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
         if ((ji((l_fromColumn - 1)) = l_goColumn) != 0)
             return jgetf_LEFT(l_directionFactory)
         but ((ji((l_fromColumn + 1)) = l_goColumn) != 0)
             return jgetf_RIGHT(l_directionFactory)
-        ok
-    but ((ji((l_fromRow - 1)) = l_goRow) != 0)
-        if ((l_fromColumn = l_goColumn) != 0)
+        but ((ji((l_fromRow - 1)) = l_goRow) != 0)
             return jgetf_UP(l_directionFactory)
-        ok
-        if ((ji((l_fromColumn - 1)) = l_goColumn) != 0)
-            return jgetf_UP_LEFT(l_directionFactory)
-        but ((ji((l_fromColumn + 1)) = l_goColumn) != 0)
-            return jgetf_UP_RIGHT(l_directionFactory)
-        ok
-    but ((ji((l_fromRow + 1)) = l_goRow) != 0)
-        if ((l_fromColumn = l_goColumn) != 0)
+        but ((ji((l_fromRow + 1)) = l_goRow) != 0)
             return jgetf_DOWN(l_directionFactory)
+        but ((l_fromGeographicMapCellPosition = l_toGeographicMapCellPosition) != 0)
+            return jgetf_NO_DIRECTION(l_directionFactory)
+        but ((((l_fromRow = l_goRow) != 0) and ((l_fromColumn = l_goColumn) != 0)) != 0)
+            jthrow(Exception__new_1(GeographicMapDirectionUtil__uget_MESSAGE(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        if ((ji((l_fromColumn - 1)) = l_goColumn) != 0)
-            return jgetf_DOWN_LEFT(l_directionFactory)
-        but ((ji((l_fromColumn + 1)) = l_goColumn) != 0)
-            return jgetf_DOWN_RIGHT(l_directionFactory)
-        ok
-    but ((l_fromGeographicMapCellPosition = l_toGeographicMapCellPosition) != 0)
-        return jgetf_NO_DIRECTION(l_directionFactory)
-    but ((((l_fromRow = l_goRow) != 0) and ((l_fromColumn = l_goColumn) != 0)) != 0)
-        jthrow(Exception__new_1(GeographicMapDirectionUtil__uget_MESSAGE(this_v)))
+        return jgetf_NOT_BORDERED_WITH(l_directionFactory)
+    return 0
+    return 0
+func GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition this_v, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition
+    l_fromGeographicMapCellPosition = 0
+    l_toGeographicMapCellPosition = 0
+    l_fromColumn = 0
+    l_fromRow = 0
+    l_goColumn = 0
+    l_goRow = 0
+    l_directionFactory = 0
+    l_fromGeographicMapCellPosition = p_fromGeographicMapCellPosition
+    l_toGeographicMapCellPosition = p_toGeographicMapCellPosition
+        l_fromColumn = jm_getColumn_0(l_fromGeographicMapCellPosition)
         if (jexc != 0)
             return 0
         ok
-    ok
-    return jgetf_NOT_BORDERED_WITH(l_directionFactory)
+        l_fromRow = jm_getRow_0(l_fromGeographicMapCellPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        l_goColumn = jm_getColumn_0(l_toGeographicMapCellPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        l_goRow = jm_getRow_0(l_toGeographicMapCellPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        l_directionFactory = DirectionFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_fromRow = l_goRow) != 0)
+            if ((ji((l_fromColumn - 1)) = l_goColumn) != 0)
+                return jgetf_LEFT(l_directionFactory)
+            but ((ji((l_fromColumn + 1)) = l_goColumn) != 0)
+                return jgetf_RIGHT(l_directionFactory)
+            ok
+        but ((ji((l_fromRow - 1)) = l_goRow) != 0)
+            if ((l_fromColumn = l_goColumn) != 0)
+                return jgetf_UP(l_directionFactory)
+            ok
+            if ((ji((l_fromColumn - 1)) = l_goColumn) != 0)
+                return jgetf_UP_LEFT(l_directionFactory)
+            but ((ji((l_fromColumn + 1)) = l_goColumn) != 0)
+                return jgetf_UP_RIGHT(l_directionFactory)
+            ok
+        but ((ji((l_fromRow + 1)) = l_goRow) != 0)
+            if ((l_fromColumn = l_goColumn) != 0)
+                return jgetf_DOWN(l_directionFactory)
+            ok
+            if ((ji((l_fromColumn - 1)) = l_goColumn) != 0)
+                return jgetf_DOWN_LEFT(l_directionFactory)
+            but ((ji((l_fromColumn + 1)) = l_goColumn) != 0)
+                return jgetf_DOWN_RIGHT(l_directionFactory)
+            ok
+        but ((l_fromGeographicMapCellPosition = l_toGeographicMapCellPosition) != 0)
+            return jgetf_NO_DIRECTION(l_directionFactory)
+        but ((((l_fromRow = l_goRow) != 0) and ((l_fromColumn = l_goColumn) != 0)) != 0)
+            jthrow(Exception__new_1(GeographicMapDirectionUtil__uget_MESSAGE(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        return jgetf_NOT_BORDERED_WITH(l_directionFactory)
     return 0
     return 0
-func GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO this_v, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition
+func GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition this_v, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition
     l_fromGeographicMapCellPosition = 0
     l_toGeographicMapCellPosition = 0
     l_fromColumn = 0
@@ -200,54 +200,54 @@ func GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2_
     l_string = 0
     l_fromGeographicMapCellPosition = p_fromGeographicMapCellPosition
     l_toGeographicMapCellPosition = p_toGeographicMapCellPosition
-    l_fromColumn = jm_getColumn_0(l_fromGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_fromRow = jm_getRow_0(l_fromGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_goColumn = jm_getColumn_0(l_toGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_goRow = jm_getRow_0(l_toGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_directionFactory = DirectionFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_fromColumn > l_goColumn) != 0)
-        return jgetf_LEFT(l_directionFactory)
-    but ((l_fromColumn < l_goColumn) != 0)
-        return jgetf_RIGHT(l_directionFactory)
-    but ((l_fromRow > l_goRow) != 0)
-        return jgetf_UP(l_directionFactory)
-    but ((l_fromRow < l_goRow) != 0)
-        return jgetf_DOWN(l_directionFactory)
-    ok
-    l_stringMaker = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_string = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition)), jr_str(jr_lit("jls_b94c0891000282f6"))), CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
-    if (jexc != 0)
-        return 0
-    ok
-    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jr_lit("jls_8dfdd94fc8cfef0e"))), l_string))))
-    if (jexc != 0)
-        return 0
-    ok
+        l_fromColumn = jm_getColumn_0(l_fromGeographicMapCellPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        l_fromRow = jm_getRow_0(l_fromGeographicMapCellPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        l_goColumn = jm_getColumn_0(l_toGeographicMapCellPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        l_goRow = jm_getRow_0(l_toGeographicMapCellPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        l_directionFactory = DirectionFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_fromColumn > l_goColumn) != 0)
+            return jgetf_LEFT(l_directionFactory)
+        but ((l_fromColumn < l_goColumn) != 0)
+            return jgetf_RIGHT(l_directionFactory)
+        but ((l_fromRow > l_goRow) != 0)
+            return jgetf_UP(l_directionFactory)
+        but ((l_fromRow < l_goRow) != 0)
+            return jgetf_DOWN(l_directionFactory)
+        ok
+        l_stringMaker = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_string = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition)), jr_str(jr_lit("jls_b94c0891000282f6"))), CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
+        if (jexc != 0)
+            return 0
+        ok
+        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jr_lit("jls_8dfdd94fc8cfef0e"))), l_string))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO this_v, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition
+func GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition this_v, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition
     l_fromGeographicMapCellPosition = 0
     l_toGeographicMapCellPosition = 0
     l_fromColumn = 0
@@ -258,75 +258,75 @@ func GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPositi
     l_stringBuffer = 0
     l_fromGeographicMapCellPosition = p_fromGeographicMapCellPosition
     l_toGeographicMapCellPosition = p_toGeographicMapCellPosition
-    l_fromColumn = jm_getColumn_0(l_fromGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_fromRow = jm_getRow_0(l_fromGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_goColumn = jm_getColumn_0(l_toGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_goRow = jm_getRow_0(l_toGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    l_directionFactory = DirectionFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_fromGeographicMapCellPosition = l_toGeographicMapCellPosition) != 0)
-        return jgetf_NO_DIRECTION(l_directionFactory)
-    but ((l_fromRow = l_goRow) != 0)
-        if ((l_fromColumn > l_goColumn) != 0)
-            return jgetf_LEFT(l_directionFactory)
-        but ((l_fromColumn < l_goColumn) != 0)
-            return jgetf_RIGHT(l_directionFactory)
+        l_fromColumn = jm_getColumn_0(l_fromGeographicMapCellPosition)
+        if (jexc != 0)
+            return 0
         ok
-    but ((l_fromRow > l_goRow) != 0)
-        if ((l_fromColumn > l_goColumn) != 0)
-            return jgetf_UP_LEFT(l_directionFactory)
-        but ((l_fromColumn < l_goColumn) != 0)
-            return jgetf_UP_RIGHT(l_directionFactory)
-        but ((l_fromColumn = l_goColumn) != 0)
-            return jgetf_UP(l_directionFactory)
+        l_fromRow = jm_getRow_0(l_fromGeographicMapCellPosition)
+        if (jexc != 0)
+            return 0
         ok
-    but ((l_fromRow < l_goRow) != 0)
-        if ((l_fromColumn > l_goColumn) != 0)
-            return jgetf_DOWN_LEFT(l_directionFactory)
-        but ((l_fromColumn < l_goColumn) != 0)
-            return jgetf_DOWN_RIGHT(l_directionFactory)
-        but ((l_fromColumn = l_goColumn) != 0)
-            return jgetf_DOWN(l_directionFactory)
+        l_goColumn = jm_getColumn_0(l_toGeographicMapCellPosition)
+        if (jexc != 0)
+            return 0
         ok
-    ok
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, GeographicMapDirectionUtil__uget_ERROR(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, GeographicMapDirectionUtil__uget_EQUAL(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition))
-    if (jexc != 0)
-        return 0
-    ok
-    jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)))
-    if (jexc != 0)
-        return 0
-    ok
+        l_goRow = jm_getRow_0(l_toGeographicMapCellPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        l_directionFactory = DirectionFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_fromGeographicMapCellPosition = l_toGeographicMapCellPosition) != 0)
+            return jgetf_NO_DIRECTION(l_directionFactory)
+        but ((l_fromRow = l_goRow) != 0)
+            if ((l_fromColumn > l_goColumn) != 0)
+                return jgetf_LEFT(l_directionFactory)
+            but ((l_fromColumn < l_goColumn) != 0)
+                return jgetf_RIGHT(l_directionFactory)
+            ok
+        but ((l_fromRow > l_goRow) != 0)
+            if ((l_fromColumn > l_goColumn) != 0)
+                return jgetf_UP_LEFT(l_directionFactory)
+            but ((l_fromColumn < l_goColumn) != 0)
+                return jgetf_UP_RIGHT(l_directionFactory)
+            but ((l_fromColumn = l_goColumn) != 0)
+                return jgetf_UP(l_directionFactory)
+            ok
+        but ((l_fromRow < l_goRow) != 0)
+            if ((l_fromColumn > l_goColumn) != 0)
+                return jgetf_DOWN_LEFT(l_directionFactory)
+            but ((l_fromColumn < l_goColumn) != 0)
+                return jgetf_DOWN_RIGHT(l_directionFactory)
+            but ((l_fromColumn = l_goColumn) != 0)
+                return jgetf_DOWN(l_directionFactory)
+            ok
+        ok
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, GeographicMapDirectionUtil__uget_ERROR(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, GeographicMapDirectionUtil__uget_EQUAL(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition))
+        if (jexc != 0)
+            return 0
+        ok
+        jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

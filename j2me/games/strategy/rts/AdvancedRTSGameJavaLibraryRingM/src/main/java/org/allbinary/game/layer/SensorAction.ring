@@ -36,7 +36,7 @@ func SensorAction__init_1 this_v, p_name
         return 0
     ok
     SensorAction__initFields(this_v)
-    SensorAction__uset_name(this_v, l_name)
+        SensorAction__uset_name(this_v, l_name)
     return 0
     return 0
 func SensorAction__new_1 p_name

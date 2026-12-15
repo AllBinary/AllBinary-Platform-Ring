@@ -40,7 +40,7 @@ func CustomMapGeneratorBaseFactory__initFields this_v
     return 0
 func CustomMapGeneratorBaseFactory__s_getInstance_0
     CustomMapGeneratorBaseFactory__clinit()
-    return CustomMapGeneratorBaseFactory__sget_instance()
+        return CustomMapGeneratorBaseFactory__sget_instance()
     return 0
     return 0
 func CustomMapGeneratorBaseFactory__init_0 this_v
@@ -51,7 +51,7 @@ func CustomMapGeneratorBaseFactory__init_0 this_v
     CustomMapGeneratorBaseFactory__initFields(this_v)
     return 0
     return 0
-func CustomMapGeneratorBaseFactory__new_0
+func CustomMapGeneratorBaseFactory__new_0 
     this_v = 0
     CustomMapGeneratorBaseFactory__clinit()
     this_v = jnew(jcid_CustomMapGeneratorBaseFactory, jsize_CustomMapGeneratorBaseFactory)
@@ -61,10 +61,10 @@ func CustomMapGeneratorBaseFactory__new_0
     ok
     return this_v
     return 0
-func CustomMapGeneratorBaseFactory__m_create_1__pO this_v, p_raceTrackGeographicMap
+func CustomMapGeneratorBaseFactory__m_create_1__pO__xRaceTrackGeographicMap this_v, p_raceTrackGeographicMap
     l_raceTrackGeographicMap = 0
     l_raceTrackGeographicMap = p_raceTrackGeographicMap
-    return CustomMapGeneratorBase__new_0()
+        return CustomMapGeneratorBase__new_0()
     return 0
     return 0
 

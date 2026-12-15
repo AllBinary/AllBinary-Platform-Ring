@@ -40,7 +40,7 @@ func NullShaderComposite__initFields this_v
     return 0
 func NullShaderComposite__s_getInstance_0
     NullShaderComposite__clinit()
-    return NullShaderComposite__sget_instance()
+        return NullShaderComposite__sget_instance()
     return 0
     return 0
 func NullShaderComposite__init_8 this_v, p_requiresOpenGLVersion, p_shaderArray, p_compositeShaderUpdater, p_shaderInitializer, p_modelViewProjection, p_colorOpenGLProcessor, p_vertexOpenGLProcessor, p_disableProgramShaderOpenGLProcessor
@@ -60,15 +60,15 @@ func NullShaderComposite__init_8 this_v, p_requiresOpenGLVersion, p_shaderArray,
     l_colorOpenGLProcessor = p_colorOpenGLProcessor
     l_vertexOpenGLProcessor = p_vertexOpenGLProcessor
     l_disableProgramShaderOpenGLProcessor = p_disableProgramShaderOpenGLProcessor
-    ShaderComposite__init_8(this_v, l_requiresOpenGLVersion, l_shaderArray, l_compositeShaderUpdater, l_shaderInitializer, l_modelViewProjection, l_colorOpenGLProcessor, l_vertexOpenGLProcessor, l_disableProgramShaderOpenGLProcessor)
-    if (jexc != 0)
-        return 0
-    ok
-    NullShaderComposite__initFields(this_v)
-    NullShaderComposite__uset_useProgramShaderOpenGLProcessor(this_v, NullOpenGLProcessorFactory__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        ShaderComposite__init_8(this_v, l_requiresOpenGLVersion, l_shaderArray, l_compositeShaderUpdater, l_shaderInitializer, l_modelViewProjection, l_colorOpenGLProcessor, l_vertexOpenGLProcessor, l_disableProgramShaderOpenGLProcessor)
+        if (jexc != 0)
+            return 0
+        ok
+        NullShaderComposite__initFields(this_v)
+        NullShaderComposite__uset_useProgramShaderOpenGLProcessor(this_v, NullOpenGLProcessorFactory__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func NullShaderComposite__new_8 p_requiresOpenGLVersion, p_shaderArray, p_compositeShaderUpdater, p_shaderInitializer, p_modelViewProjection, p_colorOpenGLProcessor, p_vertexOpenGLProcessor, p_disableProgramShaderOpenGLProcessor
@@ -104,7 +104,7 @@ func NullShaderComposite_1__new_9 p_jouter, a1, a2, a3, a4, a5, a6, a7, a8
     ok
     return this_v
     return 0
-func NullShaderComposite_1__m_init_1__pO this_v, p_gl
+func NullShaderComposite_1__m_init_1__pO__xGL10 this_v, p_gl
     l_gl = 0
     l_gl = p_gl
     return 0

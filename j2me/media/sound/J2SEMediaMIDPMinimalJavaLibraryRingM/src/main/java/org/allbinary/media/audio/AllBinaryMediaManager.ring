@@ -57,7 +57,7 @@ func AllBinaryMediaManager__init_0 this_v
     AllBinaryMediaManager__initFields(this_v)
     return 0
     return 0
-func AllBinaryMediaManager__new_0
+func AllBinaryMediaManager__new_0 
     this_v = 0
     AllBinaryMediaManager__clinit()
     this_v = jnew(jcid_AllBinaryMediaManager, jsize_AllBinaryMediaManager)
@@ -69,7 +69,7 @@ func AllBinaryMediaManager__new_0
     return 0
 func AllBinaryMediaManager__s_isMuted_0
     AllBinaryMediaManager__clinit()
-    return 0
+        return 0
     return 0
     return 0
 func AllBinaryMediaManager__s_setMuted_1__pZ p_aMuted
@@ -80,7 +80,7 @@ func AllBinaryMediaManager__s_setMuted_1__pZ p_aMuted
     return 0
 func AllBinaryMediaManager__s_update_0
     AllBinaryMediaManager__clinit()
-    return 1
+        return 1
     return 0
     return 0
 func AllBinaryMediaManager__s_init_1__pO p_soundsFactoryInterface
@@ -89,44 +89,44 @@ func AllBinaryMediaManager__s_init_1__pO p_soundsFactoryInterface
     l_commonString = 0
     AllBinaryMediaManager__clinit()
     l_soundsFactoryInterface = p_soundsFactoryInterface
-    l_logUtil = LogUtil__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_commonString = CommonStrings__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jgetf_INIT(l_commonString))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str(jr_lit("jls_3621519a98122eba")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_init_0(Sounds__new_1(l_soundsFactoryInterface))
-    if (jexc != 0)
-        return 0
-    ok
+        l_logUtil = LogUtil__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_commonString = CommonStrings__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jgetf_INIT(l_commonString))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str(jr_lit("jls_3621519a98122eba")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_init_0(Sounds__new_1(l_soundsFactoryInterface))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func AllBinaryMediaManager__s_shutdown_1__pO p_soundsFactoryInterface
     l_soundsFactoryInterface = 0
     AllBinaryMediaManager__clinit()
     l_soundsFactoryInterface = p_soundsFactoryInterface
-    jm_stopAll_0(Sounds__new_1(l_soundsFactoryInterface))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_closeAll_0(Sounds__new_1(l_soundsFactoryInterface))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_gc_0(TsUtil__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jm_stopAll_0(Sounds__new_1(l_soundsFactoryInterface))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_closeAll_0(Sounds__new_1(l_soundsFactoryInterface))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_gc_0(TsUtil__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func AllBinaryMediaManager__s_createPlayer_1__pS p_resource
@@ -138,44 +138,44 @@ func AllBinaryMediaManager__s_createPlayer_1__pS p_resource
     l_commonString = 0
     AllBinaryMediaManager__clinit()
     l_resource = p_resource
-    if (jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) != 0)
-        return AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0())))
-    but (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0())) != 0)
-        while 1
-            l_inputStream = jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_resource)
-            if (jexc != 0)
+        if ((((((l_resource != 0) != 0) and ((Manager__sget_TONE_DEVICE_LOCATOR() != 0) != 0)) != 0) and (jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) != 0)) != 0)
+            return AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0())))
+        but (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0())) != 0)
+            while 1
+                l_inputStream = jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_resource)
+                if (jexc != 0)
+                    exit
+                ok
+                l_bufferedInputStream = BufferedInputStream__new_1(l_inputStream)
+                if (jexc != 0)
+                    exit
+                ok
+                return PCClipWavPlayer__new_1(l_bufferedInputStream)
                 exit
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+                l_e = jexc
+                jexc = 0
+                l_logUtil = LogUtil__s_getInstance_0()
+                if (jexc != 0)
+                    return 0
+                ok
+                l_commonString = CommonStrings__s_getInstance_0()
+                if (jexc != 0)
+                    return 0
+                ok
+                jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonString), AllBinaryMediaManager__sget_THIS(), AllBinaryMediaManager__uget_CREATE_PLAYER(0), l_e)
+                if (jexc != 0)
+                    return 0
+                ok
+                return NoPlayer__sget_NO_PLAYER()
             ok
-            l_bufferedInputStream = BufferedInputStream__new_1(l_inputStream)
-            if (jexc != 0)
-                exit
-            ok
-            return PCClipWavPlayer__new_1(l_bufferedInputStream)
-            exit
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-            l_e = jexc
-            jexc = 0
-            l_logUtil = LogUtil__s_getInstance_0()
-            if (jexc != 0)
-                return 0
-            ok
-            l_commonString = CommonStrings__s_getInstance_0()
-            if (jexc != 0)
-                return 0
-            ok
-            jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonString), AllBinaryMediaManager__sget_THIS(), AllBinaryMediaManager__uget_CREATE_PLAYER(0), l_e)
             if (jexc != 0)
                 return 0
             ok
+        else
             return NoPlayer__sget_NO_PLAYER()
         ok
-        if (jexc != 0)
-            return 0
-        ok
-    else
-        return NoPlayer__sget_NO_PLAYER()
-    ok
     return 0
     return 0
 func AllBinaryMediaManager__s_createPlayerFromInputStream_2__pOS p_stream, p_type
@@ -184,10 +184,10 @@ func AllBinaryMediaManager__s_createPlayerFromInputStream_2__pOS p_stream, p_typ
     AllBinaryMediaManager__clinit()
     l_stream = p_stream
     l_type = p_type
-    jthrow(MediaException__new_1(jr_str(jr_lit("jls_4b06de761085c947"))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(MediaException__new_1(jr_str(jr_lit("jls_4b06de761085c947"))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func AllBinaryMediaManager__s_playTone_3__pIII p_frequency, p_time, p_volume
@@ -198,15 +198,15 @@ func AllBinaryMediaManager__s_playTone_3__pIII p_frequency, p_time, p_volume
     l_frequency = p_frequency
     l_time = p_time
     l_volume = p_volume
-    jthrow(MediaException__new_1(jr_str(jr_lit("jls_4b06de761085c947"))))
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(MediaException__new_1(jr_str(jr_lit("jls_4b06de761085c947"))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func AllBinaryMediaManager__s_isInitialized_0
     AllBinaryMediaManager__clinit()
-    return 1
+        return 1
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

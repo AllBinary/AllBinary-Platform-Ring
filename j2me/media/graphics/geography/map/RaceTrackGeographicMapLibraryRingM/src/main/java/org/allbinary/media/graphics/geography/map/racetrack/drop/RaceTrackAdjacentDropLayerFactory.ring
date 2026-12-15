@@ -55,7 +55,7 @@ func RaceTrackAdjacentDropLayerFactory__init_0 this_v
     RaceTrackAdjacentDropLayerFactory__initFields(this_v)
     return 0
     return 0
-func RaceTrackAdjacentDropLayerFactory__new_0
+func RaceTrackAdjacentDropLayerFactory__new_0 
     this_v = 0
     RaceTrackAdjacentDropLayerFactory__clinit()
     this_v = jnew(jcid_RaceTrackAdjacentDropLayerFactory, jsize_RaceTrackAdjacentDropLayerFactory)
@@ -66,32 +66,32 @@ func RaceTrackAdjacentDropLayerFactory__new_0
     return this_v
     return 0
 func RaceTrackAdjacentDropLayerFactory__m_clear_0 this_v
-    jm_clear_0(RaceTrackAdjacentDropLayerFactory__uget_list(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_clear_0(RaceTrackAdjacentDropLayerFactory__uget_list(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func RaceTrackAdjacentDropLayerFactory__s_getInstance_0
     RaceTrackAdjacentDropLayerFactory__clinit()
-    return RaceTrackAdjacentDropLayerFactory__sget_DROP_LAYER_FACTORY()
+        return RaceTrackAdjacentDropLayerFactory__sget_DROP_LAYER_FACTORY()
     return 0
     return 0
 func RaceTrackAdjacentDropLayerFactory__m_getSize_0 this_v
-    return jm_size_0(RaceTrackAdjacentDropLayerFactory__uget_list(this_v))
+        return jm_size_0(RaceTrackAdjacentDropLayerFactory__uget_list(this_v))
     return 0
     return 0
 func RaceTrackAdjacentDropLayerFactory__m_getRandomInstance_0 this_v
-    return jm_getRandom_1__hO(RaceTrackAdjacentDropLayerFactory__uget_basicArrayListUtil(this_v), RaceTrackAdjacentDropLayerFactory__uget_list(this_v))
+        return jm_getRandom_1__hO(RaceTrackAdjacentDropLayerFactory__uget_basicArrayListUtil(this_v), RaceTrackAdjacentDropLayerFactory__uget_list(this_v))
     return 0
     return 0
-func RaceTrackAdjacentDropLayerFactory__m_add_1__pO this_v, p_layerInterfaceFactoryInterface
+func RaceTrackAdjacentDropLayerFactory__m_add_1__pO__xLayerInterfaceFactoryInterface this_v, p_layerInterfaceFactoryInterface
     l_layerInterfaceFactoryInterface = 0
     l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface
-    jm_add_1__hO(RaceTrackAdjacentDropLayerFactory__uget_list(this_v), l_layerInterfaceFactoryInterface)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xLayerInterfaceFactoryInterface(RaceTrackAdjacentDropLayerFactory__uget_list(this_v), l_layerInterfaceFactoryInterface)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

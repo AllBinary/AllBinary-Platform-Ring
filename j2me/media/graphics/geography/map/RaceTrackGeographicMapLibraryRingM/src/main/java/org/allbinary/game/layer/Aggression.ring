@@ -52,18 +52,18 @@ func Aggression__init_3 this_v, p_ram, p_projectile, p_drops
         return 0
     ok
     Aggression__initFields(this_v)
-    jm_setRam_1__hO(this_v, l_ram)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setProjectile_1__hO(this_v, l_projectile)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setDrops_1__hO(this_v, l_drops)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setRam_1__hO__xInteger(this_v, l_ram)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setProjectile_1__hO__xInteger(this_v, l_projectile)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setDrops_1__hO__xInteger(this_v, l_drops)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func Aggression__new_3 p_ram, p_projectile, p_drops
@@ -77,33 +77,33 @@ func Aggression__new_3 p_ram, p_projectile, p_drops
     return this_v
     return 0
 func Aggression__m_getRam_0 this_v
-    return Aggression__uget_ram(this_v)
+        return Aggression__uget_ram(this_v)
     return 0
     return 0
-func Aggression__m_setRam_1__pO this_v, p_ram
+func Aggression__m_setRam_1__pO__xInteger this_v, p_ram
     l_ram = 0
     l_ram = p_ram
-    Aggression__uset_ram(this_v, l_ram)
+        Aggression__uset_ram(this_v, l_ram)
     return 0
     return 0
 func Aggression__m_getProjectile_0 this_v
-    return Aggression__uget_projectile(this_v)
+        return Aggression__uget_projectile(this_v)
     return 0
     return 0
-func Aggression__m_setProjectile_1__pO this_v, p_projectile
+func Aggression__m_setProjectile_1__pO__xInteger this_v, p_projectile
     l_projectile = 0
     l_projectile = p_projectile
-    Aggression__uset_projectile(this_v, l_projectile)
+        Aggression__uset_projectile(this_v, l_projectile)
     return 0
     return 0
 func Aggression__m_getDrops_0 this_v
-    return Aggression__uget_drops(this_v)
+        return Aggression__uget_drops(this_v)
     return 0
     return 0
-func Aggression__m_setDrops_1__pO this_v, p_drops
+func Aggression__m_setDrops_1__pO__xInteger this_v, p_drops
     l_drops = 0
     l_drops = p_drops
-    Aggression__uset_drops(this_v, l_drops)
+        Aggression__uset_drops(this_v, l_drops)
     return 0
     return 0
 

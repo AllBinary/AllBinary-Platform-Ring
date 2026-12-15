@@ -40,7 +40,7 @@ func NormalRaceTrackGeographicMapCellTypeFactory__initFields this_v
     return 0
 func NormalRaceTrackGeographicMapCellTypeFactory__s_getInstance_0
     NormalRaceTrackGeographicMapCellTypeFactory__clinit()
-    return NormalRaceTrackGeographicMapCellTypeFactory__sget_instanceC()
+        return NormalRaceTrackGeographicMapCellTypeFactory__sget_instanceC()
     return 0
     return 0
 func NormalRaceTrackGeographicMapCellTypeFactory__init_0 this_v
@@ -49,15 +49,15 @@ func NormalRaceTrackGeographicMapCellTypeFactory__init_0 this_v
         return 0
     ok
     NormalRaceTrackGeographicMapCellTypeFactory__initFields(this_v)
-    NormalRaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(this_v, jgetf_EMPTY_CELL_TYPE(EmptyRaceRaceTrackGeographicMapCellTypeFactory__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    NormalRaceTrackGeographicMapCellTypeFactory__uset_EASY_CELL_TYPE(this_v, NormalRaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this_v))
-    NormalRaceTrackGeographicMapCellTypeFactory__uset_FINISH_LINE_ROAD_CELL_TYPE(this_v, NormalRaceTrackGeographicMapCellTypeFactory__uget_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE(this_v))
+        NormalRaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(this_v, jgetf_EMPTY_CELL_TYPE(EmptyRaceRaceTrackGeographicMapCellTypeFactory__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        NormalRaceTrackGeographicMapCellTypeFactory__uset_EASY_CELL_TYPE(this_v, NormalRaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this_v))
+        NormalRaceTrackGeographicMapCellTypeFactory__uset_FINISH_LINE_ROAD_CELL_TYPE(this_v, NormalRaceTrackGeographicMapCellTypeFactory__uget_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE(this_v))
     return 0
     return 0
-func NormalRaceTrackGeographicMapCellTypeFactory__new_0
+func NormalRaceTrackGeographicMapCellTypeFactory__new_0 
     this_v = 0
     NormalRaceTrackGeographicMapCellTypeFactory__clinit()
     this_v = jnew(jcid_NormalRaceTrackGeographicMapCellTypeFactory, jsize_NormalRaceTrackGeographicMapCellTypeFactory)

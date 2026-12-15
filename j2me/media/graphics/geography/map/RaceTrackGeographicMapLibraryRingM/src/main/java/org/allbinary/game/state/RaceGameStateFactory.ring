@@ -58,7 +58,7 @@ func RaceGameStateFactory__init_0 this_v
     ok
     return RaceGameStateFactory__initFields(this_v)
     return 0
-func RaceGameStateFactory__new_0
+func RaceGameStateFactory__new_0 
     this_v = 0
     RaceGameStateFactory__clinit()
     this_v = jnew(jcid_RaceGameStateFactory, jsize_RaceGameStateFactory)
@@ -70,13 +70,13 @@ func RaceGameStateFactory__new_0
     return 0
 func RaceGameStateFactory__s_getInstance_0
     RaceGameStateFactory__clinit()
-    if ((RaceGameStateFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        RaceGameStateFactory__sset_instance(RaceGameStateFactory__new_0())
-        if (jexc != 0)
-            return 0
+        if ((RaceGameStateFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            RaceGameStateFactory__sset_instance(RaceGameStateFactory__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return RaceGameStateFactory__sget_instance()
+        return RaceGameStateFactory__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

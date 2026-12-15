@@ -36,7 +36,7 @@ func PreGameLockableFormPaintableFactory__init_1 this_v, p_lockedIndex
         return 0
     ok
     PreGameLockableFormPaintableFactory__initFields(this_v)
-    PreGameLockableFormPaintableFactory__uset_lockedIndex(this_v, l_lockedIndex)
+        PreGameLockableFormPaintableFactory__uset_lockedIndex(this_v, l_lockedIndex)
     return 0
     return 0
 func PreGameLockableFormPaintableFactory__new_1 p_lockedIndex
@@ -49,10 +49,10 @@ func PreGameLockableFormPaintableFactory__new_1 p_lockedIndex
     ok
     return this_v
     return 0
-func PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO this_v, p_paintableForm
+func PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm this_v, p_paintableForm
     l_paintableForm = 0
     l_paintableForm = p_paintableForm
-    return PreGameLockablePaintable__new_2(l_paintableForm, PreGameLockableFormPaintableFactory__uget_lockedIndex(this_v))
+        return PreGameLockablePaintable__new_2(l_paintableForm, PreGameLockableFormPaintableFactory__uget_lockedIndex(this_v))
     return 0
     return 0
 

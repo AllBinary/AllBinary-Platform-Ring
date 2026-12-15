@@ -45,7 +45,7 @@ func OpenGLESImageDraw__init_0 this_v
     ok
     return OpenGLESImageDraw__initFields(this_v)
     return 0
-func OpenGLESImageDraw__new_0
+func OpenGLESImageDraw__new_0 
     this_v = 0
     OpenGLESImageDraw__clinit()
     this_v = jnew(jcid_OpenGLESImageDraw, jsize_OpenGLESImageDraw)
@@ -57,10 +57,10 @@ func OpenGLESImageDraw__new_0
     return 0
 func OpenGLESImageDraw__s_getInstance_0
     OpenGLESImageDraw__clinit()
-    return OpenGLESImageDraw__sget_instance()
+        return OpenGLESImageDraw__sget_instance()
     return 0
     return 0
-func OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII this_v, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z
+func OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int this_v, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z
     l_gl = 0
     l_viewHeight = 0
     l_x_src = 0
@@ -81,7 +81,7 @@ func OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII this_v, p_gl, p_viewHeight, p
     l_z = p_z
     return 0
     return 0
-func OpenGLESImageDraw__m_draw_4__pOIII this_v, p_gl, p_x, p_y, p_z
+func OpenGLESImageDraw__m_draw_4__pOIII__xGL10_int_int_int this_v, p_gl, p_x, p_y, p_z
     l_gl = 0
     l_x = 0
     l_y = 0

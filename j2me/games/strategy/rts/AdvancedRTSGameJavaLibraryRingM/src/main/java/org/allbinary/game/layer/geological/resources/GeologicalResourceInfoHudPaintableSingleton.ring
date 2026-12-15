@@ -45,7 +45,7 @@ func GeologicalResourceInfoHudPaintableSingleton__init_0 this_v
     ok
     return GeologicalResourceInfoHudPaintableSingleton__initFields(this_v)
     return 0
-func GeologicalResourceInfoHudPaintableSingleton__new_0
+func GeologicalResourceInfoHudPaintableSingleton__new_0 
     this_v = 0
     GeologicalResourceInfoHudPaintableSingleton__clinit()
     this_v = jnew(jcid_GeologicalResourceInfoHudPaintableSingleton, jsize_GeologicalResourceInfoHudPaintableSingleton)
@@ -57,7 +57,7 @@ func GeologicalResourceInfoHudPaintableSingleton__new_0
     return 0
 func GeologicalResourceInfoHudPaintableSingleton__s_getInstance_0
     GeologicalResourceInfoHudPaintableSingleton__clinit()
-    return GeologicalResourceInfoHudPaintableSingleton__sget_instance()
+        return GeologicalResourceInfoHudPaintableSingleton__sget_instance()
     return 0
     return 0
 

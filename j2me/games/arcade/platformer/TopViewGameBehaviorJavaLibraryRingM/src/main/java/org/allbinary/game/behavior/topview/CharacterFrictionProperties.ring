@@ -40,18 +40,18 @@ func CharacterFrictionProperties__init_3 this_v, p_airFriction, p_waterFriction,
         return 0
     ok
     CharacterFrictionProperties__initFields(this_v)
-    CharacterFrictionProperties__uset_AIR_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_airFriction)))
-    if (jexc != 0)
-        return 0
-    ok
-    CharacterFrictionProperties__uset_COLLISION_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_collisionFriction)))
-    if (jexc != 0)
-        return 0
-    ok
-    CharacterFrictionProperties__uset_WATER_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_waterFriction)))
-    if (jexc != 0)
-        return 0
-    ok
+        CharacterFrictionProperties__uset_AIR_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_airFriction)))
+        if (jexc != 0)
+            return 0
+        ok
+        CharacterFrictionProperties__uset_COLLISION_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_collisionFriction)))
+        if (jexc != 0)
+            return 0
+        ok
+        CharacterFrictionProperties__uset_WATER_FRICTION_NOMINATOR(this_v, ji((FrictionData__s_getFrictionDenominator_0() - l_waterFriction)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func CharacterFrictionProperties__new_3 p_airFriction, p_waterFriction, p_collisionFriction
@@ -65,15 +65,15 @@ func CharacterFrictionProperties__new_3 p_airFriction, p_waterFriction, p_collis
     return this_v
     return 0
 func CharacterFrictionProperties__m_getWATER_FRICTION_NOMINATOR_0 this_v
-    return CharacterFrictionProperties__uget_WATER_FRICTION_NOMINATOR(this_v)
+        return CharacterFrictionProperties__uget_WATER_FRICTION_NOMINATOR(this_v)
     return 0
     return 0
 func CharacterFrictionProperties__m_getAIR_FRICTION_NOMINATOR_0 this_v
-    return CharacterFrictionProperties__uget_AIR_FRICTION_NOMINATOR(this_v)
+        return CharacterFrictionProperties__uget_AIR_FRICTION_NOMINATOR(this_v)
     return 0
     return 0
 func CharacterFrictionProperties__m_getCOLLISION_FRICTION_NOMINATOR_0 this_v
-    return CharacterFrictionProperties__uget_COLLISION_FRICTION_NOMINATOR(this_v)
+        return CharacterFrictionProperties__uget_COLLISION_FRICTION_NOMINATOR(this_v)
     return 0
     return 0
 

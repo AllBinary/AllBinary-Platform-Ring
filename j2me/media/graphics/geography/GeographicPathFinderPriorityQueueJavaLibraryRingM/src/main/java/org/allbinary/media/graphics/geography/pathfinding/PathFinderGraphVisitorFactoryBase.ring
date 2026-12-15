@@ -34,7 +34,7 @@ func PathFinderGraphVisitorFactoryBase__init_0 this_v
     ok
     return PathFinderGraphVisitorFactoryBase__initFields(this_v)
     return 0
-func PathFinderGraphVisitorFactoryBase__new_0
+func PathFinderGraphVisitorFactoryBase__new_0 
     this_v = 0
     PathFinderGraphVisitorFactoryBase__clinit()
     this_v = jnew(jcid_PathFinderGraphVisitorFactoryBase, jsize_PathFinderGraphVisitorFactoryBase)
@@ -44,13 +44,13 @@ func PathFinderGraphVisitorFactoryBase__new_0
     ok
     return this_v
     return 0
-func PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO this_v, p_geographicMapInterface
+func PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO__xBasicGeographicMap this_v, p_geographicMapInterface
     l_geographicMapInterface = 0
     l_geographicMapInterface = p_geographicMapInterface
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

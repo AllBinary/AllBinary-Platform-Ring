@@ -38,11 +38,11 @@ func PreGameScrollSelectionForm__init_5 this_v, p_title, p_items, p_formPaintabl
     l_formPaintableFactory = p_formPaintableFactory
     l_backgroundBasicColor = p_backgroundBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-    ScrollCurrentSelectionForm__init_8(this_v, l_title, l_items, l_formPaintableFactory, 0, 3, 0, l_backgroundBasicColor, l_foregroundBasicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    PreGameScrollSelectionForm__initFields(this_v)
+        ScrollCurrentSelectionForm__init_8(this_v, l_title, l_items, l_formPaintableFactory, 0, 3, 0, l_backgroundBasicColor, l_foregroundBasicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        PreGameScrollSelectionForm__initFields(this_v)
     return 0
     return 0
 func PreGameScrollSelectionForm__new_5 p_title, p_items, p_formPaintableFactory, p_backgroundBasicColor, p_foregroundBasicColor
@@ -55,13 +55,13 @@ func PreGameScrollSelectionForm__new_5 p_title, p_items, p_formPaintableFactory,
     ok
     return this_v
     return 0
-func PreGameScrollSelectionForm__m_init_1__pO this_v, p_rectangle
+func PreGameScrollSelectionForm__m_init_1__pO__xRectangle this_v, p_rectangle
     l_rectangle = 0
     l_rectangle = p_rectangle
-    ScrollCurrentSelectionForm__m_init_2__hOU(this_v, l_rectangle, jgetf_TEMP_HORIZONTAL_FORM(FormTypeFactory__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
+        ScrollCurrentSelectionForm__m_init_2__hOU(this_v, l_rectangle, jgetf_TEMP_HORIZONTAL_FORM(FormTypeFactory__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

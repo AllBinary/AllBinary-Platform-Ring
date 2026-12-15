@@ -45,7 +45,7 @@ func OpenGLImageCacheFactory__init_0 this_v
     ok
     return OpenGLImageCacheFactory__initFields(this_v)
     return 0
-func OpenGLImageCacheFactory__new_0
+func OpenGLImageCacheFactory__new_0 
     this_v = 0
     OpenGLImageCacheFactory__clinit()
     this_v = jnew(jcid_OpenGLImageCacheFactory, jsize_OpenGLImageCacheFactory)
@@ -57,7 +57,7 @@ func OpenGLImageCacheFactory__new_0
     return 0
 func OpenGLImageCacheFactory__s_getInstance_0
     OpenGLImageCacheFactory__clinit()
-    return OpenGLImageCacheFactory__sget_IMAGE_CACHE()
+        return OpenGLImageCacheFactory__sget_IMAGE_CACHE()
     return 0
     return 0
 func OpenGLImageCacheFactory__s_init_0

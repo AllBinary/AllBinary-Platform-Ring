@@ -41,11 +41,11 @@ func ImageMiniMapLayer__init_2 this_v, p_geographicMapInterface, p_viewPosition
     l_viewPosition = 0
     l_geographicMapInterface = p_geographicMapInterface
     l_viewPosition = p_viewPosition
-    MiniMapLayer__init_2(this_v, l_geographicMapInterface, l_viewPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    ImageMiniMapLayer__initFields(this_v)
+        MiniMapLayer__init_2(this_v, l_geographicMapInterface, l_viewPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        ImageMiniMapLayer__initFields(this_v)
     return 0
     return 0
 func ImageMiniMapLayer__new_2 p_geographicMapInterface, p_viewPosition
@@ -61,31 +61,31 @@ func ImageMiniMapLayer__new_2 p_geographicMapInterface, p_viewPosition
 func ImageMiniMapLayer__m_init_0 this_v
     l_aWidth = 0
     l_aHeight = 0
-    l_aWidth = jm_getWidth_0(ImageMiniMapLayer__uget_allBinaryTiledLayer(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_aHeight = jm_getHeight_0(ImageMiniMapLayer__uget_allBinaryTiledLayer(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    ImageMiniMapLayer__uset_image(this_v, PaintableToImageUtil__s_getImage_3__hUII(ImageMiniMapLayer__uget_allBinaryTiledLayer(this_v), l_aWidth, l_aHeight))
-    if (jexc != 0)
-        return 0
-    ok
+        l_aWidth = jm_getWidth_0(ImageMiniMapLayer__uget_allBinaryTiledLayer(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_aHeight = jm_getHeight_0(ImageMiniMapLayer__uget_allBinaryTiledLayer(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        ImageMiniMapLayer__uset_image(this_v, PaintableToImageUtil__s_getImage_3__hUII(ImageMiniMapLayer__uget_allBinaryTiledLayer(this_v), l_aWidth, l_aHeight))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ImageMiniMapLayer__m_paint_1__pO this_v, p_graphics
+func ImageMiniMapLayer__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_drawImage_4__hOUUI(l_graphics, ImageMiniMapLayer__uget_image(this_v), ImageMiniMapLayer__uget_x(this_v), ImageMiniMapLayer__uget_y(this_v), ImageMiniMapLayer__uget_anchor(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_paintDots_1__hO(this_v, l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_drawImage_4__hOUUI(l_graphics, ImageMiniMapLayer__uget_image(this_v), ImageMiniMapLayer__uget_x(this_v), ImageMiniMapLayer__uget_y(this_v), ImageMiniMapLayer__uget_anchor(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_paintDots_1__hO__xGraphics(this_v, l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

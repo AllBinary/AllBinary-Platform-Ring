@@ -34,7 +34,7 @@ func BaseDropCellPositionGenerator__init_0 this_v
     ok
     return BaseDropCellPositionGenerator__initFields(this_v)
     return 0
-func BaseDropCellPositionGenerator__new_0
+func BaseDropCellPositionGenerator__new_0 
     this_v = 0
     BaseDropCellPositionGenerator__clinit()
     this_v = jnew(jcid_BaseDropCellPositionGenerator, jsize_BaseDropCellPositionGenerator)
@@ -45,23 +45,23 @@ func BaseDropCellPositionGenerator__new_0
     return this_v
     return 0
 func BaseDropCellPositionGenerator__m_getName_0 this_v
-    return jr_classNameOf(this_v)
+        return jr_classNameOf(this_v)
     return 0
     return 0
-func BaseDropCellPositionGenerator__m_update_2__pOO this_v, p_allBinaryGameLayerManager, p_geographicMapInterface
+func BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap this_v, p_allBinaryGameLayerManager, p_geographicMapInterface
     l_allBinaryGameLayerManager = 0
     l_geographicMapInterface = 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     l_geographicMapInterface = p_geographicMapInterface
     return 0
     return 0
-func BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO this_v, p_geographicMapCellPosition
+func BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition this_v, p_geographicMapCellPosition
     l_geographicMapCellPosition = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    return 1
+        return 1
     return 0
     return 0
-func BaseDropCellPositionGenerator__m_processTick_1__pO this_v, p_allBinaryLayerManager
+func BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     return 0

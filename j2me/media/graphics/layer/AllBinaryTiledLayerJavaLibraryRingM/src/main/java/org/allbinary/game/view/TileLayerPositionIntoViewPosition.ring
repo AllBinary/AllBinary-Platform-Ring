@@ -33,14 +33,14 @@ func TileLayerPositionIntoViewPosition__initFields this_v
     return 0
     return 0
 func TileLayerPositionIntoViewPosition__init_0 this_v
-    ViewPosition__init_3(this_v, 0, 0, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    TileLayerPositionIntoViewPosition__initFields(this_v)
+        ViewPosition__init_3(this_v, 0, 0, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        TileLayerPositionIntoViewPosition__initFields(this_v)
     return 0
     return 0
-func TileLayerPositionIntoViewPosition__new_0
+func TileLayerPositionIntoViewPosition__new_0 
     this_v = 0
     TileLayerPositionIntoViewPosition__clinit()
     this_v = jnew(jcid_TileLayerPositionIntoViewPosition, jsize_TileLayerPositionIntoViewPosition)
@@ -51,21 +51,21 @@ func TileLayerPositionIntoViewPosition__new_0
     return this_v
     return 0
 func TileLayerPositionIntoViewPosition__m_getX_0 this_v
-    return ji((ViewPosition__m_getX_0(this_v) - jm_getXP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this_v))))
+        return ji((ViewPosition__m_getX_0(this_v) - jm_getXP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this_v))))
     return 0
     return 0
 func TileLayerPositionIntoViewPosition__m_getY_0 this_v
-    return ji((ViewPosition__m_getY_0(this_v) - jm_getYP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this_v))))
+        return ji((ViewPosition__m_getY_0(this_v) - jm_getYP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this_v))))
     return 0
     return 0
 func TileLayerPositionIntoViewPosition__m_getZ_0 this_v
-    return ji((ViewPosition__m_getZ_0(this_v) - jm_getZP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this_v))))
+        return ji((ViewPosition__m_getZ_0(this_v) - jm_getZP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this_v))))
     return 0
     return 0
-func TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO this_v, p_tiledLayer
+func TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer this_v, p_tiledLayer
     l_tiledLayer = 0
     l_tiledLayer = p_tiledLayer
-    TileLayerPositionIntoViewPosition__uset_tiledLayer(this_v, l_tiledLayer)
+        TileLayerPositionIntoViewPosition__uset_tiledLayer(this_v, l_tiledLayer)
     return 0
     return 0
 

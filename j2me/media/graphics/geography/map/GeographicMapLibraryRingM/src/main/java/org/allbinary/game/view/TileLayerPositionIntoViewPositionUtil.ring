@@ -34,7 +34,7 @@ func TileLayerPositionIntoViewPositionUtil__init_0 this_v
     ok
     return TileLayerPositionIntoViewPositionUtil__initFields(this_v)
     return 0
-func TileLayerPositionIntoViewPositionUtil__new_0
+func TileLayerPositionIntoViewPositionUtil__new_0 
     this_v = 0
     TileLayerPositionIntoViewPositionUtil__clinit()
     this_v = jnew(jcid_TileLayerPositionIntoViewPositionUtil, jsize_TileLayerPositionIntoViewPositionUtil)
@@ -53,22 +53,22 @@ func TileLayerPositionIntoViewPositionUtil__s_init_2__pOO p_gameCanvasInterface,
     TileLayerPositionIntoViewPositionUtil__clinit()
     l_gameCanvasInterface = p_gameCanvasInterface
     l_viewPosition = p_viewPosition
-    l_geographicMapCompositeInterface = jm_getLayerManager_0(l_gameCanvasInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
-    if (jexc != 0)
-        return 0
-    ok
-    l_tiledLayer = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setTiledLayer_1__hO(l_viewPosition, l_tiledLayer)
-    if (jexc != 0)
-        return 0
-    ok
+        l_geographicMapCompositeInterface = jm_getLayerManager_0(l_gameCanvasInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
+        if (jexc != 0)
+            return 0
+        ok
+        l_tiledLayer = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition, l_tiledLayer)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

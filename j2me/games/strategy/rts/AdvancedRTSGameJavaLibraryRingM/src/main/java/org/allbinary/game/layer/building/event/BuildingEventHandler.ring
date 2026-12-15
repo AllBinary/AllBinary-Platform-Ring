@@ -46,7 +46,7 @@ func BuildingEventHandler__init_0 this_v
     BuildingEventHandler__initFields(this_v)
     return 0
     return 0
-func BuildingEventHandler__new_0
+func BuildingEventHandler__new_0 
     this_v = 0
     BuildingEventHandler__clinit()
     this_v = jnew(jcid_BuildingEventHandler, jsize_BuildingEventHandler)
@@ -58,20 +58,20 @@ func BuildingEventHandler__new_0
     return 0
 func BuildingEventHandler__s_getInstance_0
     BuildingEventHandler__clinit()
-    return BuildingEventHandler__sget_eventHandler()
+        return BuildingEventHandler__sget_eventHandler()
     return 0
     return 0
-func BuildingEventHandler__m_process_2__pOO this_v, p_eventObject, p_eventListenerInterface
+func BuildingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface this_v, p_eventObject, p_eventListenerInterface
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_buildingEventListenerInterface = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    l_buildingEventListenerInterface = (l_eventListenerInterface)
-    jm_onBuildingEvent_1__hO(l_buildingEventListenerInterface, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        l_buildingEventListenerInterface = (l_eventListenerInterface)
+        jm_onBuildingEvent_1__hO__xRTSLayerEvent(l_buildingEventListenerInterface, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

@@ -55,7 +55,7 @@ func PathCacheFactory__init_0 this_v
     PathCacheFactory__initFields(this_v)
     return 0
     return 0
-func PathCacheFactory__new_0
+func PathCacheFactory__new_0 
     this_v = 0
     PathCacheFactory__clinit()
     this_v = jnew(jcid_PathCacheFactory, jsize_PathCacheFactory)
@@ -67,61 +67,61 @@ func PathCacheFactory__new_0
     return 0
 func PathCacheFactory__s_getInstance_0
     PathCacheFactory__clinit()
-    return PathCacheFactory__sget_pathFactory()
+        return PathCacheFactory__sget_pathFactory()
     return 0
     return 0
 func PathCacheFactory__m_getSize_0 this_v
-    return jm_size_0(PathCacheFactory__uget_hashtable(this_v))
+        return jm_size_0(PathCacheFactory__uget_hashtable(this_v))
     return 0
     return 0
-func PathCacheFactory__m_add_2__pOO this_v, p_pathId, p_list
+func PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList this_v, p_pathId, p_list
     l_pathId = 0
     l_list = 0
     l_pathId = p_pathId
     l_list = p_list
-    jm_put_2__hOO(PathCacheFactory__uget_hashtable(this_v), l_pathId, l_list)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_put_2__hOO__xInteger_BasicArrayList(PathCacheFactory__uget_hashtable(this_v), l_pathId, l_list)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PathCacheFactory__m_remove_1__pO this_v, p_pathId
+func PathCacheFactory__m_remove_1__pO__xInteger this_v, p_pathId
     l_pathId = 0
     l_pathId = p_pathId
-    jm_remove_1__hO(PathCacheFactory__uget_hashtable(this_v), l_pathId)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_remove_1__hO__xInteger(PathCacheFactory__uget_hashtable(this_v), l_pathId)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PathCacheFactory__m_removeAll_0 this_v
-    jm_clear_0(PathCacheFactory__uget_hashtable(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_size_0(PathCacheFactory__uget_hashtable(this_v)) > 0) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_2303bf35c89679c5"))))
+        jm_clear_0(PathCacheFactory__uget_hashtable(this_v))
         if (jexc != 0)
             return 0
         ok
-    ok
+        if ((jm_size_0(PathCacheFactory__uget_hashtable(this_v)) > 0) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_2303bf35c89679c5"))))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
-func PathCacheFactory__m_getOrCreate_1__pO this_v, p_pathIdInteger
+func PathCacheFactory__m_getOrCreate_1__pO__xInteger this_v, p_pathIdInteger
     l_pathIdInteger = 0
     l_listCanBeNull = 0
     l_pathIdInteger = p_pathIdInteger
-    l_listCanBeNull = jm_get_1__hO(PathCacheFactory__uget_hashtable(this_v), l_pathIdInteger)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_listCanBeNull = 0) != 0)
-        l_listCanBeNull = jm_getImmutableInstance_0(PathCacheFactory__uget_basicArrayListUtil(this_v))
+        l_listCanBeNull = jm_get_1__hO__xInteger(PathCacheFactory__uget_hashtable(this_v), l_pathIdInteger)
         if (jexc != 0)
             return 0
         ok
-    ok
-    return l_listCanBeNull
+        if ((l_listCanBeNull = 0) != 0)
+            l_listCanBeNull = jm_getImmutableInstance_0(PathCacheFactory__uget_basicArrayListUtil(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        return l_listCanBeNull
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

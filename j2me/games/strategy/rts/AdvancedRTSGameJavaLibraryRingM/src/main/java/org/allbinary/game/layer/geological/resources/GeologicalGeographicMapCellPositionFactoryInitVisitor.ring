@@ -34,7 +34,7 @@ func GeologicalGeographicMapCellPositionFactoryInitVisitor__init_0 this_v
     ok
     return GeologicalGeographicMapCellPositionFactoryInitVisitor__initFields(this_v)
     return 0
-func GeologicalGeographicMapCellPositionFactoryInitVisitor__new_0
+func GeologicalGeographicMapCellPositionFactoryInitVisitor__new_0 
     this_v = 0
     GeologicalGeographicMapCellPositionFactoryInitVisitor__clinit()
     this_v = jnew(jcid_GeologicalGeographicMapCellPositionFactoryInitVisitor, jsize_GeologicalGeographicMapCellPositionFactoryInitVisitor)
@@ -44,17 +44,17 @@ func GeologicalGeographicMapCellPositionFactoryInitVisitor__new_0
     ok
     return this_v
     return 0
-func GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO this_v, p_tiledLayer, p_cellPosition
+func GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition this_v, p_tiledLayer, p_cellPosition
     l_tiledLayer = 0
     l_cellPosition = 0
     l_geologicalGeographicMapCellPosition = 0
     l_tiledLayer = p_tiledLayer
     l_cellPosition = p_cellPosition
-    l_geologicalGeographicMapCellPosition = (l_cellPosition)
-    jm_init_0(jm_getGeologicalResource_0(l_geologicalGeographicMapCellPosition))
-    if (jexc != 0)
-        return 0
-    ok
+        l_geologicalGeographicMapCellPosition = (l_cellPosition)
+        jm_init_0(jm_getGeologicalResource_0(l_geologicalGeographicMapCellPosition))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

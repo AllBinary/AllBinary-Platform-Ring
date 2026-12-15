@@ -55,7 +55,7 @@ func UnitItemArrayFactory__init_1 this_v, p_resources
         return 0
     ok
     UnitItemArrayFactory__initFields(this_v)
-    UnitItemArrayFactory__uset_resources(this_v, l_resources)
+        UnitItemArrayFactory__uset_resources(this_v, l_resources)
     return 0
     return 0
 func UnitItemArrayFactory__new_1 p_resources
@@ -68,28 +68,28 @@ func UnitItemArrayFactory__new_1 p_resources
     ok
     return this_v
     return 0
-func UnitItemArrayFactory__m_createFlagItem_2__pOO this_v, p_flagResources, p_layerInterfaceFactoryInterface
+func UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface this_v, p_flagResources, p_layerInterfaceFactoryInterface
     l_flagResources = 0
     l_layerInterfaceFactoryInterface = 0
     l_name = 0
     l_index = 0
     l_flagResources = p_flagResources
     l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface
-    l_name = jgetf_NAME(l_flagResources)
-    l_index = jm_indexOf_1__hS(l_name, jgetf_SPACE(UnitItemArrayFactory__uget_commonSeps(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_index >= 0) != 0)
-        l_name = jm_substring_1__hI(l_name, l_index)
+        l_name = jgetf_NAME(l_flagResources)
+        l_index = jm_indexOf_1__hS(l_name, jgetf_SPACE(UnitItemArrayFactory__uget_commonSeps(this_v)))
         if (jexc != 0)
             return 0
         ok
-    ok
-    return jm_createNamedFlagItem_3__hOSO(this_v, l_flagResources, l_name, l_layerInterfaceFactoryInterface)
+        if ((l_index >= 0) != 0)
+            l_name = jm_substring_1__hI(l_name, l_index)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        return jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this_v, l_flagResources, l_name, l_layerInterfaceFactoryInterface)
     return 0
     return 0
-func UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO this_v, p_flagResources, p_name, p_layerInterfaceFactoryInterface
+func UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface this_v, p_flagResources, p_name, p_layerInterfaceFactoryInterface
     l_flagResources = 0
     l_name = 0
     l_layerInterfaceFactoryInterface = 0
@@ -99,52 +99,52 @@ func UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO this_v, p_flagResources
     l_flagResources = p_flagResources
     l_name = p_name
     l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface
-    l_IMAGE_CACHE = GameFeatureImageCacheFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_image = jm_getWithKey_1__hS(l_IMAGE_CACHE, jgetf_RESOURCE_ICON(l_flagResources))
-    if (jexc != 0)
-        return 0
-    ok
-    l_item = LayerInterfaceFactoryImageItem__new_7(l_name, l_image, LcduiImageItem__sget_LAYOUT_DEFAULT(), jgetf_NAME(l_flagResources), UnitItemArrayFactory__uget_basicColor(this_v), jr_arrayOfL([RTSLayerTextAnimation__new_2(jgetf_DRAGGABLE(RTSGameStrings__s_getInstance_0()), l_image)]), l_layerInterfaceFactoryInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_item
+        l_IMAGE_CACHE = GameFeatureImageCacheFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_image = jm_getWithKey_1__hS(l_IMAGE_CACHE, jgetf_RESOURCE_ICON(l_flagResources))
+        if (jexc != 0)
+            return 0
+        ok
+        l_item = LayerInterfaceFactoryImageItem__new_7(l_name, l_image, LcduiImageItem__sget_LAYOUT_DEFAULT(), jgetf_NAME(l_flagResources), UnitItemArrayFactory__uget_basicColor(this_v), jr_arrayOfL([RTSLayerTextAnimation__new_2(jgetf_DRAGGABLE(RTSGameStrings__s_getInstance_0()), l_image)]), l_layerInterfaceFactoryInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_item
     return 0
     return 0
 func UnitItemArrayFactory__m_getItems_0 this_v
-    return UnitItemArrayFactory__sget_ITEMS()
+        return UnitItemArrayFactory__sget_ITEMS()
     return 0
     return 0
 func UnitItemArrayFactory__m_getResources_0 this_v
-    return UnitItemArrayFactory__uget_resources(this_v)
+        return UnitItemArrayFactory__uget_resources(this_v)
     return 0
     return 0
-func UnitItemArrayFactory__m_indexOf_1__pO this_v, p_basicGameResources
+func UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources this_v, p_basicGameResources
     l_basicGameResources = 0
     l_index = 0
-    jfirst_N78789 = 0
+    jfirst_N79033 = 0
     l_basicGameResources = p_basicGameResources
-    l_index = ji((jr_alen(UnitItemArrayFactory__uget_resources(this_v)) - 1))
-    jfirst_N78789 = 1
-    while 1
-        if (not (jfirst_N78789 != 0))
-            l_index = ji((l_index - 1))
+        l_index = ji((jr_alen(UnitItemArrayFactory__uget_resources(this_v)) - 1))
+        jfirst_N79033 = 1
+        while 1
+            if (not (jfirst_N79033 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N79033 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            if ((jr_aget(UnitItemArrayFactory__uget_resources(this_v), l_index) = l_basicGameResources) != 0)
+                return l_index
+            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-        jfirst_N78789 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        if ((jr_aget(UnitItemArrayFactory__uget_resources(this_v), l_index) = l_basicGameResources) != 0)
-            return l_index
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 

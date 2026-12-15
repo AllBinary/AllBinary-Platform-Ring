@@ -31,7 +31,7 @@ func OpenGLImageUtil__init_0 this_v
     ok
     return OpenGLImageUtil__initFields(this_v)
     return 0
-func OpenGLImageUtil__new_0
+func OpenGLImageUtil__new_0 
     this_v = 0
     OpenGLImageUtil__clinit()
     this_v = jnew(jcid_OpenGLImageUtil, jsize_OpenGLImageUtil)
@@ -43,7 +43,7 @@ func OpenGLImageUtil__new_0
     return 0
 func OpenGLImageUtil__s_getInstance_0
     OpenGLImageUtil__clinit()
-    return OpenGLImageUtil__sget_instance()
+        return OpenGLImageUtil__sget_instance()
     return 0
     return 0
 

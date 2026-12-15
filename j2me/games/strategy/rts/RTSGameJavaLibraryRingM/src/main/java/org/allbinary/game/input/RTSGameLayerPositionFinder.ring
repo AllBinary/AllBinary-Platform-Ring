@@ -40,7 +40,7 @@ func RTSGameLayerPositionFinder__initFields this_v
     return 0
 func RTSGameLayerPositionFinder__s_getInstance_0
     RTSGameLayerPositionFinder__clinit()
-    return RTSGameLayerPositionFinder__sget_instance()
+        return RTSGameLayerPositionFinder__sget_instance()
     return 0
     return 0
 func RTSGameLayerPositionFinder__init_0 this_v
@@ -51,7 +51,7 @@ func RTSGameLayerPositionFinder__init_0 this_v
     RTSGameLayerPositionFinder__initFields(this_v)
     return 0
     return 0
-func RTSGameLayerPositionFinder__new_0
+func RTSGameLayerPositionFinder__new_0 
     this_v = 0
     RTSGameLayerPositionFinder__clinit()
     this_v = jnew(jcid_RTSGameLayerPositionFinder, jsize_RTSGameLayerPositionFinder)
@@ -61,10 +61,10 @@ func RTSGameLayerPositionFinder__new_0
     ok
     return this_v
     return 0
-func RTSGameLayerPositionFinder__m_getLayerInterface_1__pO this_v, p_geographicMapCellPosition
+func RTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition this_v, p_geographicMapCellPosition
     l_geographicMapCellPosition = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    return jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+        return jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
     return 0
     return 0
 

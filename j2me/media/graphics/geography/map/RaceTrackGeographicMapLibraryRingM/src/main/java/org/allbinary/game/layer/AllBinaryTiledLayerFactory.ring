@@ -34,7 +34,7 @@ func AllBinaryTiledLayerFactory__init_0 this_v
     ok
     return AllBinaryTiledLayerFactory__initFields(this_v)
     return 0
-func AllBinaryTiledLayerFactory__new_0
+func AllBinaryTiledLayerFactory__new_0 
     this_v = 0
     AllBinaryTiledLayerFactory__clinit()
     this_v = jnew(jcid_AllBinaryTiledLayerFactory, jsize_AllBinaryTiledLayerFactory)
@@ -44,52 +44,52 @@ func AllBinaryTiledLayerFactory__new_0
     ok
     return this_v
     return 0
-func AllBinaryTiledLayerFactory__m_getInstance_2__pOO this_v, p_raceTrackInfo, p_raceTrackData
+func AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData this_v, p_raceTrackInfo, p_raceTrackData
     l_raceTrackInfo = 0
     l_raceTrackData = 0
     l_allbinaryTiledLayer = 0
     l_tiledLayer = 0
     l_raceTrackInfo = p_raceTrackInfo
     l_raceTrackData = p_raceTrackData
-    l_allbinaryTiledLayer = 0
-    l_tiledLayer = jm_getInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData)
-    if (jexc != 0)
-        return 0
-    ok
-    l_allbinaryTiledLayer = AllBinaryJ2METiledLayer__new_4(jm_getId_0(l_raceTrackData), l_tiledLayer, jm_getMapArray_0(l_raceTrackData), jm_intValue_0(jgetf_RED(BasicColorFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setCells_1__hU(l_allbinaryTiledLayer, jm_getMapArray_0(l_raceTrackData))
-    if (jexc != 0)
-        return 0
-    ok
-    return l_allbinaryTiledLayer
+        l_allbinaryTiledLayer = 0
+        l_tiledLayer = jm_getInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData)
+        if (jexc != 0)
+            return 0
+        ok
+        l_allbinaryTiledLayer = AllBinaryJ2METiledLayer__new_4(jm_getId_0(l_raceTrackData), l_tiledLayer, jm_getMapArray_0(l_raceTrackData), jm_intValue_0(jgetf_RED(BasicColorFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setCells_1__hU(l_allbinaryTiledLayer, jm_getMapArray_0(l_raceTrackData))
+        if (jexc != 0)
+            return 0
+        ok
+        return l_allbinaryTiledLayer
     return 0
     return 0
-func AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO this_v, p_raceTrackData
+func AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData this_v, p_raceTrackData
     l_raceTrackData = 0
     l_smallIntegerSingletonFactory = 0
     l_tiledLayer = 0
     l_allbinaryTiledLayer = 0
     l_raceTrackData = p_raceTrackData
-    l_smallIntegerSingletonFactory = SmallIntegerSingletonFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_tiledLayer = jm_getMiniInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData)
-    if (jexc != 0)
-        return 0
-    ok
-    l_allbinaryTiledLayer = AllBinaryJ2METiledLayer__new_4(jm_getAt_1__hI(l_smallIntegerSingletonFactory, ji((ji((jm_intValue_0(jm_getId_0(l_raceTrackData)) + 100)) + 1))), l_tiledLayer, jm_getMapArray_0(l_raceTrackData), jm_intValue_0(jgetf_RED(BasicColorFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setCells_1__hU(l_allbinaryTiledLayer, jm_getMapArray_0(l_raceTrackData))
-    if (jexc != 0)
-        return 0
-    ok
-    return l_allbinaryTiledLayer
+        l_smallIntegerSingletonFactory = SmallIntegerSingletonFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_tiledLayer = jm_getMiniInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData)
+        if (jexc != 0)
+            return 0
+        ok
+        l_allbinaryTiledLayer = AllBinaryJ2METiledLayer__new_4(jm_getAt_1__hI(l_smallIntegerSingletonFactory, ji((ji((jm_intValue_0(jm_getId_0(l_raceTrackData)) + 100)) + 1))), l_tiledLayer, jm_getMapArray_0(l_raceTrackData), jm_intValue_0(jgetf_RED(BasicColorFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setCells_1__hU(l_allbinaryTiledLayer, jm_getMapArray_0(l_raceTrackData))
+        if (jexc != 0)
+            return 0
+        ok
+        return l_allbinaryTiledLayer
     return 0
     return 0
 

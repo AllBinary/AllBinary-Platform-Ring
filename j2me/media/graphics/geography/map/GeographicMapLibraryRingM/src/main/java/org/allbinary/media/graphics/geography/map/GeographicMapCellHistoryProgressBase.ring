@@ -40,7 +40,7 @@ func GeographicMapCellHistoryProgressBase__initFields this_v
     return 0
 func GeographicMapCellHistoryProgressBase__s_getInstance_0
     GeographicMapCellHistoryProgressBase__clinit()
-    return GeographicMapCellHistoryProgressBase__sget_instance()
+        return GeographicMapCellHistoryProgressBase__sget_instance()
     return 0
     return 0
 func GeographicMapCellHistoryProgressBase__init_0 this_v
@@ -51,7 +51,7 @@ func GeographicMapCellHistoryProgressBase__init_0 this_v
     GeographicMapCellHistoryProgressBase__initFields(this_v)
     return 0
     return 0
-func GeographicMapCellHistoryProgressBase__new_0
+func GeographicMapCellHistoryProgressBase__new_0 
     this_v = 0
     GeographicMapCellHistoryProgressBase__clinit()
     this_v = jnew(jcid_GeographicMapCellHistoryProgressBase, jsize_GeographicMapCellHistoryProgressBase)
@@ -62,17 +62,17 @@ func GeographicMapCellHistoryProgressBase__new_0
     return this_v
     return 0
 func GeographicMapCellHistoryProgressBase__m_init_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GeographicMapCellHistoryProgressBase__m_isAnyProgress_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

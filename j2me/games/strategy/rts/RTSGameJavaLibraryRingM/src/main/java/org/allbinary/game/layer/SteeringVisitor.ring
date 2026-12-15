@@ -39,7 +39,7 @@ func SteeringVisitor__init_0 this_v
     ok
     return SteeringVisitor__initFields(this_v)
     return 0
-func SteeringVisitor__new_0
+func SteeringVisitor__new_0 
     this_v = 0
     SteeringVisitor__clinit()
     this_v = jnew(jcid_SteeringVisitor, jsize_SteeringVisitor)
@@ -50,7 +50,7 @@ func SteeringVisitor__new_0
     return this_v
     return 0
 func SteeringVisitor__m_getList_0 this_v
-    return SteeringVisitor__uget_list(this_v)
+        return SteeringVisitor__uget_list(this_v)
     return 0
     return 0
 

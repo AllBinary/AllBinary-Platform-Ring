@@ -38,14 +38,14 @@ func AttackSound__initFields this_v
     return 0
     return 0
 func AttackSound__init_0 this_v
-    CompositeSound__init_1(this_v, jr_str(jr_lit("jls_4008e151f1220347")))
-    if (jexc != 0)
-        return 0
-    ok
-    AttackSound__initFields(this_v)
+        CompositeSound__init_1(this_v, jr_str(jr_lit("jls_4008e151f1220347")))
+        if (jexc != 0)
+            return 0
+        ok
+        AttackSound__initFields(this_v)
     return 0
     return 0
-func AttackSound__new_0
+func AttackSound__new_0 
     this_v = 0
     AttackSound__clinit()
     this_v = jnew(jcid_AttackSound, jsize_AttackSound)
@@ -57,7 +57,7 @@ func AttackSound__new_0
     return 0
 func AttackSound__s_getInstance_0
     AttackSound__clinit()
-    return AttackSound__sget_soundInterface()
+        return AttackSound__sget_soundInterface()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

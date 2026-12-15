@@ -40,18 +40,18 @@ func TouchButtonUpgradeResource__initFields this_v
     return 0
 func TouchButtonUpgradeResource__s_getInstance_0
     TouchButtonUpgradeResource__clinit()
-    return TouchButtonUpgradeResource__sget_instance()
+        return TouchButtonUpgradeResource__sget_instance()
     return 0
     return 0
 func TouchButtonUpgradeResource__init_0 this_v
-    TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_892eab1ee4aed0b5")), jr_str(jr_lit("jls_f8e9f1d82b59a021")))
-    if (jexc != 0)
-        return 0
-    ok
-    TouchButtonUpgradeResource__initFields(this_v)
+        TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_892eab1ee4aed0b5")), jr_str(jr_lit("jls_f8e9f1d82b59a021")))
+        if (jexc != 0)
+            return 0
+        ok
+        TouchButtonUpgradeResource__initFields(this_v)
     return 0
     return 0
-func TouchButtonUpgradeResource__new_0
+func TouchButtonUpgradeResource__new_0 
     this_v = 0
     TouchButtonUpgradeResource__clinit()
     this_v = jnew(jcid_TouchButtonUpgradeResource, jsize_TouchButtonUpgradeResource)

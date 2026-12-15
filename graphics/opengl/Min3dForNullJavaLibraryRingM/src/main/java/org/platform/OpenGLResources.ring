@@ -31,7 +31,7 @@ func OpenGLResources__init_0 this_v
     ok
     return OpenGLResources__initFields(this_v)
     return 0
-func OpenGLResources__new_0
+func OpenGLResources__new_0 
     this_v = 0
     OpenGLResources__clinit()
     this_v = jnew(jcid_OpenGLResources, jsize_OpenGLResources)
@@ -43,7 +43,7 @@ func OpenGLResources__new_0
     return 0
 func OpenGLResources__s_getInstance_0
     OpenGLResources__clinit()
-    return OpenGLResources__sget_instance()
+        return OpenGLResources__sget_instance()
     return 0
     return 0
 func OpenGLResources__m_init_0 this_v
@@ -52,10 +52,10 @@ func OpenGLResources__m_init_0 this_v
 func OpenGLResources__m_isExcluded_1__pS this_v, p_name
     l_name = 0
     l_name = p_name
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func OpenGLResources__m_getIdentifier_3__pSSS this_v, p_name, p_defType, p_defPackage
@@ -65,44 +65,44 @@ func OpenGLResources__m_getIdentifier_3__pSSS this_v, p_name, p_defType, p_defPa
     l_name = p_name
     l_defType = p_defType
     l_defPackage = p_defPackage
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func OpenGLResources__m_openRawResource_1__pI this_v, p_id
     l_id = 0
     l_id = p_id
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func OpenGLResources__m_openRawResourceFromName_1__pS this_v, p_resourceName
     l_resourceName = 0
     l_resourceName = p_resourceName
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func OpenGLResources__m_getResourceAsStream_1__pS this_v, p_resourceName
     l_resourceName = 0
     l_resourceName = p_resourceName
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func OpenGLResources__m_getPackageName_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

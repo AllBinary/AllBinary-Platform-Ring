@@ -40,7 +40,7 @@ func AdvancedRTSGameLayerPositionFinder__initFields this_v
     return 0
 func AdvancedRTSGameLayerPositionFinder__s_getInstance_0
     AdvancedRTSGameLayerPositionFinder__clinit()
-    return AdvancedRTSGameLayerPositionFinder__sget_instance()
+        return AdvancedRTSGameLayerPositionFinder__sget_instance()
     return 0
     return 0
 func AdvancedRTSGameLayerPositionFinder__init_0 this_v
@@ -51,7 +51,7 @@ func AdvancedRTSGameLayerPositionFinder__init_0 this_v
     AdvancedRTSGameLayerPositionFinder__initFields(this_v)
     return 0
     return 0
-func AdvancedRTSGameLayerPositionFinder__new_0
+func AdvancedRTSGameLayerPositionFinder__new_0 
     this_v = 0
     AdvancedRTSGameLayerPositionFinder__clinit()
     this_v = jnew(jcid_AdvancedRTSGameLayerPositionFinder, jsize_AdvancedRTSGameLayerPositionFinder)
@@ -61,21 +61,21 @@ func AdvancedRTSGameLayerPositionFinder__new_0
     ok
     return this_v
     return 0
-func AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO this_v, p_geographicMapCellPosition
+func AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition this_v, p_geographicMapCellPosition
     l_geographicMapCellPosition = 0
     l_layerInterface = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    l_layerInterface = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_layerInterface = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()) != 0)
-        l_layerInterface = jm_getLayerInterface_1__hO(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+        l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
         if (jexc != 0)
             return 0
         ok
-    ok
-    return l_layerInterface
+        if ((l_layerInterface = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()) != 0)
+            l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        return l_layerInterface
     return 0
     return 0
 

@@ -36,7 +36,7 @@ func Capital__init_0 this_v
     Capital__initFields(this_v)
     return 0
     return 0
-func Capital__new_0
+func Capital__new_0 
     this_v = 0
     Capital__clinit()
     this_v = jnew(jcid_Capital, jsize_Capital)
@@ -47,19 +47,19 @@ func Capital__new_0
     return this_v
     return 0
 func Capital__m_getTotalMoney_0 this_v
-    return Capital__uget_value(this_v)
+        return Capital__uget_value(this_v)
     return 0
     return 0
 func Capital__m_removeMoney_1__pI this_v, p_points
     l_points = 0
     l_points = p_points
-    Capital__uset_value(this_v, ji((Capital__uget_value(this_v) - l_points)))
+        Capital__uset_value(this_v, ji((Capital__uget_value(this_v) - l_points)))
     return 0
     return 0
 func Capital__m_addMoney_1__pI this_v, p_points
     l_points = 0
     l_points = p_points
-    Capital__uset_value(this_v, ji((Capital__uget_value(this_v) + l_points)))
+        Capital__uset_value(this_v, ji((Capital__uget_value(this_v) + l_points)))
     return 0
     return 0
 

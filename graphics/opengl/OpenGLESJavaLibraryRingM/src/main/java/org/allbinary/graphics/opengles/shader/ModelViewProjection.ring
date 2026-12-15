@@ -45,7 +45,7 @@ func ModelViewProjection__init_0 this_v
     ok
     return ModelViewProjection__initFields(this_v)
     return 0
-func ModelViewProjection__new_0
+func ModelViewProjection__new_0 
     this_v = 0
     ModelViewProjection__clinit()
     this_v = jnew(jcid_ModelViewProjection, jsize_ModelViewProjection)
@@ -57,11 +57,11 @@ func ModelViewProjection__new_0
     return 0
 func ModelViewProjection__s_getInstance_0
     ModelViewProjection__clinit()
-    return ModelViewProjection__sget_instance()
+        return ModelViewProjection__sget_instance()
     return 0
     return 0
 func ModelViewProjection__m_get_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 

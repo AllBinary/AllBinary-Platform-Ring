@@ -45,7 +45,7 @@ func NullClip__init_0 this_v
     ok
     return NullClip__initFields(this_v)
     return 0
-func NullClip__new_0
+func NullClip__new_0 
     this_v = 0
     NullClip__clinit()
     this_v = jnew(jcid_NullClip, jsize_NullClip)
@@ -55,7 +55,7 @@ func NullClip__new_0
     ok
     return this_v
     return 0
-func NullClip__m_open_4__pOAII this_v, p_format, p_data, p_offset, p_bufferSize
+func NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int this_v, p_format, p_data, p_offset, p_bufferSize
     l_format = 0
     l_data = 0
     l_offset = 0
@@ -66,17 +66,17 @@ func NullClip__m_open_4__pOAII this_v, p_format, p_data, p_offset, p_bufferSize
     l_bufferSize = p_bufferSize
     return 0
     return 0
-func NullClip__m_open_1__pO this_v, p_stream
+func NullClip__m_open_1__pO__xAudioInputStream this_v, p_stream
     l_stream = 0
     l_stream = p_stream
     return 0
     return 0
 func NullClip__m_getFrameLength_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullClip__m_getMicrosecondLength_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullClip__m_setFramePosition_1__pI this_v, p_frames
@@ -114,43 +114,43 @@ func NullClip__m_stop_0 this_v
     return 0
     return 0
 func NullClip__m_isRunning_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullClip__m_isActive_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullClip__m_getFormat_0 this_v
-    return NullAudioFormat__sget_NULL_AUDIO_FORMAT()
+        return NullAudioFormat__sget_NULL_AUDIO_FORMAT()
     return 0
     return 0
 func NullClip__m_getBufferSize_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullClip__m_available_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullClip__m_getFramePosition_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullClip__m_getLongFramePosition_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullClip__m_getMicrosecondPosition_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullClip__m_getLevel_0 this_v
-    return 0.0
+        return 0.0
     return 0
     return 0
 func NullClip__m_getLineInfo_0 this_v
-    return Info__new_2(jr_classNameOf(this_v), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
+        return Info__new_2(jr_classNameOf(this_v), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
     return 0
     return 0
 func NullClip__m_open_0 this_v
@@ -160,31 +160,31 @@ func NullClip__m_close_0 this_v
     return 0
     return 0
 func NullClip__m_isOpen_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func NullClip__m_getControls_0 this_v
-    return jr_newArray(0)
+        return jr_newArray(0)
     return 0
     return 0
-func NullClip__m_isControlSupported_1__pO this_v, p_control
+func NullClip__m_isControlSupported_1__pO__xType this_v, p_control
     l_control = 0
     l_control = p_control
+        return 0
     return 0
     return 0
-    return 0
-func NullClip__m_getControl_1__pO this_v, p_control
+func NullClip__m_getControl_1__pO__xType this_v, p_control
     l_control = 0
     l_control = p_control
-    return NullClip__sget_NULL_CONTROL()
+        return NullClip__sget_NULL_CONTROL()
     return 0
     return 0
-func NullClip__m_addLineListener_1__pO this_v, p_listener
+func NullClip__m_addLineListener_1__pO__xLineListener this_v, p_listener
     l_listener = 0
     l_listener = p_listener
     return 0
     return 0
-func NullClip__m_removeLineListener_1__pO this_v, p_listener
+func NullClip__m_removeLineListener_1__pO__xLineListener this_v, p_listener
     l_listener = 0
     l_listener = p_listener
     return 0

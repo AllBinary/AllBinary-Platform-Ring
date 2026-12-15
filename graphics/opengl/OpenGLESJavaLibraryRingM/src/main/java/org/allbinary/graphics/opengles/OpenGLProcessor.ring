@@ -29,7 +29,7 @@ func OpenGLProcessor__init_0 this_v
     ok
     return OpenGLProcessor__initFields(this_v)
     return 0
-func OpenGLProcessor__new_0
+func OpenGLProcessor__new_0 
     this_v = 0
     OpenGLProcessor__clinit()
     this_v = jnew(jcid_OpenGLProcessor, jsize_OpenGLProcessor)
@@ -39,7 +39,7 @@ func OpenGLProcessor__new_0
     ok
     return this_v
     return 0
-func OpenGLProcessor__m_process_1__pO this_v, p_gl
+func OpenGLProcessor__m_process_1__pO__xGL10 this_v, p_gl
     l_gl = 0
     l_gl = p_gl
     return 0

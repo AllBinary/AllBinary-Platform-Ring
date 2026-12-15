@@ -42,12 +42,12 @@ func PathFindingNodeCostInfo__init_2 this_v, p_costFromStart, p_costToGoal
         return 0
     ok
     PathFindingNodeCostInfo__initFields(this_v)
-    PathFindingNodeCostInfo__uset_costFromStartP(this_v, l_costFromStart)
-    PathFindingNodeCostInfo__uset_costToEndP(this_v, l_costToGoal)
-    jm_setCalculatedTotalCost_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        PathFindingNodeCostInfo__uset_costFromStartP(this_v, l_costFromStart)
+        PathFindingNodeCostInfo__uset_costToEndP(this_v, l_costToGoal)
+        jm_setCalculatedTotalCost_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PathFindingNodeCostInfo__new_2 p_costFromStart, p_costToGoal
@@ -63,87 +63,87 @@ func PathFindingNodeCostInfo__new_2 p_costFromStart, p_costToGoal
 func PathFindingNodeCostInfo__m_setCostToEnd_1__pL this_v, p_costToEnd
     l_costToEnd = 0
     l_costToEnd = p_costToEnd
-    PathFindingNodeCostInfo__uset_costToEndP(this_v, l_costToEnd)
+        PathFindingNodeCostInfo__uset_costToEndP(this_v, l_costToEnd)
     return 0
     return 0
 func PathFindingNodeCostInfo__m_setTotalCost_1__pL this_v, p_totalCost
     l_totalCost = 0
     l_totalCost = p_totalCost
-    PathFindingNodeCostInfo__uset_totalCostP(this_v, l_totalCost)
+        PathFindingNodeCostInfo__uset_totalCostP(this_v, l_totalCost)
     return 0
     return 0
 func PathFindingNodeCostInfo__m_setCalculatedTotalCost_0 this_v
-    PathFindingNodeCostInfo__uset_totalCostP(this_v, jladd(PathFindingNodeCostInfo__uget_costFromStartP(this_v), PathFindingNodeCostInfo__uget_costToEndP(this_v)))
-    if ((PathFindingNodeCostInfo__uget_totalCostP(this_v) > jgetf_MAX_NODE_COST(PathFindingNodeCostInfo__uget_pathFindingNodeCostInfoData(this_v))) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_ae12f6406ccfaff6"))))
-        if (jexc != 0)
-            return 0
+        PathFindingNodeCostInfo__uset_totalCostP(this_v, jladd(PathFindingNodeCostInfo__uget_costFromStartP(this_v), PathFindingNodeCostInfo__uget_costToEndP(this_v)))
+        if ((PathFindingNodeCostInfo__uget_totalCostP(this_v) > jgetf_MAX_NODE_COST(PathFindingNodeCostInfo__uget_pathFindingNodeCostInfoData(this_v))) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_ae12f6406ccfaff6"))))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
     return 0
     return 0
 func PathFindingNodeCostInfo__m_setCostFromStart_1__pL this_v, p_cost
     l_cost = 0
     l_cost = p_cost
-    PathFindingNodeCostInfo__uset_costFromStartP(this_v, l_cost)
+        PathFindingNodeCostInfo__uset_costFromStartP(this_v, l_cost)
     return 0
     return 0
 func PathFindingNodeCostInfo__m_addCostFromStart_1__pL this_v, p_cost
     l_cost = 0
     l_cost = p_cost
-    PathFindingNodeCostInfo__uset_costFromStartP(this_v, jladd(PathFindingNodeCostInfo__uget_costFromStartP(this_v), l_cost))
+        PathFindingNodeCostInfo__uset_costFromStartP(this_v, jladd(PathFindingNodeCostInfo__uget_costFromStartP(this_v), l_cost))
     return 0
     return 0
-func PathFindingNodeCostInfo__m_compareTo_1__pO this_v, p_pathFindingNodeCostInfo
+func PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo this_v, p_pathFindingNodeCostInfo
     l_pathFindingNodeCostInfo = 0
     l_pathFindingNodeCostInfo = p_pathFindingNodeCostInfo
-    if ((PathFindingNodeCostInfo__uget_totalCostP(this_v) < jgetf_totalCostP(l_pathFindingNodeCostInfo)) != 0)
-        return ((-1))
-    but ((PathFindingNodeCostInfo__uget_totalCostP(this_v) > jgetf_totalCostP(l_pathFindingNodeCostInfo)) != 0)
-        return 1
-    ok
-    return 0
+        if ((PathFindingNodeCostInfo__uget_totalCostP(this_v) < jgetf_totalCostP(l_pathFindingNodeCostInfo)) != 0)
+            return ((-1))
+        but ((PathFindingNodeCostInfo__uget_totalCostP(this_v) > jgetf_totalCostP(l_pathFindingNodeCostInfo)) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
 func PathFindingNodeCostInfo__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_classNameOf(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_cac407351416dd71")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendlong_1__hL(l_stringBuffer, PathFindingNodeCostInfo__uget_costFromStartP(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_919da564014c9be7")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendlong_1__hL(l_stringBuffer, PathFindingNodeCostInfo__uget_costToEndP(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4e51c22de6c4097d")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendlong_1__hL(l_stringBuffer, PathFindingNodeCostInfo__uget_totalCostP(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_classNameOf(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_cac407351416dd71")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendlong_1__hL(l_stringBuffer, PathFindingNodeCostInfo__uget_costFromStartP(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_919da564014c9be7")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendlong_1__hL(l_stringBuffer, PathFindingNodeCostInfo__uget_costToEndP(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4e51c22de6c4097d")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendlong_1__hL(l_stringBuffer, PathFindingNodeCostInfo__uget_totalCostP(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -53,76 +53,76 @@ func BasicPlatormGeographicMapCellTypeFactory__init_2 this_v, p_tileTypeToTileId
         return 0
     ok
     BasicPlatormGeographicMapCellTypeFactory__initFields(this_v)
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this_v), jgetf_START(l_commonStrings), this_v, jgetf_INIT(l_commonStrings))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicPlatormGeographicMapCellTypeFactory__uset_maxTileId(this_v, l_maxTileId)
-    GeographicMapCellType__new_2(0, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    l_BLOCK_CELL_TYPE = BasicPlatormGeographicMapCellType__s_createType_1__hI(1)
-    if (jexc != 0)
-        return 0
-    ok
-    l_JUMP_THRU_CELL_TYPE = l_BLOCK_CELL_TYPE
-    l_LADDER_CELL_TYPE = l_BLOCK_CELL_TYPE
-    l_PLATFORM = jr_str(jr_lit("jls_eb350c8878a7a298"))
-    l_JUMP_TRHU = jr_str(jr_lit("jls_bd4474da3b6b599f"))
-    l_LADDER = jr_str(jr_lit("jls_ac07289e5f81ea8b"))
-    l_enumeration = jm_keys_0(l_tileTypeToTileIdsMap)
-    if (jexc != 0)
-        return 0
-    ok
-    l_idsWithTypeList = 0
-    l_key = 0
-    l_basicPlatormGeographicMapCellType = 0
-    while (jm_hasMoreElements_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this_v), l_enumeration) != 0)
-        l_key = jm_nextElement_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this_v), l_enumeration)
+        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_putF_3__hSOS(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this_v), l_key, this_v, jgetf_INIT(l_commonStrings))
+        jm_putF_3__hSOS(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this_v), jgetf_START(l_commonStrings), this_v, jgetf_INIT(l_commonStrings))
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_idsWithTypeList = jm_get_1__hS(l_tileTypeToTileIdsMap, l_key)
+        BasicPlatormGeographicMapCellTypeFactory__uset_maxTileId(this_v, l_maxTileId)
+        GeographicMapCellType__new_2(0, 0)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_basicPlatormGeographicMapCellType = BasicPlatormGeographicMapCellType__new_1(l_idsWithTypeList)
+        l_BLOCK_CELL_TYPE = BasicPlatormGeographicMapCellType__s_createType_1__hI(1)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if (jm_equals_1__hS(l_key, l_PLATFORM) != 0)
-            l_BLOCK_CELL_TYPE = l_basicPlatormGeographicMapCellType
+        l_JUMP_THRU_CELL_TYPE = l_BLOCK_CELL_TYPE
+        l_LADDER_CELL_TYPE = l_BLOCK_CELL_TYPE
+        l_PLATFORM = jr_str(jr_lit("jls_eb350c8878a7a298"))
+        l_JUMP_TRHU = jr_str(jr_lit("jls_bd4474da3b6b599f"))
+        l_LADDER = jr_str(jr_lit("jls_ac07289e5f81ea8b"))
+        l_enumeration = jm_keys_0(l_tileTypeToTileIdsMap)
+        if (jexc != 0)
+            return 0
         ok
-        if (jm_equals_1__hS(l_key, l_JUMP_TRHU) != 0)
-            l_JUMP_THRU_CELL_TYPE = l_basicPlatormGeographicMapCellType
+        l_idsWithTypeList = 0
+        l_key = 0
+        l_basicPlatormGeographicMapCellType = 0
+        while (jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this_v), l_enumeration) != 0)
+            l_key = jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this_v), l_enumeration)
+            if (jexc != 0)
+                exit
+            ok
+            jm_putF_3__hSOS(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this_v), l_key, this_v, jgetf_INIT(l_commonStrings))
+            if (jexc != 0)
+                exit
+            ok
+            l_idsWithTypeList = jm_get_1__hS(l_tileTypeToTileIdsMap, l_key)
+            if (jexc != 0)
+                exit
+            ok
+            l_basicPlatormGeographicMapCellType = BasicPlatormGeographicMapCellType__new_1(l_idsWithTypeList)
+            if (jexc != 0)
+                exit
+            ok
+            if (jm_equals_1__hS(l_key, l_PLATFORM) != 0)
+                l_BLOCK_CELL_TYPE = l_basicPlatormGeographicMapCellType
+            ok
+            if (jm_equals_1__hS(l_key, l_JUMP_TRHU) != 0)
+                l_JUMP_THRU_CELL_TYPE = l_basicPlatormGeographicMapCellType
+            ok
+            if (jm_equals_1__hS(l_key, l_LADDER) != 0)
+                l_LADDER_CELL_TYPE = l_basicPlatormGeographicMapCellType
+            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-        if (jm_equals_1__hS(l_key, l_LADDER) != 0)
-            l_LADDER_CELL_TYPE = l_basicPlatormGeographicMapCellType
+        BasicPlatormGeographicMapCellTypeFactory__uset_BLOCK_CELL_TYPE(this_v, l_BLOCK_CELL_TYPE)
+        BasicPlatormGeographicMapCellTypeFactory__uset_JUMP_THRU_CELL_TYPE(this_v, l_JUMP_THRU_CELL_TYPE)
+        BasicPlatormGeographicMapCellTypeFactory__uset_LADDER_CELL_TYPE(this_v, l_LADDER_CELL_TYPE)
+        GeographicMapCellType__new_2(ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this_v) - 1)), 0)
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    BasicPlatormGeographicMapCellTypeFactory__uset_BLOCK_CELL_TYPE(this_v, l_BLOCK_CELL_TYPE)
-    BasicPlatormGeographicMapCellTypeFactory__uset_JUMP_THRU_CELL_TYPE(this_v, l_JUMP_THRU_CELL_TYPE)
-    BasicPlatormGeographicMapCellTypeFactory__uset_LADDER_CELL_TYPE(this_v, l_LADDER_CELL_TYPE)
-    GeographicMapCellType__new_2(ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this_v) - 1)), 0)
-    if (jexc != 0)
-        return 0
-    ok
-    GeographicMapCellType__new_2(ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this_v) - 2)), 0)
-    if (jexc != 0)
-        return 0
-    ok
+        GeographicMapCellType__new_2(ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this_v) - 2)), 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BasicPlatormGeographicMapCellTypeFactory__new_2 p_tileTypeToTileIdsMap, p_maxTileId
@@ -136,24 +136,24 @@ func BasicPlatormGeographicMapCellTypeFactory__new_2 p_tileTypeToTileIdsMap, p_m
     return this_v
     return 0
 func BasicPlatormGeographicMapCellTypeFactory__m_getStartType_0 this_v
-    return ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this_v) - 1))
+        return ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this_v) - 1))
     return 0
     return 0
 func BasicPlatormGeographicMapCellTypeFactory__m_getEndType_0 this_v
-    return ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this_v) - 2))
+        return ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this_v) - 2))
     return 0
     return 0
 func BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0 this_v
+        return 0
     return 0
     return 0
-    return 0
-func BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO this_v, p_cellType
+func BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType this_v, p_cellType
     l_cellType = 0
     l_cellType = p_cellType
-    if ((jm_getType_0(l_cellType) = 0) != 0)
-        return 1
-    ok
-    return 0
+        if ((jm_getType_0(l_cellType) = 0) != 0)
+            return 1
+        ok
+        return 0
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

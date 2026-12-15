@@ -40,10 +40,10 @@ func GeographicMapCellPositionEventUtil__init_1 this_v, p_anyType
         return 0
     ok
     GeographicMapCellPositionEventUtil__initFields(this_v)
-    GeographicMapCellPositionEventUtil__uset_geographicMapCellPositionEvent(this_v, GeographicMapCellPositionEvent__new_2(l_anyType, jgetf_NONE(CellPositionFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
+        GeographicMapCellPositionEventUtil__uset_geographicMapCellPositionEvent(this_v, GeographicMapCellPositionEvent__new_2(l_anyType, jgetf_NONE(CellPositionFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GeographicMapCellPositionEventUtil__new_1 p_anyType
@@ -56,30 +56,30 @@ func GeographicMapCellPositionEventUtil__new_1 p_anyType
     ok
     return this_v
     return 0
-func GeographicMapCellPositionEventUtil__m_update_1__pO this_v, p_geographicMapCellPositionTracking
+func GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking this_v, p_geographicMapCellPositionTracking
     l_geographicMapCellPositionTracking = 0
     l_geographicMapCellPositionTracking = p_geographicMapCellPositionTracking
-    jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this_v), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_fireEvent_1__hO(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEventHandler(this_v), GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this_v), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_fireEvent_1__hO(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEventHandler(this_v), GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func GeographicMapCellPositionEventUtil__m_remove_1__pO this_v, p_geographicMapCellPositionTracking
+func GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking this_v, p_geographicMapCellPositionTracking
     l_geographicMapCellPositionTracking = 0
     l_geographicMapCellPositionTracking = p_geographicMapCellPositionTracking
-    jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this_v), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_fireRemoveEvent_1__hO(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEventHandler(this_v), GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this_v), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_fireRemoveEvent_1__hO(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEventHandler(this_v), GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

@@ -44,7 +44,7 @@ func PlayersSingletonFactory__init_0 this_v
     ok
     return PlayersSingletonFactory__initFields(this_v)
     return 0
-func PlayersSingletonFactory__new_0
+func PlayersSingletonFactory__new_0 
     this_v = 0
     PlayersSingletonFactory__clinit()
     this_v = jnew(jcid_PlayersSingletonFactory, jsize_PlayersSingletonFactory)

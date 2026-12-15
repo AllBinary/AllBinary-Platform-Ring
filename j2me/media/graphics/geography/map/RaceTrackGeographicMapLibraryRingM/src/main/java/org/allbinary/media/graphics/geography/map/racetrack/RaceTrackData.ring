@@ -88,13 +88,13 @@ func RaceTrackData__init_7 this_v, p_id, p_cellWidth, p_cellHeight, p_miniCellWi
         return 0
     ok
     RaceTrackData__initFields(this_v)
-    RaceTrackData__uset_id(this_v, l_id)
-    RaceTrackData__uset_cellWidth(this_v, l_cellWidth)
-    RaceTrackData__uset_cellHeight(this_v, l_cellHeight)
-    RaceTrackData__uset_miniCellWidth(this_v, l_miniCellWidth)
-    RaceTrackData__uset_miniCellHeight(this_v, l_miniCellHeight)
-    RaceTrackData__uset_mapArray(this_v, l_mapArray)
-    RaceTrackData__uset_cellTypeIdToGeographicMapCellTypeArray(this_v, l_cellTypeIdToGeographicMapCellTypeArray)
+        RaceTrackData__uset_id(this_v, l_id)
+        RaceTrackData__uset_cellWidth(this_v, l_cellWidth)
+        RaceTrackData__uset_cellHeight(this_v, l_cellHeight)
+        RaceTrackData__uset_miniCellWidth(this_v, l_miniCellWidth)
+        RaceTrackData__uset_miniCellHeight(this_v, l_miniCellHeight)
+        RaceTrackData__uset_mapArray(this_v, l_mapArray)
+        RaceTrackData__uset_cellTypeIdToGeographicMapCellTypeArray(this_v, l_cellTypeIdToGeographicMapCellTypeArray)
     return 0
     return 0
 func RaceTrackData__new_7 p_id, p_cellWidth, p_cellHeight, p_miniCellWidth, p_miniCellHeight, p_cellTypeIdToGeographicMapCellTypeArray, p_mapArray
@@ -107,104 +107,104 @@ func RaceTrackData__new_7 p_id, p_cellWidth, p_cellHeight, p_miniCellWidth, p_mi
     ok
     return this_v
     return 0
-func RaceTrackData__m_setMapArray_1__pA this_v, p_mapArray
+func RaceTrackData__m_setMapArray_1__pA__xintAA this_v, p_mapArray
     l_mapArray = 0
     l_mapArray = p_mapArray
-    RaceTrackData__uset_mapArray(this_v, l_mapArray)
+        RaceTrackData__uset_mapArray(this_v, l_mapArray)
     return 0
     return 0
 func RaceTrackData__m_getMapArray_0 this_v
-    return RaceTrackData__uget_mapArray(this_v)
+        return RaceTrackData__uget_mapArray(this_v)
     return 0
     return 0
-func RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA this_v, p_cellTypeIdToGeographicMapCellTypeArray
+func RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA this_v, p_cellTypeIdToGeographicMapCellTypeArray
     l_cellTypeIdToGeographicMapCellTypeArray = 0
     l_cellTypeIdToGeographicMapCellTypeArray = p_cellTypeIdToGeographicMapCellTypeArray
-    RaceTrackData__uset_cellTypeIdToGeographicMapCellTypeArray(this_v, l_cellTypeIdToGeographicMapCellTypeArray)
+        RaceTrackData__uset_cellTypeIdToGeographicMapCellTypeArray(this_v, l_cellTypeIdToGeographicMapCellTypeArray)
     return 0
     return 0
 func RaceTrackData__m_getCellTypeIdToGeographicMapCellTypeArray_0 this_v
-    return RaceTrackData__uget_cellTypeIdToGeographicMapCellTypeArray(this_v)
+        return RaceTrackData__uget_cellTypeIdToGeographicMapCellTypeArray(this_v)
     return 0
     return 0
 func RaceTrackData__m_setCellWidth_1__pI this_v, p_cellWidth
     l_cellWidth = 0
     l_cellWidth = p_cellWidth
-    RaceTrackData__uset_cellWidth(this_v, l_cellWidth)
+        RaceTrackData__uset_cellWidth(this_v, l_cellWidth)
     return 0
     return 0
 func RaceTrackData__m_getCellWidth_0 this_v
-    return RaceTrackData__uget_cellWidth(this_v)
+        return RaceTrackData__uget_cellWidth(this_v)
     return 0
     return 0
 func RaceTrackData__m_setCellHeight_1__pI this_v, p_cellHeight
     l_cellHeight = 0
     l_cellHeight = p_cellHeight
-    RaceTrackData__uset_cellHeight(this_v, l_cellHeight)
+        RaceTrackData__uset_cellHeight(this_v, l_cellHeight)
     return 0
     return 0
 func RaceTrackData__m_getCellHeight_0 this_v
-    return RaceTrackData__uget_cellHeight(this_v)
+        return RaceTrackData__uget_cellHeight(this_v)
     return 0
     return 0
 func RaceTrackData__m_getOverPassGeographicMapCellPositionArray_0 this_v
-    return RaceTrackData__uget_overPassGeographicMapCellPositionArray(this_v)
+        return RaceTrackData__uget_overPassGeographicMapCellPositionArray(this_v)
     return 0
     return 0
-func RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA this_v, p_overPassGeographicMapCellPositionArray
+func RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA this_v, p_overPassGeographicMapCellPositionArray
     l_overPassGeographicMapCellPositionArray = 0
     l_overPassGeographicMapCellPositionArray = p_overPassGeographicMapCellPositionArray
-    RaceTrackData__uset_overPassGeographicMapCellPositionArray(this_v, l_overPassGeographicMapCellPositionArray)
+        RaceTrackData__uset_overPassGeographicMapCellPositionArray(this_v, l_overPassGeographicMapCellPositionArray)
     return 0
     return 0
 func RaceTrackData__m_getTileSetImage_0 this_v
-    return RaceTrackData__uget_tileSetImage(this_v)
+        return RaceTrackData__uget_tileSetImage(this_v)
     return 0
     return 0
-func RaceTrackData__m_setTileSetImage_1__pO this_v, p_tileSetImage
+func RaceTrackData__m_setTileSetImage_1__pO__xImage this_v, p_tileSetImage
     l_tileSetImage = 0
     l_tileSetImage = p_tileSetImage
-    RaceTrackData__uset_tileSetImage(this_v, l_tileSetImage)
+        RaceTrackData__uset_tileSetImage(this_v, l_tileSetImage)
     return 0
     return 0
 func RaceTrackData__m_getMiniTileSetImage_0 this_v
-    return RaceTrackData__uget_miniTileSetImage(this_v)
+        return RaceTrackData__uget_miniTileSetImage(this_v)
     return 0
     return 0
-func RaceTrackData__m_setMiniTileSetImage_1__pO this_v, p_miniTileSetImage
+func RaceTrackData__m_setMiniTileSetImage_1__pO__xImage this_v, p_miniTileSetImage
     l_miniTileSetImage = 0
     l_miniTileSetImage = p_miniTileSetImage
-    RaceTrackData__uset_miniTileSetImage(this_v, l_miniTileSetImage)
+        RaceTrackData__uset_miniTileSetImage(this_v, l_miniTileSetImage)
     return 0
     return 0
 func RaceTrackData__m_getMiniCellWidth_0 this_v
-    return RaceTrackData__uget_miniCellWidth(this_v)
+        return RaceTrackData__uget_miniCellWidth(this_v)
     return 0
     return 0
 func RaceTrackData__m_setMiniCellWidth_1__pI this_v, p_miniCellWidth
     l_miniCellWidth = 0
     l_miniCellWidth = p_miniCellWidth
-    RaceTrackData__uset_miniCellWidth(this_v, l_miniCellWidth)
+        RaceTrackData__uset_miniCellWidth(this_v, l_miniCellWidth)
     return 0
     return 0
 func RaceTrackData__m_getMiniCellHeight_0 this_v
-    return RaceTrackData__uget_miniCellHeight(this_v)
+        return RaceTrackData__uget_miniCellHeight(this_v)
     return 0
     return 0
 func RaceTrackData__m_setMiniCellHeight_1__pI this_v, p_miniCellHeight
     l_miniCellHeight = 0
     l_miniCellHeight = p_miniCellHeight
-    RaceTrackData__uset_miniCellHeight(this_v, l_miniCellHeight)
+        RaceTrackData__uset_miniCellHeight(this_v, l_miniCellHeight)
     return 0
     return 0
-func RaceTrackData__m_setId_1__pO this_v, p_id
+func RaceTrackData__m_setId_1__pO__xInteger this_v, p_id
     l_id = 0
     l_id = p_id
-    RaceTrackData__uset_id(this_v, l_id)
+        RaceTrackData__uset_id(this_v, l_id)
     return 0
     return 0
 func RaceTrackData__m_getId_0 this_v
-    return RaceTrackData__uget_id(this_v)
+        return RaceTrackData__uget_id(this_v)
     return 0
     return 0
 

@@ -50,7 +50,7 @@ func OpenGLESGraphicsCompositeFactory__init_0 this_v
     ok
     return OpenGLESGraphicsCompositeFactory__initFields(this_v)
     return 0
-func OpenGLESGraphicsCompositeFactory__new_0
+func OpenGLESGraphicsCompositeFactory__new_0 
     this_v = 0
     OpenGLESGraphicsCompositeFactory__clinit()
     this_v = jnew(jcid_OpenGLESGraphicsCompositeFactory, jsize_OpenGLESGraphicsCompositeFactory)
@@ -62,17 +62,17 @@ func OpenGLESGraphicsCompositeFactory__new_0
     return 0
 func OpenGLESGraphicsCompositeFactory__s_getInstance_0
     OpenGLESGraphicsCompositeFactory__clinit()
-    return OpenGLESGraphicsCompositeFactory__sget_instance()
+        return OpenGLESGraphicsCompositeFactory__sget_instance()
     return 0
     return 0
-func OpenGLESGraphicsCompositeFactory__m_set_1__pO this_v, p_openGLESGraphicsFactory
+func OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory this_v, p_openGLESGraphicsFactory
     l_openGLESGraphicsFactory = 0
     l_openGLESGraphicsFactory = p_openGLESGraphicsFactory
-    OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory(this_v, l_openGLESGraphicsFactory)
+        OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory(this_v, l_openGLESGraphicsFactory)
     return 0
     return 0
 func OpenGLESGraphicsCompositeFactory__m_get_0 this_v
-    return OpenGLESGraphicsCompositeFactory__uget_openGLESGraphicsFactory(this_v)
+        return OpenGLESGraphicsCompositeFactory__uget_openGLESGraphicsFactory(this_v)
     return 0
     return 0
 

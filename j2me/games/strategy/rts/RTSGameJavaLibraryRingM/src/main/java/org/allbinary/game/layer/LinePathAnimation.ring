@@ -45,7 +45,7 @@ func LinePathAnimation__init_0 this_v
     ok
     return LinePathAnimation__initFields(this_v)
     return 0
-func LinePathAnimation__new_0
+func LinePathAnimation__new_0 
     this_v = 0
     LinePathAnimation__clinit()
     this_v = jnew(jcid_LinePathAnimation, jsize_LinePathAnimation)
@@ -57,10 +57,10 @@ func LinePathAnimation__new_0
     return 0
 func LinePathAnimation__s_getInstance_0
     LinePathAnimation__clinit()
-    return LinePathAnimation__sget_instance()
+        return LinePathAnimation__sget_instance()
     return 0
     return 0
-func LinePathAnimation__m_paint_4__pOOOO this_v, p_graphics, p_point, p_nextPoint, p_tiledLayer
+func LinePathAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer this_v, p_graphics, p_point, p_nextPoint, p_tiledLayer
     l_graphics = 0
     l_point = 0
     l_nextPoint = 0
@@ -69,10 +69,10 @@ func LinePathAnimation__m_paint_4__pOOOO this_v, p_graphics, p_point, p_nextPoin
     l_point = p_point
     l_nextPoint = p_nextPoint
     l_tiledLayer = p_tiledLayer
-    jm_drawLine_4__hIIII(l_graphics, jm_getX_0(l_nextPoint), jm_getY_0(l_nextPoint), jm_getX_0(l_point), jm_getY_0(l_point))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_drawLine_4__hIIII(l_graphics, jm_getX_0(l_nextPoint), jm_getY_0(l_nextPoint), jm_getX_0(l_point), jm_getY_0(l_point))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

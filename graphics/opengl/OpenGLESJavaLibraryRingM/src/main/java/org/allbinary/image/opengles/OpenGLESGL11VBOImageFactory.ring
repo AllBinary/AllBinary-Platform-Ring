@@ -34,7 +34,7 @@ func OpenGLESGL11VBOImageFactory__init_0 this_v
     ok
     return OpenGLESGL11VBOImageFactory__initFields(this_v)
     return 0
-func OpenGLESGL11VBOImageFactory__new_0
+func OpenGLESGL11VBOImageFactory__new_0 
     this_v = 0
     OpenGLESGL11VBOImageFactory__clinit()
     this_v = jnew(jcid_OpenGLESGL11VBOImageFactory, jsize_OpenGLESGL11VBOImageFactory)
@@ -44,14 +44,14 @@ func OpenGLESGL11VBOImageFactory__new_0
     ok
     return this_v
     return 0
-func OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO this_v, p_image, p_bitmapFactory, p_textureFactory
+func OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory this_v, p_image, p_bitmapFactory, p_textureFactory
     l_image = 0
     l_bitmapFactory = 0
     l_textureFactory = 0
     l_image = p_image
     l_bitmapFactory = p_bitmapFactory
     l_textureFactory = p_textureFactory
-    return OpenGLESGL10Image__new_3(l_image, l_bitmapFactory, l_textureFactory)
+        return OpenGLESGL10Image__new_3(l_image, l_bitmapFactory, l_textureFactory)
     return 0
     return 0
 

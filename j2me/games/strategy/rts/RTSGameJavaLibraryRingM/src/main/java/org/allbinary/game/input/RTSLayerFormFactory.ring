@@ -34,7 +34,7 @@ func RTSLayerFormFactory__init_0 this_v
     ok
     return RTSLayerFormFactory__initFields(this_v)
     return 0
-func RTSLayerFormFactory__new_0
+func RTSLayerFormFactory__new_0 
     this_v = 0
     RTSLayerFormFactory__clinit()
     this_v = jnew(jcid_RTSLayerFormFactory, jsize_RTSLayerFormFactory)
@@ -44,13 +44,13 @@ func RTSLayerFormFactory__new_0
     ok
     return this_v
     return 0
-func RTSLayerFormFactory__m_getInstance_1__pO this_v, p_rtsLayer
+func RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer this_v, p_rtsLayer
     l_rtsLayer = 0
     l_rtsLayer = p_rtsLayer
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

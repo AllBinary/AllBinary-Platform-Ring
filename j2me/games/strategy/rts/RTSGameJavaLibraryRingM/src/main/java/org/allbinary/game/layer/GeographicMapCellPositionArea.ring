@@ -68,7 +68,7 @@ func GeographicMapCellPositionArea__init_1 this_v, p_layerInterface
         return 0
     ok
     GeographicMapCellPositionArea__initFields(this_v)
-    GeographicMapCellPositionArea__uset_layerInterface(this_v, l_layerInterface)
+        GeographicMapCellPositionArea__uset_layerInterface(this_v, l_layerInterface)
     return 0
     return 0
 func GeographicMapCellPositionArea__new_1 p_layerInterface
@@ -81,42 +81,42 @@ func GeographicMapCellPositionArea__new_1 p_layerInterface
     ok
     return this_v
     return 0
-func GeographicMapCellPositionArea__m_update_1__pO this_v, p_geographicMapInterface
+func GeographicMapCellPositionArea__m_update_1__pO__xBasicGeographicMap this_v, p_geographicMapInterface
     l_geographicMapInterface = 0
     l_geographicMapInterface = p_geographicMapInterface
-    GeographicMapCellPositionArea__uset_occupyingGeographicMapCellPositionList(this_v, jm_getAllXY_5__hOOIIO(GeographicMapCellPositionArea__uget_layerCoveringCellPositionsUtil(this_v), l_geographicMapInterface, GeographicMapCellPositionArea__uget_layerInterface(this_v), jm_getXP_0(GeographicMapCellPositionArea__uget_layerInterface(this_v)), jm_getYP_0(GeographicMapCellPositionArea__uget_layerInterface(this_v)), GeographicMapCellPositionArea__uget_reusableOccupyingGeographicMapCellPositionList(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    GeographicMapCellPositionArea__uset_surroundingGeographicMapCellPositionList(this_v, jm_getAllSurrounding_3__hOOO(GeographicMapCellPositionArea__uget_cellPositionsUtil(this_v), l_geographicMapInterface, GeographicMapCellPositionArea__uget_occupyingGeographicMapCellPositionList(this_v), GeographicMapCellPositionArea__uget_reusableSurroundingGeographicMapCellPositionList(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setSize_1__hI(GeographicMapCellPositionArea__uget_surroundingCircularIndexUtil(this_v), jm_size_0(GeographicMapCellPositionArea__uget_surroundingGeographicMapCellPositionList(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        GeographicMapCellPositionArea__uset_occupyingGeographicMapCellPositionList(this_v, jm_getAllXY_5__hOOIIO(GeographicMapCellPositionArea__uget_layerCoveringCellPositionsUtil(this_v), l_geographicMapInterface, GeographicMapCellPositionArea__uget_layerInterface(this_v), jm_getXP_0(GeographicMapCellPositionArea__uget_layerInterface(this_v)), jm_getYP_0(GeographicMapCellPositionArea__uget_layerInterface(this_v)), GeographicMapCellPositionArea__uget_reusableOccupyingGeographicMapCellPositionList(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        GeographicMapCellPositionArea__uset_surroundingGeographicMapCellPositionList(this_v, jm_getAllSurrounding_3__hOOO(GeographicMapCellPositionArea__uget_cellPositionsUtil(this_v), l_geographicMapInterface, GeographicMapCellPositionArea__uget_occupyingGeographicMapCellPositionList(this_v), GeographicMapCellPositionArea__uget_reusableSurroundingGeographicMapCellPositionList(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setSize_1__hI(GeographicMapCellPositionArea__uget_surroundingCircularIndexUtil(this_v), jm_size_0(GeographicMapCellPositionArea__uget_surroundingGeographicMapCellPositionList(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GeographicMapCellPositionArea__m_getOccupyingGeographicMapCellPositionList_0 this_v
-    return GeographicMapCellPositionArea__uget_occupyingGeographicMapCellPositionList(this_v)
+        return GeographicMapCellPositionArea__uget_occupyingGeographicMapCellPositionList(this_v)
     return 0
     return 0
 func GeographicMapCellPositionArea__m_getSurroundingGeographicMapCellPositionList_0 this_v
-    return GeographicMapCellPositionArea__uget_surroundingGeographicMapCellPositionList(this_v)
+        return GeographicMapCellPositionArea__uget_surroundingGeographicMapCellPositionList(this_v)
     return 0
     return 0
 func GeographicMapCellPositionArea__m_getNextSurroundingGeographicMapCellPosition_0 this_v
     l_geographicMapCellPosition = 0
-    l_geographicMapCellPosition = jm_get_1__hI(GeographicMapCellPositionArea__uget_surroundingGeographicMapCellPositionList(this_v), jm_getIndex_0(GeographicMapCellPositionArea__uget_surroundingCircularIndexUtil(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_next_0(GeographicMapCellPositionArea__uget_surroundingCircularIndexUtil(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return l_geographicMapCellPosition
+        l_geographicMapCellPosition = jm_get_1__hI(GeographicMapCellPositionArea__uget_surroundingGeographicMapCellPositionList(this_v), jm_getIndex_0(GeographicMapCellPositionArea__uget_surroundingCircularIndexUtil(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_next_0(GeographicMapCellPositionArea__uget_surroundingCircularIndexUtil(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        return l_geographicMapCellPosition
     return 0
     return 0
 

@@ -34,7 +34,7 @@ func RaceTrackPickupLayerFactory__init_0 this_v
     ok
     return RaceTrackPickupLayerFactory__initFields(this_v)
     return 0
-func RaceTrackPickupLayerFactory__new_0
+func RaceTrackPickupLayerFactory__new_0 
     this_v = 0
     RaceTrackPickupLayerFactory__clinit()
     this_v = jnew(jcid_RaceTrackPickupLayerFactory, jsize_RaceTrackPickupLayerFactory)
@@ -45,7 +45,7 @@ func RaceTrackPickupLayerFactory__new_0
     return this_v
     return 0
 func RaceTrackPickupLayerFactory__m_getInstance_0 this_v
-    return RaceTrackPickupLayer__new_0()
+        return RaceTrackPickupLayer__new_0()
     return 0
     return 0
 

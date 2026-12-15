@@ -30,11 +30,11 @@ func ScrollMapLeftGameInputProcessor__initFields this_v
 func ScrollMapLeftGameInputProcessor__init_1 this_v, p_scrollMapPlayerGameInput
     l_scrollMapPlayerGameInput = 0
     l_scrollMapPlayerGameInput = p_scrollMapPlayerGameInput
-    ScrollMapGameInputProcessor__init_1(this_v, l_scrollMapPlayerGameInput)
-    if (jexc != 0)
-        return 0
-    ok
-    ScrollMapLeftGameInputProcessor__initFields(this_v)
+        ScrollMapGameInputProcessor__init_1(this_v, l_scrollMapPlayerGameInput)
+        if (jexc != 0)
+            return 0
+        ok
+        ScrollMapLeftGameInputProcessor__initFields(this_v)
     return 0
     return 0
 func ScrollMapLeftGameInputProcessor__new_1 p_scrollMapPlayerGameInput
@@ -47,15 +47,15 @@ func ScrollMapLeftGameInputProcessor__new_1 p_scrollMapPlayerGameInput
     ok
     return this_v
     return 0
-func ScrollMapLeftGameInputProcessor__m_processEvent_2__pOO this_v, p_allbinaryLayerManager, p_gameKeyEvent
+func ScrollMapLeftGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent this_v, p_allbinaryLayerManager, p_gameKeyEvent
     l_allbinaryLayerManager = 0
     l_gameKeyEvent = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
-    jm_left_0(ScrollMapLeftGameInputProcessor__uget_scrollMapPlayerGameInput(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_left_0(ScrollMapLeftGameInputProcessor__uget_scrollMapPlayerGameInput(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

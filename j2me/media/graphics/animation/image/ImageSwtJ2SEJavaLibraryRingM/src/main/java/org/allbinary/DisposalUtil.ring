@@ -50,7 +50,7 @@ func DisposalUtil__init_0 this_v
     ok
     return DisposalUtil__initFields(this_v)
     return 0
-func DisposalUtil__new_0
+func DisposalUtil__new_0 
     this_v = 0
     DisposalUtil__clinit()
     this_v = jnew(jcid_DisposalUtil, jsize_DisposalUtil)
@@ -62,39 +62,39 @@ func DisposalUtil__new_0
     return 0
 func DisposalUtil__s_getInstance_0
     DisposalUtil__clinit()
-    return DisposalUtil__sget_instance()
+        return DisposalUtil__sget_instance()
     return 0
     return 0
-func DisposalUtil__m_disposeImage_1__pO this_v, p_image
+func DisposalUtil__m_disposeImage_1__pO__xImage this_v, p_image
     l_image = 0
     l_mutableImage = 0
     l_image = p_image
-    if ((l_image = 0) != 0)
-        return 0
-    ok
-    if (jm_isMutable_0(l_image) != 0)
-        l_mutableImage = l_image
-        jm_disposeResource_1__hO(this_v, jm_getImage_0(l_mutableImage))
-        if (jexc != 0)
+        if ((l_image = 0) != 0)
             return 0
         ok
-    else
-    ok
+        if (jm_isMutable_0(l_image) != 0)
+            l_mutableImage = l_image
+            jm_disposeResource_1__hO__xResource(this_v, jm_getImage_0(l_mutableImage))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+        ok
     return 0
     return 0
-func DisposalUtil__m_disposeResource_1__pO this_v, p_resource
+func DisposalUtil__m_disposeResource_1__pO__xResource this_v, p_resource
     l_resource = 0
     l_resource = p_resource
-    if ((not (jm_isDisposed_0(l_resource) != 0)) != 0)
-        jr_println(jgetf_CLOSE(DisposalUtil__uget_commonStrings(this_v)))
-        if (jexc != 0)
-            return 0
+        if ((not (jm_isDisposed_0(l_resource) != 0)) != 0)
+            jr_println(jgetf_CLOSE(DisposalUtil__uget_commonStrings(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_dispose_0(l_resource)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_dispose_0(l_resource)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
 

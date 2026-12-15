@@ -45,7 +45,7 @@ func LayerCaptionResources__initFields this_v
     return 0
 func LayerCaptionResources__s_getInstance_0
     LayerCaptionResources__clinit()
-    return LayerCaptionResources__sget_instance()
+        return LayerCaptionResources__sget_instance()
     return 0
     return 0
 func LayerCaptionResources__init_0 this_v
@@ -56,7 +56,7 @@ func LayerCaptionResources__init_0 this_v
     LayerCaptionResources__initFields(this_v)
     return 0
     return 0
-func LayerCaptionResources__new_0
+func LayerCaptionResources__new_0 
     this_v = 0
     LayerCaptionResources__clinit()
     this_v = jnew(jcid_LayerCaptionResources, jsize_LayerCaptionResources)

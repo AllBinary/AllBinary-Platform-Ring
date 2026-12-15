@@ -30,11 +30,11 @@ func RTSPlayerFireGameInputProcessor__initFields this_v
 func RTSPlayerFireGameInputProcessor__init_1 this_v, p_rtsPlayerGameInput
     l_rtsPlayerGameInput = 0
     l_rtsPlayerGameInput = p_rtsPlayerGameInput
-    RTSPlayerGameInputProcessor__init_1(this_v, l_rtsPlayerGameInput)
-    if (jexc != 0)
-        return 0
-    ok
-    RTSPlayerFireGameInputProcessor__initFields(this_v)
+        RTSPlayerGameInputProcessor__init_1(this_v, l_rtsPlayerGameInput)
+        if (jexc != 0)
+            return 0
+        ok
+        RTSPlayerFireGameInputProcessor__initFields(this_v)
     return 0
     return 0
 func RTSPlayerFireGameInputProcessor__new_1 p_rtsPlayerGameInput
@@ -47,15 +47,15 @@ func RTSPlayerFireGameInputProcessor__new_1 p_rtsPlayerGameInput
     ok
     return this_v
     return 0
-func RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO this_v, p_allbinaryLayerManager, p_gameKeyEvent
+func RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent this_v, p_allbinaryLayerManager, p_gameKeyEvent
     l_allbinaryLayerManager = 0
     l_gameKeyEvent = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
-    jm_addForRemoval_1__hO(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this_v), l_gameKeyEvent)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_addForRemoval_1__hO__xGameKeyEvent(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this_v), l_gameKeyEvent)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

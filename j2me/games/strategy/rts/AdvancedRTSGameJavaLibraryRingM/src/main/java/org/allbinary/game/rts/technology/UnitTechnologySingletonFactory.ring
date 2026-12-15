@@ -41,7 +41,7 @@ func UnitTechnologySingletonFactory__initFields this_v
     return 0
 func UnitTechnologySingletonFactory__s_getInstance_0
     UnitTechnologySingletonFactory__clinit()
-    return UnitTechnologySingletonFactory__sget_instance()
+        return UnitTechnologySingletonFactory__sget_instance()
     return 0
     return 0
 func UnitTechnologySingletonFactory__init_0 this_v
@@ -52,7 +52,7 @@ func UnitTechnologySingletonFactory__init_0 this_v
     UnitTechnologySingletonFactory__initFields(this_v)
     return 0
     return 0
-func UnitTechnologySingletonFactory__new_0
+func UnitTechnologySingletonFactory__new_0 
     this_v = 0
     UnitTechnologySingletonFactory__clinit()
     this_v = jnew(jcid_UnitTechnologySingletonFactory, jsize_UnitTechnologySingletonFactory)
@@ -63,76 +63,76 @@ func UnitTechnologySingletonFactory__new_0
     return this_v
     return 0
 func UnitTechnologySingletonFactory__m_init_0 this_v
-    jm_setDamage_1__hI(this_v, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setHealth_1__hI(this_v, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setReload_1__hI(this_v, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setRepair_1__hI(this_v, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setSpeed_1__hI(this_v, 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setDamage_1__hI(this_v, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setHealth_1__hI(this_v, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setReload_1__hI(this_v, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setRepair_1__hI(this_v, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setSpeed_1__hI(this_v, 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func UnitTechnologySingletonFactory__m_getDamage_0 this_v
-    return UnitTechnologySingletonFactory__uget_damage(this_v)
+        return UnitTechnologySingletonFactory__uget_damage(this_v)
     return 0
     return 0
 func UnitTechnologySingletonFactory__m_setDamage_1__pI this_v, p_damage
     l_damage = 0
     l_damage = p_damage
-    UnitTechnologySingletonFactory__uset_damage(this_v, l_damage)
+        UnitTechnologySingletonFactory__uset_damage(this_v, l_damage)
     return 0
     return 0
 func UnitTechnologySingletonFactory__m_getHealth_0 this_v
-    return UnitTechnologySingletonFactory__uget_health(this_v)
+        return UnitTechnologySingletonFactory__uget_health(this_v)
     return 0
     return 0
 func UnitTechnologySingletonFactory__m_setHealth_1__pI this_v, p_health
     l_health = 0
     l_health = p_health
-    UnitTechnologySingletonFactory__uset_health(this_v, l_health)
+        UnitTechnologySingletonFactory__uset_health(this_v, l_health)
     return 0
     return 0
 func UnitTechnologySingletonFactory__m_getReload_0 this_v
-    return UnitTechnologySingletonFactory__uget_reload(this_v)
+        return UnitTechnologySingletonFactory__uget_reload(this_v)
     return 0
     return 0
 func UnitTechnologySingletonFactory__m_setReload_1__pI this_v, p_reload
     l_reload = 0
     l_reload = p_reload
-    UnitTechnologySingletonFactory__uset_reload(this_v, l_reload)
+        UnitTechnologySingletonFactory__uset_reload(this_v, l_reload)
     return 0
     return 0
 func UnitTechnologySingletonFactory__m_getRepair_0 this_v
-    return UnitTechnologySingletonFactory__uget_repair(this_v)
+        return UnitTechnologySingletonFactory__uget_repair(this_v)
     return 0
     return 0
 func UnitTechnologySingletonFactory__m_setRepair_1__pI this_v, p_repair
     l_repair = 0
     l_repair = p_repair
-    UnitTechnologySingletonFactory__uset_repair(this_v, l_repair)
+        UnitTechnologySingletonFactory__uset_repair(this_v, l_repair)
     return 0
     return 0
 func UnitTechnologySingletonFactory__m_getSpeed_0 this_v
-    return UnitTechnologySingletonFactory__uget_speed(this_v)
+        return UnitTechnologySingletonFactory__uget_speed(this_v)
     return 0
     return 0
 func UnitTechnologySingletonFactory__m_setSpeed_1__pI this_v, p_speed
     l_speed = 0
     l_speed = p_speed
-    UnitTechnologySingletonFactory__uset_speed(this_v, l_speed)
+        UnitTechnologySingletonFactory__uset_speed(this_v, l_speed)
     return 0
     return 0
 

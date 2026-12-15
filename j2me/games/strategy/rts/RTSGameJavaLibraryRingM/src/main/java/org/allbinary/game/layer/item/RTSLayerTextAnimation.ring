@@ -46,8 +46,8 @@ func RTSLayerTextAnimation__init_2 this_v, p_text, p_image
         return 0
     ok
     RTSLayerTextAnimation__initFields(this_v)
-    RTSLayerTextAnimation__uset_text(this_v, l_text)
-    RTSLayerTextAnimation__uset_image(this_v, l_image)
+        RTSLayerTextAnimation__uset_text(this_v, l_text)
+        RTSLayerTextAnimation__uset_image(this_v, l_image)
     return 0
     return 0
 func RTSLayerTextAnimation__new_2 p_text, p_image
@@ -60,25 +60,25 @@ func RTSLayerTextAnimation__new_2 p_text, p_image
     ok
     return this_v
     return 0
-func RTSLayerTextAnimation__m_updateMeasurement_1__pO this_v, p_graphics
+func RTSLayerTextAnimation__m_updateMeasurement_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
-    l_font = jm_getFont_0(l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    RTSLayerTextAnimation__uset_fontHeight(this_v, jm_getHeight_0(l_font))
-    if (jexc != 0)
-        return 0
-    ok
-    RTSLayerTextAnimation__uset_myFontProcessor(this_v, MyFontProcessor__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        l_font = jm_getFont_0(l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        RTSLayerTextAnimation__uset_fontHeight(this_v, jm_getHeight_0(l_font))
+        if (jexc != 0)
+            return 0
+        ok
+        RTSLayerTextAnimation__uset_myFontProcessor(this_v, MyFontProcessor__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func RTSLayerTextAnimation__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
+func RTSLayerTextAnimation__m_paintXY_3__pOII__xGraphics_int_int this_v, p_graphics, p_x, p_y
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -86,22 +86,22 @@ func RTSLayerTextAnimation__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_process_1__hO(RTSLayerTextAnimation__uget_myFontProcessor(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    Animation__m_paintXY_3__hOII(this_v, l_graphics, l_x, l_y)
-    if (jexc != 0)
-        return 0
-    ok
-    l_adjustedCostY = ji((jm_getHeight_0(RTSLayerTextAnimation__uget_image(this_v)) - RTSLayerTextAnimation__uget_fontHeight(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawString_4__hSIII(l_graphics, RTSLayerTextAnimation__uget_text(this_v), l_x, ji((l_y + l_adjustedCostY)), 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_process_1__hO__xGraphics(RTSLayerTextAnimation__uget_myFontProcessor(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        Animation__m_paintXY_3__hOII__xGraphics_int_int(this_v, l_graphics, l_x, l_y)
+        if (jexc != 0)
+            return 0
+        ok
+        l_adjustedCostY = ji((jm_getHeight_0(RTSLayerTextAnimation__uget_image(this_v)) - RTSLayerTextAnimation__uget_fontHeight(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawString_4__hSIII(l_graphics, RTSLayerTextAnimation__uget_text(this_v), l_x, ji((l_y + l_adjustedCostY)), 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

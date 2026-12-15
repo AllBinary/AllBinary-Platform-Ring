@@ -47,13 +47,13 @@ func LapWidget__init_3 this_v, p_location, p_direction, p_basicColor
     l_location = p_location
     l_direction = p_direction
     l_basicColor = p_basicColor
-    BasicHud__init_4(this_v, l_location, l_direction, 2, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    LapWidget__initFields(this_v)
-    LapWidget__uset_updateMaxHeight(this_v, 15)
-    LapWidget__uset_updateMaxWidth(this_v, 40)
+        BasicHud__init_4(this_v, l_location, l_direction, 2, l_basicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        LapWidget__initFields(this_v)
+        LapWidget__uset_updateMaxHeight(this_v, 15)
+        LapWidget__uset_updateMaxWidth(this_v, 40)
     return 0
     return 0
 func LapWidget__new_3 p_location, p_direction, p_basicColor
@@ -66,47 +66,47 @@ func LapWidget__new_3 p_location, p_direction, p_basicColor
     ok
     return this_v
     return 0
-func LapWidget__m_update_1__pO this_v, p_lapInfo
+func LapWidget__m_update_1__pO__xLapInfo this_v, p_lapInfo
     l_lapInfo = 0
     l_stringBuffer = 0
     l_lapInfo = p_lapInfo
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, LapWidget__uget_LAP_STR(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jm_getCurrentLap_0(l_lapInfo))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, LapWidget__uget_OF_STR(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jm_getTotalLaps_0(l_lapInfo))
-    if (jexc != 0)
-        return 0
-    ok
-    LapWidget__uset_string(this_v, jm_toString_0(l_stringBuffer))
-    if (jexc != 0)
-        return 0
-    ok
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, LapWidget__uget_LAP_STR(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jm_getCurrentLap_0(l_lapInfo))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, LapWidget__uget_OF_STR(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jm_getTotalLaps_0(l_lapInfo))
+        if (jexc != 0)
+            return 0
+        ok
+        LapWidget__uset_string(this_v, jm_toString_0(l_stringBuffer))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func LapWidget__m_paint_1__pO this_v, p_graphics
+func LapWidget__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    BasicHud__m_paintString_2__hOS(this_v, l_graphics, LapWidget__uget_string(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        BasicHud__m_paintString_2__hOS__xGraphics_String(this_v, l_graphics, LapWidget__uget_string(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

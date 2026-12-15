@@ -38,14 +38,14 @@ func UpgradeSound__initFields this_v
     return 0
     return 0
 func UpgradeSound__init_0 this_v
-    CompositeSound__init_1(this_v, jr_str(jr_lit("jls_c45a72a43405436c")))
-    if (jexc != 0)
-        return 0
-    ok
-    UpgradeSound__initFields(this_v)
+        CompositeSound__init_1(this_v, jr_str(jr_lit("jls_c45a72a43405436c")))
+        if (jexc != 0)
+            return 0
+        ok
+        UpgradeSound__initFields(this_v)
     return 0
     return 0
-func UpgradeSound__new_0
+func UpgradeSound__new_0 
     this_v = 0
     UpgradeSound__clinit()
     this_v = jnew(jcid_UpgradeSound, jsize_UpgradeSound)
@@ -57,7 +57,7 @@ func UpgradeSound__new_0
     return 0
 func UpgradeSound__s_getInstance_0
     UpgradeSound__clinit()
-    return UpgradeSound__sget_soundInterface()
+        return UpgradeSound__sget_soundInterface()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

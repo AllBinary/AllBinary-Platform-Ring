@@ -36,7 +36,7 @@ func UnitGameInputProcessor__init_1 this_v, p_unitLayer
         return 0
     ok
     UnitGameInputProcessor__initFields(this_v)
-    UnitGameInputProcessor__uset_unitLayer(this_v, l_unitLayer)
+        UnitGameInputProcessor__uset_unitLayer(this_v, l_unitLayer)
     return 0
     return 0
 func UnitGameInputProcessor__new_1 p_unitLayer

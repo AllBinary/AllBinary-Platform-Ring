@@ -36,7 +36,7 @@ func ScrollMapGameInputProcessor__init_1 this_v, p_scrollMapPlayerGameInput
         return 0
     ok
     ScrollMapGameInputProcessor__initFields(this_v)
-    ScrollMapGameInputProcessor__uset_scrollMapPlayerGameInput(this_v, l_scrollMapPlayerGameInput)
+        ScrollMapGameInputProcessor__uset_scrollMapPlayerGameInput(this_v, l_scrollMapPlayerGameInput)
     return 0
     return 0
 func ScrollMapGameInputProcessor__new_1 p_scrollMapPlayerGameInput

@@ -55,7 +55,7 @@ func WaypointBase__init_1 this_v, p_sound
         return 0
     ok
     WaypointBase__initFields(this_v)
-    WaypointBase__uset_sound(this_v, l_sound)
+        WaypointBase__uset_sound(this_v, l_sound)
     return 0
     return 0
 func WaypointBase__new_1 p_sound
@@ -69,69 +69,69 @@ func WaypointBase__new_1 p_sound
     return this_v
     return 0
 func WaypointBase__m_getSound_0 this_v
-    return WaypointBase__uget_sound(this_v)
+        return WaypointBase__uget_sound(this_v)
     return 0
     return 0
-func WaypointBase__m_setAllBinaryGameLayerManager_1__pO this_v, p_allBinaryGameLayerManager
+func WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager this_v, p_allBinaryGameLayerManager
     l_allBinaryGameLayerManager = 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-    WaypointBase__uset_allBinaryGameLayerManagerP(this_v, l_allBinaryGameLayerManager)
+        WaypointBase__uset_allBinaryGameLayerManagerP(this_v, l_allBinaryGameLayerManager)
     return 0
     return 0
 func WaypointBase__m_getConnectedWaypointList_0 this_v
-    return WaypointBase__uget_connectedWaypointList(this_v)
+        return WaypointBase__uget_connectedWaypointList(this_v)
     return 0
     return 0
-func WaypointBase__m_onEvent_1__pO this_v, p_eventObject
+func WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
     l_eventObject = 0
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointBase__m_getPathFindingInfo_1__pO this_v, p_geographicMapCellPosition
+func WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition this_v, p_geographicMapCellPosition
     l_geographicMapCellPosition = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointBase__m_getPathsList_3__pOOO this_v, p_geographicMapCellPosition, p_pathFindingInfo, p_multipassState
+func WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState this_v, p_geographicMapCellPosition, p_pathFindingInfo, p_multipassState
     l_geographicMapCellPosition = 0
     l_pathFindingInfo = 0
     l_multipassState = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
     l_pathFindingInfo = p_pathFindingInfo
     l_multipassState = p_multipassState
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointBase__m_getPathsListRunnable_1__pO this_v, p_geographicMapCellPosition
+func WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition this_v, p_geographicMapCellPosition
     l_geographicMapCellPosition = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointBase__m_getPathsListFromCacheOnly_1__pO this_v, p_geographicMapCellPosition
+func WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition this_v, p_geographicMapCellPosition
     l_geographicMapCellPosition = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointBase__m_visit_1__pO this_v, p_unitLayer
+func WaypointBase__m_visit_1__pO__xPathFindingLayerInterface this_v, p_unitLayer
     l_unitLayer = 0
     l_unitLayer = p_unitLayer
     return 0
@@ -140,7 +140,7 @@ func WaypointBase__m_reset_0 this_v
     return 0
     return 0
 func WaypointBase__m_getType_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 

@@ -54,7 +54,7 @@ func ShaderUpdater__init_0 this_v
     ok
     return ShaderUpdater__initFields(this_v)
     return 0
-func ShaderUpdater__new_0
+func ShaderUpdater__new_0 
     this_v = 0
     ShaderUpdater__clinit()
     this_v = jnew(jcid_ShaderUpdater, jsize_ShaderUpdater)
@@ -66,10 +66,10 @@ func ShaderUpdater__new_0
     return 0
 func ShaderUpdater__s_getInstance_0
     ShaderUpdater__clinit()
-    return ShaderUpdater__sget_instance()
+        return ShaderUpdater__sget_instance()
     return 0
     return 0
-func ShaderUpdater__m_onSurfaceCreated_2__pOO this_v, p_gl, p_eglConfig
+func ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig this_v, p_gl, p_eglConfig
     l_gl = 0
     l_eglConfig = 0
     l_gl = p_gl

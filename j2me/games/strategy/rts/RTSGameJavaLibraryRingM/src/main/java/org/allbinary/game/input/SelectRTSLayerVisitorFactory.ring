@@ -40,7 +40,7 @@ func SelectRTSLayerVisitorFactory__initFields this_v
     return 0
 func SelectRTSLayerVisitorFactory__s_getInstance_0
     SelectRTSLayerVisitorFactory__clinit()
-    return SelectRTSLayerVisitorFactory__sget_instance()
+        return SelectRTSLayerVisitorFactory__sget_instance()
     return 0
     return 0
 func SelectRTSLayerVisitorFactory__init_0 this_v
@@ -51,7 +51,7 @@ func SelectRTSLayerVisitorFactory__init_0 this_v
     SelectRTSLayerVisitorFactory__initFields(this_v)
     return 0
     return 0
-func SelectRTSLayerVisitorFactory__new_0
+func SelectRTSLayerVisitorFactory__new_0 
     this_v = 0
     SelectRTSLayerVisitorFactory__clinit()
     this_v = jnew(jcid_SelectRTSLayerVisitorFactory, jsize_SelectRTSLayerVisitorFactory)
@@ -61,10 +61,10 @@ func SelectRTSLayerVisitorFactory__new_0
     ok
     return this_v
     return 0
-func SelectRTSLayerVisitorFactory__m_create_1__pO this_v, p_selectedRTSLayersPlayerGameInput
+func SelectRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput this_v, p_selectedRTSLayersPlayerGameInput
     l_selectedRTSLayersPlayerGameInput = 0
     l_selectedRTSLayersPlayerGameInput = p_selectedRTSLayersPlayerGameInput
-    return SelectRTSLayerVisitor__new_0()
+        return SelectRTSLayerVisitor__new_0()
     return 0
     return 0
 

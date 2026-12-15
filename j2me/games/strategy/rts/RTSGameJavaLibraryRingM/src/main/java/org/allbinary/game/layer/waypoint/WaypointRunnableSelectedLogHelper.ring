@@ -54,7 +54,7 @@ func WaypointRunnableSelectedLogHelper__init_0 this_v
     ok
     return WaypointRunnableSelectedLogHelper__initFields(this_v)
     return 0
-func WaypointRunnableSelectedLogHelper__new_0
+func WaypointRunnableSelectedLogHelper__new_0 
     this_v = 0
     WaypointRunnableSelectedLogHelper__clinit()
     this_v = jnew(jcid_WaypointRunnableSelectedLogHelper, jsize_WaypointRunnableSelectedLogHelper)
@@ -66,25 +66,25 @@ func WaypointRunnableSelectedLogHelper__new_0
     return 0
 func WaypointRunnableSelectedLogHelper__s_getInstance_0
     WaypointRunnableSelectedLogHelper__clinit()
-    return WaypointRunnableSelectedLogHelper__sget_instanceC()
+        return WaypointRunnableSelectedLogHelper__sget_instanceC()
     return 0
     return 0
-func WaypointRunnableSelectedLogHelper__m_start_1__pO this_v, p_pathFindingLayerInterface
+func WaypointRunnableSelectedLogHelper__m_start_1__pO__xPathFindingLayerInterface this_v, p_pathFindingLayerInterface
     l_pathFindingLayerInterface = 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
-    jm_putF_3__hSOS(WaypointRunnableSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jgetf_START_RUNNABLE(WaypointRunnableSelectedLogHelper__uget_commonStrings(this_v)))), this_v, jgetf_RUN(WaypointRunnableSelectedLogHelper__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(WaypointRunnableSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jgetf_START_RUNNABLE(WaypointRunnableSelectedLogHelper__uget_commonStrings(this_v)))), this_v, jgetf_RUN(WaypointRunnableSelectedLogHelper__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointRunnableSelectedLogHelper__m_end_1__pO this_v, p_pathFindingLayerInterface
+func WaypointRunnableSelectedLogHelper__m_end_1__pO__xPathFindingLayerInterface this_v, p_pathFindingLayerInterface
     l_pathFindingLayerInterface = 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
-    jm_putF_3__hSOS(WaypointRunnableSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jgetf_END_RUNNABLE(WaypointRunnableSelectedLogHelper__uget_commonStrings(this_v)))), this_v, jgetf_RUN(WaypointRunnableSelectedLogHelper__uget_commonStrings(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(WaypointRunnableSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jgetf_END_RUNNABLE(WaypointRunnableSelectedLogHelper__uget_commonStrings(this_v)))), this_v, jgetf_RUN(WaypointRunnableSelectedLogHelper__uget_commonStrings(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

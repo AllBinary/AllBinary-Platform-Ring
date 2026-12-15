@@ -54,7 +54,7 @@ func GeographicMapCellTypeFactory__init_0 this_v
     ok
     return GeographicMapCellTypeFactory__initFields(this_v)
     return 0
-func GeographicMapCellTypeFactory__new_0
+func GeographicMapCellTypeFactory__new_0 
     this_v = 0
     GeographicMapCellTypeFactory__clinit()
     this_v = jnew(jcid_GeographicMapCellTypeFactory, jsize_GeographicMapCellTypeFactory)
@@ -66,47 +66,47 @@ func GeographicMapCellTypeFactory__new_0
     return 0
 func GeographicMapCellTypeFactory__s_getInstance_0
     GeographicMapCellTypeFactory__clinit()
-    return GeographicMapCellTypeFactory__sget_instance()
+        return GeographicMapCellTypeFactory__sget_instance()
     return 0
     return 0
 func GeographicMapCellTypeFactory__m_get_1__pI this_v, p_type
     l_type = 0
     l_type = p_type
-    return jr_aget(GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray(this_v), l_type)
+        return jr_aget(GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray(this_v), l_type)
     return 0
     return 0
 func GeographicMapCellTypeFactory__m_getGeographicMapCellTypeArray_0 this_v
-    return GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray(this_v)
+        return GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray(this_v)
     return 0
     return 0
 func GeographicMapCellTypeFactory__m_getStartType_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GeographicMapCellTypeFactory__m_getEndType_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GeographicMapCellTypeFactory__m_getEmptyType_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func GeographicMapCellTypeFactory__m_isPath_1__pO this_v, p_cellType
+func GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType this_v, p_cellType
     l_cellType = 0
     l_cellType = p_cellType
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

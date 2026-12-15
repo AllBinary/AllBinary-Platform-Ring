@@ -100,7 +100,7 @@ func UnitGameResources__init_0 this_v
     UnitGameResources__initFields(this_v)
     return 0
     return 0
-func UnitGameResources__new_0
+func UnitGameResources__new_0 
     this_v = 0
     UnitGameResources__clinit()
     this_v = jnew(jcid_UnitGameResources, jsize_UnitGameResources)
@@ -116,110 +116,110 @@ func UnitGameResources__m_append_2__pSS this_v, p_ROOT, p_sizeString
     l_string = 0
     l_ROOT = p_ROOT
     l_sizeString = p_sizeString
-    BasicGameResources__m_append_2__hSS(this_v, l_ROOT, l_sizeString)
-    if (jexc != 0)
-        return 0
-    ok
-    l_string = jm_getName_0(GameGraphicsResourceUtil__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__sget_DESTROY())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_string)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_sizeString)
-    if (jexc != 0)
-        return 0
-    ok
-    UnitGameResources__uset_RESOURCE_DESTROY(this_v, jm_toString_0(BasicGameResources__sget_stringBuffer()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__sget_ICON())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT)
-    if (jexc != 0)
-        return 0
-    ok
-    UnitGameResources__uset_RESOURCE_ICON_ANIMATION(this_v, jm_toString_0(BasicGameResources__sget_stringBuffer()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__sget_ICON())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_string)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__uget_ICON_SIZE(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    UnitGameResources__uset_RESOURCE_ICON(this_v, jm_toString_0(BasicGameResources__sget_stringBuffer()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__sget_ICON_BUILD())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_string)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__uget_ICON_SIZE(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    UnitGameResources__uset_RESOURCE_ICON_BUILD(this_v, jm_toString_0(BasicGameResources__sget_stringBuffer()))
-    if (jexc != 0)
-        return 0
-    ok
+        BasicGameResources__m_append_2__hSS(this_v, l_ROOT, l_sizeString)
+        if (jexc != 0)
+            return 0
+        ok
+        l_string = jm_getName_0(GameGraphicsResourceUtil__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__sget_DESTROY())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_string)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_sizeString)
+        if (jexc != 0)
+            return 0
+        ok
+        UnitGameResources__uset_RESOURCE_DESTROY(this_v, jm_toString_0(BasicGameResources__sget_stringBuffer()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__sget_ICON())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT)
+        if (jexc != 0)
+            return 0
+        ok
+        UnitGameResources__uset_RESOURCE_ICON_ANIMATION(this_v, jm_toString_0(BasicGameResources__sget_stringBuffer()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__sget_ICON())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_string)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__uget_ICON_SIZE(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        UnitGameResources__uset_RESOURCE_ICON(this_v, jm_toString_0(BasicGameResources__sget_stringBuffer()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__sget_ICON_BUILD())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_string)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), UnitGameResources__uget_ICON_SIZE(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        UnitGameResources__uset_RESOURCE_ICON_BUILD(this_v, jm_toString_0(BasicGameResources__sget_stringBuffer()))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func UnitGameResources__m_getString_0 this_v
-    if (AndroidUtil__s_isAndroid_0() != 0)
-        return jm_getStringForFeature_1__hU(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0()))
-    else
-        return BasicGameResources__m_getString_0(this_v)
-    ok
+        if (AndroidUtil__s_isAndroid_0() != 0)
+            return jm_getStringForFeature_1__hU(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0()))
+        else
+            return BasicGameResources__m_getString_0(this_v)
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

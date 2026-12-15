@@ -45,7 +45,7 @@ func FullScreenUtil__init_0 this_v
     ok
     return FullScreenUtil__initFields(this_v)
     return 0
-func FullScreenUtil__new_0
+func FullScreenUtil__new_0 
     this_v = 0
     FullScreenUtil__clinit()
     this_v = jnew(jcid_FullScreenUtil, jsize_FullScreenUtil)
@@ -57,50 +57,50 @@ func FullScreenUtil__new_0
     return 0
 func FullScreenUtil__s_getInstance_0
     FullScreenUtil__clinit()
-    return FullScreenUtil__sget_instance()
+        return FullScreenUtil__sget_instance()
     return 0
     return 0
-func FullScreenUtil__m_initOnRun_2__pOO this_v, p_fullScreenInterface, p_commandListener
+func FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener this_v, p_fullScreenInterface, p_commandListener
     l_fullScreenInterface = 0
     l_commandListener = 0
     l_fullScreenInterface = p_fullScreenInterface
     l_commandListener = p_commandListener
-    jm_waitOnNotify_1__hI((l_fullScreenInterface), 0)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_commandListener != 0) != 0)
-        jm_init_1__hO(this_v, l_fullScreenInterface)
+        jm_waitOnNotify_1__hI((l_fullScreenInterface), 0)
         if (jexc != 0)
             return 0
         ok
-    ok
+        if ((l_commandListener != 0) != 0)
+            jm_init_1__hO__xCanvas(this_v, l_fullScreenInterface)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
-func FullScreenUtil__m_init_1__pO this_v, p_fullScreenInterface
+func FullScreenUtil__m_init_1__pO__xCanvas this_v, p_fullScreenInterface
     l_fullScreenInterface = 0
     l_mainFeatureFactory = 0
     l_features = 0
     l_fullScreenInterface = p_fullScreenInterface
-    l_mainFeatureFactory = MainFeatureFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_features = Features__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != 0)
-        jm_setFullScreenMode_1__hZ(l_fullScreenInterface, 1)
+        l_mainFeatureFactory = MainFeatureFactory__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    else
-        jm_setFullScreenMode_1__hZ(l_fullScreenInterface, 0)
+        l_features = Features__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    ok
+        if (jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != 0)
+            jm_setFullScreenMode_1__hZ(l_fullScreenInterface, 1)
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_setFullScreenMode_1__hZ(l_fullScreenInterface, 0)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func FullScreenUtil__m_isScreenChange_1__pZ this_v, p_isFullScreen
@@ -108,24 +108,24 @@ func FullScreenUtil__m_isScreenChange_1__pZ this_v, p_isFullScreen
     l_mainFeatureFactory = 0
     l_features = 0
     l_isFullScreen = p_isFullScreen
-    l_mainFeatureFactory = MainFeatureFactory__s_getInstance_0()
-    if (jexc != 0)
+        l_mainFeatureFactory = MainFeatureFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_features = Features__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        if ((jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != l_isFullScreen) != 0)
+            return 1
+        ok
         return 0
-    ok
-    l_features = Features__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != l_isFullScreen) != 0)
-        return 1
-    ok
     return 0
     return 0
-    return 0
-func FullScreenUtil__m_isScreenChangeCanvas_1__pO this_v, p_fullScreenInterface
+func FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas this_v, p_fullScreenInterface
     l_fullScreenInterface = 0
     l_fullScreenInterface = p_fullScreenInterface
-    return jm_isScreenChange_1__hZ(this_v, jm_isFullScreenMode_0(l_fullScreenInterface))
+        return jm_isScreenChange_1__hZ(this_v, jm_isFullScreenMode_0(l_fullScreenInterface))
     return 0
     return 0
 

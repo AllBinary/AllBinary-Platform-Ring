@@ -49,7 +49,7 @@ func SensorActionFactory__initFields this_v
     return 0
 func SensorActionFactory__s_getInstance_0
     SensorActionFactory__clinit()
-    return SensorActionFactory__sget_instance()
+        return SensorActionFactory__sget_instance()
     return 0
     return 0
 func SensorActionFactory__init_0 this_v
@@ -60,7 +60,7 @@ func SensorActionFactory__init_0 this_v
     SensorActionFactory__initFields(this_v)
     return 0
     return 0
-func SensorActionFactory__new_0
+func SensorActionFactory__new_0 
     this_v = 0
     SensorActionFactory__clinit()
     this_v = jnew(jcid_SensorActionFactory, jsize_SensorActionFactory)

@@ -34,7 +34,7 @@ func RaceTracksPathPrinter__init_0 this_v
     ok
     return RaceTracksPathPrinter__initFields(this_v)
     return 0
-func RaceTracksPathPrinter__new_0
+func RaceTracksPathPrinter__new_0 
     this_v = 0
     RaceTracksPathPrinter__clinit()
     this_v = jnew(jcid_RaceTracksPathPrinter, jsize_RaceTracksPathPrinter)
@@ -44,73 +44,73 @@ func RaceTracksPathPrinter__new_0
     ok
     return this_v
     return 0
-func RaceTracksPathPrinter__m_printPath_1__pO this_v, p_list
+func RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList this_v, p_list
     l_list = 0
     l_size = 0
     l_index = 0
     jfirst_N67053 = 0
     l_anyType = 0
     l_list = p_list
-    l_size = jm_size_0(l_list)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N67053 = 1
-    while 1
-        if (not (jfirst_N67053 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N67053 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_anyType = jm_get_1__hI(l_list, l_index)
+        l_size = jm_size_0(l_list)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_5d05dcd03e4c3565"))), jm_toString_0(l_anyType)), jr_str(jr_lit("jls_f1e38229d4a6ebbb")))), this_v, jr_str(jr_lit("jls_8f0f04e6cb3ba745")))
+        l_index = 0
+        jfirst_N67053 = 1
+        while 1
+            if (not (jfirst_N67053 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N67053 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_anyType = jm_get_1__hI(l_list, l_index)
+            if (jexc != 0)
+                exit
+            ok
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_5d05dcd03e4c3565"))), jm_toString_0(l_anyType)), jr_str(jr_lit("jls_f1e38229d4a6ebbb")))), this_v, jr_str(jr_lit("jls_8f0f04e6cb3ba745")))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func RaceTracksPathPrinter__m_printPaths_1__pO this_v, p_list
+func RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList this_v, p_list
     l_list = 0
     l_size = 0
     l_index = 0
     jfirst_N67383 = 0
     l_list = p_list
-    l_size = jm_size_0(l_list)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N67383 = 1
-    while 1
-        if (not (jfirst_N67383 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N67383 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        jr_println(jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_5284c16307c97675"))), l_index), jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))))
+        l_size = jm_size_0(l_list)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_printPath_1__hO(this_v, jm_get_1__hI(l_list, l_index))
+        l_index = 0
+        jfirst_N67383 = 1
+        while 1
+            if (not (jfirst_N67383 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N67383 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            jr_println(jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_5284c16307c97675"))), l_index), jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))))
+            if (jexc != 0)
+                exit
+            ok
+            jm_printPath_1__hO__xBasicArrayList(this_v, jm_get_1__hI(l_list, l_index))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

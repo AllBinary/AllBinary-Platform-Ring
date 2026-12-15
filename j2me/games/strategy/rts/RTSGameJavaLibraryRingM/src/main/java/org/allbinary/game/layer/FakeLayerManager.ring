@@ -38,11 +38,11 @@ func FakeLayerManager__initFields this_v
 func FakeLayerManager__init_1 this_v, p_gameInfo
     l_gameInfo = 0
     l_gameInfo = p_gameInfo
-    AllBinaryGameLayerManager__init_3(this_v, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()), l_gameInfo)
-    if (jexc != 0)
-        return 0
-    ok
-    FakeLayerManager__initFields(this_v)
+        AllBinaryGameLayerManager__init_3(this_v, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()), l_gameInfo)
+        if (jexc != 0)
+            return 0
+        ok
+        FakeLayerManager__initFields(this_v)
     return 0
     return 0
 func FakeLayerManager__new_1 p_gameInfo
@@ -56,21 +56,21 @@ func FakeLayerManager__new_1 p_gameInfo
     return this_v
     return 0
 func FakeLayerManager__m_getGeographicMapInterface_0 this_v
-    return FakeLayerManager__uget_geographicMapInterfaceArray(this_v)
+        return FakeLayerManager__uget_geographicMapInterfaceArray(this_v)
     return 0
     return 0
-func FakeLayerManager__m_setGeographicMapInterface_1__pA this_v, p_geographicMapInterfaceArray
+func FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA this_v, p_geographicMapInterfaceArray
     l_geographicMapInterfaceArray = 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
-    FakeLayerManager__uset_geographicMapInterfaceArray(this_v, l_geographicMapInterfaceArray)
-    FakeLayerManager__uset_cachedGeographicMapCellTypes(this_v, jr_newArray(jr_alen(FakeLayerManager__uget_geographicMapInterfaceArray(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        FakeLayerManager__uset_geographicMapInterfaceArray(this_v, l_geographicMapInterfaceArray)
+        FakeLayerManager__uset_cachedGeographicMapCellTypes(this_v, jr_newArray(jr_alen(FakeLayerManager__uget_geographicMapInterfaceArray(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func FakeLayerManager__m_geographicMapCellTypeArray_0 this_v
-    return FakeLayerManager__uget_cachedGeographicMapCellTypes(this_v)
+        return FakeLayerManager__uget_cachedGeographicMapCellTypes(this_v)
     return 0
     return 0
 

@@ -36,7 +36,7 @@ func RepairTechnology__init_1 this_v, p_maxLevel
         return 0
     ok
     RepairTechnology__initFields(this_v)
-    RepairTechnology__uset_maxLevel(this_v, l_maxLevel)
+        RepairTechnology__uset_maxLevel(this_v, l_maxLevel)
     return 0
     return 0
 func RepairTechnology__new_1 p_maxLevel
@@ -50,63 +50,63 @@ func RepairTechnology__new_1 p_maxLevel
     return this_v
     return 0
 func RepairTechnology__m_isCompleted_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func RepairTechnology__m_getPercentComplete_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func RepairTechnology__m_getLevel_0 this_v
-    return RepairTechnology__uget_level(this_v)
+        return RepairTechnology__uget_level(this_v)
     return 0
     return 0
 func RepairTechnology__m_getMaxLevel_0 this_v
-    return RepairTechnology__uget_maxLevel(this_v)
+        return RepairTechnology__uget_maxLevel(this_v)
     return 0
     return 0
 func RepairTechnology__m_getCost_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func RepairTechnology__m_downgrade_0 this_v
     return 0
     return 0
 func RepairTechnology__m_getDowngradeCost_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func RepairTechnology__m_isDowngradeable_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 func RepairTechnology__m_getUpgradeCost_0 this_v
-    return ji(jr_imul((ji(jr_imul(jm_getLevel_0(this_v), jm_getLevel_0(this_v)))), 1000))
+        return ji(jr_imul((ji(jr_imul(jm_getLevel_0(this_v), jm_getLevel_0(this_v)))), 1000))
     return 0
     return 0
 func RepairTechnology__m_isUpgradeable_0 this_v
-    if ((jm_getLevel_0(this_v) < jm_getMaxLevel_0(this_v)) != 0)
-        return 1
-    else
-        return 0
-    ok
+        if ((jm_getLevel_0(this_v) < jm_getMaxLevel_0(this_v)) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
 func RepairTechnology__m_upgrade_0 this_v
     l_unitTechnologySingletonFactory = 0
-    RepairTechnology__uset_level(this_v, ji((RepairTechnology__uget_level(this_v) + 1)))
-    l_unitTechnologySingletonFactory = UnitTechnologySingletonFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setRepair_1__hI(l_unitTechnologySingletonFactory, ji((jm_getRepair_0(l_unitTechnologySingletonFactory) + (ji(jr_imul(jm_getLevel_0(this_v), 10))))))
-    if (jexc != 0)
-        return 0
-    ok
+        RepairTechnology__uset_level(this_v, ji((RepairTechnology__uget_level(this_v) + 1)))
+        l_unitTechnologySingletonFactory = UnitTechnologySingletonFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setRepair_1__hI(l_unitTechnologySingletonFactory, ji((jm_getRepair_0(l_unitTechnologySingletonFactory) + (ji(jr_imul(jm_getLevel_0(this_v), 10))))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func RepairTechnology__m_isSelfUpgradeable_0 this_v
-    return 0
+        return 0
     return 0
     return 0
 

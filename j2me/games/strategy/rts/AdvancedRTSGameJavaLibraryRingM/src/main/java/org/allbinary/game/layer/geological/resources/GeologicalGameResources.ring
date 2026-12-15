@@ -40,13 +40,13 @@ func GeologicalGameResources__initFields this_v
     return 0
 func GeologicalGameResources__s_getInstance_0
     GeologicalGameResources__clinit()
-    if ((GeologicalGameResources__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        GeologicalGameResources__sset_instance(GeologicalGameResources__new_0())
-        if (jexc != 0)
-            return 0
+        if ((GeologicalGameResources__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            GeologicalGameResources__sset_instance(GeologicalGameResources__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return GeologicalGameResources__sget_instance()
+        return GeologicalGameResources__sget_instance()
     return 0
     return 0
 func GeologicalGameResources__init_0 this_v
@@ -62,20 +62,20 @@ func GeologicalGameResources__init_0 this_v
         return 0
     ok
     GeologicalGameResources__initFields(this_v)
-    l_ROOT = jr_str(jr_lit("jls_6e1c302c8d127361"))
-    l_SMALL = jr_str(jr_lit("jls_43ec54a7413ea052"))
-    l_MEDIUM = l_SMALL
-    l_SIZE_FOUR = l_SMALL
-    l_SIZE_FIVE = l_SMALL
-    l_SIZE_SIX = l_SMALL
-    l_SIZE = jr_arrayOfL([l_SMALL, l_MEDIUM, l_SIZE_FOUR, l_SIZE_FIVE, l_SIZE_SIX])
-    BasicGameResources__m_init_2__hSA(this_v, l_ROOT, l_SIZE)
-    if (jexc != 0)
-        return 0
-    ok
+        l_ROOT = jr_str(jr_lit("jls_6e1c302c8d127361"))
+        l_SMALL = jr_str(jr_lit("jls_43ec54a7413ea052"))
+        l_MEDIUM = l_SMALL
+        l_SIZE_FOUR = l_SMALL
+        l_SIZE_FIVE = l_SMALL
+        l_SIZE_SIX = l_SMALL
+        l_SIZE = jr_arrayOfL([l_SMALL, l_MEDIUM, l_SIZE_FOUR, l_SIZE_FIVE, l_SIZE_SIX])
+        BasicGameResources__m_init_2__hSA(this_v, l_ROOT, l_SIZE)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func GeologicalGameResources__new_0
+func GeologicalGameResources__new_0 
     this_v = 0
     GeologicalGameResources__clinit()
     this_v = jnew(jcid_GeologicalGameResources, jsize_GeologicalGameResources)
@@ -90,18 +90,18 @@ func GeologicalGameResources__m_append_2__pSS this_v, p_ROOT, p_sizeString
     l_sizeString = 0
     l_ROOT = p_ROOT
     l_sizeString = p_sizeString
-    BasicGameResources__m_append_2__hSS(this_v, l_ROOT, l_sizeString)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicGameResources__m_append_2__hSS(this_v, l_ROOT, l_sizeString)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GeologicalGameResources__m_getString_0 this_v
-    if (AndroidUtil__s_isAndroid_0() != 0)
-        return jm_getStringForFeature_1__hU(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0()))
-    else
-        return BasicGameResources__m_getString_0(this_v)
-    ok
+        if (AndroidUtil__s_isAndroid_0() != 0)
+            return jm_getStringForFeature_1__hU(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0()))
+        else
+            return BasicGameResources__m_getString_0(this_v)
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

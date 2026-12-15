@@ -39,7 +39,7 @@ func NoBuildingSelectedTouchButtonsBuilder__init_0 this_v
     ok
     return NoBuildingSelectedTouchButtonsBuilder__initFields(this_v)
     return 0
-func NoBuildingSelectedTouchButtonsBuilder__new_0
+func NoBuildingSelectedTouchButtonsBuilder__new_0 
     this_v = 0
     NoBuildingSelectedTouchButtonsBuilder__clinit()
     this_v = jnew(jcid_NoBuildingSelectedTouchButtonsBuilder, jsize_NoBuildingSelectedTouchButtonsBuilder)
@@ -52,38 +52,38 @@ func NoBuildingSelectedTouchButtonsBuilder__new_0
 func NoBuildingSelectedTouchButtonsBuilder__m_getList_0 this_v
     l_list = 0
     l_e = 0
-    while 1
-        jm_putF_3__hSOS(NoBuildingSelectedTouchButtonsBuilder__uget_logUtil(this_v), jgetf_START(NoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(NoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this_v)))
-        if (jexc != 0)
+        while 1
+            jm_putF_3__hSOS(NoBuildingSelectedTouchButtonsBuilder__uget_logUtil(this_v), jgetf_START(NoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(NoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this_v)))
+            if (jexc != 0)
+                exit
+            ok
+            l_list = BasicArrayListD__new_0()
+            if (jexc != 0)
+                exit
+            ok
+            jm_addAllList_1__hU(l_list, jm_getList_0(BasicTouchButtonsBuilder__new_0()))
+            if (jexc != 0)
+                exit
+            ok
+            jm_addAllList_1__hU(l_list, jm_getList_0(BuildingScrollTouchButtonsBuilder__new_0()))
+            if (jexc != 0)
+                exit
+            ok
+            return l_list
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(NoBuildingSelectedTouchButtonsBuilder__uget_logUtil(this_v), jgetf_EXCEPTION(NoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(NoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())
         ok
-        l_list = BasicArrayListD__new_0()
-        if (jexc != 0)
-            exit
-        ok
-        jm_addAllList_1__hU(l_list, jm_getList_0(BasicTouchButtonsBuilder__new_0()))
-        if (jexc != 0)
-            exit
-        ok
-        jm_addAllList_1__hU(l_list, jm_getList_0(BuildingScrollTouchButtonsBuilder__new_0()))
-        if (jexc != 0)
-            exit
-        ok
-        return l_list
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(NoBuildingSelectedTouchButtonsBuilder__uget_logUtil(this_v), jgetf_EXCEPTION(NoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(NoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-        return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 

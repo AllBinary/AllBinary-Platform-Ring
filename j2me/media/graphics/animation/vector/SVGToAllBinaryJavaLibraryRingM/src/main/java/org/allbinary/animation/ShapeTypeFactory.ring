@@ -57,7 +57,7 @@ func ShapeTypeFactory__initFields this_v
     return 0
 func ShapeTypeFactory__s_getInstance_0
     ShapeTypeFactory__clinit()
-    return ShapeTypeFactory__sget_instance()
+        return ShapeTypeFactory__sget_instance()
     return 0
     return 0
 func ShapeTypeFactory__init_0 this_v
@@ -66,21 +66,21 @@ func ShapeTypeFactory__init_0 this_v
         return 0
     ok
     ShapeTypeFactory__initFields(this_v)
-    ShapeTypeFactory__uset_LINE(this_v, ShapeType__new_1(ShapeTypeFactory__uget_KEY_LINE(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    ShapeTypeFactory__uset_CIRCLE(this_v, ShapeType__new_1(ShapeTypeFactory__uget_KEY_CIRCLE(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    ShapeTypeFactory__uset_RECTANGLE(this_v, ShapeType__new_1(ShapeTypeFactory__uget_KEY_RECTANGLE(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        ShapeTypeFactory__uset_LINE(this_v, ShapeType__new_1(ShapeTypeFactory__uget_KEY_LINE(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        ShapeTypeFactory__uset_CIRCLE(this_v, ShapeType__new_1(ShapeTypeFactory__uget_KEY_CIRCLE(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        ShapeTypeFactory__uset_RECTANGLE(this_v, ShapeType__new_1(ShapeTypeFactory__uget_KEY_RECTANGLE(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func ShapeTypeFactory__new_0
+func ShapeTypeFactory__new_0 
     this_v = 0
     ShapeTypeFactory__clinit()
     this_v = jnew(jcid_ShapeTypeFactory, jsize_ShapeTypeFactory)

@@ -52,7 +52,7 @@ func RTSLayerCompositePaintable__init_1 this_v, p_upgradableRTSLayerHudPaintable
         return 0
     ok
     RTSLayerCompositePaintable__initFields(this_v)
-    RTSLayerCompositePaintable__uset_upgradableRTSLayerHudPaintable(this_v, l_upgradableRTSLayerHudPaintable)
+        RTSLayerCompositePaintable__uset_upgradableRTSLayerHudPaintable(this_v, l_upgradableRTSLayerHudPaintable)
     return 0
     return 0
 func RTSLayerCompositePaintable__new_1 p_upgradableRTSLayerHudPaintable
@@ -65,64 +65,64 @@ func RTSLayerCompositePaintable__new_1 p_upgradableRTSLayerHudPaintable
     ok
     return this_v
     return 0
-func RTSLayerCompositePaintable__m_update_1__pO this_v, p_rtsLayer
+func RTSLayerCompositePaintable__m_update_1__pO__xRTSLayer this_v, p_rtsLayer
     l_rtsLayer = 0
     l_rtsLayer = p_rtsLayer
-    if (jm_isUpgradeable_0(l_rtsLayer) != 0)
-        jm_setUpgradeCost_1__hS(this_v, jm_toString_0(jm_appendint_1__hU(jm_append_1__hS(StringMaker__new_0(), RTSLayerCompositePaintable__uget_UPGRADE(this_v)), ji(jm_getUpgradeCost_0(l_rtsLayer)))))
-        if (jexc != 0)
-            return 0
+        if (jm_isUpgradeable_0(l_rtsLayer) != 0)
+            jm_setUpgradeCost_1__hS(this_v, jm_toString_0(jm_appendint_1__hU(jm_append_1__hS(StringMaker__new_0(), RTSLayerCompositePaintable__uget_UPGRADE(this_v)), ji(jm_getUpgradeCost_0(l_rtsLayer)))))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_setUpgradeCost_1__hS(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    else
-        jm_setUpgradeCost_1__hS(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-        if (jexc != 0)
-            return 0
+        if (jm_isDowngradeable_0(l_rtsLayer) != 0)
+            jm_setDownGradeCost_1__hS(this_v, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), RTSLayerCompositePaintable__uget_DOWNGRADE(this_v)), jm_getDowngradeCost_0(l_rtsLayer))))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_setDownGradeCost_1__hS(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    if (jm_isDowngradeable_0(l_rtsLayer) != 0)
-        jm_setDownGradeCost_1__hS(this_v, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), RTSLayerCompositePaintable__uget_DOWNGRADE(this_v)), jm_getDowngradeCost_0(l_rtsLayer))))
-        if (jexc != 0)
-            return 0
-        ok
-    else
-        jm_setDownGradeCost_1__hS(this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
-func RTSLayerCompositePaintable__m_paint_1__pO this_v, p_graphics
+func RTSLayerCompositePaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_drawString_4__hOIII(l_graphics, jm_getDownGradeCost_0(this_v), jgetf_textX(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this_v)), jgetf_costY1(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this_v)), 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawString_4__hOIII(l_graphics, jm_getUpgradeCost_0(this_v), jgetf_textX(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this_v)), jgetf_costY(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this_v)), 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_drawString_4__hOIII(l_graphics, jm_getDownGradeCost_0(this_v), jgetf_textX(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this_v)), jgetf_costY1(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this_v)), 0)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawString_4__hOIII(l_graphics, jm_getUpgradeCost_0(this_v), jgetf_textX(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this_v)), jgetf_costY(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this_v)), 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func RTSLayerCompositePaintable__m_setUpgradeCost_1__pS this_v, p_upgradeCost
     l_upgradeCost = 0
     l_upgradeCost = p_upgradeCost
-    RTSLayerCompositePaintable__uset_upgradeCost(this_v, l_upgradeCost)
+        RTSLayerCompositePaintable__uset_upgradeCost(this_v, l_upgradeCost)
     return 0
     return 0
 func RTSLayerCompositePaintable__m_getUpgradeCost_0 this_v
-    return RTSLayerCompositePaintable__uget_upgradeCost(this_v)
+        return RTSLayerCompositePaintable__uget_upgradeCost(this_v)
     return 0
     return 0
 func RTSLayerCompositePaintable__m_setDownGradeCost_1__pS this_v, p_downGradeCost
     l_downGradeCost = 0
     l_downGradeCost = p_downGradeCost
-    RTSLayerCompositePaintable__uset_downGradeCost(this_v, l_downGradeCost)
+        RTSLayerCompositePaintable__uset_downGradeCost(this_v, l_downGradeCost)
     return 0
     return 0
 func RTSLayerCompositePaintable__m_getDownGradeCost_0 this_v
-    return RTSLayerCompositePaintable__uget_downGradeCost(this_v)
+        return RTSLayerCompositePaintable__uget_downGradeCost(this_v)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

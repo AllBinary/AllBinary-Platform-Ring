@@ -50,7 +50,7 @@ func GeographicPathFinderBase__init_0 this_v
     ok
     return GeographicPathFinderBase__initFields(this_v)
     return 0
-func GeographicPathFinderBase__new_0
+func GeographicPathFinderBase__new_0 
     this_v = 0
     GeographicPathFinderBase__clinit()
     this_v = jnew(jcid_GeographicPathFinderBase, jsize_GeographicPathFinderBase)
@@ -60,20 +60,20 @@ func GeographicPathFinderBase__new_0
     ok
     return this_v
     return 0
-func GeographicPathFinderBase__m_searchTotalPath_3__pOOI this_v, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths
+func GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int this_v, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths
     l_startPathFindingNodeList = 0
     l_endPathFindingNodeList = 0
     l_totalPaths = 0
     l_startPathFindingNodeList = p_startPathFindingNodeList
     l_endPathFindingNodeList = p_endPathFindingNodeList
     l_totalPaths = p_totalPaths
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO this_v, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths, p_multipassState
+func GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState this_v, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths, p_multipassState
     l_startPathFindingNodeList = 0
     l_endPathFindingNodeList = 0
     l_totalPaths = 0
@@ -82,10 +82,10 @@ func GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO this_v, p_startPathFi
     l_endPathFindingNodeList = p_endPathFindingNodeList
     l_totalPaths = p_totalPaths
     l_multipassState = p_multipassState
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

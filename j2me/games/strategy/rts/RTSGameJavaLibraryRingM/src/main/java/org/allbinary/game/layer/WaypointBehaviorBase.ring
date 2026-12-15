@@ -46,13 +46,13 @@ func WaypointBehaviorBase__init_0 this_v
         return 0
     ok
     WaypointBehaviorBase__initFields(this_v)
-    WaypointBehaviorBase__uset_ownedWaypointList(this_v, BasicArrayListS__new_1(1))
-    if (jexc != 0)
-        return 0
-    ok
+        WaypointBehaviorBase__uset_ownedWaypointList(this_v, BasicArrayListS__new_1(1))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointBehaviorBase__new_0
+func WaypointBehaviorBase__new_0 
     this_v = 0
     WaypointBehaviorBase__clinit()
     this_v = jnew(jcid_WaypointBehaviorBase, jsize_WaypointBehaviorBase)
@@ -63,155 +63,155 @@ func WaypointBehaviorBase__new_0
     return this_v
     return 0
 func WaypointBehaviorBase__m_getName_0 this_v
-    return jr_classNameOf(this_v)
+        return jr_classNameOf(this_v)
     return 0
     return 0
 func WaypointBehaviorBase__m_isRunning_0 this_v
+        return 0
     return 0
     return 0
-    return 0
-func WaypointBehaviorBase__m_processTick_1__pO this_v, p_allBinaryLayerManager
+func WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager this_v, p_allBinaryLayerManager
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     return 0
     return 0
 func WaypointBehaviorBase__m_getOwnedWaypointList_0 this_v
-    return WaypointBehaviorBase__uget_ownedWaypointList(this_v)
+        return WaypointBehaviorBase__uget_ownedWaypointList(this_v)
     return 0
     return 0
 func WaypointBehaviorBase__m_getWaypoint_0 this_v
-    return WaypointBehaviorBase__uget_waypoint(this_v)
+        return WaypointBehaviorBase__uget_waypoint(this_v)
     return 0
     return 0
-func WaypointBehaviorBase__m_setWaypoint_1__pO this_v, p_waypoint
+func WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase this_v, p_waypoint
     l_waypoint = 0
     l_waypoint = p_waypoint
-    WaypointBehaviorBase__uset_waypoint(this_v, l_waypoint)
+        WaypointBehaviorBase__uset_waypoint(this_v, l_waypoint)
     return 0
     return 0
 func WaypointBehaviorBase__m_getSteeringVisitorList_0 this_v
-    return WaypointBehaviorBase__uget_steeringVisitorList(this_v)
+        return WaypointBehaviorBase__uget_steeringVisitorList(this_v)
     return 0
     return 0
 func WaypointBehaviorBase__m_getMovementLogicAsString_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func WaypointBehaviorBase__m_isWaypointListEmptyOrOnlyTargets_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointBehaviorBase__m_isInSensorRange_2__pOI this_v, p_layerInterface, p_targetDistance
+func WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int this_v, p_layerInterface, p_targetDistance
     l_layerInterface = 0
     l_targetDistance = 0
     l_layerInterface = p_layerInterface
     l_targetDistance = p_targetDistance
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func WaypointBehaviorBase__m_getCurrentTargetLayerInterface_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func WaypointBehaviorBase__m_getCurrentTargetingStateString_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func WaypointBehaviorBase__m_isTrackingWaypoint_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func WaypointBehaviorBase__m_getCurrentPathGeographicMapCellPosition_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func WaypointBehaviorBase__m_getCurrentGeographicMapCellHistory_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func WaypointBehaviorBase__m_isWaypointOverridesAttacking_0 this_v
-    return WaypointBehaviorBase__uget_waypointOverridesAttacking(this_v)
+        return WaypointBehaviorBase__uget_waypointOverridesAttacking(this_v)
     return 0
     return 0
 func WaypointBehaviorBase__m_getNextUnvisitedPathGeographicMapCellPosition_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func WaypointBehaviorBase__m_needToMove_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointBehaviorBase__m_setWaypointPathsList_1__pO this_v, p_waypointPathsList
+func WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList this_v, p_waypointPathsList
     l_waypointPathsList = 0
     l_waypointPathsList = p_waypointPathsList
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func WaypointBehaviorBase__m_getWaypointPathsList_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointBehaviorBase__m_setTarget_1__pO this_v, p_layerInterface
+func WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface this_v, p_layerInterface
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointBehaviorBase__m_setTargetWithDistance_2__pOI this_v, p_layerInterface, p_anotherTargetDistance
+func WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int this_v, p_layerInterface, p_anotherTargetDistance
     l_layerInterface = 0
     l_anotherTargetDistance = 0
     l_layerInterface = p_layerInterface
     l_anotherTargetDistance = p_anotherTargetDistance
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func WaypointBehaviorBase__m_clearTarget_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func WaypointBehaviorBase__m_updatePathOnTargetMove_1__pS this_v, p_reason

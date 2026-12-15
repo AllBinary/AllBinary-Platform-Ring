@@ -45,7 +45,7 @@ func NullDropCellPositionGenerator__init_0 this_v
     ok
     return NullDropCellPositionGenerator__initFields(this_v)
     return 0
-func NullDropCellPositionGenerator__new_0
+func NullDropCellPositionGenerator__new_0 
     this_v = 0
     NullDropCellPositionGenerator__clinit()
     this_v = jnew(jcid_NullDropCellPositionGenerator, jsize_NullDropCellPositionGenerator)
@@ -57,7 +57,7 @@ func NullDropCellPositionGenerator__new_0
     return 0
 func NullDropCellPositionGenerator__s_getInstance_0
     NullDropCellPositionGenerator__clinit()
-    return NullDropCellPositionGenerator__sget_instance()
+        return NullDropCellPositionGenerator__sget_instance()
     return 0
     return 0
 

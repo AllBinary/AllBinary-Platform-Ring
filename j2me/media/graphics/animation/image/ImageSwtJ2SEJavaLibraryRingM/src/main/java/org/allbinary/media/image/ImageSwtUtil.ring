@@ -45,7 +45,7 @@ func ImageSwtUtil__init_0 this_v
     ok
     return ImageSwtUtil__initFields(this_v)
     return 0
-func ImageSwtUtil__new_0
+func ImageSwtUtil__new_0 
     this_v = 0
     ImageSwtUtil__clinit()
     this_v = jnew(jcid_ImageSwtUtil, jsize_ImageSwtUtil)
@@ -57,7 +57,7 @@ func ImageSwtUtil__new_0
     return 0
 func ImageSwtUtil__s_getInstance_0
     ImageSwtUtil__clinit()
-    return ImageSwtUtil__sget_instance()
+        return ImageSwtUtil__sget_instance()
     return 0
     return 0
 

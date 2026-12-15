@@ -50,7 +50,7 @@ func SpriteFactory__init_0 this_v
     ok
     return SpriteFactory__initFields(this_v)
     return 0
-func SpriteFactory__new_0
+func SpriteFactory__new_0 
     this_v = 0
     SpriteFactory__clinit()
     this_v = jnew(jcid_SpriteFactory, jsize_SpriteFactory)
@@ -62,17 +62,17 @@ func SpriteFactory__new_0
     return 0
 func SpriteFactory__s_getInstance_0
     SpriteFactory__clinit()
-    return SpriteFactory__sget_instance()
+        return SpriteFactory__sget_instance()
     return 0
     return 0
-func SpriteFactory__m_createSprite_3__pOII this_v, p_image, p_frameWidth, p_frameHeight
+func SpriteFactory__m_createSprite_3__pOII__xImage_int_int this_v, p_image, p_frameWidth, p_frameHeight
     l_image = 0
     l_frameWidth = 0
     l_frameHeight = 0
     l_image = p_image
     l_frameWidth = p_frameWidth
     l_frameHeight = p_frameHeight
-    return Sprite__new_3(l_image, l_frameWidth, l_frameHeight)
+        return Sprite__new_3(l_image, l_frameWidth, l_frameHeight)
     return 0
     return 0
 

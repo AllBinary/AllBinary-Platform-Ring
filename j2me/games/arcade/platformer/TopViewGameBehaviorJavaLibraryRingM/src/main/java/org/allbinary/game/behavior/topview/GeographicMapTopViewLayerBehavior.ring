@@ -30,11 +30,11 @@ func GeographicMapTopViewLayerBehavior__initFields this_v
 func GeographicMapTopViewLayerBehavior__init_1 this_v, p_maxGravityActionIndex
     l_maxGravityActionIndex = 0
     l_maxGravityActionIndex = p_maxGravityActionIndex
-    TopViewGameLayerBehavior__init_1(this_v, l_maxGravityActionIndex)
-    if (jexc != 0)
-        return 0
-    ok
-    GeographicMapTopViewLayerBehavior__initFields(this_v)
+        TopViewGameLayerBehavior__init_1(this_v, l_maxGravityActionIndex)
+        if (jexc != 0)
+            return 0
+        ok
+        GeographicMapTopViewLayerBehavior__initFields(this_v)
     return 0
     return 0
 func GeographicMapTopViewLayerBehavior__new_1 p_maxGravityActionIndex
@@ -47,7 +47,7 @@ func GeographicMapTopViewLayerBehavior__new_1 p_maxGravityActionIndex
     ok
     return this_v
     return 0
-func GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y
+func GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y
     l_geographicMapInterfaceArray = 0
     l_geographicMapCellTypeArray = 0
     l_velocityProperties = 0
@@ -60,10 +60,10 @@ func GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolid
     l_layer = p_layer
     l_x = p_x
     l_y = p_y
-    return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
+        return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
     return 0
     return 0
-func GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition, p_velocityProperties, p_layer
+func GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition, p_velocityProperties, p_layer
     l_geographicMapInterfaceArray = 0
     l_geographicMapCellTypeArray = 0
     l_geographicMapCellPosition = 0
@@ -74,10 +74,10 @@ func GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolid
     l_geographicMapCellPosition = p_geographicMapCellPosition
     l_velocityProperties = p_velocityProperties
     l_layer = p_layer
-    return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
+        return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
     return 0
     return 0
-func GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPositionList, p_velocityProperties, p_layer
+func GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_BasicArrayList_VelocityProperties_AllBinaryLayer this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPositionList, p_velocityProperties, p_layer
     l_geographicMapInterfaceArray = 0
     l_geographicMapCellTypeArray = 0
     l_geographicMapCellPositionList = 0
@@ -88,10 +88,10 @@ func GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIf
     l_geographicMapCellPositionList = p_geographicMapCellPositionList
     l_velocityProperties = p_velocityProperties
     l_layer = p_layer
-    return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
+        return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
     return 0
     return 0
-func GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO this_v, p_velocityProperties, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition
+func GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO__xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition this_v, p_velocityProperties, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition
     l_velocityProperties = 0
     l_geographicMapInterfaceArray = 0
     l_geographicMapCellTypeArray = 0
@@ -102,7 +102,7 @@ func GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO this_v, p_velocityPro
     l_geographicMapCellPosition = p_geographicMapCellPosition
     return 0
     return 0
-func GeographicMapTopViewLayerBehavior__m_left_4__pAAOO this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer
+func GeographicMapTopViewLayerBehavior__m_left_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer
     l_geographicMapInterfaceArray = 0
     l_geographicMapCellTypeArray = 0
     l_velocityProperties = 0
@@ -113,7 +113,7 @@ func GeographicMapTopViewLayerBehavior__m_left_4__pAAOO this_v, p_geographicMapI
     l_layer = p_layer
     return 0
     return 0
-func GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y
+func GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y
     l_geographicMapInterfaceArray = 0
     l_geographicMapCellTypeArray = 0
     l_velocityProperties = 0
@@ -126,10 +126,10 @@ func GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII this_v, p_geographicMa
     l_layer = p_layer
     l_x = p_x
     l_y = p_y
+        return 0
     return 0
     return 0
-    return 0
-func GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition, p_velocityProperties, p_layer, p_x, p_y
+func GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition, p_velocityProperties, p_layer, p_x, p_y
     l_geographicMapInterfaceArray = 0
     l_geographicMapCellTypeArray = 0
     l_geographicMapCellPosition = 0
@@ -146,7 +146,7 @@ func GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII this_v, p_geog
     l_y = p_y
     return 0
     return 0
-func GeographicMapTopViewLayerBehavior__m_right_4__pAAOO this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer
+func GeographicMapTopViewLayerBehavior__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer
     l_geographicMapInterfaceArray = 0
     l_geographicMapCellTypeArray = 0
     l_velocityProperties = 0
@@ -157,74 +157,74 @@ func GeographicMapTopViewLayerBehavior__m_right_4__pAAOO this_v, p_geographicMap
     l_layer = p_layer
     return 0
     return 0
-func GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray
+func GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray
     l_geographicMapInterfaceArray = 0
     l_geographicMapCellTypeArray = 0
     l_size = 0
     l_basicTopViewGeographicMapCellTypeFactory = 0
     l_index = 0
-    jfirst_N72557 = 0
+    jfirst_N72572 = 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
-    l_size = jr_alen(l_geographicMapInterfaceArray)
-    l_basicTopViewGeographicMapCellTypeFactory = 0
-    l_index = 0
-    jfirst_N72557 = 1
-    while 1
-        if (not (jfirst_N72557 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N72557 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
+        l_size = jr_alen(l_geographicMapInterfaceArray)
+        l_basicTopViewGeographicMapCellTypeFactory = 0
+        l_index = 0
+        jfirst_N72572 = 1
+        while 1
+            if (not (jfirst_N72572 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N72572 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
+            if (jexc != 0)
+                exit
+            ok
+            if (jm_isType_1__hO(jgetf_BLOCK_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index)) != 0)
+                return 1
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if (jm_isType_1__hO(jgetf_BLOCK_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index)) != 0)
-            return 1
-        ok
-    end
-    if (jexc != 0)
         return 0
-    ok
     return 0
     return 0
-    return 0
-func GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray
+func GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray
     l_geographicMapInterfaceArray = 0
     l_geographicMapCellTypeArray = 0
     l_size = 0
     l_basicTopViewGeographicMapCellTypeFactory = 0
     l_index = 0
-    jfirst_N72922 = 0
+    jfirst_N72937 = 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
-    l_size = jr_alen(l_geographicMapInterfaceArray)
-    l_basicTopViewGeographicMapCellTypeFactory = 0
-    l_index = 0
-    jfirst_N72922 = 1
-    while 1
-        if (not (jfirst_N72922 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N72922 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
+        l_size = jr_alen(l_geographicMapInterfaceArray)
+        l_basicTopViewGeographicMapCellTypeFactory = 0
+        l_index = 0
+        jfirst_N72937 = 1
+        while 1
+            if (not (jfirst_N72937 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N72937 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
+            if (jexc != 0)
+                exit
+            ok
+            if (jm_isType_1__hO(jgetf_OFF_MAP_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index)) != 0)
+                return 1
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if (jm_isType_1__hO(jgetf_OFF_MAP_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index)) != 0)
-            return 1
-        ok
-    end
-    if (jexc != 0)
         return 0
-    ok
-    return 0
     return 0
     return 0
 

@@ -53,7 +53,7 @@ func ShaderManager__initFields this_v
     return 0
 func ShaderManager__s_getInstance_0
     ShaderManager__clinit()
-    return ShaderManager__sget_instance()
+        return ShaderManager__sget_instance()
     return 0
     return 0
 func ShaderManager__init_2 this_v, p_GL_VERTEX_SHADER, p_GL_FRAGMENT_SHADER
@@ -66,8 +66,8 @@ func ShaderManager__init_2 this_v, p_GL_VERTEX_SHADER, p_GL_FRAGMENT_SHADER
         return 0
     ok
     ShaderManager__initFields(this_v)
-    ShaderManager__uset_GL_VERTEX_SHADER(this_v, l_GL_VERTEX_SHADER)
-    ShaderManager__uset_GL_FRAGMENT_SHADER(this_v, l_GL_FRAGMENT_SHADER)
+        ShaderManager__uset_GL_VERTEX_SHADER(this_v, l_GL_VERTEX_SHADER)
+        ShaderManager__uset_GL_FRAGMENT_SHADER(this_v, l_GL_FRAGMENT_SHADER)
     return 0
     return 0
 func ShaderManager__new_2 p_GL_VERTEX_SHADER, p_GL_FRAGMENT_SHADER
@@ -80,7 +80,7 @@ func ShaderManager__new_2 p_GL_VERTEX_SHADER, p_GL_FRAGMENT_SHADER
     ok
     return this_v
     return 0
-func ShaderManager__m_load_4__pOSAI this_v, p_gl, p_resource, p_shaderAsStringArray, p_shaderType
+func ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int this_v, p_gl, p_resource, p_shaderAsStringArray, p_shaderType
     l_gl = 0
     l_resource = 0
     l_shaderAsStringArray = 0
@@ -89,10 +89,10 @@ func ShaderManager__m_load_4__pOSAI this_v, p_gl, p_resource, p_shaderAsStringAr
     l_resource = p_resource
     l_shaderAsStringArray = p_shaderAsStringArray
     l_shaderType = p_shaderType
-    return ((-1))
+        return ((-1))
     return 0
     return 0
-func ShaderManager__m_loadShader_4__pOSOI this_v, p_gl, p_resource, p_stringList, p_shaderType
+func ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int this_v, p_gl, p_resource, p_stringList, p_shaderType
     l_gl = 0
     l_resource = 0
     l_stringList = 0
@@ -101,7 +101,7 @@ func ShaderManager__m_loadShader_4__pOSOI this_v, p_gl, p_resource, p_stringList
     l_resource = p_resource
     l_stringList = p_stringList
     l_shaderType = p_shaderType
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

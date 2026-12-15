@@ -46,37 +46,37 @@ func AdvancedRTSLayerFormFactory__init_2 this_v, p_label, p_itemArrayFactoryInte
         return 0
     ok
     AdvancedRTSLayerFormFactory__initFields(this_v)
-    l_scrollSelectionForm = ScrollSelectionForm__s_getNullScrollSelectionForm_0()
-    if (jexc != 0)
-        return 0
-    ok
-    while 1
-        l_items = jm_getItems_0(l_itemArrayFactoryInterface)
-        if (jexc != 0)
-            exit
-        ok
-        l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA(l_label, l_items)
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
+        l_scrollSelectionForm = ScrollSelectionForm__s_getNullScrollSelectionForm_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(AdvancedRTSLayerFormFactory__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
+        while 1
+            l_items = jm_getItems_0(l_itemArrayFactoryInterface)
+            if (jexc != 0)
+                exit
+            ok
+            l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA(l_label, l_items)
+            if (jexc != 0)
+                exit
+            ok
+            exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(AdvancedRTSLayerFormFactory__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
-    AdvancedRTSLayerFormFactory__uset_scrollSelectionForm(this_v, l_scrollSelectionForm)
+        AdvancedRTSLayerFormFactory__uset_scrollSelectionForm(this_v, l_scrollSelectionForm)
     return 0
     return 0
 func AdvancedRTSLayerFormFactory__new_2 p_label, p_itemArrayFactoryInterface
@@ -89,10 +89,10 @@ func AdvancedRTSLayerFormFactory__new_2 p_label, p_itemArrayFactoryInterface
     ok
     return this_v
     return 0
-func AdvancedRTSLayerFormFactory__m_getInstance_1__pO this_v, p_rtsLayer
+func AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer this_v, p_rtsLayer
     l_rtsLayer = 0
     l_rtsLayer = p_rtsLayer
-    return AdvancedRTSLayerFormFactory__uget_scrollSelectionForm(this_v)
+        return AdvancedRTSLayerFormFactory__uget_scrollSelectionForm(this_v)
     return 0
     return 0
 

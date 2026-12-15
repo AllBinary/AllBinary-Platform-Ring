@@ -110,7 +110,7 @@ func RTSGameStrings__init_0 this_v
     ok
     return RTSGameStrings__initFields(this_v)
     return 0
-func RTSGameStrings__new_0
+func RTSGameStrings__new_0 
     this_v = 0
     RTSGameStrings__clinit()
     this_v = jnew(jcid_RTSGameStrings, jsize_RTSGameStrings)
@@ -122,7 +122,7 @@ func RTSGameStrings__new_0
     return 0
 func RTSGameStrings__s_getInstance_0
     RTSGameStrings__clinit()
-    return RTSGameStrings__sget_instance()
+        return RTSGameStrings__sget_instance()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

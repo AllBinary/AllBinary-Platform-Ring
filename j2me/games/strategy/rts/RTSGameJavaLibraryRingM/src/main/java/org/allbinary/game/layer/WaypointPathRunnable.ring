@@ -40,7 +40,7 @@ func WaypointPathRunnable__init_0 this_v
     WaypointPathRunnable__initFields(this_v)
     return 0
     return 0
-func WaypointPathRunnable__new_0
+func WaypointPathRunnable__new_0 
     this_v = 0
     WaypointPathRunnable__clinit()
     this_v = jnew(jcid_WaypointPathRunnable, jsize_WaypointPathRunnable)
@@ -55,62 +55,62 @@ func WaypointPathRunnable__m_run_0 this_v
     l_geographicMapCellPosition = 0
     l_e = 0
     l_commonStrings = 0
-    while 1
-        jm_start_1__hU(jm_getWaypointRunnableLogHelper_0(WaypointPathRunnable__uget_pathFindingLayer(this_v)), WaypointPathRunnable__uget_pathFindingLayer(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        l_waypointBehavior = jm_getWaypointBehavior_0(WaypointPathRunnable__uget_pathFindingLayer(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        l_geographicMapCellPosition = jm_getCurrentGeographicMapCellPosition_0(WaypointPathRunnable__uget_pathFindingLayer(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        if ((l_geographicMapCellPosition = 0) != 0)
-            jthrow(Exception__new_1(jr_str(jr_lit("jls_5d78374f51a35866"))))
+        while 1
+            jm_start_1__hU(jm_getWaypointRunnableLogHelper_0(WaypointPathRunnable__uget_pathFindingLayer(this_v)), WaypointPathRunnable__uget_pathFindingLayer(this_v))
             if (jexc != 0)
                 exit
             ok
-        ok
-        jm_setWaypointPathsList_1__hU(l_waypointBehavior, jm_getPathsListRunnable_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(WaypointPathRunnable__uget_targetPathFindingLayer(this_v))), l_geographicMapCellPosition))
-        if (jexc != 0)
+            l_waypointBehavior = jm_getWaypointBehavior_0(WaypointPathRunnable__uget_pathFindingLayer(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            l_geographicMapCellPosition = jm_getCurrentGeographicMapCellPosition_0(WaypointPathRunnable__uget_pathFindingLayer(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_geographicMapCellPosition = 0) != 0)
+                jthrow(Exception__new_1(jr_str(jr_lit("jls_5d78374f51a35866"))))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+            jm_setWaypointPathsList_1__hU(l_waypointBehavior, jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(WaypointPathRunnable__uget_targetPathFindingLayer(this_v))), l_geographicMapCellPosition))
+            if (jexc != 0)
+                exit
+            ok
+            jm_end_1__hU(jm_getWaypointRunnableLogHelper_0(WaypointPathRunnable__uget_pathFindingLayer(this_v)), WaypointPathRunnable__uget_pathFindingLayer(this_v))
+            if (jexc != 0)
+                exit
+            ok
+            Thread__s_sleep_1__hU(jladd(15, (ji(jr_imul(WaypointPathRunnable__uget_priorityP(this_v), 2)))))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_put_4__hSOSU(WaypointPathRunnable__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_RUN(l_commonStrings), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_setRunning_1__hZ(this_v, 0)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        jm_end_1__hU(jm_getWaypointRunnableLogHelper_0(WaypointPathRunnable__uget_pathFindingLayer(this_v)), WaypointPathRunnable__uget_pathFindingLayer(this_v))
-        if (jexc != 0)
-            exit
-        ok
-        Thread__s_sleep_1__hU(jladd(15, (ji(jr_imul(WaypointPathRunnable__uget_priorityP(this_v), 2)))))
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        jm_put_4__hSOSU(WaypointPathRunnable__uget_logUtil(this_v), jgetf_EXCEPTION(l_commonStrings), this_v, jgetf_RUN(l_commonStrings), l_e)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_setRunning_1__hZ(this_v, 0)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func WaypointPathRunnable__m_isDone_0 this_v
-    return 1
+        return 1
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

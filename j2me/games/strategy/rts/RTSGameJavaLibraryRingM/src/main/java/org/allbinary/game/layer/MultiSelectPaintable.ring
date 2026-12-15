@@ -56,7 +56,7 @@ func MultiSelectPaintable__init_0 this_v
     MultiSelectPaintable__initFields(this_v)
     return 0
     return 0
-func MultiSelectPaintable__new_0
+func MultiSelectPaintable__new_0 
     this_v = 0
     MultiSelectPaintable__clinit()
     this_v = jnew(jcid_MultiSelectPaintable, jsize_MultiSelectPaintable)
@@ -66,151 +66,151 @@ func MultiSelectPaintable__new_0
     ok
     return this_v
     return 0
-func MultiSelectPaintable__m_updateMeasurement_1__pO this_v, p_graphics
+func MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this_v, l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    l_font = jm_getFont_0(l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    MultiSelectPaintable__uset_totalWidth(this_v, jm_stringWidth_1__hS(l_font, MultiSelectPaintable__uget_TOTAL(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    MultiSelectPaintable__uset_textLine2Y(this_v, (ji((MultiSelectPaintable__uget_y(this_v) + jm_getHeight_0(l_font)))))
-    if (jexc != 0)
-        return 0
-    ok
+        SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this_v, l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        l_font = jm_getFont_0(l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        MultiSelectPaintable__uset_totalWidth(this_v, jm_stringWidth_1__hS(l_font, MultiSelectPaintable__uget_TOTAL(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        MultiSelectPaintable__uset_textLine2Y(this_v, (ji((MultiSelectPaintable__uget_y(this_v) + jm_getHeight_0(l_font)))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func MultiSelectPaintable__m_update_1__pO this_v, p_list
+func MultiSelectPaintable__m_update_1__pO__xBasicArrayList this_v, p_list
     l_list = 0
     l_size = 0
     l_index = 0
-    jfirst_N77804 = 0
+    jfirst_N77819 = 0
     l_rtsLayer = 0
     l_COMMA_SEP = 0
     l_stringBuffer = 0
-    jfirst_N78161 = 0
+    jfirst_N78176 = 0
     l_rootName = 0
     l_list = p_list
-    jm_clear_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    l_size = jm_size_0(l_list)
-    if (jexc != 0)
-        return 0
-    ok
-    MultiSelectPaintable__uset_totalCharArray(this_v, jm_getCharArray_1__hI(jm_getPrimitiveLongUtil_0(this_v), l_size))
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = ji((jm_size_0(l_list) - 1))
-    jfirst_N77804 = 1
-    while 1
-        if (not (jfirst_N77804 != 0))
-            l_index = ji((l_index - 1))
-        ok
-        jfirst_N77804 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_rtsLayer = jm_get_1__hI(l_list, l_index)
+        jm_clear_0(this_v)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if ((not (jm_contains_1__hS(MultiSelectPaintable__uget_rootNameList(this_v), jm_getRootName_0(l_rtsLayer)) != 0)) != 0)
-            jm_add_1__hS(MultiSelectPaintable__uget_rootNameList(this_v), jm_getRootName_0(l_rtsLayer))
+        l_size = jm_size_0(l_list)
+        if (jexc != 0)
+            return 0
+        ok
+        MultiSelectPaintable__uset_totalCharArray(this_v, jm_getCharArray_1__hI(jm_getPrimitiveLongUtil_0(this_v), l_size))
+        if (jexc != 0)
+            return 0
+        ok
+        l_index = ji((jm_size_0(l_list) - 1))
+        jfirst_N77819 = 1
+        while 1
+            if (not (jfirst_N77819 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N77819 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_rtsLayer = jm_get_1__hI(l_list, l_index)
             if (jexc != 0)
                 exit
             ok
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    l_COMMA_SEP = jgetf_COMMA_SEP(CommonSeps__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = ji((jm_size_0(MultiSelectPaintable__uget_rootNameList(this_v)) - 1))
-    jfirst_N78161 = 1
-    while 1
-        if (not (jfirst_N78161 != 0))
-            l_index = ji((l_index - 1))
-        ok
-        jfirst_N78161 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_rootName = jm_get_1__hI(MultiSelectPaintable__uget_rootNameList(this_v), l_index)
+            if ((not (jm_contains_1__hS(MultiSelectPaintable__uget_rootNameList(this_v), jm_getRootName_0(l_rtsLayer)) != 0)) != 0)
+                jm_add_1__hS(MultiSelectPaintable__uget_rootNameList(this_v), jm_getRootName_0(l_rtsLayer))
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_append_1__hS(l_stringBuffer, l_rootName)
+        l_COMMA_SEP = jgetf_COMMA_SEP(CommonSeps__s_getInstance_0())
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if ((l_index != 0) != 0)
-            jm_append_1__hS(l_stringBuffer, l_COMMA_SEP)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_index = ji((jm_size_0(MultiSelectPaintable__uget_rootNameList(this_v)) - 1))
+        jfirst_N78176 = 1
+        while 1
+            if (not (jfirst_N78176 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N78176 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_rootName = jm_get_1__hI(MultiSelectPaintable__uget_rootNameList(this_v), l_index)
             if (jexc != 0)
                 exit
             ok
+            jm_append_1__hS(l_stringBuffer, l_rootName)
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_index != 0) != 0)
+                jm_append_1__hS(l_stringBuffer, l_COMMA_SEP)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    MultiSelectPaintable__uset_rootNamesString(this_v, jm_toString_0(l_stringBuffer))
-    if (jexc != 0)
-        return 0
-    ok
+        MultiSelectPaintable__uset_rootNamesString(this_v, jm_toString_0(l_stringBuffer))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func MultiSelectPaintable__m_clear_0 this_v
-    jm_clear_0(MultiSelectPaintable__uget_rootNameList(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_clear_0(MultiSelectPaintable__uget_rootNameList(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func MultiSelectPaintable__m_paint_1__pO this_v, p_graphics
+func MultiSelectPaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_setColor_1__hI(l_graphics, MultiSelectPaintable__uget_backgroundColor(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawRect_4__hIUII(l_graphics, jm_getX_0(this_v), MultiSelectPaintable__uget_y(this_v), jm_getWidth_0(this_v), jm_getHeight_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setColor_1__hI(l_graphics, jm_getColor_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawString_4__hSUUI(l_graphics, MultiSelectPaintable__uget_TOTAL(this_v), MultiSelectPaintable__uget_textX(this_v), MultiSelectPaintable__uget_y(this_v), 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawChars_6__hAIIUUI(l_graphics, MultiSelectPaintable__uget_totalCharArray(this_v), 0, jm_getCurrentTotalDigits_0(jm_getPrimitiveLongUtil_0(this_v)), ji((MultiSelectPaintable__uget_textX(this_v) + MultiSelectPaintable__uget_totalWidth(this_v))), MultiSelectPaintable__uget_y(this_v), 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawString_4__hSUII(l_graphics, MultiSelectPaintable__uget_rootNamesString(this_v), MultiSelectPaintable__uget_textX(this_v), MultiSelectPaintable__uget_textLine2Y(this_v), 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_setColor_1__hI(l_graphics, MultiSelectPaintable__uget_backgroundColor(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawRect_4__hIUII(l_graphics, jm_getX_0(this_v), MultiSelectPaintable__uget_y(this_v), jm_getWidth_0(this_v), jm_getHeight_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setColor_1__hI(l_graphics, jm_getColor_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawString_4__hSUUI(l_graphics, MultiSelectPaintable__uget_TOTAL(this_v), MultiSelectPaintable__uget_textX(this_v), MultiSelectPaintable__uget_y(this_v), 0)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawChars_6__hAIIUUI(l_graphics, MultiSelectPaintable__uget_totalCharArray(this_v), 0, jm_getCurrentTotalDigits_0(jm_getPrimitiveLongUtil_0(this_v)), ji((MultiSelectPaintable__uget_textX(this_v) + MultiSelectPaintable__uget_totalWidth(this_v))), MultiSelectPaintable__uget_y(this_v), 0)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawString_4__hSUII(l_graphics, MultiSelectPaintable__uget_rootNamesString(this_v), MultiSelectPaintable__uget_textX(this_v), MultiSelectPaintable__uget_textLine2Y(this_v), 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

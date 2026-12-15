@@ -50,7 +50,7 @@ func ThreedObjResources__init_0 this_v
     ok
     return ThreedObjResources__initFields(this_v)
     return 0
-func ThreedObjResources__new_0
+func ThreedObjResources__new_0 
     this_v = 0
     ThreedObjResources__clinit()
     this_v = jnew(jcid_ThreedObjResources, jsize_ThreedObjResources)
@@ -62,21 +62,21 @@ func ThreedObjResources__new_0
     return 0
 func ThreedObjResources__s_getInstance_0
     ThreedObjResources__clinit()
-    return ThreedObjResources__sget_instance()
+        return ThreedObjResources__sget_instance()
     return 0
     return 0
 func ThreedObjResources__m_get_1__pS this_v, p_resourceName
     l_resourceName = 0
     l_resourceName2 = 0
     l_resourceName = p_resourceName
-    l_resourceName2 = jm_get_1__hS(ThreedObjResources__uget_hashtable(this_v), l_resourceName)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_resourceName2 != 0) != 0)
-        return l_resourceName2
-    ok
-    return l_resourceName
+        l_resourceName2 = jm_get_1__hS(ThreedObjResources__uget_hashtable(this_v), l_resourceName)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_resourceName2 != 0) != 0)
+            return l_resourceName2
+        ok
+        return l_resourceName
     return 0
     return 0
 

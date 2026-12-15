@@ -31,7 +31,7 @@ func NullDisplayable__initFields this_v
     return 0
 func NullDisplayable__s_getInstance_0
     NullDisplayable__clinit()
-    return NullDisplayable__sget_SINGLETON()
+        return NullDisplayable__sget_SINGLETON()
     return 0
     return 0
 func NullDisplayable__init_0 this_v
@@ -42,7 +42,7 @@ func NullDisplayable__init_0 this_v
     NullDisplayable__initFields(this_v)
     return 0
     return 0
-func NullDisplayable__new_0
+func NullDisplayable__new_0 
     this_v = 0
     NullDisplayable__clinit()
     this_v = jnew(jcid_NullDisplayable, jsize_NullDisplayable)
@@ -52,13 +52,13 @@ func NullDisplayable__new_0
     ok
     return this_v
     return 0
-func NullDisplayable__m_paint_1__pO this_v, p_graphics
+func NullDisplayable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_nextRefresh_0(NullDisplayable__uget_baseGameStatistics(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_nextRefresh_0(NullDisplayable__uget_baseGameStatistics(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

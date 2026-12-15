@@ -36,7 +36,7 @@ func SelectAdvancedRTSLayerVisitor__init_1 this_v, p_selectedRTSLayersPlayerGame
         return 0
     ok
     SelectAdvancedRTSLayerVisitor__initFields(this_v)
-    SelectAdvancedRTSLayerVisitor__uset_selectedRTSLayersPlayerGameInput(this_v, l_selectedRTSLayersPlayerGameInput)
+        SelectAdvancedRTSLayerVisitor__uset_selectedRTSLayersPlayerGameInput(this_v, l_selectedRTSLayersPlayerGameInput)
     return 0
     return 0
 func SelectAdvancedRTSLayerVisitor__new_1 p_selectedRTSLayersPlayerGameInput
@@ -49,7 +49,7 @@ func SelectAdvancedRTSLayerVisitor__new_1 p_selectedRTSLayersPlayerGameInput
     ok
     return this_v
     return 0
-func SelectAdvancedRTSLayerVisitor__m_visit_1__pO this_v, p_anyType
+func SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny this_v, p_anyType
     l_anyType = 0
     l_selectedLayer = 0
     l_rtsGameLayer = 0
@@ -58,52 +58,52 @@ func SelectAdvancedRTSLayerVisitor__m_visit_1__pO this_v, p_anyType
     l_currentRTSLayer = 0
     l_unitLayer = 0
     l_index = 0
-    jfirst_N78922 = 0
+    jfirst_N78937 = 0
     l_anyType = p_anyType
-    l_selectedLayer = l_anyType
-    if ((((l_selectedLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()) != 0) and ((jm_getType_0(l_selectedLayer) = BuildingLayer__s_getStaticType_0()) != 0)) != 0)
-        l_rtsGameLayer = l_selectedLayer
-        l_assignWaypointsUtil = AssignWaypointsUtil__s_getInstance_0()
-        if (jexc != 0)
-            return 0
-        ok
-        l_list = jm_getSelectedBasicArrayList_0(SelectAdvancedRTSLayerVisitor__uget_selectedRTSLayersPlayerGameInput(this_v))
-        if (jexc != 0)
-            return 0
-        ok
-        l_currentRTSLayer = 0
-        l_unitLayer = 0
-        l_index = ji((jm_size_0(l_list) - 1))
-        jfirst_N78922 = 1
-        while 1
-            if (not (jfirst_N78922 != 0))
-                l_index = ji((l_index - 1))
-            ok
-            jfirst_N78922 = 0
-            if (not ((l_index >= 0) != 0))
-                exit
-            ok
-            l_currentRTSLayer = jm_get_1__hI(l_list, l_index)
+        l_selectedLayer = l_anyType
+        if ((((l_selectedLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()) != 0) and ((jm_getType_0(l_selectedLayer) = BuildingLayer__s_getStaticType_0()) != 0)) != 0)
+            l_rtsGameLayer = l_selectedLayer
+            l_assignWaypointsUtil = AssignWaypointsUtil__s_getInstance_0()
             if (jexc != 0)
-                exit
+                return 0
             ok
-            if ((jm_getType_0(l_currentRTSLayer) = UnitLayer__s_getStaticType_0()) != 0)
-                l_unitLayer = l_currentRTSLayer
-                jm_setParentLayer_1__hO(l_unitLayer, l_rtsGameLayer)
+            l_list = jm_getSelectedBasicArrayList_0(SelectAdvancedRTSLayerVisitor__uget_selectedRTSLayersPlayerGameInput(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+            l_currentRTSLayer = 0
+            l_unitLayer = 0
+            l_index = ji((jm_size_0(l_list) - 1))
+            jfirst_N78937 = 1
+            while 1
+                if (not (jfirst_N78937 != 0))
+                    l_index = ji((l_index - 1))
+                ok
+                jfirst_N78937 = 0
+                if (not ((l_index >= 0) != 0))
+                    exit
+                ok
+                l_currentRTSLayer = jm_get_1__hI(l_list, l_index)
                 if (jexc != 0)
                     exit
                 ok
-                jm_set_2__hOO(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer)
-                if (jexc != 0)
-                    exit
+                if ((jm_getType_0(l_currentRTSLayer) = UnitLayer__s_getStaticType_0()) != 0)
+                    l_unitLayer = l_currentRTSLayer
+                    jm_setParentLayer_1__hO__xAdvancedRTSGameLayer(l_unitLayer, l_rtsGameLayer)
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer)
+                    if (jexc != 0)
+                        exit
+                    ok
                 ok
+            end
+            if (jexc != 0)
+                return 0
             ok
-        end
-        if (jexc != 0)
-            return 0
         ok
-    ok
-    return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+        return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
     return 0
     return 0
 

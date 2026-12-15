@@ -38,14 +38,14 @@ func DowngradeSound__initFields this_v
     return 0
     return 0
 func DowngradeSound__init_0 this_v
-    CompositeSound__init_1(this_v, jr_str(jr_lit("jls_ba620d3d064255b7")))
-    if (jexc != 0)
-        return 0
-    ok
-    DowngradeSound__initFields(this_v)
+        CompositeSound__init_1(this_v, jr_str(jr_lit("jls_ba620d3d064255b7")))
+        if (jexc != 0)
+            return 0
+        ok
+        DowngradeSound__initFields(this_v)
     return 0
     return 0
-func DowngradeSound__new_0
+func DowngradeSound__new_0 
     this_v = 0
     DowngradeSound__clinit()
     this_v = jnew(jcid_DowngradeSound, jsize_DowngradeSound)
@@ -57,7 +57,7 @@ func DowngradeSound__new_0
     return 0
 func DowngradeSound__s_getInstance_0
     DowngradeSound__clinit()
-    return DowngradeSound__sget_soundInterface()
+        return DowngradeSound__sget_soundInterface()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

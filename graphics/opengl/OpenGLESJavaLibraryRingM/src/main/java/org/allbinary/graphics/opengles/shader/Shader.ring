@@ -47,7 +47,7 @@ func Shader__init_0 this_v
     ok
     return Shader__initFields(this_v)
     return 0
-func Shader__new_0
+func Shader__new_0 
     this_v = 0
     Shader__clinit()
     this_v = jnew(jcid_Shader, jsize_Shader)

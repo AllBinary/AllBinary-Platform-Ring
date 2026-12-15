@@ -31,7 +31,7 @@ func OpenGLTextureFactory__initFields this_v
     return 0
 func OpenGLTextureFactory__s_getInstance_0
     OpenGLTextureFactory__clinit()
-    return OpenGLTextureFactory__sget_instance()
+        return OpenGLTextureFactory__sget_instance()
     return 0
     return 0
 func OpenGLTextureFactory__init_0 this_v
@@ -42,7 +42,7 @@ func OpenGLTextureFactory__init_0 this_v
     OpenGLTextureFactory__initFields(this_v)
     return 0
     return 0
-func OpenGLTextureFactory__new_0
+func OpenGLTextureFactory__new_0 
     this_v = 0
     OpenGLTextureFactory__clinit()
     this_v = jnew(jcid_OpenGLTextureFactory, jsize_OpenGLTextureFactory)
@@ -52,7 +52,7 @@ func OpenGLTextureFactory__new_0
     ok
     return this_v
     return 0
-func OpenGLTextureFactory__m_load_6__pOIIOIZ this_v, p_gl, p_target, p_level, p_image, p_border, p_flip
+func OpenGLTextureFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean this_v, p_gl, p_target, p_level, p_image, p_border, p_flip
     l_gl = 0
     l_target = 0
     l_level = 0
@@ -65,10 +65,10 @@ func OpenGLTextureFactory__m_load_6__pOIIOIZ this_v, p_gl, p_target, p_level, p_
     l_image = p_image
     l_border = p_border
     l_flip = p_flip
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

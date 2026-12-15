@@ -44,14 +44,14 @@ func RaceTrackPickupLayer__initFields this_v
     return 0
     return 0
 func RaceTrackPickupLayer__init_0 this_v
-    PickupLayer__init_7(this_v, RaceTrackPickupLayer__uget_NAME(this_v), RemoteInfo__sget_REMOTE_INFO(), 0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(), jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), TileLayerPositionIntoViewPosition__new_0())
-    if (jexc != 0)
-        return 0
-    ok
-    RaceTrackPickupLayer__initFields(this_v)
+        PickupLayer__init_7(this_v, RaceTrackPickupLayer__uget_NAME(this_v), RemoteInfo__sget_REMOTE_INFO(), 0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(), jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), TileLayerPositionIntoViewPosition__new_0())
+        if (jexc != 0)
+            return 0
+        ok
+        RaceTrackPickupLayer__initFields(this_v)
     return 0
     return 0
-func RaceTrackPickupLayer__new_0
+func RaceTrackPickupLayer__new_0 
     this_v = 0
     RaceTrackPickupLayer__clinit()
     this_v = jnew(jcid_RaceTrackPickupLayer, jsize_RaceTrackPickupLayer)
@@ -61,37 +61,37 @@ func RaceTrackPickupLayer__new_0
     ok
     return this_v
     return 0
-func RaceTrackPickupLayer__m_setTiledLayer_1__pO this_v, p_tiledLayer
+func RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer this_v, p_tiledLayer
     l_tiledLayer = 0
     l_viewPosition = 0
     l_tiledLayer = p_tiledLayer
-    l_viewPosition = jm_getViewPosition_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setTiledLayer_1__hO(l_viewPosition, l_tiledLayer)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addListener_1__hO(RaceTrackPickupLayer__uget_viewPositionEventHandler(this_v), this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        l_viewPosition = jm_getViewPosition_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition, l_tiledLayer)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addListener_1__hO__xAllBinaryLayer(RaceTrackPickupLayer__uget_viewPositionEventHandler(this_v), this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func RaceTrackPickupLayer__m_setDestroyed_1__pZ this_v, p_destroyed
     l_destroyed = 0
     l_destroyed = p_destroyed
-    PickupLayer__m_setDestroyed_1__hZ(this_v, l_destroyed)
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isDestroyed_0(this_v) != 0)
-        jm_removeListener_1__hO(RaceTrackPickupLayer__uget_viewPositionEventHandler(this_v), this_v)
+        PickupLayer__m_setDestroyed_1__hZ(this_v, l_destroyed)
         if (jexc != 0)
             return 0
         ok
-    ok
+        if (jm_isDestroyed_0(this_v) != 0)
+            jm_removeListener_1__hO(RaceTrackPickupLayer__uget_viewPositionEventHandler(this_v), this_v)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

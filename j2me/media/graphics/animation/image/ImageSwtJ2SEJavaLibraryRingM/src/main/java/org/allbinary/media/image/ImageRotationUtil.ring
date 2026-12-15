@@ -49,7 +49,7 @@ func ImageRotationUtil__initFields this_v
     return 0
 func ImageRotationUtil__s_getInstance_0
     ImageRotationUtil__clinit()
-    return ImageRotationUtil__sget_instance()
+        return ImageRotationUtil__sget_instance()
     return 0
     return 0
 func ImageRotationUtil__init_0 this_v
@@ -60,7 +60,7 @@ func ImageRotationUtil__init_0 this_v
     ImageRotationUtil__initFields(this_v)
     return 0
     return 0
-func ImageRotationUtil__new_0
+func ImageRotationUtil__new_0 
     this_v = 0
     ImageRotationUtil__clinit()
     this_v = jnew(jcid_ImageRotationUtil, jsize_ImageRotationUtil)
@@ -70,7 +70,7 @@ func ImageRotationUtil__new_0
     ok
     return this_v
     return 0
-func ImageRotationUtil__m_rotateImage_3__pOOI this_v, p_originalImage, p_image, p_totalAngle
+func ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int this_v, p_originalImage, p_image, p_totalAngle
     l_originalImage = 0
     l_image = 0
     l_totalAngle = 0
@@ -83,56 +83,56 @@ func ImageRotationUtil__m_rotateImage_3__pOOI this_v, p_originalImage, p_image, 
     l_originalImage = p_originalImage
     l_image = p_image
     l_totalAngle = p_totalAngle
-    l_originalImage2 = l_originalImage
-    if (jm_isFeature_1__hU(ImageRotationUtil__uget_features(this_v), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0)
-        if ((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()) != 0)
-            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+        l_originalImage2 = l_originalImage
+        if (jm_isFeature_1__hU(ImageRotationUtil__uget_features(this_v), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0)
+            if ((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()) != 0)
+                l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
+                if (jexc != 0)
+                    return 0
+                ok
+                jsetf_angle(jgetf_openGLESImageProperties(l_openGLESImage), l_totalAngle)
+                return 0
+            else
+                PreLogUtil__s_put_3__hSOS(jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_4832bb2fe9bcde73")), jr_strOf(l_image)), jr_str(jr_lit("jls_ca6451ae0fd4fbb2"))), jr_strOfLong(jm_getType_0(l_image))), this_v, jr_str(jr_lit("jls_6f8419cba30b520d")))
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
+        ok
+        l_originalSwtImage = (jm_getImage_0(l_originalImage2))
+        if (jexc != 0)
+            return 0
+        ok
+        l_gc = 0
+        l_copySwtImage = 0
+        if (jm_isMutable_0(l_image) != 0)
+            l_swtImage = l_image
+            l_copySwtImage = jm_getImage_0(l_swtImage)
             if (jexc != 0)
                 return 0
             ok
-            jsetf_angle(jgetf_openGLESImageProperties(l_openGLESImage), l_totalAngle)
-            return 0
+            l_gc = jm_getGc_0(l_swtImage)
+            if (jexc != 0)
+                return 0
+            ok
+            jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this_v), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
+            if (jexc != 0)
+                return 0
+            ok
         else
-            PreLogUtil__s_put_3__hSOS(jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_4832bb2fe9bcde73")), jr_strOf(l_image)), jr_str(jr_lit("jls_ca6451ae0fd4fbb2"))), jr_strOfLong(jm_getType_0(l_image))), this_v, jr_str(jr_lit("jls_6f8419cba30b520d")))
+            PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit("jls_d7e2dea8601c1bb7")), jm_toString_0(l_image)), this_v, jr_str(jr_lit("jls_6f8419cba30b520d")))
             if (jexc != 0)
                 return 0
             ok
         ok
-    ok
-    l_originalSwtImage = (jm_getImage_0(l_originalImage2))
-    if (jexc != 0)
-        return 0
-    ok
-    l_gc = 0
-    l_copySwtImage = 0
-    if (jm_isMutable_0(l_image) != 0)
-        l_swtImage = l_image
-        l_copySwtImage = jm_getImage_0(l_swtImage)
-        if (jexc != 0)
-            return 0
-        ok
-        l_gc = jm_getGc_0(l_swtImage)
-        if (jexc != 0)
-            return 0
-        ok
-        jm_rotateImage_4__hOOOI(ImageRotationUtil__uget_imageSwtRotationUtil(this_v), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
-        if (jexc != 0)
-            return 0
-        ok
-    else
-        PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit("jls_d7e2dea8601c1bb7")), jm_toString_0(l_image)), this_v, jr_str(jr_lit("jls_6f8419cba30b520d")))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
     return 0
     return 0
-func ImageRotationUtil__m_createRotatedImage_2__pOI this_v, p_originalImage, p_rotationInDegrees
+func ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int this_v, p_originalImage, p_rotationInDegrees
     l_originalImage = 0
     l_rotationInDegrees = 0
     l_originalImage = p_originalImage
     l_rotationInDegrees = p_rotationInDegrees
-    return l_originalImage
+        return l_originalImage
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

@@ -27,7 +27,7 @@ func BasicGeographicMapExtractedPathCacheFactory__initFields this_v
     return 0
 func BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0
     BasicGeographicMapExtractedPathCacheFactory__clinit()
-    return BasicGeographicMapExtractedPathCacheFactory__sget_instance()
+        return BasicGeographicMapExtractedPathCacheFactory__sget_instance()
     return 0
     return 0
 func BasicGeographicMapExtractedPathCacheFactory__init_0 this_v
@@ -38,7 +38,7 @@ func BasicGeographicMapExtractedPathCacheFactory__init_0 this_v
     BasicGeographicMapExtractedPathCacheFactory__initFields(this_v)
     return 0
     return 0
-func BasicGeographicMapExtractedPathCacheFactory__new_0
+func BasicGeographicMapExtractedPathCacheFactory__new_0 
     this_v = 0
     BasicGeographicMapExtractedPathCacheFactory__clinit()
     this_v = jnew(jcid_BasicGeographicMapExtractedPathCacheFactory, jsize_BasicGeographicMapExtractedPathCacheFactory)
@@ -55,49 +55,49 @@ func BasicGeographicMapExtractedPathCacheFactory__m_init_2__pII this_v, p_maxCon
     jfirst_N66590 = 0
     l_maxConcurrentPaths = p_maxConcurrentPaths
     l_maxPaths = p_maxPaths
-    if ((l_maxConcurrentPaths != BasicGeographicMapExtractedPathCacheFactory__uget_maxConcurrentPaths(this_v)) != 0)
-        l_index = l_maxConcurrentPaths
-        jfirst_N66590 = 1
-        while 1
-            if (not (jfirst_N66590 != 0))
-                l_index = ji((l_index - 1))
-            ok
-            jfirst_N66590 = 0
-            if (not ((l_index >= BasicGeographicMapExtractedPathCacheFactory__uget_maxConcurrentPaths(this_v)) != 0))
-                exit
-            ok
-            jm_add_1__hO(BasicGeographicMapExtractedPathCacheFactory__uget_list(this_v), BasicArrayListS__new_1(l_maxPaths))
+        if ((l_maxConcurrentPaths != BasicGeographicMapExtractedPathCacheFactory__uget_maxConcurrentPaths(this_v)) != 0)
+            l_index = l_maxConcurrentPaths
+            jfirst_N66590 = 1
+            while 1
+                if (not (jfirst_N66590 != 0))
+                    l_index = ji((l_index - 1))
+                ok
+                jfirst_N66590 = 0
+                if (not ((l_index >= BasicGeographicMapExtractedPathCacheFactory__uget_maxConcurrentPaths(this_v)) != 0))
+                    exit
+                ok
+                jm_add_1__hO__xBasicArrayListS(BasicGeographicMapExtractedPathCacheFactory__uget_list(this_v), BasicArrayListS__new_1(l_maxPaths))
+                if (jexc != 0)
+                    exit
+                ok
+            end
             if (jexc != 0)
-                exit
+                return 0
             ok
-        end
-        if (jexc != 0)
-            return 0
+            BasicGeographicMapExtractedPathCacheFactory__uset_maxConcurrentPaths(this_v, l_maxConcurrentPaths)
         ok
-        BasicGeographicMapExtractedPathCacheFactory__uset_maxConcurrentPaths(this_v, l_maxConcurrentPaths)
-    ok
-    BasicGeographicMapExtractedPathCacheFactory__uset_maxPaths(this_v, l_maxPaths)
+        BasicGeographicMapExtractedPathCacheFactory__uset_maxPaths(this_v, l_maxPaths)
     return 0
     return 0
 func BasicGeographicMapExtractedPathCacheFactory__m_getPath_0 this_v
-    if ((jm_size_0(BasicGeographicMapExtractedPathCacheFactory__uget_list(this_v)) > 0) != 0)
-        return jm_removeAt_1__hI(BasicGeographicMapExtractedPathCacheFactory__uget_list(this_v), 0)
-    else
-        return BasicArrayListS__new_1(BasicGeographicMapExtractedPathCacheFactory__uget_maxPaths(this_v))
-    ok
+        if ((jm_size_0(BasicGeographicMapExtractedPathCacheFactory__uget_list(this_v)) > 0) != 0)
+            return jm_removeAt_1__hI(BasicGeographicMapExtractedPathCacheFactory__uget_list(this_v), 0)
+        else
+            return BasicArrayListS__new_1(BasicGeographicMapExtractedPathCacheFactory__uget_maxPaths(this_v))
+        ok
     return 0
     return 0
-func BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO this_v, p_list
+func BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO__xBasicArrayList this_v, p_list
     l_list = 0
     l_list = p_list
-    jm_clear_0(l_list)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_1__hO(BasicGeographicMapExtractedPathCacheFactory__uget_list(this_v), l_list)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_clear_0(l_list)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathCacheFactory__uget_list(this_v), l_list)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

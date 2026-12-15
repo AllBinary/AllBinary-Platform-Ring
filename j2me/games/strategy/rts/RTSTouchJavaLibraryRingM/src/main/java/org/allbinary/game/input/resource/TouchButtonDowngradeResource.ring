@@ -40,18 +40,18 @@ func TouchButtonDowngradeResource__initFields this_v
     return 0
 func TouchButtonDowngradeResource__s_getInstance_0
     TouchButtonDowngradeResource__clinit()
-    return TouchButtonDowngradeResource__sget_instance()
+        return TouchButtonDowngradeResource__sget_instance()
     return 0
     return 0
 func TouchButtonDowngradeResource__init_0 this_v
-    TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_07c5e16268b40af6")), jr_str(jr_lit("jls_984f1ad70884355c")))
-    if (jexc != 0)
-        return 0
-    ok
-    TouchButtonDowngradeResource__initFields(this_v)
+        TouchButtonResource__init_2(this_v, jr_str(jr_lit("jls_07c5e16268b40af6")), jr_str(jr_lit("jls_984f1ad70884355c")))
+        if (jexc != 0)
+            return 0
+        ok
+        TouchButtonDowngradeResource__initFields(this_v)
     return 0
     return 0
-func TouchButtonDowngradeResource__new_0
+func TouchButtonDowngradeResource__new_0 
     this_v = 0
     TouchButtonDowngradeResource__clinit()
     this_v = jnew(jcid_TouchButtonDowngradeResource, jsize_TouchButtonDowngradeResource)

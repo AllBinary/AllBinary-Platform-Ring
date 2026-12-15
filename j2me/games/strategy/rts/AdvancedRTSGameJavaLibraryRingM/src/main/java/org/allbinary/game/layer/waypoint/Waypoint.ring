@@ -49,12 +49,12 @@ func Waypoint__init_2 this_v, p_ownerLayer, p_sound
     l_sound = 0
     l_ownerLayer = p_ownerLayer
     l_sound = p_sound
-    WaypointBase__init_1(this_v, l_sound)
-    if (jexc != 0)
-        return 0
-    ok
-    Waypoint__initFields(this_v)
-    Waypoint__uset_ownerLayer(this_v, l_ownerLayer)
+        WaypointBase__init_1(this_v, l_sound)
+        if (jexc != 0)
+            return 0
+        ok
+        Waypoint__initFields(this_v)
+        Waypoint__uset_ownerLayer(this_v, l_ownerLayer)
     return 0
     return 0
 func Waypoint__new_2 p_ownerLayer, p_sound
@@ -67,151 +67,151 @@ func Waypoint__new_2 p_ownerLayer, p_sound
     ok
     return this_v
     return 0
-func Waypoint__m_setAllBinaryGameLayerManager_1__pO this_v, p_allBinaryGameLayerManager
+func Waypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager this_v, p_allBinaryGameLayerManager
     l_allBinaryGameLayerManager = 0
     l_geographicMapCompositeInterface = 0
     l_geographicMapInterface = 0
     l_tiledLayer = 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-    WaypointBase__m_setAllBinaryGameLayerManager_1__hO(this_v, l_allBinaryGameLayerManager)
-    if (jexc != 0)
-        return 0
-    ok
-    l_geographicMapCompositeInterface = l_allBinaryGameLayerManager
-    l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
-    if (jexc != 0)
-        return 0
-    ok
-    l_tiledLayer = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((Waypoint__uget_paths(this_v) != jgetf_NULL_ARRAY_OF_ARRAY(Waypoint__uget_basicArrayListUtil(this_v))) != 0)
-        jthrow(RuntimeException__new_0())
+        WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this_v, l_allBinaryGameLayerManager)
         if (jexc != 0)
             return 0
         ok
-    ok
-    Waypoint__uset_endList(this_v, jm_getEndGeographicMapCellPositionList_0(Waypoint__uget_ownerLayer(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    Waypoint__uset_paths(this_v, jr_newArray2(jm_getColumns_0(l_tiledLayer), jm_getRows_0(l_tiledLayer)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_clearPaths_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        l_geographicMapCompositeInterface = l_allBinaryGameLayerManager
+        l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
+        if (jexc != 0)
+            return 0
+        ok
+        l_tiledLayer = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((Waypoint__uget_paths(this_v) != jgetf_NULL_ARRAY_OF_ARRAY(Waypoint__uget_basicArrayListUtil(this_v))) != 0)
+            jthrow(RuntimeException__new_0())
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        Waypoint__uset_endList(this_v, jm_getEndGeographicMapCellPositionList_0(Waypoint__uget_ownerLayer(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        Waypoint__uset_paths(this_v, jr_newArray2(jm_getColumns_0(l_tiledLayer), jm_getRows_0(l_tiledLayer)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_clearPaths_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func Waypoint__m_releaseCachedPaths_0 this_v
     l_columnIndex = 0
-    jfirst_N80662 = 0
+    jfirst_N80677 = 0
     l_rowIndex = 0
-    jfirst_N80670 = 0
+    jfirst_N80685 = 0
     l_pathsList = 0
-    l_columnIndex = jr_alen(Waypoint__uget_paths(this_v))
-    jfirst_N80662 = 1
-    while 1
-        jfirst_N80662 = 0
-        l_columnIndex = ji(l_columnIndex - 1)
-        if (not ((l_columnIndex >= 0) != 0))
-            exit
-        ok
-        l_rowIndex = jr_alen(Waypoint__uget_paths(this_v))
-        jfirst_N80670 = 1
+        l_columnIndex = jr_alen(Waypoint__uget_paths(this_v))
+        jfirst_N80677 = 1
         while 1
-            jfirst_N80670 = 0
-            l_rowIndex = ji(l_rowIndex - 1)
-            if (not ((l_rowIndex >= 0) != 0))
+            jfirst_N80677 = 0
+            l_columnIndex = ji(l_columnIndex - 1)
+            if (not ((l_columnIndex >= 0) != 0))
                 exit
             ok
-            l_pathsList = jr_aget(jr_aget(Waypoint__uget_paths(this_v), l_columnIndex), l_rowIndex)
-            if (jexc != 0)
-                exit
-            ok
-            if ((l_pathsList != jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this_v))) != 0)
-                jm_release_1__hO(BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0(), l_pathsList)
+            l_rowIndex = jr_alen(Waypoint__uget_paths(this_v))
+            jfirst_N80685 = 1
+            while 1
+                jfirst_N80685 = 0
+                l_rowIndex = ji(l_rowIndex - 1)
+                if (not ((l_rowIndex >= 0) != 0))
+                    exit
+                ok
+                l_pathsList = jr_aget(jr_aget(Waypoint__uget_paths(this_v), l_columnIndex), l_rowIndex)
                 if (jexc != 0)
                     exit
                 ok
-            ok
-        end
-        if (jexc != 0)
-            exit
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func Waypoint__m_getPathsListFromCacheOnly_1__pO this_v, p_geographicMapCellPosition
-    l_geographicMapCellPosition = 0
-    l_geographicMapCellPosition = p_geographicMapCellPosition
-    return jr_aget(jr_aget(Waypoint__uget_paths(this_v), jm_getColumn_0(l_geographicMapCellPosition)), jm_getRow_0(l_geographicMapCellPosition))
-    return 0
-    return 0
-func Waypoint__m_getPathsListRunnable_1__pO this_v, p_geographicMapCellPosition
-    l_geographicMapCellPosition = 0
-    l_pathsList = 0
-    l_geographicMapCellPosition = p_geographicMapCellPosition
-    l_pathsList = jr_aget(jr_aget(Waypoint__uget_paths(this_v), jm_getColumn_0(l_geographicMapCellPosition)), jm_getRow_0(l_geographicMapCellPosition))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_pathsList = jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this_v))) != 0)
-        l_pathsList = jm_createPaths_1__hO(this_v, l_geographicMapCellPosition)
-        if (jexc != 0)
-            return 0
-        ok
-        jr_aset(jr_aget(Waypoint__uget_paths(this_v), jm_getColumn_0(l_geographicMapCellPosition)), jm_getRow_0(l_geographicMapCellPosition), l_pathsList)
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    return l_pathsList
-    return 0
-    return 0
-func Waypoint__m_getEndGeographicMapCellPosition_1__pO this_v, p_startGeographicMapCellPosition
-    l_startGeographicMapCellPosition = 0
-    l_endGeographicMapCellPosition = 0
-    l_index = 0
-    jfirst_N81540 = 0
-    l_startGeographicMapCellPosition = p_startGeographicMapCellPosition
-    l_endGeographicMapCellPosition = jm_getRandom_1__hO(Waypoint__uget_basicArrayListUtil(this_v), Waypoint__uget_endList(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_startGeographicMapCellPosition = l_endGeographicMapCellPosition) != 0)
-        l_index = ji((jm_size_0(Waypoint__uget_endList(this_v)) - 1))
-        jfirst_N81540 = 1
-        while 1
-            if (not (jfirst_N81540 != 0))
-                l_index = ji((l_index - 1))
-            ok
-            jfirst_N81540 = 0
-            if (not ((l_index >= 0) != 0))
-                exit
-            ok
-            l_endGeographicMapCellPosition = jm_get_1__hI(Waypoint__uget_endList(this_v), l_index)
+                if ((l_pathsList != jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this_v))) != 0)
+                    jm_release_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0(), l_pathsList)
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+            end
             if (jexc != 0)
                 exit
             ok
-            if ((l_startGeographicMapCellPosition != l_endGeographicMapCellPosition) != 0)
-                exit
-            ok
         end
         if (jexc != 0)
             return 0
         ok
-    ok
-    return l_endGeographicMapCellPosition
     return 0
     return 0
-func Waypoint__m_createPaths_1__pO this_v, p_startGeographicMapCellPosition
+func Waypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition this_v, p_geographicMapCellPosition
+    l_geographicMapCellPosition = 0
+    l_geographicMapCellPosition = p_geographicMapCellPosition
+        return jr_aget(jr_aget(Waypoint__uget_paths(this_v), jm_getColumn_0(l_geographicMapCellPosition)), jm_getRow_0(l_geographicMapCellPosition))
+    return 0
+    return 0
+func Waypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition this_v, p_geographicMapCellPosition
+    l_geographicMapCellPosition = 0
+    l_pathsList = 0
+    l_geographicMapCellPosition = p_geographicMapCellPosition
+        l_pathsList = jr_aget(jr_aget(Waypoint__uget_paths(this_v), jm_getColumn_0(l_geographicMapCellPosition)), jm_getRow_0(l_geographicMapCellPosition))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_pathsList = jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this_v))) != 0)
+            l_pathsList = jm_createPaths_1__hO__xGeographicMapCellPosition(this_v, l_geographicMapCellPosition)
+            if (jexc != 0)
+                return 0
+            ok
+            jr_aset(jr_aget(Waypoint__uget_paths(this_v), jm_getColumn_0(l_geographicMapCellPosition)), jm_getRow_0(l_geographicMapCellPosition), l_pathsList)
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        return l_pathsList
+    return 0
+    return 0
+func Waypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition this_v, p_startGeographicMapCellPosition
+    l_startGeographicMapCellPosition = 0
+    l_endGeographicMapCellPosition = 0
+    l_index = 0
+    jfirst_N81555 = 0
+    l_startGeographicMapCellPosition = p_startGeographicMapCellPosition
+        l_endGeographicMapCellPosition = jm_getRandom_1__hO(Waypoint__uget_basicArrayListUtil(this_v), Waypoint__uget_endList(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_startGeographicMapCellPosition = l_endGeographicMapCellPosition) != 0)
+            l_index = ji((jm_size_0(Waypoint__uget_endList(this_v)) - 1))
+            jfirst_N81555 = 1
+            while 1
+                if (not (jfirst_N81555 != 0))
+                    l_index = ji((l_index - 1))
+                ok
+                jfirst_N81555 = 0
+                if (not ((l_index >= 0) != 0))
+                    exit
+                ok
+                l_endGeographicMapCellPosition = jm_get_1__hI(Waypoint__uget_endList(this_v), l_index)
+                if (jexc != 0)
+                    exit
+                ok
+                if ((l_startGeographicMapCellPosition != l_endGeographicMapCellPosition) != 0)
+                    exit
+                ok
+            end
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        return l_endGeographicMapCellPosition
+    return 0
+    return 0
+func Waypoint__m_createPaths_1__pO__xGeographicMapCellPosition this_v, p_startGeographicMapCellPosition
     l_startGeographicMapCellPosition = 0
     l_endGeographicMapCellPosition = 0
     l_geographicMapCompositeInterface = 0
@@ -223,181 +223,181 @@ func Waypoint__m_createPaths_1__pO this_v, p_startGeographicMapCellPosition
     l_pathFindingInfo = 0
     l_list = 0
     l_startGeographicMapCellPosition = p_startGeographicMapCellPosition
-    if ((jm_size_0(Waypoint__uget_endList(this_v)) = 0) != 0)
-        return jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this_v))
-    ok
-    l_endGeographicMapCellPosition = jm_getEndGeographicMapCellPosition_1__hO(this_v, l_startGeographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_endGeographicMapCellPosition = 0) != 0)
-        return jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this_v))
-    ok
-    if ((l_startGeographicMapCellPosition = l_endGeographicMapCellPosition) != 0)
-        if (jm_shouldHandleStartSameAsEnd_0(Waypoint__uget_ownerLayer(this_v)) != 0)
+        if ((jm_size_0(Waypoint__uget_endList(this_v)) = 0) != 0)
             return jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this_v))
-        else
-            jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_f63c0ef27ae7530d")), jr_strOfLong(jm_size_0(Waypoint__uget_endList(this_v))))))
+        ok
+        l_endGeographicMapCellPosition = jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(this_v, l_startGeographicMapCellPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_endGeographicMapCellPosition = 0) != 0)
+            return jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this_v))
+        ok
+        if ((l_startGeographicMapCellPosition = l_endGeographicMapCellPosition) != 0)
+            if (jm_shouldHandleStartSameAsEnd_0(Waypoint__uget_ownerLayer(this_v)) != 0)
+                return jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this_v))
+            else
+                jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_f63c0ef27ae7530d")), jr_strOfLong(jm_size_0(Waypoint__uget_endList(this_v))))))
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
+        ok
+        l_geographicMapCompositeInterface = Waypoint__uget_allBinaryGameLayerManagerP(this_v)
+        l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
+        if (jexc != 0)
+            return 0
+        ok
+        l_raceTrackGeographicMap = l_geographicMapInterface
+        l_raceTrackGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(l_raceTrackGeographicMap)
+        if (jexc != 0)
+            return 0
+        ok
+        l_customMapGenerator = jm_getCustomMapGenerator_0(l_raceTrackGeographicMap)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_copyMapIntoCustomMap_0(l_customMapGenerator)
+        if (jexc != 0)
+            return 0
+        ok
+        l_customMapArray = jm_getCustomMapArray_0(l_customMapGenerator)
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(jr_aget(l_customMapArray, jm_getRow_0(l_startGeographicMapCellPosition)), jm_getColumn_0(l_startGeographicMapCellPosition), jm_getStartType_0(l_raceTrackGeographicMapCellTypeFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        jr_aset(jr_aget(l_customMapArray, jm_getRow_0(l_endGeographicMapCellPosition)), jm_getColumn_0(l_endGeographicMapCellPosition), jm_getEndType_0(l_raceTrackGeographicMapCellTypeFactory))
+        if (jexc != 0)
+            return 0
+        ok
+        l_pathFindingInfo = jm_getInstancePathFindingInfo_2__hOA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray)
+        if (jexc != 0)
+            return 0
+        ok
+        l_list = jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((jm_size_0(l_list) < 1) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_68f9016931c132b1"))))
             if (jexc != 0)
                 return 0
             ok
         ok
-    ok
-    l_geographicMapCompositeInterface = Waypoint__uget_allBinaryGameLayerManagerP(this_v)
-    l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
-    if (jexc != 0)
-        return 0
-    ok
-    l_raceTrackGeographicMap = l_geographicMapInterface
-    l_raceTrackGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(l_raceTrackGeographicMap)
-    if (jexc != 0)
-        return 0
-    ok
-    l_customMapGenerator = jm_getCustomMapGenerator_0(l_raceTrackGeographicMap)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_copyMapIntoCustomMap_0(l_customMapGenerator)
-    if (jexc != 0)
-        return 0
-    ok
-    l_customMapArray = jm_getCustomMapArray_0(l_customMapGenerator)
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(jr_aget(l_customMapArray, jm_getRow_0(l_startGeographicMapCellPosition)), jm_getColumn_0(l_startGeographicMapCellPosition), jm_getStartType_0(l_raceTrackGeographicMapCellTypeFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    jr_aset(jr_aget(l_customMapArray, jm_getRow_0(l_endGeographicMapCellPosition)), jm_getColumn_0(l_endGeographicMapCellPosition), jm_getEndType_0(l_raceTrackGeographicMapCellTypeFactory))
-    if (jexc != 0)
-        return 0
-    ok
-    l_pathFindingInfo = jm_getInstancePathFindingInfo_2__hOA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray)
-    if (jexc != 0)
-        return 0
-    ok
-    l_list = jm_getInstanceNoCache_3__hOOI(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_size_0(l_list) < 1) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_68f9016931c132b1"))))
+        return l_list
+    return 0
+    return 0
+func Waypoint__m_onEvent_1__pO__xAllBinaryEventObject this_v, p_eventObject
+    l_eventObject = 0
+    l_eventObject = p_eventObject
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
         if (jexc != 0)
             return 0
         ok
-    ok
-    return l_list
     return 0
     return 0
-func Waypoint__m_onEvent_1__pO this_v, p_eventObject
-    l_eventObject = 0
-    l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    return 0
-    return 0
-func Waypoint__m_onBuildingEvent_1__pO this_v, p_event
+func Waypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent this_v, p_event
     l_event = 0
     l_event = p_event
-    jm_clearPaths_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_clearPaths_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func Waypoint__m_clearPaths_0 this_v
     l_columnIndex = 0
-    jfirst_N83161 = 0
+    jfirst_N83176 = 0
     l_rowIndex = 0
-    jfirst_N83169 = 0
-    l_columnIndex = jr_alen(Waypoint__uget_paths(this_v))
-    jfirst_N83161 = 1
-    while 1
-        jfirst_N83161 = 0
-        l_columnIndex = ji(l_columnIndex - 1)
-        if (not ((l_columnIndex >= 0) != 0))
-            exit
-        ok
-        l_rowIndex = jr_alen(Waypoint__uget_paths(this_v))
-        jfirst_N83169 = 1
+    jfirst_N83184 = 0
+        l_columnIndex = jr_alen(Waypoint__uget_paths(this_v))
+        jfirst_N83176 = 1
         while 1
-            jfirst_N83169 = 0
-            l_rowIndex = ji(l_rowIndex - 1)
-            if (not ((l_rowIndex >= 0) != 0))
+            jfirst_N83176 = 0
+            l_columnIndex = ji(l_columnIndex - 1)
+            if (not ((l_columnIndex >= 0) != 0))
                 exit
             ok
-            jr_aset(jr_aget(Waypoint__uget_paths(this_v), l_columnIndex), l_rowIndex, jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this_v)))
+            l_rowIndex = jr_alen(Waypoint__uget_paths(this_v))
+            jfirst_N83184 = 1
+            while 1
+                jfirst_N83184 = 0
+                l_rowIndex = ji(l_rowIndex - 1)
+                if (not ((l_rowIndex >= 0) != 0))
+                    exit
+                ok
+                jr_aset(jr_aget(Waypoint__uget_paths(this_v), l_columnIndex), l_rowIndex, jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this_v)))
+                if (jexc != 0)
+                    exit
+                ok
+            end
             if (jexc != 0)
                 exit
             ok
         end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func Waypoint__m_reset_0 this_v
-    jm_clear_0(jm_getConnectedWaypointList_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_releaseCachedPaths_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_clear_0(jm_getConnectedWaypointList_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_releaseCachedPaths_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func Waypoint__m_visit_1__pO this_v, p_unitLayer
+func Waypoint__m_visit_1__pO__xPathFindingLayerInterface this_v, p_unitLayer
     l_unitLayer = 0
     l_size = 0
     l_unitWaypointBehavior = 0
     l_rtsLayer = 0
     l_unitLayer = p_unitLayer
-    if ((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) != jr_aget(jm_getGroupInterface_0(Waypoint__uget_ownerLayer(this_v)), 0)) != 0)
-        return 0
-    ok
-    l_size = jm_size_0(jm_getConnectedWaypointList_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_size > 0) != 0)
-        l_unitWaypointBehavior = jm_getWaypointBehavior_0(l_unitLayer)
+        if ((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) != jr_aget(jm_getGroupInterface_0(Waypoint__uget_ownerLayer(this_v)), 0)) != 0)
+            return 0
+        ok
+        l_size = jm_size_0(jm_getConnectedWaypointList_0(this_v))
         if (jexc != 0)
             return 0
         ok
-        while ((jm_size_0(jm_getConnectedWaypointList_0(this_v)) > 0) != 0)
-            l_rtsLayer = jm_get_1__hI(jm_getConnectedWaypointList_0(this_v), 0)
+        if ((l_size > 0) != 0)
+            l_unitWaypointBehavior = jm_getWaypointBehavior_0(l_unitLayer)
             if (jexc != 0)
-                exit
+                return 0
             ok
-            if (jm_isDestroyed_0(l_rtsLayer) != 0)
-                jm_remove_1__hO(jm_getConnectedWaypointList_0(this_v), l_rtsLayer)
+            while ((jm_size_0(jm_getConnectedWaypointList_0(this_v)) > 0) != 0)
+                l_rtsLayer = jm_get_1__hI(jm_getConnectedWaypointList_0(this_v), 0)
                 if (jexc != 0)
                     exit
                 ok
-            else
-                jm_handleCost_1__hO(l_unitLayer, Waypoint__uget_ownerLayer(this_v))
-                if (jexc != 0)
+                if (jm_isDestroyed_0(l_rtsLayer) != 0)
+                    jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(this_v), l_rtsLayer)
+                    if (jexc != 0)
+                        exit
+                    ok
+                else
+                    jm_handleCost_1__hO(l_unitLayer, Waypoint__uget_ownerLayer(this_v))
+                    if (jexc != 0)
+                        exit
+                    ok
+                    jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(l_unitWaypointBehavior, 0, l_rtsLayer)
+                    if (jexc != 0)
+                        exit
+                    ok
                     exit
                 ok
-                jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer)
-                if (jexc != 0)
-                    exit
-                ok
-                exit
+            end
+            if (jexc != 0)
+                return 0
             ok
-        end
-        if (jexc != 0)
-            return 0
         ok
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

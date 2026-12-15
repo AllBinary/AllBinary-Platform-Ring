@@ -55,9 +55,9 @@ func PathFindingInfo__init_3 this_v, p_pathFindingNodeCostInfoFactoryInterface, 
         return 0
     ok
     PathFindingInfo__initFields(this_v)
-    PathFindingInfo__uset_pathFindingNodeCostInfoFactoryInterface(this_v, l_pathFindingNodeCostInfoFactoryInterface)
-    PathFindingInfo__uset_startPathFindingNodeList(this_v, l_startPathFindingNodeList)
-    PathFindingInfo__uset_endPathFindingNodeList(this_v, l_endPathFindingNodeList)
+        PathFindingInfo__uset_pathFindingNodeCostInfoFactoryInterface(this_v, l_pathFindingNodeCostInfoFactoryInterface)
+        PathFindingInfo__uset_startPathFindingNodeList(this_v, l_startPathFindingNodeList)
+        PathFindingInfo__uset_endPathFindingNodeList(this_v, l_endPathFindingNodeList)
     return 0
     return 0
 func PathFindingInfo__new_3 p_pathFindingNodeCostInfoFactoryInterface, p_startPathFindingNodeList, p_endPathFindingNodeList
@@ -71,43 +71,43 @@ func PathFindingInfo__new_3 p_pathFindingNodeCostInfoFactoryInterface, p_startPa
     return this_v
     return 0
 func PathFindingInfo__m_getStartPathFindingNodeList_0 this_v
-    return PathFindingInfo__uget_startPathFindingNodeList(this_v)
+        return PathFindingInfo__uget_startPathFindingNodeList(this_v)
     return 0
     return 0
 func PathFindingInfo__m_getEndPathFindingNodeList_0 this_v
-    return PathFindingInfo__uget_endPathFindingNodeList(this_v)
+        return PathFindingInfo__uget_endPathFindingNodeList(this_v)
     return 0
     return 0
 func PathFindingInfo__m_getPathFinder_0 this_v
-    return PathFindingInfo__uget_pathFinder(this_v)
+        return PathFindingInfo__uget_pathFinder(this_v)
     return 0
     return 0
-func PathFindingInfo__m_addStartPathFindingNode_1__pO this_v, p_startPathFindingNode
+func PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode this_v, p_startPathFindingNode
     l_startPathFindingNode = 0
     l_startPathFindingNode = p_startPathFindingNode
-    jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(this_v), l_startPathFindingNode)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_startPathFindingNodeList(this_v), l_startPathFindingNode)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PathFindingInfo__m_addEndPathFindingNode_1__pO this_v, p_endPathFindingNode
+func PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode this_v, p_endPathFindingNode
     l_endPathFindingNode = 0
     l_endPathFindingNode = p_endPathFindingNode
-    jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(this_v), l_endPathFindingNode)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_endPathFindingNodeList(this_v), l_endPathFindingNode)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PathFindingInfo__m_setPathFinder_1__pO this_v, p_pathFinder
+func PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase this_v, p_pathFinder
     l_pathFinder = 0
     l_pathFinder = p_pathFinder
-    PathFindingInfo__uset_pathFinder(this_v, l_pathFinder)
+        PathFindingInfo__uset_pathFinder(this_v, l_pathFinder)
     return 0
     return 0
 func PathFindingInfo__m_getPathFindingNodeCostInfoFactoryInterface_0 this_v
-    return PathFindingInfo__uget_pathFindingNodeCostInfoFactoryInterface(this_v)
+        return PathFindingInfo__uget_pathFindingNodeCostInfoFactoryInterface(this_v)
     return 0
     return 0
 

@@ -38,14 +38,14 @@ func WorkSound__initFields this_v
     return 0
     return 0
 func WorkSound__init_0 this_v
-    CompositeSound__init_1(this_v, jr_str(jr_lit("jls_3e52fa24ea98d2c4")))
-    if (jexc != 0)
-        return 0
-    ok
-    WorkSound__initFields(this_v)
+        CompositeSound__init_1(this_v, jr_str(jr_lit("jls_3e52fa24ea98d2c4")))
+        if (jexc != 0)
+            return 0
+        ok
+        WorkSound__initFields(this_v)
     return 0
     return 0
-func WorkSound__new_0
+func WorkSound__new_0 
     this_v = 0
     WorkSound__clinit()
     this_v = jnew(jcid_WorkSound, jsize_WorkSound)
@@ -57,7 +57,7 @@ func WorkSound__new_0
     return 0
 func WorkSound__s_getInstance_0
     WorkSound__clinit()
-    return WorkSound__sget_soundInterface()
+        return WorkSound__sget_soundInterface()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

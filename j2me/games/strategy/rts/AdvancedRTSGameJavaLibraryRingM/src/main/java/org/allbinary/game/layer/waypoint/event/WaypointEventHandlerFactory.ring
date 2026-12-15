@@ -45,7 +45,7 @@ func WaypointEventHandlerFactory__init_0 this_v
     ok
     return WaypointEventHandlerFactory__initFields(this_v)
     return 0
-func WaypointEventHandlerFactory__new_0
+func WaypointEventHandlerFactory__new_0 
     this_v = 0
     WaypointEventHandlerFactory__clinit()
     this_v = jnew(jcid_WaypointEventHandlerFactory, jsize_WaypointEventHandlerFactory)
@@ -60,35 +60,35 @@ func WaypointEventHandlerFactory__s_getInstance_1__pO p_groupInterface
     l_groupId = 0
     WaypointEventHandlerFactory__clinit()
     l_groupInterface = p_groupInterface
-    l_groupId = jm_getGroupId_0(l_groupInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    return jr_aget(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_groupId)
+        l_groupId = jm_getGroupId_0(l_groupInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        return jr_aget(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_groupId)
     return 0
     return 0
 func WaypointEventHandlerFactory__s_removeAll_0
     l_index = 0
-    jfirst_N67895 = 0
+    jfirst_N69105 = 0
     WaypointEventHandlerFactory__clinit()
-    l_index = ji((jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1))
-    jfirst_N67895 = 1
-    while 1
-        if (not (jfirst_N67895 != 0))
-            l_index = ji((l_index - 1))
-        ok
-        jfirst_N67895 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        jm_removeAllListeners_0(jr_aget(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_index))
+        l_index = ji((jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1))
+        jfirst_N69105 = 1
+        while 1
+            if (not (jfirst_N69105 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N69105 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            jm_removeAllListeners_0(jr_aget(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_index))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 

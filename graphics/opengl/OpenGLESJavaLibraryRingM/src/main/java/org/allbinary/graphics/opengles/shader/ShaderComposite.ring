@@ -106,14 +106,14 @@ func ShaderComposite__init_8 this_v, p_requiresOpenGLVersion, p_shaderArray, p_c
         return 0
     ok
     ShaderComposite__initFields(this_v)
-    ShaderComposite__uset_requiresOpenGLVersion(this_v, l_requiresOpenGLVersion)
-    ShaderComposite__uset_shaderArray(this_v, l_shaderArray)
-    ShaderComposite__uset_shaderInitializer(this_v, l_shaderInitializer)
-    ShaderComposite__uset_compositeShaderUpdater(this_v, l_compositeShaderUpdater)
-    ShaderComposite__uset_modelViewProjection(this_v, l_modelViewProjection)
-    ShaderComposite__uset_colorOpenGLProcessor(this_v, l_colorOpenGLProcessor)
-    ShaderComposite__uset_vertexOpenGLProcessor(this_v, l_vertexOpenGLProcessor)
-    ShaderComposite__uset_disableProgramShaderOpenGLProcessor(this_v, l_disableProgramShaderOpenGLProcessor)
+        ShaderComposite__uset_requiresOpenGLVersion(this_v, l_requiresOpenGLVersion)
+        ShaderComposite__uset_shaderArray(this_v, l_shaderArray)
+        ShaderComposite__uset_shaderInitializer(this_v, l_shaderInitializer)
+        ShaderComposite__uset_compositeShaderUpdater(this_v, l_compositeShaderUpdater)
+        ShaderComposite__uset_modelViewProjection(this_v, l_modelViewProjection)
+        ShaderComposite__uset_colorOpenGLProcessor(this_v, l_colorOpenGLProcessor)
+        ShaderComposite__uset_vertexOpenGLProcessor(this_v, l_vertexOpenGLProcessor)
+        ShaderComposite__uset_disableProgramShaderOpenGLProcessor(this_v, l_disableProgramShaderOpenGLProcessor)
     return 0
     return 0
 func ShaderComposite__new_8 p_requiresOpenGLVersion, p_shaderArray, p_compositeShaderUpdater, p_shaderInitializer, p_modelViewProjection, p_colorOpenGLProcessor, p_vertexOpenGLProcessor, p_disableProgramShaderOpenGLProcessor
@@ -126,13 +126,13 @@ func ShaderComposite__new_8 p_requiresOpenGLVersion, p_shaderArray, p_compositeS
     ok
     return this_v
     return 0
-func ShaderComposite__m_init_1__pO this_v, p_gl
+func ShaderComposite__m_init_1__pO__xGL10 this_v, p_gl
     l_gl = 0
     l_gl = p_gl
-    ShaderComposite__uset_programHandle(this_v, jm_init_3__hOAU(ShaderComposite__uget_shaderInitializer(this_v), l_gl, ShaderComposite__uget_shaderArray(this_v), jgetf_attributeArray(ShaderComposite__uget_compositeShaderUpdater(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        ShaderComposite__uset_programHandle(this_v, jm_init_3__hOAU(ShaderComposite__uget_shaderInitializer(this_v), l_gl, ShaderComposite__uget_shaderArray(this_v), jgetf_attributeArray(ShaderComposite__uget_compositeShaderUpdater(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

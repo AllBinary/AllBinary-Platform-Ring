@@ -34,7 +34,7 @@ func RaceTrackStartPointUtil__init_0 this_v
     ok
     return RaceTrackStartPointUtil__initFields(this_v)
     return 0
-func RaceTrackStartPointUtil__new_0
+func RaceTrackStartPointUtil__new_0 
     this_v = 0
     RaceTrackStartPointUtil__clinit()
     this_v = jnew(jcid_RaceTrackStartPointUtil, jsize_RaceTrackStartPointUtil)
@@ -56,20 +56,20 @@ func RaceTrackStartPointUtil__s_get_3__pOOI p_geographicMapInterface, p_pathFind
     l_geographicMapInterface = p_geographicMapInterface
     l_pathFindingInfo = p_pathFindingInfo
     l_index = p_index
-    l_list = jm_getStartPathFindingNodeList_0(l_pathFindingInfo)
-    if (jexc != 0)
-        return 0
-    ok
-    l_startPathFindingNode = jm_get_1__hI(l_list, l_index)
-    if (jexc != 0)
-        return 0
-    ok
-    l_geographicMapCellPosition = jgetf_geographicMapCellPosition(l_startPathFindingNode)
-    l_point = jm_getPoint_0(l_geographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getX_0(l_point), ji((jm_getY_0(l_point) + jm_getHalfCellHeight_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)))))
+        l_list = jm_getStartPathFindingNodeList_0(l_pathFindingInfo)
+        if (jexc != 0)
+            return 0
+        ok
+        l_startPathFindingNode = jm_get_1__hI(l_list, l_index)
+        if (jexc != 0)
+            return 0
+        ok
+        l_geographicMapCellPosition = jgetf_geographicMapCellPosition(l_startPathFindingNode)
+        l_point = jm_getPoint_0(l_geographicMapCellPosition)
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getX_0(l_point), ji((jm_getY_0(l_point) + jm_getHalfCellHeight_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)))))
     return 0
     return 0
 

@@ -45,7 +45,7 @@ func PathFindingNodeCostInfoFactoryBase__init_0 this_v
     ok
     return PathFindingNodeCostInfoFactoryBase__initFields(this_v)
     return 0
-func PathFindingNodeCostInfoFactoryBase__new_0
+func PathFindingNodeCostInfoFactoryBase__new_0 
     this_v = 0
     PathFindingNodeCostInfoFactoryBase__clinit()
     this_v = jnew(jcid_PathFindingNodeCostInfoFactoryBase, jsize_PathFindingNodeCostInfoFactoryBase)
@@ -55,7 +55,7 @@ func PathFindingNodeCostInfoFactoryBase__new_0
     ok
     return this_v
     return 0
-func PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL this_v, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd
+func PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long this_v, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd
     l_geographicMapInterface = 0
     l_comingFromGeographicMapCellPosition = 0
     l_geographicMapCellPosition = 0
@@ -66,23 +66,23 @@ func PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL this_v, p_geographic
     l_geographicMapCellPosition = p_geographicMapCellPosition
     l_costFromStart = p_costFromStart
     l_costToEnd = p_costToEnd
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO this_v, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition
+func PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition this_v, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition
     l_geographicMapInterface = 0
     l_comingFromGeographicMapCellPosition = 0
     l_geographicMapCellPosition = 0
     l_geographicMapInterface = p_geographicMapInterface
     l_comingFromGeographicMapCellPosition = p_comingFromGeographicMapCellPosition
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

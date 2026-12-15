@@ -40,13 +40,13 @@ func Unit1DecalGameResources__initFields this_v
     return 0
 func Unit1DecalGameResources__s_getInstance_0
     Unit1DecalGameResources__clinit()
-    if ((Unit1DecalGameResources__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
-        Unit1DecalGameResources__sset_instance(Unit1DecalGameResources__new_0())
-        if (jexc != 0)
-            return 0
+        if ((Unit1DecalGameResources__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0)
+            Unit1DecalGameResources__sset_instance(Unit1DecalGameResources__new_0())
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return Unit1DecalGameResources__sget_instance()
+        return Unit1DecalGameResources__sget_instance()
     return 0
     return 0
 func Unit1DecalGameResources__init_0 this_v
@@ -62,20 +62,20 @@ func Unit1DecalGameResources__init_0 this_v
         return 0
     ok
     Unit1DecalGameResources__initFields(this_v)
-    l_ROOT = jr_str(jr_lit("jls_646c0bb0651da4e0"))
-    l_SMALL = jr_str(jr_lit("jls_43ec54a7413ea052"))
-    l_MEDIUM = l_SMALL
-    l_SIZE_FOUR = l_SMALL
-    l_SIZE_FIVE = l_SMALL
-    l_SIZE_SIX = l_SMALL
-    l_SIZE = jr_arrayOfL([l_SMALL, l_MEDIUM, l_SIZE_FOUR, l_SIZE_FIVE, l_SIZE_SIX])
-    BasicGameResources__m_init_2__hSA(this_v, l_ROOT, l_SIZE)
-    if (jexc != 0)
-        return 0
-    ok
+        l_ROOT = jr_str(jr_lit("jls_646c0bb0651da4e0"))
+        l_SMALL = jr_str(jr_lit("jls_43ec54a7413ea052"))
+        l_MEDIUM = l_SMALL
+        l_SIZE_FOUR = l_SMALL
+        l_SIZE_FIVE = l_SMALL
+        l_SIZE_SIX = l_SMALL
+        l_SIZE = jr_arrayOfL([l_SMALL, l_MEDIUM, l_SIZE_FOUR, l_SIZE_FIVE, l_SIZE_SIX])
+        BasicGameResources__m_init_2__hSA(this_v, l_ROOT, l_SIZE)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func Unit1DecalGameResources__new_0
+func Unit1DecalGameResources__new_0 
     this_v = 0
     Unit1DecalGameResources__clinit()
     this_v = jnew(jcid_Unit1DecalGameResources, jsize_Unit1DecalGameResources)
@@ -90,18 +90,18 @@ func Unit1DecalGameResources__m_append_2__pSS this_v, p_ROOT, p_sizeString
     l_sizeString = 0
     l_ROOT = p_ROOT
     l_sizeString = p_sizeString
-    BasicGameResources__m_append_2__hSS(this_v, l_ROOT, l_sizeString)
-    if (jexc != 0)
-        return 0
-    ok
+        BasicGameResources__m_append_2__hSS(this_v, l_ROOT, l_sizeString)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func Unit1DecalGameResources__m_getString_0 this_v
-    if (AndroidUtil__s_isAndroid_0() != 0)
-        return jm_getStringForFeature_1__hU(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0()))
-    else
-        return BasicGameResources__m_getString_0(this_v)
-    ok
+        if (AndroidUtil__s_isAndroid_0() != 0)
+            return jm_getStringForFeature_1__hU(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0()))
+        else
+            return BasicGameResources__m_getString_0(this_v)
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

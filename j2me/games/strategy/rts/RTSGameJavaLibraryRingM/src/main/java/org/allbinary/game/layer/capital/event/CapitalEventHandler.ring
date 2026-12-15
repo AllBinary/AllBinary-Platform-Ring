@@ -34,7 +34,7 @@ func CapitalEventHandler__init_0 this_v
     CapitalEventHandler__initFields(this_v)
     return 0
     return 0
-func CapitalEventHandler__new_0
+func CapitalEventHandler__new_0 
     this_v = 0
     CapitalEventHandler__clinit()
     this_v = jnew(jcid_CapitalEventHandler, jsize_CapitalEventHandler)
@@ -44,17 +44,17 @@ func CapitalEventHandler__new_0
     ok
     return this_v
     return 0
-func CapitalEventHandler__m_process_2__pOO this_v, p_eventObject, p_eventListenerInterface
+func CapitalEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface this_v, p_eventObject, p_eventListenerInterface
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_capitalEventListenerInterface = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    l_capitalEventListenerInterface = (l_eventListenerInterface)
-    jm_onCapitalChangeEvent_1__hO(l_capitalEventListenerInterface, l_eventObject)
-    if (jexc != 0)
-        return 0
-    ok
+        l_capitalEventListenerInterface = (l_eventListenerInterface)
+        jm_onCapitalChangeEvent_1__hO__xCapitalEvent(l_capitalEventListenerInterface, l_eventObject)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

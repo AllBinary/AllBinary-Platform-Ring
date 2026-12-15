@@ -14,14 +14,14 @@
 // 
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.audio
-// jclass NullJ2SEControl extends Control
+// jclass NullJ2SEControl extends SoundControl
 NullJ2SEControl__sinit = 0
 func NullJ2SEControl__clinit
     if (NullJ2SEControl__sinit != 0)
         return 0
     ok
     NullJ2SEControl__sinit = 1
-    Control__clinit()
+    SoundControl__clinit()
     return 0
     return 0
 func NullJ2SEControl__initFields this_v
@@ -30,11 +30,11 @@ func NullJ2SEControl__initFields this_v
 func NullJ2SEControl__init_1 this_v, p_type
     l_type = 0
     l_type = p_type
-    Control__init_1(this_v, l_type)
-    if (jexc != 0)
-        return 0
-    ok
-    NullJ2SEControl__initFields(this_v)
+        SoundControl__init_1(this_v, l_type)
+        if (jexc != 0)
+            return 0
+        ok
+        NullJ2SEControl__initFields(this_v)
     return 0
     return 0
 func NullJ2SEControl__new_1 p_type

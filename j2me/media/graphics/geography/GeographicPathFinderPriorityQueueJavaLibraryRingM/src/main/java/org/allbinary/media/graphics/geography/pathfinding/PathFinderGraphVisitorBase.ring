@@ -34,7 +34,7 @@ func PathFinderGraphVisitorBase__init_0 this_v
     ok
     return PathFinderGraphVisitorBase__initFields(this_v)
     return 0
-func PathFinderGraphVisitorBase__new_0
+func PathFinderGraphVisitorBase__new_0 
     this_v = 0
     PathFinderGraphVisitorBase__clinit()
     this_v = jnew(jcid_PathFinderGraphVisitorBase, jsize_PathFinderGraphVisitorBase)
@@ -44,48 +44,48 @@ func PathFinderGraphVisitorBase__new_0
     ok
     return this_v
     return 0
-func PathFinderGraphVisitorBase__m_visit_3__pOOO this_v, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList
+func PathFinderGraphVisitorBase__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList this_v, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList
     l_graph = 0
     l_startPathFindingNodeList = 0
     l_endPathFindingNodeList = 0
     l_graph = p_graph
     l_startPathFindingNodeList = p_startPathFindingNodeList
     l_endPathFindingNodeList = p_endPathFindingNodeList
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PathFinderGraphVisitorBase__m_fixPath_3__pOOO this_v, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList
+func PathFinderGraphVisitorBase__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList this_v, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList
     l_startPathFindingNodeList = 0
     l_endPathFindingNodeList = 0
     l_pathList = 0
     l_startPathFindingNodeList = p_startPathFindingNodeList
     l_endPathFindingNodeList = p_endPathFindingNodeList
     l_pathList = p_pathList
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PathFinderGraphVisitorBase__m_isValid_1__pO this_v, p_graphPath
+func PathFinderGraphVisitorBase__m_isValid_1__pO__xAny this_v, p_graphPath
     l_graphPath = 0
     l_graphPath = p_graphPath
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PathFinderGraphVisitorBase__m_getInvalidReason_1__pO this_v, p_graphPath
+func PathFinderGraphVisitorBase__m_getInvalidReason_1__pO__xAny this_v, p_graphPath
     l_graphPath = 0
     l_graphPath = p_graphPath
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

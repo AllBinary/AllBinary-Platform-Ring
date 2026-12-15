@@ -43,15 +43,15 @@ func RaceTrackGeographicMap__init_7 this_v, p_raceTrackInfo, p_raceTrackData, p_
     l_geographicMapCellPositionBaseFactory = p_geographicMapCellPositionBaseFactory
     l_geographicMapCellTypeFactory = p_geographicMapCellTypeFactory
     l_customMapGeneratorBaseFactory = p_customMapGeneratorBaseFactory
-    BaseRaceTrackGeographicMap__init_7(this_v, l_raceTrackInfo, l_raceTrackData, jm_getInstance_2__hOO(l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), jm_getInstance_5__hOOOOO(BasicGeographicMapFactory__new_0(), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory)
-    if (jexc != 0)
-        return 0
-    ok
-    RaceTrackGeographicMap__initFields(this_v)
-    RaceTrackGeographicMap__uset_customMapGenerator(this_v, jm_create_1__hO(l_customMapGeneratorBaseFactory, this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        BaseRaceTrackGeographicMap__init_7(this_v, l_raceTrackInfo, l_raceTrackData, jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData(l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory(BasicGeographicMapFactory__new_0(), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory)
+        if (jexc != 0)
+            return 0
+        ok
+        RaceTrackGeographicMap__initFields(this_v)
+        RaceTrackGeographicMap__uset_customMapGenerator(this_v, jm_create_1__hO(l_customMapGeneratorBaseFactory, this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func RaceTrackGeographicMap__new_7 p_raceTrackInfo, p_raceTrackData, p_tiledLayerFactoryInterface, p_geographicMapCellPositionFactoryInterface, p_geographicMapCellPositionBaseFactory, p_geographicMapCellTypeFactory, p_customMapGeneratorBaseFactory
@@ -65,80 +65,80 @@ func RaceTrackGeographicMap__new_7 p_raceTrackInfo, p_raceTrackData, p_tiledLaye
     return this_v
     return 0
 func RaceTrackGeographicMap__m_getCustomMapGenerator_0 this_v
-    return RaceTrackGeographicMap__uget_customMapGenerator(this_v)
+        return RaceTrackGeographicMap__uget_customMapGenerator(this_v)
     return 0
     return 0
-func RaceTrackGeographicMap__m_isValid_1__pO this_v, p_geographicMapCellPosition
+func RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition this_v, p_geographicMapCellPosition
     l_geographicMapCellPosition = 0
     l_customMapArray = 0
     l_stringBuffer = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    l_customMapArray = jm_getCustomMapArray_0(RaceTrackGeographicMap__uget_customMapGenerator(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_getColumn_0(l_geographicMapCellPosition) >= jr_alen(jr_aget(l_customMapArray, 0))) != 0)
-        l_stringBuffer = StringMaker__new_0()
+        l_customMapArray = jm_getCustomMapArray_0(RaceTrackGeographicMap__uget_customMapGenerator(this_v))
         if (jexc != 0)
             return 0
         ok
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0306bd5a9f88a32d")))
-        if (jexc != 0)
-            return 0
+        if ((jm_getColumn_0(l_geographicMapCellPosition) >= jr_alen(jr_aget(l_customMapArray, 0))) != 0)
+            l_stringBuffer = StringMaker__new_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0306bd5a9f88a32d")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_appendint_1__hI(l_stringBuffer, jm_getColumn_0(l_geographicMapCellPosition))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_deacf8b85b939fc3")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_appendint_1__hI(l_stringBuffer, jr_alen(jr_aget(l_customMapArray, 0)))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_putF_3__hSOS(RaceTrackGeographicMap__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jgetf_IS_VALID(RaceTrackGeographicMap__uget_commonStrings(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+            if ((jm_getColumn_0(l_geographicMapCellPosition) = jr_alen(jr_aget(l_customMapArray, 0))) != 0)
+                return 1
+            else
+                return 0
+            ok
+        but ((jm_getRow_0(l_geographicMapCellPosition) > jr_alen(l_customMapArray)) != 0)
+            l_stringBuffer = StringMaker__new_0()
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0ec93f33dafb7cae")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_appendint_1__hI(l_stringBuffer, jm_getRow_0(l_geographicMapCellPosition))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_deacf8b85b939fc3")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_appendint_1__hI(l_stringBuffer, jr_alen(l_customMapArray))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_putF_3__hSOS(RaceTrackGeographicMap__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jgetf_IS_VALID(RaceTrackGeographicMap__uget_commonStrings(this_v)))
+            if (jexc != 0)
+                return 0
+            ok
+            if ((jm_getRow_0(l_geographicMapCellPosition) = jr_alen(l_customMapArray)) != 0)
+                return 1
+            else
+                return 0
+            ok
         ok
-        jm_appendint_1__hI(l_stringBuffer, jm_getColumn_0(l_geographicMapCellPosition))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_deacf8b85b939fc3")))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_appendint_1__hI(l_stringBuffer, jr_alen(jr_aget(l_customMapArray, 0)))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_putF_3__hSOS(RaceTrackGeographicMap__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jgetf_IS_VALID(RaceTrackGeographicMap__uget_commonStrings(this_v)))
-        if (jexc != 0)
-            return 0
-        ok
-        if ((jm_getColumn_0(l_geographicMapCellPosition) = jr_alen(jr_aget(l_customMapArray, 0))) != 0)
-            return 1
-        else
-            return 0
-        ok
-    but ((jm_getRow_0(l_geographicMapCellPosition) > jr_alen(l_customMapArray)) != 0)
-        l_stringBuffer = StringMaker__new_0()
-        if (jexc != 0)
-            return 0
-        ok
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0ec93f33dafb7cae")))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_appendint_1__hI(l_stringBuffer, jm_getRow_0(l_geographicMapCellPosition))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_deacf8b85b939fc3")))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_appendint_1__hI(l_stringBuffer, jr_alen(l_customMapArray))
-        if (jexc != 0)
-            return 0
-        ok
-        jm_putF_3__hSOS(RaceTrackGeographicMap__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jgetf_IS_VALID(RaceTrackGeographicMap__uget_commonStrings(this_v)))
-        if (jexc != 0)
-            return 0
-        ok
-        if ((jm_getRow_0(l_geographicMapCellPosition) = jr_alen(l_customMapArray)) != 0)
-            return 1
-        else
-            return 0
-        ok
-    ok
-    return 1
+        return 1
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

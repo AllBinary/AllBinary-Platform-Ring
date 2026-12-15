@@ -52,11 +52,11 @@ func RaceTrackGameFeature__initFields this_v
 func RaceTrackGameFeature__init_1 this_v, p_name
     l_name = 0
     l_name = p_name
-    GameFeature__init_1(this_v, l_name)
-    if (jexc != 0)
-        return 0
-    ok
-    RaceTrackGameFeature__initFields(this_v)
+        GameFeature__init_1(this_v, l_name)
+        if (jexc != 0)
+            return 0
+        ok
+        RaceTrackGameFeature__initFields(this_v)
     return 0
     return 0
 func RaceTrackGameFeature__new_1 p_name

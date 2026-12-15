@@ -34,7 +34,7 @@ func InitialJumpBehavior__init_0 this_v
     ok
     return InitialJumpBehavior__initFields(this_v)
     return 0
-func InitialJumpBehavior__new_0
+func InitialJumpBehavior__new_0 
     this_v = 0
     InitialJumpBehavior__clinit()
     this_v = jnew(jcid_InitialJumpBehavior, jsize_InitialJumpBehavior)

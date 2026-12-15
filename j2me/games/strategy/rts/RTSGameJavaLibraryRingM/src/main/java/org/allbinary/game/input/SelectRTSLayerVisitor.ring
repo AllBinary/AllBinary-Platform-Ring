@@ -35,7 +35,7 @@ func SelectRTSLayerVisitor__init_0 this_v
     SelectRTSLayerVisitor__initFields(this_v)
     return 0
     return 0
-func SelectRTSLayerVisitor__new_0
+func SelectRTSLayerVisitor__new_0 
     this_v = 0
     SelectRTSLayerVisitor__clinit()
     this_v = jnew(jcid_SelectRTSLayerVisitor, jsize_SelectRTSLayerVisitor)

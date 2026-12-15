@@ -34,7 +34,7 @@ func TopViewCharacterBehavior__init_0 this_v
     ok
     return TopViewCharacterBehavior__initFields(this_v)
     return 0
-func TopViewCharacterBehavior__new_0
+func TopViewCharacterBehavior__new_0 
     this_v = 0
     TopViewCharacterBehavior__clinit()
     this_v = jnew(jcid_TopViewCharacterBehavior, jsize_TopViewCharacterBehavior)
@@ -44,7 +44,7 @@ func TopViewCharacterBehavior__new_0
     ok
     return this_v
     return 0
-func TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO this_v, p_layer, p_direction, p_x, p_y, p_geographicMapInterfaceArray, p_geographicMapCellPosition
+func TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition this_v, p_layer, p_direction, p_x, p_y, p_geographicMapInterfaceArray, p_geographicMapCellPosition
     l_layer = 0
     l_direction = 0
     l_x = 0
@@ -59,7 +59,7 @@ func TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO this_v, p_layer, p_dire
     l_geographicMapCellPosition = p_geographicMapCellPosition
     return 0
     return 0
-func TopViewCharacterBehavior__m_terrainMove_4__pOAII this_v, p_layer, p_geographicMapInterfaceArray, p_x, p_y
+func TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int this_v, p_layer, p_geographicMapInterfaceArray, p_x, p_y
     l_layer = 0
     l_geographicMapInterfaceArray = 0
     l_x = 0
@@ -70,39 +70,39 @@ func TopViewCharacterBehavior__m_terrainMove_4__pOAII this_v, p_layer, p_geograp
     l_y = p_y
     return 0
     return 0
-func TopViewCharacterBehavior__m_hasSolidBlock_2__pAA this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray
+func TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA this_v, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray
     l_geographicMapInterfaceArray = 0
     l_geographicMapCellTypeArray = 0
     l_size = 0
     l_basicTopViewGeographicMapCellTypeFactory = 0
     l_index = 0
-    jfirst_N70375 = 0
+    jfirst_N70390 = 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
-    l_size = jr_alen(l_geographicMapInterfaceArray)
-    l_basicTopViewGeographicMapCellTypeFactory = 0
-    l_index = 0
-    jfirst_N70375 = 1
-    while 1
-        if (not (jfirst_N70375 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N70375 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
+        l_size = jr_alen(l_geographicMapInterfaceArray)
+        l_basicTopViewGeographicMapCellTypeFactory = 0
+        l_index = 0
+        jfirst_N70390 = 1
+        while 1
+            if (not (jfirst_N70390 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N70390 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
+            if (jexc != 0)
+                exit
+            ok
+            if (jm_isType_1__hO(jgetf_BLOCK_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index)) != 0)
+                return 1
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        if (jm_isType_1__hO(jgetf_BLOCK_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index)) != 0)
-            return 1
-        ok
-    end
-    if (jexc != 0)
         return 0
-    ok
-    return 0
     return 0
     return 0
 

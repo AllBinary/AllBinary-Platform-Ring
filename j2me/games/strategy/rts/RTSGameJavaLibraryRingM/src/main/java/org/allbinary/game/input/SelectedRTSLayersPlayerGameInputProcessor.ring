@@ -36,7 +36,7 @@ func SelectedRTSLayersPlayerGameInputProcessor__init_1 this_v, p_selectedRTSLaye
         return 0
     ok
     SelectedRTSLayersPlayerGameInputProcessor__initFields(this_v)
-    SelectedRTSLayersPlayerGameInputProcessor__uset_selectedRTSLayersPlayerGameInput(this_v, l_selectedRTSLayersPlayerGameInput)
+        SelectedRTSLayersPlayerGameInputProcessor__uset_selectedRTSLayersPlayerGameInput(this_v, l_selectedRTSLayersPlayerGameInput)
     return 0
     return 0
 func SelectedRTSLayersPlayerGameInputProcessor__new_1 p_selectedRTSLayersPlayerGameInput

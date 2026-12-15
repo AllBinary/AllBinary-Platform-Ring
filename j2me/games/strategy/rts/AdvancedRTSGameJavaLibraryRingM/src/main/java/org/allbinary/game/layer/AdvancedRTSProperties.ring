@@ -30,12 +30,12 @@ func AdvancedRTSProperties__initFields this_v
     return 0
 func AdvancedRTSProperties__s_createPropertiesSimulated_0
     AdvancedRTSProperties__clinit()
-    return AdvancedRTSProperties__new_4(NoShakeAnimationListener__sget_NO_SHAKE_ANIMATION_LISTENER(), AllBinaryNoVibration__sget_NO_VIBRATION(), 0, WaypointBehaviorBase__new_0())
+        return AdvancedRTSProperties__new_4(NoShakeAnimationListener__sget_NO_SHAKE_ANIMATION_LISTENER(), AllBinaryNoVibration__sget_NO_VIBRATION(), 0, WaypointBehaviorBase__new_0())
     return 0
     return 0
 func AdvancedRTSProperties__s_createProperties_0
     AdvancedRTSProperties__clinit()
-    return AdvancedRTSProperties__new_4(ShakeAnimationListenerFactory__s_getInstance_0(), AllBinaryVibration__s_getInstance_0(), ji(jr_imul(jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))), 100)), WaypointBehaviorBase__new_0())
+        return AdvancedRTSProperties__new_4(ShakeAnimationListenerFactory__s_getInstance_0(), AllBinaryVibration__s_getInstance_0(), ji(jr_imul(jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))), 100)), WaypointBehaviorBase__new_0())
     return 0
     return 0
 func AdvancedRTSProperties__init_4 this_v, p_shakeListener, p_vibration, p_duration, p_waypointBehaviorBase
@@ -52,10 +52,10 @@ func AdvancedRTSProperties__init_4 this_v, p_shakeListener, p_vibration, p_durat
         return 0
     ok
     AdvancedRTSProperties__initFields(this_v)
-    AdvancedRTSProperties__uset_shakeListener(this_v, l_shakeListener)
-    AdvancedRTSProperties__uset_vibration(this_v, l_vibration)
-    AdvancedRTSProperties__uset_duration(this_v, l_duration)
-    AdvancedRTSProperties__uset_waypointBehaviorBase(this_v, l_waypointBehaviorBase)
+        AdvancedRTSProperties__uset_shakeListener(this_v, l_shakeListener)
+        AdvancedRTSProperties__uset_vibration(this_v, l_vibration)
+        AdvancedRTSProperties__uset_duration(this_v, l_duration)
+        AdvancedRTSProperties__uset_waypointBehaviorBase(this_v, l_waypointBehaviorBase)
     return 0
     return 0
 func AdvancedRTSProperties__new_4 p_shakeListener, p_vibration, p_duration, p_waypointBehaviorBase

@@ -45,7 +45,7 @@ func GeographicMapCellPositionAreaBase__init_0 this_v
     ok
     return GeographicMapCellPositionAreaBase__initFields(this_v)
     return 0
-func GeographicMapCellPositionAreaBase__new_0
+func GeographicMapCellPositionAreaBase__new_0 
     this_v = 0
     GeographicMapCellPositionAreaBase__clinit()
     this_v = jnew(jcid_GeographicMapCellPositionAreaBase, jsize_GeographicMapCellPositionAreaBase)
@@ -56,33 +56,33 @@ func GeographicMapCellPositionAreaBase__new_0
     return this_v
     return 0
 func GeographicMapCellPositionAreaBase__m_getNextSurroundingGeographicMapCellPosition_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GeographicMapCellPositionAreaBase__m_getOccupyingGeographicMapCellPositionList_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GeographicMapCellPositionAreaBase__m_getSurroundingGeographicMapCellPositionList_0 this_v
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func GeographicMapCellPositionAreaBase__m_update_1__pO this_v, p_geographicMapInterface
+func GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap this_v, p_geographicMapInterface
     l_geographicMapInterface = 0
     l_geographicMapInterface = p_geographicMapInterface
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0)
-        return 0
-    ok
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

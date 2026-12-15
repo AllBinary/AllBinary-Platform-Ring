@@ -36,7 +36,7 @@ func ShapeType__init_1 this_v, p_name
         return 0
     ok
     ShapeType__initFields(this_v)
-    ShapeType__uset_name(this_v, l_name)
+        ShapeType__uset_name(this_v, l_name)
     return 0
     return 0
 func ShapeType__new_1 p_name
@@ -50,7 +50,7 @@ func ShapeType__new_1 p_name
     return this_v
     return 0
 func ShapeType__m_getName_0 this_v
-    return ShapeType__uget_name(this_v)
+        return ShapeType__uget_name(this_v)
     return 0
     return 0
 

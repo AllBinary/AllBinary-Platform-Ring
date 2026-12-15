@@ -58,7 +58,7 @@ func WaypointSelectedLogHelper__init_0 this_v
     ok
     return WaypointSelectedLogHelper__initFields(this_v)
     return 0
-func WaypointSelectedLogHelper__new_0
+func WaypointSelectedLogHelper__new_0 
     this_v = 0
     WaypointSelectedLogHelper__clinit()
     this_v = jnew(jcid_WaypointSelectedLogHelper, jsize_WaypointSelectedLogHelper)
@@ -70,86 +70,86 @@ func WaypointSelectedLogHelper__new_0
     return 0
 func WaypointSelectedLogHelper__s_getInstance_0
     WaypointSelectedLogHelper__clinit()
-    return WaypointSelectedLogHelper__sget_instanceC()
+        return WaypointSelectedLogHelper__sget_instanceC()
     return 0
     return 0
-func WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO this_v, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer
+func WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface this_v, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer
     l_associatedAdvancedRTSGameLayer = 0
     l_advancedRTSGameLayer = 0
     l_stringBuffer = 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_advancedRTSGameLayer = p_advancedRTSGameLayer
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_06eae9a39469576b")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_advancedRTSGameLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_getParentLayer_0(l_advancedRTSGameLayer) != 0) != 0)
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_eae96f9ceb51a0d0")))
+        l_stringBuffer = StringMaker__new_0()
         if (jexc != 0)
             return 0
         ok
-        jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getParentLayer_0(l_advancedRTSGameLayer)))
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer))
         if (jexc != 0)
             return 0
         ok
-    ok
-    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jr_str(jr_lit("jls_d980951b6a03de53")))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_06eae9a39469576b")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_advancedRTSGameLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((jm_getParentLayer_0(l_advancedRTSGameLayer) != 0) != 0)
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_eae96f9ceb51a0d0")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getParentLayer_0(l_advancedRTSGameLayer)))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jr_str(jr_lit("jls_d980951b6a03de53")))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO this_v, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer
+func WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface this_v, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer
     l_associatedAdvancedRTSGameLayer = 0
     l_advancedRTSGameLayer = 0
     l_stringBuffer = 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_advancedRTSGameLayer = p_advancedRTSGameLayer
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_9f8a1501ea12b383")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_advancedRTSGameLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((jm_getParentLayer_0(l_advancedRTSGameLayer) != 0) != 0)
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_eae96f9ceb51a0d0")))
+        l_stringBuffer = StringMaker__new_0()
         if (jexc != 0)
             return 0
         ok
-        jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getParentLayer_0(l_advancedRTSGameLayer)))
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer))
         if (jexc != 0)
             return 0
         ok
-    ok
-    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jr_str(jr_lit("jls_4e75f45b62d2ed25")))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_9f8a1501ea12b383")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_advancedRTSGameLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((jm_getParentLayer_0(l_advancedRTSGameLayer) != 0) != 0)
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_eae96f9ceb51a0d0")))
+            if (jexc != 0)
+                return 0
+            ok
+            jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getParentLayer_0(l_advancedRTSGameLayer)))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jr_str(jr_lit("jls_4e75f45b62d2ed25")))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO this_v, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer, p_list
+func WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList this_v, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer, p_list
     l_associatedAdvancedRTSGameLayer = 0
     l_advancedRTSGameLayer = 0
     l_list = 0
@@ -157,29 +157,29 @@ func WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO this_v, p_
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_advancedRTSGameLayer = p_advancedRTSGameLayer
     l_list = p_list
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c224e63ad3726758")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this_v), l_list))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jr_str(jr_lit("jls_4e75f45b62d2ed25")))
-    if (jexc != 0)
-        return 0
-    ok
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c224e63ad3726758")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(WaypointSelectedLogHelper__uget_stringUtil(this_v), l_list))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jr_str(jr_lit("jls_4e75f45b62d2ed25")))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS this_v, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName
+func WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String this_v, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName
     l_associatedAdvancedRTSGameLayer = 0
     l_index = 0
     l_rtsLayer = 0
@@ -189,41 +189,41 @@ func WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS this_v, p_associatedAd
     l_index = p_index
     l_rtsLayer = p_rtsLayer
     l_waypointName = p_waypointName
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(WaypointSelectedLogHelper__uget_commonSeps(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, l_waypointName)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0c7b5bfc88d70fff")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_rtsLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_d99baf351335155b")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jr_str(jr_lit("jls_383bc1686e9952e1")))
-    if (jexc != 0)
-        return 0
-    ok
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(WaypointSelectedLogHelper__uget_commonSeps(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, l_waypointName)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0c7b5bfc88d70fff")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_rtsLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_d99baf351335155b")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jr_str(jr_lit("jls_383bc1686e9952e1")))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO this_v, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName, p_list
+func WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList this_v, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName, p_list
     l_associatedAdvancedRTSGameLayer = 0
     l_index = 0
     l_rtsLayer = 0
@@ -235,146 +235,146 @@ func WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO this_v, p_associa
     l_rtsLayer = p_rtsLayer
     l_waypointName = p_waypointName
     l_list = p_list
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(WaypointSelectedLogHelper__uget_commonSeps(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, l_waypointName)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0c7b5bfc88d70fff")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_rtsLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c224e63ad3726758")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this_v), l_list))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jr_str(jr_lit("jls_383bc1686e9952e1")))
-    if (jexc != 0)
-        return 0
-    ok
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(WaypointSelectedLogHelper__uget_commonSeps(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, l_waypointName)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0c7b5bfc88d70fff")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_rtsLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c224e63ad3726758")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(WaypointSelectedLogHelper__uget_stringUtil(this_v), l_list))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jr_str(jr_lit("jls_383bc1686e9952e1")))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO this_v, p_associatedAdvancedRTSGameLayer, p_pathsList
+func WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList this_v, p_associatedAdvancedRTSGameLayer, p_pathsList
     l_associatedAdvancedRTSGameLayer = 0
     l_pathsList = 0
     l_size = 0
     l_stringBuffer = 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_pathsList = p_pathsList
-    l_size = jm_size_0(l_pathsList)
-    if (jexc != 0)
-        return 0
-    ok
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(WaypointSelectedLogHelper__uget_commonSeps(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_START(CommonLabels__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, l_size)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_18039b2621ea34e1")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this_v), l_pathsList))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jr_str(jr_lit("jls_8ecd8681bb330e28")))
-    if (jexc != 0)
-        return 0
-    ok
+        l_size = jm_size_0(l_pathsList)
+        if (jexc != 0)
+            return 0
+        ok
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_associatedAdvancedRTSGameLayer))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(WaypointSelectedLogHelper__uget_commonSeps(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_START(CommonLabels__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, l_size)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_18039b2621ea34e1")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(WaypointSelectedLogHelper__uget_stringUtil(this_v), l_pathsList))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jr_str(jr_lit("jls_8ecd8681bb330e28")))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO this_v, p_associatedAdvancedRTSGameLayer
+func WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface this_v, p_associatedAdvancedRTSGameLayer
     l_associatedAdvancedRTSGameLayer = 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
-    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit("jls_1fa9f0bba3b89cf7")))), this_v, jr_str(jr_lit("jls_07cc3caf467a9715")))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit("jls_1fa9f0bba3b89cf7")))), this_v, jr_str(jr_lit("jls_07cc3caf467a9715")))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointSelectedLogHelper__m_needToMove_2__pOO this_v, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior
+func WaypointSelectedLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase this_v, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior
     l_associatedAdvancedRTSGameLayer = 0
     l_unitWaypointBehavior = 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_unitWaypointBehavior = p_unitWaypointBehavior
-    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jm_getMovementLogicAsString_0(l_unitWaypointBehavior))), this_v, jr_str(jr_lit("jls_c9c2dd63054fb6aa")))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jm_getMovementLogicAsString_0(l_unitWaypointBehavior))), this_v, jr_str(jr_lit("jls_c9c2dd63054fb6aa")))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO this_v, p_associatedAdvancedRTSGameLayer
+func WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface this_v, p_associatedAdvancedRTSGameLayer
     l_associatedAdvancedRTSGameLayer = 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
-    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit("jls_a0673b833c00c289")))), this_v, jr_str(jr_lit("jls_fe6572601e45ecc9")))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit("jls_a0673b833c00c289")))), this_v, jr_str(jr_lit("jls_fe6572601e45ecc9")))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO this_v, p_associatedAdvancedRTSGameLayer, p_existingCurrentPathGeographicMapCellPosition, p_currentPathGeographicMapCellPosition
+func WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition this_v, p_associatedAdvancedRTSGameLayer, p_existingCurrentPathGeographicMapCellPosition, p_currentPathGeographicMapCellPosition
     l_associatedAdvancedRTSGameLayer = 0
     l_existingCurrentPathGeographicMapCellPosition = 0
     l_currentPathGeographicMapCellPosition = 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_existingCurrentPathGeographicMapCellPosition = p_existingCurrentPathGeographicMapCellPosition
     l_currentPathGeographicMapCellPosition = p_currentPathGeographicMapCellPosition
-    if ((l_existingCurrentPathGeographicMapCellPosition = 0) != 0)
-        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit("jls_a61697f7b41498b8"))), jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this_v), l_currentPathGeographicMapCellPosition))), this_v, jr_str(jr_lit("jls_0f86d03219a12bd5")))
+        if ((l_existingCurrentPathGeographicMapCellPosition = 0) != 0)
+            jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit("jls_a61697f7b41498b8"))), jm_toString_1__hO__xGeographicMapCellPosition(WaypointSelectedLogHelper__uget_stringUtil(this_v), l_currentPathGeographicMapCellPosition))), this_v, jr_str(jr_lit("jls_0f86d03219a12bd5")))
         if (jexc != 0)
             return 0
         ok
-    ok
+        ok
     return 0
     return 0
-func WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO this_v, p_associatedAdvancedRTSGameLayer, p_existingNextUnvisitedPathGeographicMapCellPosition, p_nextUnvisitedPathGeographicMapCellPosition
+func WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition this_v, p_associatedAdvancedRTSGameLayer, p_existingNextUnvisitedPathGeographicMapCellPosition, p_nextUnvisitedPathGeographicMapCellPosition
     l_associatedAdvancedRTSGameLayer = 0
     l_existingNextUnvisitedPathGeographicMapCellPosition = 0
     l_nextUnvisitedPathGeographicMapCellPosition = 0
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_existingNextUnvisitedPathGeographicMapCellPosition = p_existingNextUnvisitedPathGeographicMapCellPosition
     l_nextUnvisitedPathGeographicMapCellPosition = p_nextUnvisitedPathGeographicMapCellPosition
-    if ((l_existingNextUnvisitedPathGeographicMapCellPosition != l_nextUnvisitedPathGeographicMapCellPosition) != 0)
-        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit("jls_ca8e8b4d2f6f9a44"))), jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this_v), l_nextUnvisitedPathGeographicMapCellPosition))), this_v, jr_str(jr_lit("jls_a666d1a104af84a9")))
+        if ((l_existingNextUnvisitedPathGeographicMapCellPosition != l_nextUnvisitedPathGeographicMapCellPosition) != 0)
+            jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit("jls_ca8e8b4d2f6f9a44"))), jm_toString_1__hO__xGeographicMapCellPosition(WaypointSelectedLogHelper__uget_stringUtil(this_v), l_nextUnvisitedPathGeographicMapCellPosition))), this_v, jr_str(jr_lit("jls_a666d1a104af84a9")))
         if (jexc != 0)
             return 0
         ok
-    ok
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

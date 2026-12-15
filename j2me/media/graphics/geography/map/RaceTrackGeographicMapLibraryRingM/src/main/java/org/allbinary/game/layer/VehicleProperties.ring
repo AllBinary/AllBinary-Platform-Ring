@@ -38,8 +38,8 @@ func VehicleProperties__init_2 this_v, p_velocityProperties, p_vehicleFrictionPr
         return 0
     ok
     VehicleProperties__initFields(this_v)
-    VehicleProperties__uset_velocityProperties(this_v, l_velocityProperties)
-    VehicleProperties__uset_vehicleFrictionProperties(this_v, l_vehicleFrictionProperties)
+        VehicleProperties__uset_velocityProperties(this_v, l_velocityProperties)
+        VehicleProperties__uset_vehicleFrictionProperties(this_v, l_vehicleFrictionProperties)
     return 0
     return 0
 func VehicleProperties__new_2 p_velocityProperties, p_vehicleFrictionProperties
@@ -53,17 +53,17 @@ func VehicleProperties__new_2 p_velocityProperties, p_vehicleFrictionProperties
     return this_v
     return 0
 func VehicleProperties__m_getVehicleFrictionProperties_0 this_v
-    return VehicleProperties__uget_vehicleFrictionProperties(this_v)
+        return VehicleProperties__uget_vehicleFrictionProperties(this_v)
     return 0
     return 0
-func VehicleProperties__m_setVehicleFrictionProperties_1__pO this_v, p_vehicleFrictionProperties
+func VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties this_v, p_vehicleFrictionProperties
     l_vehicleFrictionProperties = 0
     l_vehicleFrictionProperties = p_vehicleFrictionProperties
-    VehicleProperties__uset_vehicleFrictionProperties(this_v, l_vehicleFrictionProperties)
+        VehicleProperties__uset_vehicleFrictionProperties(this_v, l_vehicleFrictionProperties)
     return 0
     return 0
 func VehicleProperties__m_getVelocityProperties_0 this_v
-    return VehicleProperties__uget_velocityProperties(this_v)
+        return VehicleProperties__uget_velocityProperties(this_v)
     return 0
     return 0
 

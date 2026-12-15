@@ -49,7 +49,7 @@ func CompositeShaderUpdater__initFields this_v
     return 0
 func CompositeShaderUpdater__s_getInstance_0
     CompositeShaderUpdater__clinit()
-    return CompositeShaderUpdater__sget_instanceC()
+        return CompositeShaderUpdater__sget_instanceC()
     return 0
     return 0
 func CompositeShaderUpdater__init_4 this_v, p_uniformBlockArray, p_uniformArray, p_attributeArray, p_attributeHandleArray
@@ -66,18 +66,18 @@ func CompositeShaderUpdater__init_4 this_v, p_uniformBlockArray, p_uniformArray,
         return 0
     ok
     CompositeShaderUpdater__initFields(this_v)
-    CompositeShaderUpdater__uset_uniformBlockArray(this_v, l_uniformBlockArray)
-    CompositeShaderUpdater__uset_uniformBlockHandleArray(this_v, jr_newArray(jr_alen(CompositeShaderUpdater__uget_uniformBlockArray(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
-    CompositeShaderUpdater__uset_uniformArray(this_v, l_uniformArray)
-    CompositeShaderUpdater__uset_uniformHandleArray(this_v, jr_newArray(jr_alen(CompositeShaderUpdater__uget_uniformArray(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
-    CompositeShaderUpdater__uset_attributeArray(this_v, l_attributeArray)
-    CompositeShaderUpdater__uset_attributeHandleArray(this_v, l_attributeHandleArray)
+        CompositeShaderUpdater__uset_uniformBlockArray(this_v, l_uniformBlockArray)
+        CompositeShaderUpdater__uset_uniformBlockHandleArray(this_v, jr_newArray(jr_alen(CompositeShaderUpdater__uget_uniformBlockArray(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
+        CompositeShaderUpdater__uset_uniformArray(this_v, l_uniformArray)
+        CompositeShaderUpdater__uset_uniformHandleArray(this_v, jr_newArray(jr_alen(CompositeShaderUpdater__uget_uniformArray(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
+        CompositeShaderUpdater__uset_attributeArray(this_v, l_attributeArray)
+        CompositeShaderUpdater__uset_attributeHandleArray(this_v, l_attributeHandleArray)
     return 0
     return 0
 func CompositeShaderUpdater__new_4 p_uniformBlockArray, p_uniformArray, p_attributeArray, p_attributeHandleArray
@@ -90,7 +90,7 @@ func CompositeShaderUpdater__new_4 p_uniformBlockArray, p_uniformArray, p_attrib
     ok
     return this_v
     return 0
-func CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI this_v, p_gl, p_eglConfig, p_programHandle
+func CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int this_v, p_gl, p_eglConfig, p_programHandle
     l_gl = 0
     l_eglConfig = 0
     l_programHandle = 0
@@ -99,7 +99,7 @@ func CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI this_v, p_gl, p_eglConfi
     l_programHandle = p_programHandle
     return 0
     return 0
-func CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO this_v, p_gl
+func CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10 this_v, p_gl
     l_gl = 0
     l_gl = p_gl
     return 0

@@ -49,7 +49,7 @@ func PathFindingNodeCostInfoData__initFields this_v
     return 0
 func PathFindingNodeCostInfoData__s_getInstance_0
     PathFindingNodeCostInfoData__clinit()
-    return PathFindingNodeCostInfoData__sget_instance()
+        return PathFindingNodeCostInfoData__sget_instance()
     return 0
     return 0
 func PathFindingNodeCostInfoData__init_0 this_v
@@ -60,7 +60,7 @@ func PathFindingNodeCostInfoData__init_0 this_v
     PathFindingNodeCostInfoData__initFields(this_v)
     return 0
     return 0
-func PathFindingNodeCostInfoData__new_0
+func PathFindingNodeCostInfoData__new_0 
     this_v = 0
     PathFindingNodeCostInfoData__clinit()
     this_v = jnew(jcid_PathFindingNodeCostInfoData, jsize_PathFindingNodeCostInfoData)

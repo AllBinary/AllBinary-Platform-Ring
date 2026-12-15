@@ -45,7 +45,7 @@ func PrimaryWaypointHelper__initFields this_v
     return 0
 func PrimaryWaypointHelper__s_getInstance_0
     PrimaryWaypointHelper__clinit()
-    return PrimaryWaypointHelper__sget_instance()
+        return PrimaryWaypointHelper__sget_instance()
     return 0
     return 0
 func PrimaryWaypointHelper__init_0 this_v
@@ -56,7 +56,7 @@ func PrimaryWaypointHelper__init_0 this_v
     PrimaryWaypointHelper__initFields(this_v)
     return 0
     return 0
-func PrimaryWaypointHelper__new_0
+func PrimaryWaypointHelper__new_0 
     this_v = 0
     PrimaryWaypointHelper__clinit()
     this_v = jnew(jcid_PrimaryWaypointHelper, jsize_PrimaryWaypointHelper)
@@ -67,13 +67,13 @@ func PrimaryWaypointHelper__new_0
     return this_v
     return 0
 func PrimaryWaypointHelper__m_getWaypointLayer_0 this_v
-    return PrimaryWaypointHelper__uget_waypointLayer(this_v)
+        return PrimaryWaypointHelper__uget_waypointLayer(this_v)
     return 0
     return 0
-func PrimaryWaypointHelper__m_setWaypointLayer_1__pO this_v, p_waypointLayer
+func PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer this_v, p_waypointLayer
     l_waypointLayer = 0
     l_waypointLayer = p_waypointLayer
-    PrimaryWaypointHelper__uset_waypointLayer(this_v, l_waypointLayer)
+        PrimaryWaypointHelper__uset_waypointLayer(this_v, l_waypointLayer)
     return 0
     return 0
 

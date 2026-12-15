@@ -45,7 +45,7 @@ func DecalAnimationInterfaceFactory__init_0 this_v
     ok
     return DecalAnimationInterfaceFactory__initFields(this_v)
     return 0
-func DecalAnimationInterfaceFactory__new_0
+func DecalAnimationInterfaceFactory__new_0 
     this_v = 0
     DecalAnimationInterfaceFactory__clinit()
     this_v = jnew(jcid_DecalAnimationInterfaceFactory, jsize_DecalAnimationInterfaceFactory)
@@ -57,28 +57,28 @@ func DecalAnimationInterfaceFactory__new_0
     return 0
 func DecalAnimationInterfaceFactory__s_getInstance_0
     DecalAnimationInterfaceFactory__clinit()
-    return DecalAnimationInterfaceFactory__sget_instance()
+        return DecalAnimationInterfaceFactory__sget_instance()
     return 0
     return 0
-func DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO this_v, p_basicGameResources, p_basicColor
+func DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor this_v, p_basicGameResources, p_basicColor
     l_basicGameResources = 0
     l_basicColor = 0
     l_animationInterfaceFactoryInterface = 0
     l_basicGameResources = p_basicGameResources
     l_basicColor = p_basicColor
-    l_animationInterfaceFactoryInterface = 0
-    if ((l_basicColor = jgetf_RED(BasicColorFactory__s_getInstance_0())) != 0)
-        l_animationInterfaceFactoryInterface = jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(l_basicGameResources))
-        if (jexc != 0)
-            return 0
+        l_animationInterfaceFactoryInterface = 0
+        if ((l_basicColor = jgetf_RED(BasicColorFactory__s_getInstance_0())) != 0)
+            l_animationInterfaceFactoryInterface = jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(l_basicGameResources))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            l_animationInterfaceFactoryInterface = NullRotationAnimationFactory__s_getFactoryInstance_0()
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    else
-        l_animationInterfaceFactoryInterface = NullRotationAnimationFactory__s_getFactoryInstance_0()
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    return l_animationInterfaceFactoryInterface
+        return l_animationInterfaceFactoryInterface
     return 0
     return 0
 

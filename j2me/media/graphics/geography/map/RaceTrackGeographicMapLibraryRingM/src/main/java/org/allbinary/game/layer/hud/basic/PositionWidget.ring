@@ -41,13 +41,13 @@ func PositionWidget__init_4 this_v, p_position, p_location, p_direction, p_basic
     l_location = p_location
     l_direction = p_direction
     l_basicColor = p_basicColor
-    BasicHud__init_4(this_v, l_location, l_direction, 2, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    PositionWidget__initFields(this_v)
-    PositionWidget__uset_updateMaxHeight(this_v, 10)
-    PositionWidget__uset_updateMaxWidth(this_v, 40)
+        BasicHud__init_4(this_v, l_location, l_direction, 2, l_basicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        PositionWidget__initFields(this_v)
+        PositionWidget__uset_updateMaxHeight(this_v, 10)
+        PositionWidget__uset_updateMaxWidth(this_v, 40)
     return 0
     return 0
 func PositionWidget__new_4 p_position, p_location, p_direction, p_basicColor
@@ -61,26 +61,26 @@ func PositionWidget__new_4 p_position, p_location, p_direction, p_basicColor
     return this_v
     return 0
 func PositionWidget__m_get_0 this_v
-    return PositionWidget__uget_position(this_v)
+        return PositionWidget__uget_position(this_v)
     return 0
     return 0
 func PositionWidget__m_set_1__pI this_v, p_position
     l_position = 0
     l_position = p_position
-    PositionWidget__uset_position(this_v, l_position)
-    PositionWidget__uset_positionString(this_v, PositionWidget__s_toString_1__hI(jm_get_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
+        PositionWidget__uset_position(this_v, l_position)
+        PositionWidget__uset_positionString(this_v, PositionWidget__s_toString_1__hI(jm_get_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func PositionWidget__m_paint_1__pO this_v, p_graphics
+func PositionWidget__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    BasicHud__m_paintString_2__hOS(this_v, l_graphics, PositionWidget__uget_positionString(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        BasicHud__m_paintString_2__hOS__xGraphics_String(this_v, l_graphics, PositionWidget__uget_positionString(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func PositionWidget__s_toString_1__pI p_position
@@ -88,36 +88,36 @@ func PositionWidget__s_toString_1__pI p_position
     l_stringBuffer = 0
     PositionWidget__clinit()
     l_position = p_position
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_strOfLong(l_position))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_position = 1) != 0)
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_d6df18218b8784da")))
+        l_stringBuffer = StringMaker__new_0()
         if (jexc != 0)
             return 0
         ok
-    but ((l_position = 2) != 0)
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1e08ea7f2288a1f3")))
+        jm_append_1__hS(l_stringBuffer, jr_strOfLong(l_position))
         if (jexc != 0)
             return 0
         ok
-    but ((l_position = 3) != 0)
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_6798f1b9d2bee51d")))
-        if (jexc != 0)
-            return 0
+        if ((l_position = 1) != 0)
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_d6df18218b8784da")))
+            if (jexc != 0)
+                return 0
+            ok
+        but ((l_position = 2) != 0)
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1e08ea7f2288a1f3")))
+            if (jexc != 0)
+                return 0
+            ok
+        but ((l_position = 3) != 0)
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_6798f1b9d2bee51d")))
+            if (jexc != 0)
+                return 0
+            ok
+        else
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_f53d7b76d1c61f94")))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    else
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_f53d7b76d1c61f94")))
-        if (jexc != 0)
-            return 0
-        ok
-    ok
-    return jm_toString_0(l_stringBuffer)
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

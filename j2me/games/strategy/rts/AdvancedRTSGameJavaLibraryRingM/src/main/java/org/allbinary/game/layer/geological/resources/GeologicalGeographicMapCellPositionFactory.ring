@@ -36,7 +36,7 @@ func GeologicalGeographicMapCellPositionFactory__init_1 this_v, p_resourcePerMap
         return 0
     ok
     GeologicalGeographicMapCellPositionFactory__initFields(this_v)
-    GeologicalGeographicMapCellPositionFactory__uset_resourcePerMapCellType(this_v, l_resourcePerMapCellType)
+        GeologicalGeographicMapCellPositionFactory__uset_resourcePerMapCellType(this_v, l_resourcePerMapCellType)
     return 0
     return 0
 func GeologicalGeographicMapCellPositionFactory__new_1 p_resourcePerMapCellType
@@ -49,7 +49,7 @@ func GeologicalGeographicMapCellPositionFactory__new_1 p_resourcePerMapCellType
     ok
     return this_v
     return 0
-func GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII this_v, p_geographicMapInterface, p_i_column, p_i_row, p_columns, p_rows, p_width, p_height
+func GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int this_v, p_geographicMapInterface, p_i_column, p_i_row, p_columns, p_rows, p_width, p_height
     l_geographicMapInterface = 0
     l_i_column = 0
     l_i_row = 0
@@ -66,15 +66,15 @@ func GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII this_
     l_rows = p_rows
     l_width = p_width
     l_height = p_height
-    l_tiledLayer = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    l_resources = ji((jr_aget(GeologicalGeographicMapCellPositionFactory__uget_resourcePerMapCellType(this_v), jm_getCell_2__hII(l_tiledLayer, l_i_column, l_i_row)) + jm_getAbsoluteNextInt_1__hI(MyRandomFactory__s_getInstance_0(), 1000)))
-    if (jexc != 0)
-        return 0
-    ok
-    return GeologicalGeographicMapCellPosition__new_7(l_i_column, l_i_row, l_columns, l_rows, l_width, l_height, GeologicalResource__new_1(l_resources))
+        l_tiledLayer = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        l_resources = ji((jr_aget(GeologicalGeographicMapCellPositionFactory__uget_resourcePerMapCellType(this_v), jm_getCell_2__hII(l_tiledLayer, l_i_column, l_i_row)) + jm_getAbsoluteNextInt_1__hI(MyRandomFactory__s_getInstance_0(), 1000)))
+        if (jexc != 0)
+            return 0
+        ok
+        return GeologicalGeographicMapCellPosition__new_7(l_i_column, l_i_row, l_columns, l_rows, l_width, l_height, GeologicalResource__new_1(l_resources))
     return 0
     return 0
 

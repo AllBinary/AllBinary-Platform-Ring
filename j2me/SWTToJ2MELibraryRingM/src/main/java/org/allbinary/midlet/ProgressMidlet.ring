@@ -40,14 +40,14 @@ func ProgressMidlet__init_1 this_v, p_clientInformationFactory
         return 0
     ok
     ProgressMidlet__initFields(this_v)
-    jm_preInit_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    ProgressMidlet__uset_abeClientInformation(this_v, jm_getInstance_0(l_clientInformationFactory))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_preInit_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        ProgressMidlet__uset_abeClientInformation(this_v, jm_getInstance_0(l_clientInformationFactory))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func ProgressMidlet__new_1 p_clientInformationFactory
@@ -71,43 +71,47 @@ func ProgressMidlet__m_exitProgress_1__pZ this_v, p_isProgress
     l_e = 0
     l_e2 = 0
     l_isProgress = p_isProgress
-    l_processor = jm_getExitInstance_1__hO(MidletExitProcessorFactory__s_getInstance_0(), this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    while 1
-        l_primaryThreadPool = PrimaryThreadPool__s_getInstance_0()
-        if (jexc != 0)
-            exit
-        ok
-        l_runnable = ExitRunnable__new_3(this_v, l_processor, l_isProgress)
-        if (jexc != 0)
-            exit
-        ok
-        jm_runTask_1__hO(l_primaryThreadPool, l_runnable)
-        if (jexc != 0)
-            exit
-        ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(ProgressMidlet__uget_logUtil(this_v), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_e3096899ad3235ac")), l_e)
+        l_processor = jm_getExitInstance_1__hO(MidletExitProcessorFactory__s_getInstance_0(), this_v)
         if (jexc != 0)
             return 0
         ok
         while 1
-            jm_process_0(l_processor)
+            l_primaryThreadPool = PrimaryThreadPool__s_getInstance_0()
+            if (jexc != 0)
+                exit
+            ok
+            l_runnable = ExitRunnable__new_3(this_v, l_processor, l_isProgress)
+            if (jexc != 0)
+                exit
+            ok
+            jm_runTask_1__hO__xRunnable(l_primaryThreadPool, l_runnable)
             if (jexc != 0)
                 exit
             ok
             exit
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-            l_e2 = jexc
+            l_e = jexc
             jexc = 0
             jm_put_4__hSOSU(ProgressMidlet__uget_logUtil(this_v), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_e3096899ad3235ac")), l_e)
+            if (jexc != 0)
+                return 0
+            ok
+            while 1
+                jm_process_0(l_processor)
+                if (jexc != 0)
+                    exit
+                ok
+                exit
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+                l_e2 = jexc
+                jexc = 0
+                jm_put_4__hSOSU(ProgressMidlet__uget_logUtil(this_v), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this_v)), this_v, jr_str(jr_lit("jls_e3096899ad3235ac")), l_e)
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
             if (jexc != 0)
                 return 0
             ok
@@ -115,10 +119,6 @@ func ProgressMidlet__m_exitProgress_1__pZ this_v, p_isProgress
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

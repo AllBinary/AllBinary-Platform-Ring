@@ -30,11 +30,11 @@ func CapitalEvent__initFields this_v
 func CapitalEvent__init_1 this_v, p_anyType
     l_anyType = 0
     l_anyType = p_anyType
-    AllBinaryEventObject__init_1(this_v, l_anyType)
-    if (jexc != 0)
-        return 0
-    ok
-    CapitalEvent__initFields(this_v)
+        AllBinaryEventObject__init_1(this_v, l_anyType)
+        if (jexc != 0)
+            return 0
+        ok
+        CapitalEvent__initFields(this_v)
     return 0
     return 0
 func CapitalEvent__new_1 p_anyType
@@ -49,29 +49,29 @@ func CapitalEvent__new_1 p_anyType
     return 0
 func CapitalEvent__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_49922379b07078f1")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jm_getValue_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_49922379b07078f1")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jm_getValue_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 func CapitalEvent__m_getValue_0 this_v
-    return CapitalEvent__uget_value(this_v)
+        return CapitalEvent__uget_value(this_v)
     return 0
     return 0
 func CapitalEvent__m_setValue_1__pI this_v, p_value
     l_value = 0
     l_value = p_value
-    CapitalEvent__uset_value(this_v, l_value)
+        CapitalEvent__uset_value(this_v, l_value)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

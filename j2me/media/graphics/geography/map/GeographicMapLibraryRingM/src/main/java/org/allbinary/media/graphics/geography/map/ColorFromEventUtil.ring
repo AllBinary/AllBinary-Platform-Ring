@@ -54,7 +54,7 @@ func ColorFromEventUtil__init_0 this_v
     ok
     return ColorFromEventUtil__initFields(this_v)
     return 0
-func ColorFromEventUtil__new_0
+func ColorFromEventUtil__new_0 
     this_v = 0
     ColorFromEventUtil__clinit()
     this_v = jnew(jcid_ColorFromEventUtil, jsize_ColorFromEventUtil)
@@ -66,33 +66,33 @@ func ColorFromEventUtil__new_0
     return 0
 func ColorFromEventUtil__s_getInstance_0
     ColorFromEventUtil__clinit()
-    return ColorFromEventUtil__sget_instance()
+        return ColorFromEventUtil__sget_instance()
     return 0
     return 0
-func ColorFromEventUtil__m_getForegroundColor_1__pO this_v, p_gameCanvasInterface
+func ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas this_v, p_gameCanvasInterface
     l_gameCanvasInterface = 0
     l_color = 0
     l_geographicMapCompositeInterface = 0
     l_geographicMapInterface = 0
     l_foregroundBasicColor = 0
     l_gameCanvasInterface = p_gameCanvasInterface
-    l_color = ColorFromEventUtil__uget_YELLOW(this_v)
-    l_geographicMapCompositeInterface = jm_getLayerManager_0(l_gameCanvasInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_geographicMapInterface != 0) != 0)
-        l_foregroundBasicColor = jm_getForegroundBasicColor_0(l_geographicMapInterface)
+        l_color = ColorFromEventUtil__uget_YELLOW(this_v)
+        l_geographicMapCompositeInterface = jm_getLayerManager_0(l_gameCanvasInterface)
         if (jexc != 0)
             return 0
         ok
-        l_color = l_foregroundBasicColor
-    ok
-    return l_color
+        l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_geographicMapInterface != 0) != 0)
+            l_foregroundBasicColor = jm_getForegroundBasicColor_0(l_geographicMapInterface)
+            if (jexc != 0)
+                return 0
+            ok
+            l_color = l_foregroundBasicColor
+        ok
+        return l_color
     return 0
     return 0
 

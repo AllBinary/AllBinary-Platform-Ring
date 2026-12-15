@@ -50,14 +50,14 @@ func StaticTileLayerIntoPositionViewPosition__initFields this_v
     return 0
     return 0
 func StaticTileLayerIntoPositionViewPosition__init_0 this_v
-    ViewPosition__init_3(this_v, 0, 0, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    StaticTileLayerIntoPositionViewPosition__initFields(this_v)
+        ViewPosition__init_3(this_v, 0, 0, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        StaticTileLayerIntoPositionViewPosition__initFields(this_v)
     return 0
     return 0
-func StaticTileLayerIntoPositionViewPosition__new_0
+func StaticTileLayerIntoPositionViewPosition__new_0 
     this_v = 0
     StaticTileLayerIntoPositionViewPosition__clinit()
     this_v = jnew(jcid_StaticTileLayerIntoPositionViewPosition, jsize_StaticTileLayerIntoPositionViewPosition)
@@ -68,22 +68,22 @@ func StaticTileLayerIntoPositionViewPosition__new_0
     return this_v
     return 0
 func StaticTileLayerIntoPositionViewPosition__m_getX_0 this_v
-    return ji((ViewPosition__m_getX_0(this_v) - jm_getXP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())))
+        return ji((ViewPosition__m_getX_0(this_v) - jm_getXP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())))
     return 0
     return 0
 func StaticTileLayerIntoPositionViewPosition__m_getY_0 this_v
-    return ji((ViewPosition__m_getY_0(this_v) - jm_getYP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())))
+        return ji((ViewPosition__m_getY_0(this_v) - jm_getYP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())))
     return 0
     return 0
 func StaticTileLayerIntoPositionViewPosition__m_getZ_0 this_v
-    return ji((ViewPosition__m_getZ_0(this_v) - jm_getZP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())))
+        return ji((ViewPosition__m_getZ_0(this_v) - jm_getZP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())))
     return 0
     return 0
 func StaticTileLayerIntoPositionViewPosition__s_setTiledLayer_1__pO p_tiledLayer
     l_tiledLayer = 0
     StaticTileLayerIntoPositionViewPosition__clinit()
     l_tiledLayer = p_tiledLayer
-    StaticTileLayerIntoPositionViewPosition__sset_tiledLayer(l_tiledLayer)
+        StaticTileLayerIntoPositionViewPosition__sset_tiledLayer(l_tiledLayer)
     return 0
     return 0
 

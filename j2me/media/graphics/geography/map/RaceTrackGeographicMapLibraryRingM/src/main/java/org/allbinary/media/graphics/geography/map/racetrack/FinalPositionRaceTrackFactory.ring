@@ -57,7 +57,7 @@ func FinalPositionRaceTrackFactory__init_0 this_v
     FinalPositionRaceTrackFactory__initFields(this_v)
     return 0
     return 0
-func FinalPositionRaceTrackFactory__new_0
+func FinalPositionRaceTrackFactory__new_0 
     this_v = 0
     FinalPositionRaceTrackFactory__clinit()
     this_v = jnew(jcid_FinalPositionRaceTrackFactory, jsize_FinalPositionRaceTrackFactory)
@@ -69,12 +69,12 @@ func FinalPositionRaceTrackFactory__new_0
     return 0
 func FinalPositionRaceTrackFactory__s_getInstance_0
     FinalPositionRaceTrackFactory__clinit()
-    return ji((FinalPositionRaceTrackFactory__sset_index(ji((FinalPositionRaceTrackFactory__sget_index() + 1))) - 1))
+        return ji((FinalPositionRaceTrackFactory__sset_index(ji((FinalPositionRaceTrackFactory__sget_index() + 1))) - 1))
     return 0
     return 0
 func FinalPositionRaceTrackFactory__s_reset_0
     FinalPositionRaceTrackFactory__clinit()
-    FinalPositionRaceTrackFactory__sset_index(FinalPositionRaceTrackFactory__sget_FIRST_POSITION())
+        FinalPositionRaceTrackFactory__sset_index(FinalPositionRaceTrackFactory__sget_FIRST_POSITION())
     return 0
     return 0
 

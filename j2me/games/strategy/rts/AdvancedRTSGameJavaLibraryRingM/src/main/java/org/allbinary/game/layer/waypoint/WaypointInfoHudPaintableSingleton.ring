@@ -45,7 +45,7 @@ func WaypointInfoHudPaintableSingleton__init_0 this_v
     ok
     return WaypointInfoHudPaintableSingleton__initFields(this_v)
     return 0
-func WaypointInfoHudPaintableSingleton__new_0
+func WaypointInfoHudPaintableSingleton__new_0 
     this_v = 0
     WaypointInfoHudPaintableSingleton__clinit()
     this_v = jnew(jcid_WaypointInfoHudPaintableSingleton, jsize_WaypointInfoHudPaintableSingleton)
@@ -57,7 +57,7 @@ func WaypointInfoHudPaintableSingleton__new_0
     return 0
 func WaypointInfoHudPaintableSingleton__s_getInstance_0
     WaypointInfoHudPaintableSingleton__clinit()
-    return WaypointInfoHudPaintableSingleton__sget_instance()
+        return WaypointInfoHudPaintableSingleton__sget_instance()
     return 0
     return 0
 

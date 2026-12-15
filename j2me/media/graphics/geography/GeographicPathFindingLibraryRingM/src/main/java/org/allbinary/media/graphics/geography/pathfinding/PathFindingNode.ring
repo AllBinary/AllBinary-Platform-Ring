@@ -46,17 +46,17 @@ func PathFindingNode__init_2 this_v, p_parent, p_geographicMapCellPosition
         return 0
     ok
     PathFindingNode__initFields(this_v)
-    PathFindingNode__uset_parent(this_v, l_parent)
-    jm_setGeographicMapCellPositionP_1__hO(this_v, l_geographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((PathFindingNode__uget_geographicMapCellPosition(this_v) = SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_c316e1f1c9bf2236"))))
+        PathFindingNode__uset_parent(this_v, l_parent)
+        jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition(this_v, l_geographicMapCellPosition)
         if (jexc != 0)
             return 0
         ok
-    ok
+        if ((PathFindingNode__uget_geographicMapCellPosition(this_v) = SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_c316e1f1c9bf2236"))))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func PathFindingNode__new_2 p_parent, p_geographicMapCellPosition
@@ -70,60 +70,60 @@ func PathFindingNode__new_2 p_parent, p_geographicMapCellPosition
     return this_v
     return 0
 func PathFindingNode__m_getParentP_0 this_v
-    return PathFindingNode__uget_parent(this_v)
+        return PathFindingNode__uget_parent(this_v)
     return 0
     return 0
-func PathFindingNode__m_setGeographicMapCellPositionP_1__pO this_v, p_geographicMapCellPosition
+func PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition this_v, p_geographicMapCellPosition
     l_geographicMapCellPosition = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    PathFindingNode__uset_geographicMapCellPosition(this_v, l_geographicMapCellPosition)
+        PathFindingNode__uset_geographicMapCellPosition(this_v, l_geographicMapCellPosition)
     return 0
     return 0
 func PathFindingNode__m_toString_0 this_v
     l_stringBuffer = 0
     l_pathFindingNode = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_classNameOf(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_bf45ed4a3343f8cb")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_0(PathFindingNode__uget_geographicMapCellPosition(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_pathFindingNode = jm_getParentP_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    while ((l_pathFindingNode != 0) != 0)
-        jm_append_1__hS(l_stringBuffer, jm_toString_0(jgetf_geographicMapCellPosition(l_pathFindingNode)))
+        l_stringBuffer = StringMaker__new_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+        jm_append_1__hS(l_stringBuffer, jr_classNameOf(this_v))
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_pathFindingNode = jm_getParentP_0(l_pathFindingNode)
+        jm_append_1__hS(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_bf45ed4a3343f8cb")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(PathFindingNode__uget_geographicMapCellPosition(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_pathFindingNode = jm_getParentP_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        while ((l_pathFindingNode != 0) != 0)
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(jgetf_geographicMapCellPosition(l_pathFindingNode)))
+            if (jexc != 0)
+                exit
+            ok
+            jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+            if (jexc != 0)
+                exit
+            ok
+            l_pathFindingNode = jm_getParentP_0(l_pathFindingNode)
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

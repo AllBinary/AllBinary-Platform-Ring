@@ -46,7 +46,7 @@ func RaceTrackRoadsGeographicMapCellHistoryFactory__init_0 this_v
     RaceTrackRoadsGeographicMapCellHistoryFactory__initFields(this_v)
     return 0
     return 0
-func RaceTrackRoadsGeographicMapCellHistoryFactory__new_0
+func RaceTrackRoadsGeographicMapCellHistoryFactory__new_0 
     this_v = 0
     RaceTrackRoadsGeographicMapCellHistoryFactory__clinit()
     this_v = jnew(jcid_RaceTrackRoadsGeographicMapCellHistoryFactory, jsize_RaceTrackRoadsGeographicMapCellHistoryFactory)
@@ -58,7 +58,7 @@ func RaceTrackRoadsGeographicMapCellHistoryFactory__new_0
     return 0
 func RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0
     RaceTrackRoadsGeographicMapCellHistoryFactory__clinit()
-    return RaceTrackRoadsGeographicMapCellHistoryFactory__sget_geographicMapCellHistory()
+        return RaceTrackRoadsGeographicMapCellHistoryFactory__sget_geographicMapCellHistory()
     return 0
     return 0
 

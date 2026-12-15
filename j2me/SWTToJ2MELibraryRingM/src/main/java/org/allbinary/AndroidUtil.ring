@@ -35,7 +35,7 @@ func AndroidUtil__init_0 this_v
     AndroidUtil__initFields(this_v)
     return 0
     return 0
-func AndroidUtil__new_0
+func AndroidUtil__new_0 
     this_v = 0
     AndroidUtil__clinit()
     this_v = jnew(jcid_AndroidUtil, jsize_AndroidUtil)
@@ -47,12 +47,12 @@ func AndroidUtil__new_0
     return 0
 func AndroidUtil__s_isMemoryRestrictive_0
     AndroidUtil__clinit()
-    return 0
+        return 0
     return 0
     return 0
 func AndroidUtil__s_isAndroid_0
     AndroidUtil__clinit()
-    return 0
+        return 0
     return 0
     return 0
 

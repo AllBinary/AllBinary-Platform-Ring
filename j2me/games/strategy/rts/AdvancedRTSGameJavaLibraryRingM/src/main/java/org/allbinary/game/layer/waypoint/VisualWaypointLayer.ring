@@ -47,11 +47,11 @@ func VisualWaypointLayer__init_10 this_v, p_remoteInfo, p_parentLayer, p_groupIn
     l_rectangle = p_rectangle
     l_x = p_x
     l_y = p_y
-    WaypointLayer__init_10(this_v, l_remoteInfo, l_parentLayer, l_groupInterface, l_rootName, l_name, l_animationInterfaceFactoryInterface, l_proceduralAnimationInterfaceFactoryInterface, l_rectangle, l_x, l_y)
-    if (jexc != 0)
-        return 0
-    ok
-    VisualWaypointLayer__initFields(this_v)
+        WaypointLayer__init_10(this_v, l_remoteInfo, l_parentLayer, l_groupInterface, l_rootName, l_name, l_animationInterfaceFactoryInterface, l_proceduralAnimationInterfaceFactoryInterface, l_rectangle, l_x, l_y)
+        if (jexc != 0)
+            return 0
+        ok
+        VisualWaypointLayer__initFields(this_v)
     return 0
     return 0
 func VisualWaypointLayer__new_10 p_remoteInfo, p_parentLayer, p_groupInterface, p_rootName, p_name, p_animationInterfaceFactoryInterface, p_proceduralAnimationInterfaceFactoryInterface, p_rectangle, p_x, p_y
@@ -66,28 +66,28 @@ func VisualWaypointLayer__new_10 p_remoteInfo, p_parentLayer, p_groupInterface, 
     return 0
 func VisualWaypointLayer__m_createHudPaintable_0 this_v
     l_rtsLayerHudPaintable = 0
-    l_rtsLayerHudPaintable = WaypointInfoHudPaintableSingleton__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setBasicColorP_1__hU(l_rtsLayerHudPaintable, jm_getForegroundBasicColor_0(VisualWaypointLayer__uget_allBinaryGameLayerManagerP(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setRtsLayer_1__hO(l_rtsLayerHudPaintable, this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_rtsLayerHudPaintable
+        l_rtsLayerHudPaintable = WaypointInfoHudPaintableSingleton__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setBasicColorP_1__hU(l_rtsLayerHudPaintable, jm_getForegroundBasicColor_0(VisualWaypointLayer__uget_allBinaryGameLayerManagerP(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setRtsLayer_1__hO(l_rtsLayerHudPaintable, this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_rtsLayerHudPaintable
     return 0
     return 0
 func VisualWaypointLayer__m_getHudPaintable_0 this_v
     l_rtsLayerHudPaintable = 0
-    l_rtsLayerHudPaintable = WaypointInfoHudPaintableSingleton__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    return l_rtsLayerHudPaintable
+        l_rtsLayerHudPaintable = WaypointInfoHudPaintableSingleton__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        return l_rtsLayerHudPaintable
     return 0
     return 0
 

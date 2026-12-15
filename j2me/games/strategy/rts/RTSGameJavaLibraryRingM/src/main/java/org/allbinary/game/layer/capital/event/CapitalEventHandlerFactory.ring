@@ -28,31 +28,31 @@ func CapitalEventHandlerFactory__sset_capitalEventHandlerArray v
     return 0
 func CapitalEventHandlerFactory__clinit
     l_index = 0
-    jfirst_N67645 = 0
+    jfirst_N68855 = 0
     if (CapitalEventHandlerFactory__sinit != 0)
         return 0
     ok
     CapitalEventHandlerFactory__sinit = 1
     Object__clinit()
     CapitalEventHandlerFactory__sv_capitalEventHandlerArray = jr_newArray(10)
-    l_index = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1))
-    jfirst_N67645 = 1
-    while 1
-        if (not (jfirst_N67645 != 0))
-            l_index = ji((l_index - 1))
-        ok
-        jfirst_N67645 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        jr_aset(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index, CapitalEventHandler__new_0())
+        l_index = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1))
+        jfirst_N68855 = 1
+        while 1
+            if (not (jfirst_N68855 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N68855 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            jr_aset(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index, CapitalEventHandler__new_0())
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 func CapitalEventHandlerFactory__initFields this_v
@@ -65,7 +65,7 @@ func CapitalEventHandlerFactory__init_0 this_v
     ok
     return CapitalEventHandlerFactory__initFields(this_v)
     return 0
-func CapitalEventHandlerFactory__new_0
+func CapitalEventHandlerFactory__new_0 
     this_v = 0
     CapitalEventHandlerFactory__clinit()
     this_v = jnew(jcid_CapitalEventHandlerFactory, jsize_CapitalEventHandlerFactory)
@@ -80,35 +80,35 @@ func CapitalEventHandlerFactory__s_getInstance_1__pO p_groupInterface
     l_groupId = 0
     CapitalEventHandlerFactory__clinit()
     l_groupInterface = p_groupInterface
-    l_groupId = jm_getGroupId_0(l_groupInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    return jr_aget(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_groupId)
+        l_groupId = jm_getGroupId_0(l_groupInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        return jr_aget(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_groupId)
     return 0
     return 0
 func CapitalEventHandlerFactory__s_removeAll_0
     l_index = 0
-    jfirst_N67944 = 0
+    jfirst_N69154 = 0
     CapitalEventHandlerFactory__clinit()
-    l_index = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1))
-    jfirst_N67944 = 1
-    while 1
-        if (not (jfirst_N67944 != 0))
-            l_index = ji((l_index - 1))
-        ok
-        jfirst_N67944 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        jm_removeAllListeners_0(jr_aget(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index))
+        l_index = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1))
+        jfirst_N69154 = 1
+        while 1
+            if (not (jfirst_N69154 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N69154 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            jm_removeAllListeners_0(jr_aget(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
 

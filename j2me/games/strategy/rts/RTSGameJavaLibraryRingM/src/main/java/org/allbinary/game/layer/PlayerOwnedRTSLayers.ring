@@ -39,7 +39,7 @@ func PlayerOwnedRTSLayers__init_0 this_v
     ok
     return PlayerOwnedRTSLayers__initFields(this_v)
     return 0
-func PlayerOwnedRTSLayers__new_0
+func PlayerOwnedRTSLayers__new_0 
     this_v = 0
     PlayerOwnedRTSLayers__clinit()
     this_v = jnew(jcid_PlayerOwnedRTSLayers, jsize_PlayerOwnedRTSLayers)
@@ -51,19 +51,19 @@ func PlayerOwnedRTSLayers__new_0
     return 0
 func PlayerOwnedRTSLayers__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_040f65f9939cb7fb")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jm_size_0(PlayerOwnedRTSLayers__uget_rtsLayerList(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_040f65f9939cb7fb")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(PlayerOwnedRTSLayers__uget_rtsLayerList(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

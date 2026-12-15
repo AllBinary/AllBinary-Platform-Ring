@@ -46,7 +46,7 @@ func FullScreenPaintable__initFields this_v
     return 0
 func FullScreenPaintable__s_getInstance_0
     FullScreenPaintable__clinit()
-    return FullScreenPaintable__new_0()
+        return FullScreenPaintable__new_0()
     return 0
     return 0
 func FullScreenPaintable__init_0 this_v
@@ -57,7 +57,7 @@ func FullScreenPaintable__init_0 this_v
     FullScreenPaintable__initFields(this_v)
     return 0
     return 0
-func FullScreenPaintable__new_0
+func FullScreenPaintable__new_0 
     this_v = 0
     FullScreenPaintable__clinit()
     this_v = jnew(jcid_FullScreenPaintable, jsize_FullScreenPaintable)
@@ -67,49 +67,49 @@ func FullScreenPaintable__new_0
     ok
     return this_v
     return 0
-func FullScreenPaintable__m_updateMeasurement_1__pO this_v, p_graphics
+func FullScreenPaintable__m_updateMeasurement_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
-    l_font = jm_getFont_0(l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    FullScreenPaintable__uset_Y(this_v, ji(jr_imul(4, jm_getHeight_0(l_font))))
-    if (jexc != 0)
-        return 0
-    ok
-    FullScreenPaintable__uset_beginWidth(this_v, (jishr(jm_stringWidth_1__hS(l_font, FullScreenPaintable__uget_FULLSCREEN_TEXT(this_v)), 1)))
-    if (jexc != 0)
-        return 0
-    ok
-    FullScreenPaintable__uset_myFontProcessor(this_v, MyFontProcessor__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
+        l_font = jm_getFont_0(l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        FullScreenPaintable__uset_Y(this_v, ji(jr_imul(4, jm_getHeight_0(l_font))))
+        if (jexc != 0)
+            return 0
+        ok
+        FullScreenPaintable__uset_beginWidth(this_v, (jishr(jm_stringWidth_1__hS(l_font, FullScreenPaintable__uget_FULLSCREEN_TEXT(this_v)), 1)))
+        if (jexc != 0)
+            return 0
+        ok
+        FullScreenPaintable__uset_myFontProcessor(this_v, MyFontProcessor__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func FullScreenPaintable__m_paint_1__pO this_v, p_graphics
+func FullScreenPaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_halfWidth = 0
     l_height = 0
     l_graphics = p_graphics
-    jm_process_1__hO(FullScreenPaintable__uget_myFontProcessor(this_v), l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    l_halfWidth = jm_getLastHalfWidth_0(FullScreenPaintable__uget_displayInfo(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_height = jm_getLastHeight_0(FullScreenPaintable__uget_displayInfo(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawString_4__hSIII(l_graphics, FullScreenPaintable__uget_FULLSCREEN_TEXT(this_v), ji((l_halfWidth - FullScreenPaintable__uget_beginWidth(this_v))), ji((l_height - FullScreenPaintable__uget_Y(this_v))), FullScreenPaintable__uget_anchor(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_process_1__hO__xGraphics(FullScreenPaintable__uget_myFontProcessor(this_v), l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        l_halfWidth = jm_getLastHalfWidth_0(FullScreenPaintable__uget_displayInfo(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_height = jm_getLastHeight_0(FullScreenPaintable__uget_displayInfo(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawString_4__hSIII(l_graphics, FullScreenPaintable__uget_FULLSCREEN_TEXT(this_v), ji((l_halfWidth - FullScreenPaintable__uget_beginWidth(this_v))), ji((l_height - FullScreenPaintable__uget_Y(this_v))), FullScreenPaintable__uget_anchor(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

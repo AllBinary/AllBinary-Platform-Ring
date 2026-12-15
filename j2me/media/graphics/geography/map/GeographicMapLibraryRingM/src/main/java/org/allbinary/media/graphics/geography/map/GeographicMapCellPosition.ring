@@ -44,31 +44,31 @@ func GeographicMapCellPosition__init_6 this_v, p_column, p_row, p_columns, p_row
     l_rows = p_rows
     l_width = p_width
     l_height = p_height
-    CellPosition__init_4(this_v, l_column, l_row, l_columns, l_rows)
-    if (jexc != 0)
-        return 0
-    ok
-    GeographicMapCellPosition__initFields(this_v)
-    l_x = ji(jr_imul(jm_getColumn_0(this_v), l_width))
-    if (jexc != 0)
-        return 0
-    ok
-    l_y = ji(jr_imul(jm_getRow_0(this_v), l_height))
-    if (jexc != 0)
-        return 0
-    ok
-    l_pointFactory = PointFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    GeographicMapCellPosition__uset_point(this_v, jm_createXY_2__hII(l_pointFactory, l_x, l_y))
-    if (jexc != 0)
-        return 0
-    ok
-    GeographicMapCellPosition__uset_midPoint(this_v, jm_createXY_2__hII(l_pointFactory, ji((l_x + (jishr(l_width, 1)))), ji((l_y + (jishr(l_height, 1))))))
-    if (jexc != 0)
-        return 0
-    ok
+        CellPosition__init_4(this_v, l_column, l_row, l_columns, l_rows)
+        if (jexc != 0)
+            return 0
+        ok
+        GeographicMapCellPosition__initFields(this_v)
+        l_x = ji(jr_imul(jm_getColumn_0(this_v), l_width))
+        if (jexc != 0)
+            return 0
+        ok
+        l_y = ji(jr_imul(jm_getRow_0(this_v), l_height))
+        if (jexc != 0)
+            return 0
+        ok
+        l_pointFactory = PointFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        GeographicMapCellPosition__uset_point(this_v, jm_createXY_2__hII(l_pointFactory, l_x, l_y))
+        if (jexc != 0)
+            return 0
+        ok
+        GeographicMapCellPosition__uset_midPoint(this_v, jm_createXY_2__hII(l_pointFactory, ji((l_x + (jishr(l_width, 1)))), ji((l_y + (jishr(l_height, 1))))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GeographicMapCellPosition__new_6 p_column, p_row, p_columns, p_rows, p_width, p_height
@@ -82,17 +82,17 @@ func GeographicMapCellPosition__new_6 p_column, p_row, p_columns, p_rows, p_widt
     return this_v
     return 0
 func GeographicMapCellPosition__m_getPoint_0 this_v
-    return GeographicMapCellPosition__uget_point(this_v)
+        return GeographicMapCellPosition__uget_point(this_v)
     return 0
     return 0
 func GeographicMapCellPosition__m_getMidPoint_0 this_v
-    return GeographicMapCellPosition__uget_midPoint(this_v)
+        return GeographicMapCellPosition__uget_midPoint(this_v)
     return 0
     return 0
-func GeographicMapCellPosition__m_setMidPoint_1__pO this_v, p_midPoint
+func GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint this_v, p_midPoint
     l_midPoint = 0
     l_midPoint = p_midPoint
-    GeographicMapCellPosition__uset_midPoint(this_v, l_midPoint)
+        GeographicMapCellPosition__uset_midPoint(this_v, l_midPoint)
     return 0
     return 0
 

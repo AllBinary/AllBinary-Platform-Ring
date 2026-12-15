@@ -61,19 +61,19 @@ func VelocityWidget__init_4 this_v, p_powerOfTenVelocity, p_location, p_directio
     l_location = p_location
     l_direction = p_direction
     l_basicColor = p_basicColor
-    BasicHud__init_4(this_v, l_location, l_direction, 2, l_basicColor)
-    if (jexc != 0)
-        return 0
-    ok
-    VelocityWidget__initFields(this_v)
-    VelocityWidget__uset_powerOfTenVelocity(this_v, l_powerOfTenVelocity)
-    VelocityWidget__uset_maxVelocity(this_v, l_powerOfTenVelocity)
-    VelocityWidget__uset_velocity(this_v, 0)
-    VelocityWidget__uset_primitiveLongUtil(this_v, PrimitiveLongUtil__s_createPowerOfTen_1__hI(l_powerOfTenVelocity))
-    if (jexc != 0)
-        return 0
-    ok
-    VelocityWidget__uset_updateMaxHeight(this_v, 14)
+        BasicHud__init_4(this_v, l_location, l_direction, 2, l_basicColor)
+        if (jexc != 0)
+            return 0
+        ok
+        VelocityWidget__initFields(this_v)
+        VelocityWidget__uset_powerOfTenVelocity(this_v, l_powerOfTenVelocity)
+        VelocityWidget__uset_maxVelocity(this_v, l_powerOfTenVelocity)
+        VelocityWidget__uset_velocity(this_v, 0)
+        VelocityWidget__uset_primitiveLongUtil(this_v, PrimitiveLongUtil__s_createPowerOfTen_1__hI(l_powerOfTenVelocity))
+        if (jexc != 0)
+            return 0
+        ok
+        VelocityWidget__uset_updateMaxHeight(this_v, 14)
     return 0
     return 0
 func VelocityWidget__new_4 p_powerOfTenVelocity, p_location, p_direction, p_basicColor
@@ -86,90 +86,90 @@ func VelocityWidget__new_4 p_powerOfTenVelocity, p_location, p_direction, p_basi
     ok
     return this_v
     return 0
-func VelocityWidget__m_updateMeasurement_1__pO this_v, p_graphics
+func VelocityWidget__m_updateMeasurement_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
-    l_font = jm_getFont_0(l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    VelocityWidget__uset_updateMaxWidth(this_v, ji(jr_imul(jm_getSize_0(l_font), (ji((ji((5 + jm_getTotalDigits_1__hI(MathUtil__s_getInstance_0(), VelocityWidget__uget_powerOfTenVelocity(this_v)))) + 1))))))
-    if (jexc != 0)
-        return 0
-    ok
-    BasicHud__m_updateMeasurement_1__hO(this_v, l_graphics)
-    if (jexc != 0)
-        return 0
-    ok
-    VelocityWidget__uset_offset(this_v, ji((MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(this_v))) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2))))
-    if (jexc != 0)
-        return 0
-    ok
-    VelocityWidget__uset_offset2(this_v, ji((ji((VelocityWidget__uget_offset(this_v) - MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, VelocityWidget__uget_totalDigits(this_v)))) - MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2))))
-    if (jexc != 0)
-        return 0
-    ok
+        l_font = jm_getFont_0(l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        VelocityWidget__uset_updateMaxWidth(this_v, ji(jr_imul(jm_getSize_0(l_font), (ji((ji((5 + jm_getTotalDigits_1__hI(MathUtil__s_getInstance_0(), VelocityWidget__uget_powerOfTenVelocity(this_v)))) + 1))))))
+        if (jexc != 0)
+            return 0
+        ok
+        BasicHud__m_updateMeasurement_1__hO__xGraphics(this_v, l_graphics)
+        if (jexc != 0)
+            return 0
+        ok
+        VelocityWidget__uset_offset(this_v, ji((MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(this_v))) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2))))
+        if (jexc != 0)
+            return 0
+        ok
+        VelocityWidget__uset_offset2(this_v, ji((ji((VelocityWidget__uget_offset(this_v) - MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, VelocityWidget__uget_totalDigits(this_v)))) - MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func VelocityWidget__m_get_0 this_v
-    return VelocityWidget__uget_velocity(this_v)
+        return VelocityWidget__uget_velocity(this_v)
     return 0
     return 0
 func VelocityWidget__m_add_1__pI this_v, p_value
     l_value = 0
     l_value = p_value
-    jm_set_1__hI(this_v, ji((VelocityWidget__uget_velocity(this_v) + l_value)))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_set_1__hI(this_v, ji((VelocityWidget__uget_velocity(this_v) + l_value)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func VelocityWidget__m_set_1__pI this_v, p_value
     l_value = 0
     l_lastVelocity = 0
     l_value = p_value
-    l_lastVelocity = VelocityWidget__uget_velocity(this_v)
-    VelocityWidget__uset_velocity(this_v, l_value)
-    if ((VelocityWidget__uget_velocity(this_v) > VelocityWidget__uget_maxVelocity(this_v)) != 0)
-        VelocityWidget__uset_velocity(this_v, 0)
-    ok
-    if ((l_lastVelocity != VelocityWidget__uget_velocity(this_v)) != 0)
-        VelocityWidget__uset_string(this_v, jm_getCharArray_1__hI(VelocityWidget__uget_primitiveLongUtil(this_v), ji(jr_imul(VelocityWidget__uget_velocity(this_v), 18))))
-        if (jexc != 0)
-            return 0
+        l_lastVelocity = VelocityWidget__uget_velocity(this_v)
+        VelocityWidget__uset_velocity(this_v, l_value)
+        if ((VelocityWidget__uget_velocity(this_v) > VelocityWidget__uget_maxVelocity(this_v)) != 0)
+            VelocityWidget__uset_velocity(this_v, 0)
         ok
-        if (jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0()) != 0)
-            VelocityWidget__uset_totalDigits(this_v, ji((jm_getCurrentTotalDigits_0(VelocityWidget__uget_primitiveLongUtil(this_v)) + 1)))
+        if ((l_lastVelocity != VelocityWidget__uget_velocity(this_v)) != 0)
+            VelocityWidget__uset_string(this_v, jm_getCharArray_1__hI(VelocityWidget__uget_primitiveLongUtil(this_v), ji(jr_imul(VelocityWidget__uget_velocity(this_v), 18))))
             if (jexc != 0)
                 return 0
             ok
-        else
-            VelocityWidget__uset_totalDigits(this_v, jm_getCurrentTotalDigits_0(VelocityWidget__uget_primitiveLongUtil(this_v)))
-            if (jexc != 0)
-                return 0
+            if (jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0()) != 0)
+                VelocityWidget__uset_totalDigits(this_v, ji((jm_getCurrentTotalDigits_0(VelocityWidget__uget_primitiveLongUtil(this_v)) + 1)))
+                if (jexc != 0)
+                    return 0
+                ok
+            else
+                VelocityWidget__uset_totalDigits(this_v, jm_getCurrentTotalDigits_0(VelocityWidget__uget_primitiveLongUtil(this_v)))
+                if (jexc != 0)
+                    return 0
+                ok
             ok
+            VelocityWidget__uset_myFontProcessor(this_v, VelocityWidget__uget_updateMyFontProcessor(this_v))
         ok
-        VelocityWidget__uset_myFontProcessor(this_v, VelocityWidget__uget_updateMyFontProcessor(this_v))
-    ok
     return 0
     return 0
 func VelocityWidget__m_reduce_1__pI this_v, p_value
     l_value = 0
     l_value = p_value
-    jm_set_1__hI(this_v, ji((VelocityWidget__uget_velocity(this_v) - l_value)))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_set_1__hI(this_v, ji((VelocityWidget__uget_velocity(this_v) - l_value)))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func VelocityWidget__m_paint_1__pO this_v, p_graphics
+func VelocityWidget__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    BasicHud__m_paintDXY_9__hOAIIAIIII(this_v, l_graphics, VelocityWidget__uget_string(this_v), 0, VelocityWidget__uget_totalDigits(this_v), VelocityWidget__uget_KILOMETERS_PER_HOUR_STR(this_v), 0, VelocityWidget__uget_totalChars(this_v), VelocityWidget__uget_offset2(this_v), VelocityWidget__uget_offset(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        BasicHud__m_paintDXY_9__hOAIIAIIII(this_v, l_graphics, VelocityWidget__uget_string(this_v), 0, VelocityWidget__uget_totalDigits(this_v), VelocityWidget__uget_KILOMETERS_PER_HOUR_STR(this_v), 0, VelocityWidget__uget_totalChars(this_v), VelocityWidget__uget_offset2(this_v), VelocityWidget__uget_offset(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

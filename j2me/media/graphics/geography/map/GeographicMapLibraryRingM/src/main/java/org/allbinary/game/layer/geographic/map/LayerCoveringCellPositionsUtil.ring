@@ -50,7 +50,7 @@ func LayerCoveringCellPositionsUtil__init_0 this_v
     ok
     return LayerCoveringCellPositionsUtil__initFields(this_v)
     return 0
-func LayerCoveringCellPositionsUtil__new_0
+func LayerCoveringCellPositionsUtil__new_0 
     this_v = 0
     LayerCoveringCellPositionsUtil__clinit()
     this_v = jnew(jcid_LayerCoveringCellPositionsUtil, jsize_LayerCoveringCellPositionsUtil)
@@ -62,10 +62,10 @@ func LayerCoveringCellPositionsUtil__new_0
     return 0
 func LayerCoveringCellPositionsUtil__s_getInstance_0
     LayerCoveringCellPositionsUtil__clinit()
-    return LayerCoveringCellPositionsUtil__sget_instance()
+        return LayerCoveringCellPositionsUtil__sget_instance()
     return 0
     return 0
-func LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO this_v, p_geographicMapInterface, p_layerInterface, p_x, p_y, p_reusableList
+func LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList this_v, p_geographicMapInterface, p_layerInterface, p_x, p_y, p_reusableList
     l_geographicMapInterface = 0
     l_layerInterface = 0
     l_x = 0
@@ -77,14 +77,14 @@ func LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO this_v, p_geographicMa
     l_x = p_x
     l_y = p_y
     l_reusableList = p_reusableList
-    l_topLeftGeographicMapCellPosition = jm_getCellPositionAtXY_2__hII(l_geographicMapInterface, l_x, l_y)
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_getAll_4__hOOOO(this_v, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList)
+        l_topLeftGeographicMapCellPosition = jm_getCellPositionAtXY_2__hII(l_geographicMapInterface, l_x, l_y)
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this_v, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList)
     return 0
     return 0
-func LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO this_v, p_geographicMapInterface, p_topLeftGeographicMapCellPosition, p_layerInterface, p_reusableList
+func LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList this_v, p_geographicMapInterface, p_topLeftGeographicMapCellPosition, p_layerInterface, p_reusableList
     l_geographicMapInterface = 0
     l_topLeftGeographicMapCellPosition = 0
     l_layerInterface = 0
@@ -95,25 +95,25 @@ func LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO this_v, p_geographicMapIn
     l_topLeftGeographicMapCellPosition = p_topLeftGeographicMapCellPosition
     l_layerInterface = p_layerInterface
     l_reusableList = p_reusableList
-    jm_clear_0(l_reusableList)
-    if (jexc != 0)
-        return 0
-    ok
-    l_columns = jidiv(jm_getWidth_0(l_layerInterface), jm_getCellWidth_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_rows = jidiv(jm_getHeight_0(l_layerInterface), jm_getCellHeight_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_columns = 0) != 0)
-        l_columns = 1
-    ok
-    if ((l_rows = 0) != 0)
-        l_rows = 1
-    ok
-    return jm_getAll_5__hOOIIO(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this_v), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList)
+        jm_clear_0(l_reusableList)
+        if (jexc != 0)
+            return 0
+        ok
+        l_columns = jidiv(jm_getWidth_0(l_layerInterface), jm_getCellWidth_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_rows = jidiv(jm_getHeight_0(l_layerInterface), jm_getCellHeight_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_columns = 0) != 0)
+            l_columns = 1
+        ok
+        if ((l_rows = 0) != 0)
+            l_rows = 1
+        ok
+        return jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this_v), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList)
     return 0
     return 0
 

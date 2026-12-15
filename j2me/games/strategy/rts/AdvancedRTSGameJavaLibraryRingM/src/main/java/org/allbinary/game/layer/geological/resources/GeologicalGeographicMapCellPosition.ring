@@ -43,12 +43,12 @@ func GeologicalGeographicMapCellPosition__init_7 this_v, p_column, p_row, p_colu
     l_width = p_width
     l_height = p_height
     l_geologicalResource = p_geologicalResource
-    GeographicMapCellPosition__init_6(this_v, l_column, l_row, l_columns, l_rows, l_width, l_height)
-    if (jexc != 0)
-        return 0
-    ok
-    GeologicalGeographicMapCellPosition__initFields(this_v)
-    GeologicalGeographicMapCellPosition__uset_geologicalResource(this_v, l_geologicalResource)
+        GeographicMapCellPosition__init_6(this_v, l_column, l_row, l_columns, l_rows, l_width, l_height)
+        if (jexc != 0)
+            return 0
+        ok
+        GeologicalGeographicMapCellPosition__initFields(this_v)
+        GeologicalGeographicMapCellPosition__uset_geologicalResource(this_v, l_geologicalResource)
     return 0
     return 0
 func GeologicalGeographicMapCellPosition__new_7 p_column, p_row, p_columns, p_rows, p_width, p_height, p_geologicalResource
@@ -62,7 +62,7 @@ func GeologicalGeographicMapCellPosition__new_7 p_column, p_row, p_columns, p_ro
     return this_v
     return 0
 func GeologicalGeographicMapCellPosition__m_getGeologicalResource_0 this_v
-    return GeologicalGeographicMapCellPosition__uget_geologicalResource(this_v)
+        return GeologicalGeographicMapCellPosition__uget_geologicalResource(this_v)
     return 0
     return 0
 

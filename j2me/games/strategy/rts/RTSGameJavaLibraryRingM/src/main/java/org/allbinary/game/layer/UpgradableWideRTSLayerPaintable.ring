@@ -35,11 +35,11 @@ func UpgradableWideRTSLayerPaintable__initFields this_v
 func UpgradableWideRTSLayerPaintable__init_1 this_v, p_upgradableRTSLayerHudPaintable
     l_upgradableRTSLayerHudPaintable = 0
     l_upgradableRTSLayerHudPaintable = p_upgradableRTSLayerHudPaintable
-    RTSLayerCompositePaintable__init_1(this_v, l_upgradableRTSLayerHudPaintable)
-    if (jexc != 0)
-        return 0
-    ok
-    UpgradableWideRTSLayerPaintable__initFields(this_v)
+        RTSLayerCompositePaintable__init_1(this_v, l_upgradableRTSLayerHudPaintable)
+        if (jexc != 0)
+            return 0
+        ok
+        UpgradableWideRTSLayerPaintable__initFields(this_v)
     return 0
     return 0
 func UpgradableWideRTSLayerPaintable__new_1 p_upgradableRTSLayerHudPaintable
@@ -52,36 +52,36 @@ func UpgradableWideRTSLayerPaintable__new_1 p_upgradableRTSLayerHudPaintable
     ok
     return this_v
     return 0
-func UpgradableWideRTSLayerPaintable__m_update_1__pO this_v, p_rtsLayer
+func UpgradableWideRTSLayerPaintable__m_update_1__pO__xRTSLayer this_v, p_rtsLayer
     l_rtsLayer = 0
     l_rtsLayer = p_rtsLayer
-    RTSLayerCompositePaintable__m_update_1__hO(this_v, l_rtsLayer)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setCost_1__hS(this_v, jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jm_getUpgradeCost_0(this_v)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getDownGradeCost_0(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer(this_v, l_rtsLayer)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setCost_1__hS(this_v, jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jm_getUpgradeCost_0(this_v)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getDownGradeCost_0(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func UpgradableWideRTSLayerPaintable__m_paint_1__pO this_v, p_graphics
+func UpgradableWideRTSLayerPaintable__m_paint_1__pO__xGraphics this_v, p_graphics
     l_graphics = 0
     l_graphics = p_graphics
-    jm_drawString_4__hOIII(l_graphics, jm_getCost_0(this_v), jgetf_textX(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this_v)), jgetf_costY(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this_v)), 0)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_drawString_4__hOIII(l_graphics, jm_getCost_0(this_v), jgetf_textX(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this_v)), jgetf_costY(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this_v)), 0)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func UpgradableWideRTSLayerPaintable__m_setCost_1__pS this_v, p_cost
     l_cost = 0
     l_cost = p_cost
-    UpgradableWideRTSLayerPaintable__uset_cost(this_v, l_cost)
+        UpgradableWideRTSLayerPaintable__uset_cost(this_v, l_cost)
     return 0
     return 0
 func UpgradableWideRTSLayerPaintable__m_getCost_0 this_v
-    return UpgradableWideRTSLayerPaintable__uget_cost(this_v)
+        return UpgradableWideRTSLayerPaintable__uget_cost(this_v)
     return 0
     return 0
 

@@ -50,7 +50,7 @@ func FullScreenPaintableFactory__init_0 this_v
     ok
     return FullScreenPaintableFactory__initFields(this_v)
     return 0
-func FullScreenPaintableFactory__new_0
+func FullScreenPaintableFactory__new_0 
     this_v = 0
     FullScreenPaintableFactory__clinit()
     this_v = jnew(jcid_FullScreenPaintableFactory, jsize_FullScreenPaintableFactory)
@@ -62,7 +62,7 @@ func FullScreenPaintableFactory__new_0
     return 0
 func FullScreenPaintableFactory__s_getInstance_0
     FullScreenPaintableFactory__clinit()
-    return FullScreenPaintableFactory__sget_instance()
+        return FullScreenPaintableFactory__sget_instance()
     return 0
     return 0
 

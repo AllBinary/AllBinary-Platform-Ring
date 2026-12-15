@@ -50,7 +50,7 @@ func BuildingPropertiesFactory__init_0 this_v
     ok
     return BuildingPropertiesFactory__initFields(this_v)
     return 0
-func BuildingPropertiesFactory__new_0
+func BuildingPropertiesFactory__new_0 
     this_v = 0
     BuildingPropertiesFactory__clinit()
     this_v = jnew(jcid_BuildingPropertiesFactory, jsize_BuildingPropertiesFactory)
@@ -62,63 +62,63 @@ func BuildingPropertiesFactory__new_0
     return 0
 func BuildingPropertiesFactory__s_getInstance_0
     BuildingPropertiesFactory__clinit()
-    return BuildingPropertiesFactory__sget_instance()
+        return BuildingPropertiesFactory__sget_instance()
     return 0
     return 0
-func BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO this_v, p_buildingLayer
+func BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer this_v, p_buildingLayer
     l_buildingLayer = 0
     l_buildingLayer = p_buildingLayer
-    return ji((jidiv(10000, jm_getMaxLevel_0(l_buildingLayer)) + jirem(10000, jm_getMaxLevel_0(l_buildingLayer))))
+        return ji((jidiv(10000, jm_getMaxLevel_0(l_buildingLayer)) + jirem(10000, jm_getMaxLevel_0(l_buildingLayer))))
     return 0
     return 0
-func BuildingPropertiesFactory__m_getDamageFloaters_1__pO this_v, p_buildingLayer
+func BuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer this_v, p_buildingLayer
     l_buildingLayer = 0
     l_damageFloaters = 0
     l_buildingLayer = p_buildingLayer
-    l_damageFloaters = DamageFloaters__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_DAMAGE_FLOATERS(GameFeatureFactory__s_getInstance_0())) != 0)
-        l_damageFloaters = PtsDamageFloaters__new_1(l_buildingLayer)
+        l_damageFloaters = DamageFloaters__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-        BuildingPropertiesFactory__uset_damageFloatersPaintableInterface(this_v, l_damageFloaters)
-    else
-        l_damageFloaters = DamageFloaters__new_0()
-        if (jexc != 0)
-            return 0
+        if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_DAMAGE_FLOATERS(GameFeatureFactory__s_getInstance_0())) != 0)
+            l_damageFloaters = PtsDamageFloaters__new_1(l_buildingLayer)
+            if (jexc != 0)
+                return 0
+            ok
+            BuildingPropertiesFactory__uset_damageFloatersPaintableInterface(this_v, l_damageFloaters)
+        else
+            l_damageFloaters = DamageFloaters__new_0()
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
-    return l_damageFloaters
+        return l_damageFloaters
     return 0
     return 0
-func BuildingPropertiesFactory__m_getHealthBar_1__pO this_v, p_buildingLayer
+func BuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer this_v, p_buildingLayer
     l_buildingLayer = 0
     l_healthBar = 0
     l_buildingLayer = p_buildingLayer
-    l_healthBar = NullPaintable__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_HEALTH_BARS(GameFeatureFactory__s_getInstance_0())) != 0)
-        l_healthBar = HealthBar__new_4(l_buildingLayer, jm_getHealthInterface_0(l_buildingLayer), HealthBarTwodAnimation__new_2(l_buildingLayer, jgetf_BOTTOMLEFT(BasicHudFactory__s_getInstance_0())), ((-1)))
+        l_healthBar = NullPaintable__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    ok
-    return l_healthBar
+        if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_HEALTH_BARS(GameFeatureFactory__s_getInstance_0())) != 0)
+            l_healthBar = HealthBar__new_4(l_buildingLayer, jm_getHealthInterface_0(l_buildingLayer), HealthBarTwodAnimation__new_2(l_buildingLayer, jgetf_BOTTOMLEFT(BasicHudFactory__s_getInstance_0())), ((-1)))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        return l_healthBar
     return 0
     return 0
 func BuildingPropertiesFactory__m_getHashtable_0 this_v
-    return jm_createHashtable_0(StdUtil__s_getInstance_0())
+        return jm_createHashtable_0(StdUtil__s_getInstance_0())
     return 0
     return 0
-func BuildingPropertiesFactory__m_getTrackingEvent_1__pO this_v, p_buildingLayer
+func BuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer this_v, p_buildingLayer
     l_buildingLayer = 0
     l_buildingLayer = p_buildingLayer
-    return TrackingEvent__new_1(l_buildingLayer)
+        return TrackingEvent__new_1(l_buildingLayer)
     return 0
     return 0
 

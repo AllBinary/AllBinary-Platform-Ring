@@ -30,11 +30,11 @@ func SelectedRTSLayersPlayerUpgradeGameInputProcessor__initFields this_v
 func SelectedRTSLayersPlayerUpgradeGameInputProcessor__init_1 this_v, p_selectedRTSLayersPlayerGameInput
     l_selectedRTSLayersPlayerGameInput = 0
     l_selectedRTSLayersPlayerGameInput = p_selectedRTSLayersPlayerGameInput
-    SelectedRTSLayersPlayerGameInputProcessor__init_1(this_v, l_selectedRTSLayersPlayerGameInput)
-    if (jexc != 0)
-        return 0
-    ok
-    SelectedRTSLayersPlayerUpgradeGameInputProcessor__initFields(this_v)
+        SelectedRTSLayersPlayerGameInputProcessor__init_1(this_v, l_selectedRTSLayersPlayerGameInput)
+        if (jexc != 0)
+            return 0
+        ok
+        SelectedRTSLayersPlayerUpgradeGameInputProcessor__initFields(this_v)
     return 0
     return 0
 func SelectedRTSLayersPlayerUpgradeGameInputProcessor__new_1 p_selectedRTSLayersPlayerGameInput
@@ -47,15 +47,15 @@ func SelectedRTSLayersPlayerUpgradeGameInputProcessor__new_1 p_selectedRTSLayers
     ok
     return this_v
     return 0
-func SelectedRTSLayersPlayerUpgradeGameInputProcessor__m_processEvent_2__pOO this_v, p_allbinaryLayerManager, p_gameKeyEvent
+func SelectedRTSLayersPlayerUpgradeGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent this_v, p_allbinaryLayerManager, p_gameKeyEvent
     l_allbinaryLayerManager = 0
     l_gameKeyEvent = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
-    jm_upgrade_0(SelectedRTSLayersPlayerUpgradeGameInputProcessor__uget_selectedRTSLayersPlayerGameInput(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+        jm_upgrade_0(SelectedRTSLayersPlayerUpgradeGameInputProcessor__uget_selectedRTSLayersPlayerGameInput(this_v))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

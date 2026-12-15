@@ -54,7 +54,7 @@ func RendererStateFactory__init_0 this_v
     ok
     return RendererStateFactory__initFields(this_v)
     return 0
-func RendererStateFactory__new_0
+func RendererStateFactory__new_0 
     this_v = 0
     RendererStateFactory__clinit()
     this_v = jnew(jcid_RendererStateFactory, jsize_RendererStateFactory)
@@ -66,27 +66,27 @@ func RendererStateFactory__new_0
     return 0
 func RendererStateFactory__s_getInstance_0
     RendererStateFactory__clinit()
-    return RendererStateFactory__sget_instance()
+        return RendererStateFactory__sget_instance()
     return 0
     return 0
 func RendererStateFactory__m_setLoaded_1__pZ this_v, p_loaded
     l_loaded = 0
     l_loaded = p_loaded
-    RendererStateFactory__uset_loaded(this_v, l_loaded)
+        RendererStateFactory__uset_loaded(this_v, l_loaded)
     return 0
     return 0
 func RendererStateFactory__m_isLoaded_0 this_v
-    return RendererStateFactory__uget_loaded(this_v)
+        return RendererStateFactory__uget_loaded(this_v)
     return 0
     return 0
 func RendererStateFactory__m_setSurfaceChanged_1__pZ this_v, p_initialized
     l_initialized = 0
     l_initialized = p_initialized
-    RendererStateFactory__uset_surfaceChanged(this_v, l_initialized)
+        RendererStateFactory__uset_surfaceChanged(this_v, l_initialized)
     return 0
     return 0
 func RendererStateFactory__m_isSurfaceChanged_0 this_v
-    return RendererStateFactory__uget_surfaceChanged(this_v)
+        return RendererStateFactory__uget_surfaceChanged(this_v)
     return 0
     return 0
 

@@ -34,7 +34,7 @@ func StaticTileLayerViewPositionFactory__init_0 this_v
     ok
     return StaticTileLayerViewPositionFactory__initFields(this_v)
     return 0
-func StaticTileLayerViewPositionFactory__new_0
+func StaticTileLayerViewPositionFactory__new_0 
     this_v = 0
     StaticTileLayerViewPositionFactory__clinit()
     this_v = jnew(jcid_StaticTileLayerViewPositionFactory, jsize_StaticTileLayerViewPositionFactory)
@@ -45,7 +45,7 @@ func StaticTileLayerViewPositionFactory__new_0
     return this_v
     return 0
 func StaticTileLayerViewPositionFactory__m_getInstance_0 this_v
-    return StaticTileLayerIntoPositionViewPosition__new_0()
+        return StaticTileLayerIntoPositionViewPosition__new_0()
     return 0
     return 0
 

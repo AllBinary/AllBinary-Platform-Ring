@@ -34,7 +34,7 @@ func GeographicMapCellPositionBaseFactory__init_0 this_v
     ok
     return GeographicMapCellPositionBaseFactory__initFields(this_v)
     return 0
-func GeographicMapCellPositionBaseFactory__new_0
+func GeographicMapCellPositionBaseFactory__new_0 
     this_v = 0
     GeographicMapCellPositionBaseFactory__clinit()
     this_v = jnew(jcid_GeographicMapCellPositionBaseFactory, jsize_GeographicMapCellPositionBaseFactory)
@@ -44,10 +44,10 @@ func GeographicMapCellPositionBaseFactory__new_0
     ok
     return this_v
     return 0
-func GeographicMapCellPositionBaseFactory__m_getInstance_1__pO this_v, p_geographicMapInterface
+func GeographicMapCellPositionBaseFactory__m_getInstance_1__pO__xBasicGeographicMap this_v, p_geographicMapInterface
     l_geographicMapInterface = 0
     l_geographicMapInterface = p_geographicMapInterface
-    return BasicGeographicMapCellPositionFactory__new_1(l_geographicMapInterface)
+        return BasicGeographicMapCellPositionFactory__new_1(l_geographicMapInterface)
     return 0
     return 0
 

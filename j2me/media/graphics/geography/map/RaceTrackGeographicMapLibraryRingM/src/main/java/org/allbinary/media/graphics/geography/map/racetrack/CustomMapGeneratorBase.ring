@@ -34,7 +34,7 @@ func CustomMapGeneratorBase__init_0 this_v
     ok
     return CustomMapGeneratorBase__initFields(this_v)
     return 0
-func CustomMapGeneratorBase__new_0
+func CustomMapGeneratorBase__new_0 
     this_v = 0
     CustomMapGeneratorBase__clinit()
     this_v = jnew(jcid_CustomMapGeneratorBase, jsize_CustomMapGeneratorBase)
@@ -48,7 +48,7 @@ func CustomMapGeneratorBase__m_copyMapIntoCustomMap_0 this_v
     return 0
     return 0
 func CustomMapGeneratorBase__m_getCustomMapArray_0 this_v
-    return jgetf_NULL_INT_ARRAY_ARRAY(NullUtil__s_getInstance_0())
+        return jgetf_NULL_INT_ARRAY_ARRAY(NullUtil__s_getInstance_0())
     return 0
     return 0
 func CustomMapGeneratorBase__m_getCustomType_3__pIII this_v, p_column, p_row, p_currentType
@@ -58,7 +58,7 @@ func CustomMapGeneratorBase__m_getCustomType_3__pIII this_v, p_column, p_row, p_
     l_column = p_column
     l_row = p_row
     l_currentType = p_currentType
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 

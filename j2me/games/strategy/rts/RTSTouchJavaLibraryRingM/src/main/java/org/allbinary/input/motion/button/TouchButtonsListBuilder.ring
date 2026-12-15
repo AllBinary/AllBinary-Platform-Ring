@@ -39,7 +39,7 @@ func TouchButtonsListBuilder__init_0 this_v
     ok
     return TouchButtonsListBuilder__initFields(this_v)
     return 0
-func TouchButtonsListBuilder__new_0
+func TouchButtonsListBuilder__new_0 
     this_v = 0
     TouchButtonsListBuilder__clinit()
     this_v = jnew(jcid_TouchButtonsListBuilder, jsize_TouchButtonsListBuilder)
@@ -49,49 +49,49 @@ func TouchButtonsListBuilder__new_0
     ok
     return this_v
     return 0
-func TouchButtonsListBuilder__m_addList_1__pO this_v, p_list
+func TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList this_v, p_list
     l_list = 0
     l_size = 0
     l_baseTouchInput = 0
     l_index = 0
     jfirst_N66811 = 0
     l_list = p_list
-    l_size = jm_size_0(TouchButtonsListBuilder__uget_baseTouchInputList(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_baseTouchInput = 0
-    l_index = 0
-    jfirst_N66811 = 1
-    while 1
-        if (not (jfirst_N66811 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N66811 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_baseTouchInput = jm_get_1__hI(TouchButtonsListBuilder__uget_baseTouchInputList(this_v), l_index)
+        l_size = jm_size_0(TouchButtonsListBuilder__uget_baseTouchInputList(this_v))
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_addAllList_1__hU(l_list, jm_getList_0(l_baseTouchInput))
+        l_baseTouchInput = 0
+        l_index = 0
+        jfirst_N66811 = 1
+        while 1
+            if (not (jfirst_N66811 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N66811 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_baseTouchInput = jm_get_1__hI(TouchButtonsListBuilder__uget_baseTouchInputList(this_v), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            jm_addAllList_1__hU(l_list, jm_getList_0(l_baseTouchInput))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func TouchButtonsListBuilder__m_add_1__pO this_v, p_baseTouchInput
+func TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput this_v, p_baseTouchInput
     l_baseTouchInput = 0
     l_baseTouchInput = p_baseTouchInput
-    jm_add_1__hO(TouchButtonsListBuilder__uget_baseTouchInputList(this_v), l_baseTouchInput)
-    if (jexc != 0)
-        return 0
-    ok
+        jm_add_1__hO__xBaseTouchInput(TouchButtonsListBuilder__uget_baseTouchInputList(this_v), l_baseTouchInput)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

@@ -34,11 +34,11 @@ func RTSLayerEvent__initFields this_v
 func RTSLayerEvent__init_1 this_v, p_rtsLayer
     l_rtsLayer = 0
     l_rtsLayer = p_rtsLayer
-    AllBinaryEventObject__init_1(this_v, l_rtsLayer)
-    if (jexc != 0)
-        return 0
-    ok
-    RTSLayerEvent__initFields(this_v)
+        AllBinaryEventObject__init_1(this_v, l_rtsLayer)
+        if (jexc != 0)
+            return 0
+        ok
+        RTSLayerEvent__initFields(this_v)
     return 0
     return 0
 func RTSLayerEvent__new_1 p_rtsLayer
@@ -53,33 +53,33 @@ func RTSLayerEvent__new_1 p_rtsLayer
     return 0
 func RTSLayerEvent__m_toString_0 this_v
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_bcb48c8e50ec33a9")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_404205b13a55735d")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getRtsLayer_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_bcb48c8e50ec33a9")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_404205b13a55735d")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getRtsLayer_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 func RTSLayerEvent__m_getRtsLayer_0 this_v
-    return RTSLayerEvent__uget_rtsLayer(this_v)
+        return RTSLayerEvent__uget_rtsLayer(this_v)
     return 0
     return 0
-func RTSLayerEvent__m_setRtsLayer_1__pO this_v, p_rtsLayer
+func RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface this_v, p_rtsLayer
     l_rtsLayer = 0
     l_rtsLayer = p_rtsLayer
-    RTSLayerEvent__uset_rtsLayer(this_v, l_rtsLayer)
+        RTSLayerEvent__uset_rtsLayer(this_v, l_rtsLayer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

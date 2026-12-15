@@ -61,7 +61,7 @@ func ImageUtil__initFields this_v
     return 0
 func ImageUtil__s_getInstance_0
     ImageUtil__clinit()
-    return ImageUtil__sget_instance()
+        return ImageUtil__sget_instance()
     return 0
     return 0
 func ImageUtil__init_0 this_v
@@ -71,27 +71,27 @@ func ImageUtil__init_0 this_v
         return 0
     ok
     ImageUtil__initFields(this_v)
-    while 1
-        jm_putF_3__hSOS(ImageUtil__uget_logUtil(this_v), jgetf_START(ImageUtil__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(ImageUtil__uget_commonStrings(this_v)))
-        if (jexc != 0)
+        while 1
+            jm_putF_3__hSOS(ImageUtil__uget_logUtil(this_v), jgetf_START(ImageUtil__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(ImageUtil__uget_commonStrings(this_v)))
+            if (jexc != 0)
+                exit
+            ok
             exit
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(ImageUtil__uget_logUtil(this_v), jgetf_EXCEPTION(ImageUtil__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(ImageUtil__uget_commonStrings(this_v)), l_e)
+            if (jexc != 0)
+                return 0
+            ok
         ok
-        exit
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0))
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(ImageUtil__uget_logUtil(this_v), jgetf_EXCEPTION(ImageUtil__uget_commonStrings(this_v)), this_v, jgetf_CONSTRUCTOR(ImageUtil__uget_commonStrings(this_v)), l_e)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if (jexc != 0)
-        return 0
-    ok
     return 0
     return 0
-func ImageUtil__new_0
+func ImageUtil__new_0 
     this_v = 0
     ImageUtil__clinit()
     this_v = jnew(jcid_ImageUtil, jsize_ImageUtil)
@@ -107,14 +107,14 @@ func ImageUtil__m_create_2__pII this_v, p_width, p_height
     l_display = 0
     l_width = p_width
     l_height = p_height
-    l_display = jm_getDisplay_0(BareMain__sget_shell())
-    if (jexc != 0)
-        return 0
-    ok
-    return Image__new_3(l_display, l_width, l_height)
+        l_display = jm_getDisplay_0(BareMain__sget_shell())
+        if (jexc != 0)
+            return 0
+        ok
+        return SwtGraphicsImage__new_3(l_display, l_width, l_height)
     return 0
     return 0
-func ImageUtil__m_createBufferedImage_3__pAIZ this_v, p_bufferedImageArray, p_percent, p_scale
+func ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean this_v, p_bufferedImageArray, p_percent, p_scale
     l_bufferedImageArray = 0
     l_percent = 0
     l_scale = 0
@@ -123,51 +123,51 @@ func ImageUtil__m_createBufferedImage_3__pAIZ this_v, p_bufferedImageArray, p_pe
     l_bufferedImage = 0
     l_imageData = 0
     l_index = 0
-    jfirst_N91094 = 0
+    jfirst_N96644 = 0
     l_newWidth = 0
     l_newHeight = 0
     l_bufferedImageArray = p_bufferedImageArray
     l_percent = p_percent
     l_scale = p_scale
-    l_size = jr_alen(l_bufferedImageArray)
-    l_scaledBufferedImageArray = jr_newArray(l_size)
-    if (jexc != 0)
-        return 0
-    ok
-    l_bufferedImage = 0
-    l_imageData = 0
-    l_index = 0
-    jfirst_N91094 = 1
-    while 1
-        if (not (jfirst_N91094 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N91094 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_bufferedImage = jr_aget(l_bufferedImageArray, l_index)
+        l_size = jr_alen(l_bufferedImageArray)
+        l_scaledBufferedImageArray = jr_newArray(l_size)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_imageData = jm_getImageData_0(l_bufferedImage)
+        l_bufferedImage = 0
+        l_imageData = 0
+        l_index = 0
+        jfirst_N96644 = 1
+        while 1
+            if (not (jfirst_N96644 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N96644 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_bufferedImage = jr_aget(l_bufferedImageArray, l_index)
+            if (jexc != 0)
+                exit
+            ok
+            l_imageData = jm_getImageData_0(l_bufferedImage)
+            if (jexc != 0)
+                exit
+            ok
+            l_newWidth = (jidiv(ji(jr_imul(jgetf_width(l_imageData), l_percent)), 100))
+            l_newHeight = (jidiv(ji(jr_imul(jgetf_height(l_imageData), l_percent)), 100))
+            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this_v, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_newWidth = (jidiv(ji(jr_imul(jgetf_width(l_imageData), l_percent)), 100))
-        l_newHeight = (jidiv(ji(jr_imul(jgetf_height(l_imageData), l_percent)), 100))
-        jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this_v, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
-        if (jexc != 0)
-            exit
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_scaledBufferedImageArray
+        return l_scaledBufferedImageArray
     return 0
     return 0
-func ImageUtil__m_createBufferedImage2_3__pADZ this_v, p_bufferedImageArray, p_percent, p_scale
+func ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean this_v, p_bufferedImageArray, p_percent, p_scale
     l_bufferedImageArray = 0
     l_percent = 0
     l_scale = 0
@@ -176,51 +176,51 @@ func ImageUtil__m_createBufferedImage2_3__pADZ this_v, p_bufferedImageArray, p_p
     l_bufferedImage = 0
     l_imageData = 0
     l_index = 0
-    jfirst_N91769 = 0
+    jfirst_N97319 = 0
     l_newWidth = 0
     l_newHeight = 0
     l_bufferedImageArray = p_bufferedImageArray
     l_percent = p_percent
     l_scale = p_scale
-    l_size = jr_alen(l_bufferedImageArray)
-    l_scaledBufferedImageArray = jr_newArray(l_size)
-    if (jexc != 0)
-        return 0
-    ok
-    l_bufferedImage = 0
-    l_imageData = 0
-    l_index = 0
-    jfirst_N91769 = 1
-    while 1
-        if (not (jfirst_N91769 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N91769 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_bufferedImage = jr_aget(l_bufferedImageArray, l_index)
+        l_size = jr_alen(l_bufferedImageArray)
+        l_scaledBufferedImageArray = jr_newArray(l_size)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_imageData = jm_getImageData_0(l_bufferedImage)
+        l_bufferedImage = 0
+        l_imageData = 0
+        l_index = 0
+        jfirst_N97319 = 1
+        while 1
+            if (not (jfirst_N97319 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N97319 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_bufferedImage = jr_aget(l_bufferedImageArray, l_index)
+            if (jexc != 0)
+                exit
+            ok
+            l_imageData = jm_getImageData_0(l_bufferedImage)
+            if (jexc != 0)
+                exit
+            ok
+            l_newWidth = jr_d2i((jr_f32((jr_f32(jgetf_width(l_imageData)) * l_percent))))
+            l_newHeight = jr_d2i((jr_f32((jr_f32(jgetf_height(l_imageData)) * l_percent))))
+            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this_v, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
+            if (jexc != 0)
+                exit
+            ok
+        end
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_newWidth = jr_d2i((jr_f32((jr_f32(jgetf_width(l_imageData)) * l_percent))))
-        l_newHeight = jr_d2i((jr_f32((jr_f32(jgetf_height(l_imageData)) * l_percent))))
-        jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this_v, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
-        if (jexc != 0)
-            exit
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_scaledBufferedImageArray
+        return l_scaledBufferedImageArray
     return 0
     return 0
-func ImageUtil__m_createBufferedImage3_4__pAIIZ this_v, p_bufferedImageArray, p_width, p_height, p_scale
+func ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean this_v, p_bufferedImageArray, p_width, p_height, p_scale
     l_bufferedImageArray = 0
     l_width = 0
     l_height = 0
@@ -228,48 +228,48 @@ func ImageUtil__m_createBufferedImage3_4__pAIIZ this_v, p_bufferedImageArray, p_
     l_size = 0
     l_scaledBufferedImageArray = 0
     l_index = 0
-    jfirst_N92372 = 0
+    jfirst_N97922 = 0
     l_bufferedImageArray = p_bufferedImageArray
     l_width = p_width
     l_height = p_height
     l_scale = p_scale
-    l_size = jr_alen(l_bufferedImageArray)
-    l_scaledBufferedImageArray = jr_newArray(l_size)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = 0
-    jfirst_N92372 = 1
-    while 1
-        if (not (jfirst_N92372 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N92372 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this_v, jr_aget(l_bufferedImageArray, l_index), l_width, l_height, l_scale))
+        l_size = jr_alen(l_bufferedImageArray)
+        l_scaledBufferedImageArray = jr_newArray(l_size)
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_scaledBufferedImageArray
+        l_index = 0
+        jfirst_N97922 = 1
+        while 1
+            if (not (jfirst_N97922 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N97922 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this_v, jr_aget(l_bufferedImageArray, l_index), l_width, l_height, l_scale))
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        return l_scaledBufferedImageArray
     return 0
     return 0
-func ImageUtil__m_createBufferedImage4_3__pOII this_v, p_bufferedImage, p_newWidth, p_newHeight
+func ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int this_v, p_bufferedImage, p_newWidth, p_newHeight
     l_bufferedImage = 0
     l_newWidth = 0
     l_newHeight = 0
     l_bufferedImage = p_bufferedImage
     l_newWidth = p_newWidth
     l_newHeight = p_newHeight
-    return jm_createBufferedImage5_4__hOIIZ(this_v, l_bufferedImage, l_newWidth, l_newHeight, 1)
+        return jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this_v, l_bufferedImage, l_newWidth, l_newHeight, 1)
     return 0
     return 0
-func ImageUtil__m_createBufferedImage5_4__pOIIZ this_v, p_bufferedImage, p_newWidth, p_newHeight, p_scale
+func ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean this_v, p_bufferedImage, p_newWidth, p_newHeight, p_scale
     l_bufferedImage = 0
     l_newWidth = 0
     l_newHeight = 0
@@ -278,10 +278,10 @@ func ImageUtil__m_createBufferedImage5_4__pOIIZ this_v, p_bufferedImage, p_newWi
     l_newWidth = p_newWidth
     l_newHeight = p_newHeight
     l_scale = p_scale
-    return jm_createBufferedImage6_5__hOIIZZ(this_v, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0)
+        return jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(this_v, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0)
     return 0
     return 0
-func ImageUtil__m_createBufferedImage6_5__pOIIZZ this_v, p_bufferedImage, p_newWidth, p_newHeight, p_scale, p_allowTranslate
+func ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean this_v, p_bufferedImage, p_newWidth, p_newHeight, p_scale, p_allowTranslate
     l_bufferedImage = 0
     l_newWidth = 0
     l_newHeight = 0
@@ -306,80 +306,80 @@ func ImageUtil__m_createBufferedImage6_5__pOIIZZ this_v, p_bufferedImage, p_newW
     l_newHeight = p_newHeight
     l_scale = p_scale
     l_allowTranslate = p_allowTranslate
-    l_imageData = jm_getImageData_0(l_bufferedImage)
-    if (jexc != 0)
-        return 0
-    ok
-    l_width = jr_f32(jgetf_width(l_imageData))
-    l_height = jr_f32(jgetf_height(l_imageData))
-    l_d_newWidth = jr_f32(l_newWidth)
-    l_d_newHeight = jr_f32(l_newHeight)
-    l_widthRatio = jr_f32(jr_ddiv(l_d_newWidth, l_width))
-    l_heightRatio = jr_f32(jr_ddiv(l_d_newHeight, l_height))
-    l_ratioX = 1.0
-    l_ratioY = 1.0
-    if (l_scale != 0)
-        l_ratioX = l_widthRatio
-        l_ratioY = l_heightRatio
-    ok
-    jm_putF_3__hSOS(ImageUtil__uget_logUtil(this_v), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(StringMaker__new_0(), l_width), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this_v))), l_height), jgetf_COLON(ImageUtil__uget_commonSeps(this_v))), l_newWidth), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this_v))), l_newHeight), jgetf_COLON(ImageUtil__uget_commonSeps(this_v))), l_widthRatio), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this_v))), l_heightRatio)), this_v, ImageUtil__uget_CREATE_BUFFERED_IMAGE(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    l_dx = 0.0
-    l_dy = 0.0
-    if ((((not (l_scale != 0)) != 0) and (l_allowTranslate != 0)) != 0)
-        l_dx = jr_f32(jr_ddiv((jr_f32((jr_f32(l_newWidth) - l_width))), 2.0))
-        l_dy = jr_f32(jr_ddiv((jr_f32((jr_f32(l_newHeight) - l_height))), 2.0))
-        jm_putF_3__hSOS(ImageUtil__uget_logUtil(this_v), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_ad50731feee7a05d"))), l_dx), jr_str(jr_lit("jls_5aa435bbf6c903f6"))), l_dy)), this_v, ImageUtil__uget_CREATE_BUFFERED_IMAGE(this_v))
+        l_imageData = jm_getImageData_0(l_bufferedImage)
         if (jexc != 0)
             return 0
         ok
-    ok
-    l_newBufferedImage = Image__new_3(jm_getDisplay_0(BareMain__sget_shell()), l_newWidth, l_newHeight)
-    if (jexc != 0)
-        return 0
-    ok
-    l_gc = GC__new_1(l_newBufferedImage)
-    if (jexc != 0)
-        return 0
-    ok
-    l_affineTransform = Transform__new_1(jm_getDevice_0(l_gc))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_scale_2__hDD(l_affineTransform, l_ratioX, l_ratioY)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_translate_2__hDD(l_affineTransform, l_dx, l_dy)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setTransform_1__hO(l_gc, l_affineTransform)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setAntialias_1__hI(l_gc, SWT__sget_ON())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setInterpolation_1__hI(l_gc, SWT__sget_HIGH())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawImage_9__hOIIUIIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_dispose_0(l_gc)
-    if (jexc != 0)
-        return 0
-    ok
-    return l_newBufferedImage
+        l_width = jr_f32(jgetf_width(l_imageData))
+        l_height = jr_f32(jgetf_height(l_imageData))
+        l_d_newWidth = jr_f32(l_newWidth)
+        l_d_newHeight = jr_f32(l_newHeight)
+        l_widthRatio = jr_f32(jr_ddiv(l_d_newWidth, l_width))
+        l_heightRatio = jr_f32(jr_ddiv(l_d_newHeight, l_height))
+        l_ratioX = 1.0
+        l_ratioY = 1.0
+        if (l_scale != 0)
+            l_ratioX = l_widthRatio
+            l_ratioY = l_heightRatio
+        ok
+        jm_putF_3__hSOS(ImageUtil__uget_logUtil(this_v), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(StringMaker__new_0(), l_width), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this_v))), l_height), jgetf_COLON(ImageUtil__uget_commonSeps(this_v))), l_newWidth), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this_v))), l_newHeight), jgetf_COLON(ImageUtil__uget_commonSeps(this_v))), l_widthRatio), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this_v))), l_heightRatio)), this_v, ImageUtil__uget_CREATE_BUFFERED_IMAGE(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        l_dx = 0.0
+        l_dy = 0.0
+        if ((((not (l_scale != 0)) != 0) and (l_allowTranslate != 0)) != 0)
+            l_dx = jr_f32(jr_ddiv((jr_f32((jr_f32(l_newWidth) - l_width))), 2.0))
+            l_dy = jr_f32(jr_ddiv((jr_f32((jr_f32(l_newHeight) - l_height))), 2.0))
+            jm_putF_3__hSOS(ImageUtil__uget_logUtil(this_v), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_ad50731feee7a05d"))), l_dx), jr_str(jr_lit("jls_5aa435bbf6c903f6"))), l_dy)), this_v, ImageUtil__uget_CREATE_BUFFERED_IMAGE(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
+        l_newBufferedImage = SwtGraphicsImage__new_3(jm_getDisplay_0(BareMain__sget_shell()), l_newWidth, l_newHeight)
+        if (jexc != 0)
+            return 0
+        ok
+        l_gc = GC__new_1(l_newBufferedImage)
+        if (jexc != 0)
+            return 0
+        ok
+        l_affineTransform = Transform__new_1(jm_getDevice_0(l_gc))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_scale_2__hDD(l_affineTransform, l_ratioX, l_ratioY)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_translate_2__hDD(l_affineTransform, l_dx, l_dy)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setTransform_1__hO__xTransform(l_gc, l_affineTransform)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setAntialias_1__hI(l_gc, SWT__sget_ON())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setInterpolation_1__hI(l_gc, SWT__sget_HIGH())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_drawImage_9__hOIIUUIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_dispose_0(l_gc)
+        if (jexc != 0)
+            return 0
+        ok
+        return l_newBufferedImage
     return 0
     return 0
-func ImageUtil__m_drawTransformedImage_6__pOOIIII this_v, p_image, p_parent, p_dx, p_dy, p_width, p_height
+func ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int this_v, p_image, p_parent, p_dx, p_dy, p_width, p_height
     l_image = 0
     l_parent = 0
     l_dx = 0
@@ -393,64 +393,64 @@ func ImageUtil__m_drawTransformedImage_6__pOOIIII this_v, p_image, p_parent, p_d
     l_dy = p_dy
     l_width = p_width
     l_height = p_height
-    l_imageCanvas = Canvas__new_2(l_parent, SWT__sget_NONE())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addPaintListener_1__hO(l_imageCanvas, ImageUtil_1__new_6(this_v, l_dx, l_dy, l_image, l_width, l_height))
-    if (jexc != 0)
-        return 0
-    ok
-    return l_imageCanvas
+        l_imageCanvas = SwtWidgetsCanvas__new_2(l_parent, SWT__sget_NONE())
+        if (jexc != 0)
+            return 0
+        ok
+        jm_addPaintListener_1__hO__xPaintListener(l_imageCanvas, ImageUtil_1__new_6(this_v, l_dx, l_dy, l_image, l_width, l_height))
+        if (jexc != 0)
+            return 0
+        ok
+        return l_imageCanvas
     return 0
     return 0
-func ImageUtil__m_toString_1__pO this_v, p_bufferedImage
+func ImageUtil__m_toString_1__pO__xSwtGraphicsImage this_v, p_bufferedImage
     l_bufferedImage = 0
     l_commonLabels = 0
     l_stringBuffer = 0
     l_imageData = 0
     l_bufferedImage = p_bufferedImage
-    l_commonLabels = CommonLabels__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_imageData = jm_getImageData_0(l_bufferedImage)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0581cf893589bf07")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jgetf_width(l_imageData))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jgetf_height(l_imageData))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0af29f8e15d2fad5")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jgetf_type(l_imageData))
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        l_commonLabels = CommonLabels__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_imageData = jm_getImageData_0(l_bufferedImage)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0581cf893589bf07")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jgetf_width(l_imageData))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jgetf_height(l_imageData))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0af29f8e15d2fad5")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jgetf_type(l_imageData))
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // jclass ImageUtil_1 extends PaintListener
@@ -481,32 +481,32 @@ func ImageUtil_1__new_6 p_jouter, p_c_dx, p_c_dy, p_c_image, p_c_width, p_c_heig
     ok
     return this_v
     return 0
-func ImageUtil_1__m_paintControl_1__pO this_v, p_event
+func ImageUtil_1__m_paintControl_1__pO__xPaintEvent this_v, p_event
     l_event = 0
     l_gc = 0
     l_affineTransform = 0
     l_event = p_event
-    l_gc = jgetf_gc(l_event)
-    l_affineTransform = Transform__new_1(jm_getDevice_0(l_gc))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_translate_2__hII(l_affineTransform, ImageUtil_1__uget_c_dx(this_v), ImageUtil_1__uget_c_dy(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setAntialias_1__hI(l_gc, SWT__sget_ON())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setInterpolation_1__hI(l_gc, SWT__sget_HIGH())
-    if (jexc != 0)
-        return 0
-    ok
-    jm_drawImage_9__hOIIUIIIII(l_gc, ImageUtil_1__uget_c_image(this_v), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this_v))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this_v))), 0, 0, ImageUtil_1__uget_c_width(this_v), ImageUtil_1__uget_c_height(this_v))
-    if (jexc != 0)
-        return 0
-    ok
+                l_gc = jgetf_gc(l_event)
+                l_affineTransform = Transform__new_1(jm_getDevice_0(l_gc))
+                if (jexc != 0)
+                    return 0
+                ok
+                jm_translate_2__hII(l_affineTransform, ImageUtil_1__uget_c_dx(this_v), ImageUtil_1__uget_c_dy(this_v))
+                if (jexc != 0)
+                    return 0
+                ok
+                jm_setAntialias_1__hI(l_gc, SWT__sget_ON())
+                if (jexc != 0)
+                    return 0
+                ok
+                jm_setInterpolation_1__hI(l_gc, SWT__sget_HIGH())
+                if (jexc != 0)
+                    return 0
+                ok
+                jm_drawImage_9__hOIIUUIIII(l_gc, ImageUtil_1__uget_c_image(this_v), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this_v))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this_v))), 0, 0, ImageUtil_1__uget_c_width(this_v), ImageUtil_1__uget_c_height(this_v))
+                if (jexc != 0)
+                    return 0
+                ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

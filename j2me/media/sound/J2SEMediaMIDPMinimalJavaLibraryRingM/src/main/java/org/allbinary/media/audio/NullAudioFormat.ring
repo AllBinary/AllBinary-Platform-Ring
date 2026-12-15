@@ -45,7 +45,7 @@ func NullAudioFormat__init_0 this_v
     ok
     return NullAudioFormat__initFields(this_v)
     return 0
-func NullAudioFormat__new_0
+func NullAudioFormat__new_0 
     this_v = 0
     NullAudioFormat__clinit()
     this_v = jnew(jcid_NullAudioFormat, jsize_NullAudioFormat)

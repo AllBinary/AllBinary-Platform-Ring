@@ -50,24 +50,24 @@ func PathFindingNodeCost__init_3 this_v, p_parent, p_geographicMapCellPosition, 
     l_parent = p_parent
     l_geographicMapCellPosition = p_geographicMapCellPosition
     l_pathFindingNodeCostInfo = p_pathFindingNodeCostInfo
-    PathFindingNode__init_2(this_v, l_parent, l_geographicMapCellPosition)
-    if (jexc != 0)
-        return 0
-    ok
-    PathFindingNodeCost__initFields(this_v)
-    PathFindingNodeCost__uset_pathFindingNodeCostInfoP(this_v, l_pathFindingNodeCostInfo)
-    if ((PathFindingNodeCost__uget_geographicMapCellPosition(this_v) = 0) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_c316e1f1c9bf2236"))))
+        PathFindingNode__init_2(this_v, l_parent, l_geographicMapCellPosition)
         if (jexc != 0)
             return 0
         ok
-    ok
-    if ((jm_getPathFindingNodeCostInfo_0(this_v) = 0) != 0)
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_99446d78f0fb79b0"))))
-        if (jexc != 0)
-            return 0
+        PathFindingNodeCost__initFields(this_v)
+        PathFindingNodeCost__uset_pathFindingNodeCostInfoP(this_v, l_pathFindingNodeCostInfo)
+        if ((PathFindingNodeCost__uget_geographicMapCellPosition(this_v) = 0) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_c316e1f1c9bf2236"))))
+            if (jexc != 0)
+                return 0
+            ok
         ok
-    ok
+        if ((jm_getPathFindingNodeCostInfo_0(this_v) = 0) != 0)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_99446d78f0fb79b0"))))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
 func PathFindingNodeCost__new_3 p_parent, p_geographicMapCellPosition, p_pathFindingNodeCostInfo
@@ -81,64 +81,64 @@ func PathFindingNodeCost__new_3 p_parent, p_geographicMapCellPosition, p_pathFin
     return this_v
     return 0
 func PathFindingNodeCost__m_getPathFindingNodeCostInfo_0 this_v
-    return PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this_v)
+        return PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this_v)
     return 0
     return 0
-func PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO this_v, p_pathFindingNodeCostInfo
+func PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo this_v, p_pathFindingNodeCostInfo
     l_pathFindingNodeCostInfo = 0
     l_pathFindingNodeCostInfo = p_pathFindingNodeCostInfo
-    PathFindingNodeCost__uset_pathFindingNodeCostInfoP(this_v, l_pathFindingNodeCostInfo)
+        PathFindingNodeCost__uset_pathFindingNodeCostInfoP(this_v, l_pathFindingNodeCostInfo)
     return 0
     return 0
-func PathFindingNodeCost__m_compareTo_1__pO this_v, p_pathFindingNodeCost
+func PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost this_v, p_pathFindingNodeCost
     l_pathFindingNodeCost = 0
     l_pathFindingNodeCost = p_pathFindingNodeCost
-    return jm_compareTo_1__hU(PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this_v), jgetf_pathFindingNodeCostInfoP(l_pathFindingNodeCost))
+        return jm_compareTo_1__hU(PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this_v), jgetf_pathFindingNodeCostInfoP(l_pathFindingNodeCost))
     return 0
     return 0
 func PathFindingNodeCost__m_toString_0 this_v
     l_stringBuffer = 0
     l_pathFindingNode = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_classNameOf(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getPathFindingNodeCostInfo_0(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_bf45ed4a3343f8cb")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_0(PathFindingNodeCost__uget_geographicMapCellPosition(this_v)))
-    if (jexc != 0)
-        return 0
-    ok
-    l_pathFindingNode = PathFindingNodeCost__uget_parent(this_v)
-    while ((l_pathFindingNode != 0) != 0)
-        jm_append_1__hS(l_stringBuffer, jm_toString_0(jgetf_geographicMapCellPosition(l_pathFindingNode)))
+        l_stringBuffer = StringMaker__new_0()
         if (jexc != 0)
-            exit
+            return 0
         ok
-        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(PathFindingNodeCost__uget_commonSeps(this_v)))
+        jm_append_1__hS(l_stringBuffer, jr_classNameOf(this_v))
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_pathFindingNode = jgetf_parent(l_pathFindingNode)
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return jm_toString_0(l_stringBuffer)
+        jm_append_1__hS(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getPathFindingNodeCostInfo_0(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_bf45ed4a3343f8cb")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(PathFindingNodeCost__uget_geographicMapCellPosition(this_v)))
+        if (jexc != 0)
+            return 0
+        ok
+        l_pathFindingNode = PathFindingNodeCost__uget_parent(this_v)
+        while ((l_pathFindingNode != 0) != 0)
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(jgetf_geographicMapCellPosition(l_pathFindingNode)))
+            if (jexc != 0)
+                exit
+            ok
+            jm_append_1__hS(l_stringBuffer, jgetf_SPACE(PathFindingNodeCost__uget_commonSeps(this_v)))
+            if (jexc != 0)
+                exit
+            ok
+            l_pathFindingNode = jgetf_parent(l_pathFindingNode)
+        end
+        if (jexc != 0)
+            return 0
+        ok
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

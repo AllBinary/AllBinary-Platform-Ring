@@ -44,11 +44,11 @@ func GeographicMapCellHistoryProgress__init_1 this_v, p_geographicMapCellHistory
         return 0
     ok
     GeographicMapCellHistoryProgress__initFields(this_v)
-    GeographicMapCellHistoryProgress__uset_geographicMapCellHistoryArray(this_v, l_geographicMapCellHistoryArray)
-    jm_init_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
+        GeographicMapCellHistoryProgress__uset_geographicMapCellHistoryArray(this_v, l_geographicMapCellHistoryArray)
+        jm_init_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GeographicMapCellHistoryProgress__new_1 p_geographicMapCellHistoryArray
@@ -62,10 +62,10 @@ func GeographicMapCellHistoryProgress__new_1 p_geographicMapCellHistoryArray
     return this_v
     return 0
 func GeographicMapCellHistoryProgress__m_init_0 this_v
-    GeographicMapCellHistoryProgress__uset_totalVisitedArray(this_v, jr_newArray(jr_alen(GeographicMapCellHistoryProgress__uget_geographicMapCellHistoryArray(this_v))))
-    if (jexc != 0)
-        return 0
-    ok
+        GeographicMapCellHistoryProgress__uset_totalVisitedArray(this_v, jr_newArray(jr_alen(GeographicMapCellHistoryProgress__uget_geographicMapCellHistoryArray(this_v))))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func GeographicMapCellHistoryProgress__m_isAnyProgress_0 this_v
@@ -75,40 +75,40 @@ func GeographicMapCellHistoryProgress__m_isAnyProgress_0 this_v
     l_totalVisited = 0
     l_index = 0
     jfirst_N67496 = 0
-    l_isProgressing = 0
-    l_size = jr_alen(GeographicMapCellHistoryProgress__uget_geographicMapCellHistoryArray(this_v))
-    l_currentTotalVisited = 0
-    l_totalVisited = 0
-    l_index = 0
-    jfirst_N67496 = 1
-    while 1
-        if (not (jfirst_N67496 != 0))
-            l_index = ji((l_index + 1))
-        ok
-        jfirst_N67496 = 0
-        if (not ((l_index < l_size) != 0))
-            exit
-        ok
-        l_totalVisited = jm_getTotalVisited_0(jr_aget(GeographicMapCellHistoryProgress__uget_geographicMapCellHistoryArray(this_v), l_index))
-        if (jexc != 0)
-            exit
-        ok
-        l_currentTotalVisited = jr_aget(GeographicMapCellHistoryProgress__uget_totalVisitedArray(this_v), l_index)
-        if (jexc != 0)
-            exit
-        ok
-        if ((l_currentTotalVisited < l_totalVisited) != 0)
-            l_isProgressing = 1
-            jr_aset(GeographicMapCellHistoryProgress__uget_totalVisitedArray(this_v), l_index, l_totalVisited)
+        l_isProgressing = 0
+        l_size = jr_alen(GeographicMapCellHistoryProgress__uget_geographicMapCellHistoryArray(this_v))
+        l_currentTotalVisited = 0
+        l_totalVisited = 0
+        l_index = 0
+        jfirst_N67496 = 1
+        while 1
+            if (not (jfirst_N67496 != 0))
+                l_index = ji((l_index + 1))
+            ok
+            jfirst_N67496 = 0
+            if (not ((l_index < l_size) != 0))
+                exit
+            ok
+            l_totalVisited = jm_getTotalVisited_0(jr_aget(GeographicMapCellHistoryProgress__uget_geographicMapCellHistoryArray(this_v), l_index))
             if (jexc != 0)
                 exit
             ok
+            l_currentTotalVisited = jr_aget(GeographicMapCellHistoryProgress__uget_totalVisitedArray(this_v), l_index)
+            if (jexc != 0)
+                exit
+            ok
+            if ((l_currentTotalVisited < l_totalVisited) != 0)
+                l_isProgressing = 1
+                jr_aset(GeographicMapCellHistoryProgress__uget_totalVisitedArray(this_v), l_index, l_totalVisited)
+                if (jexc != 0)
+                    exit
+                ok
+            ok
+        end
+        if (jexc != 0)
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    return l_isProgressing
+        return l_isProgressing
     return 0
     return 0
 

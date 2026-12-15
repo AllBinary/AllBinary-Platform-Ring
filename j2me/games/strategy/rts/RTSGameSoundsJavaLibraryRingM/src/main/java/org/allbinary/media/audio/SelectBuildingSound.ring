@@ -38,14 +38,14 @@ func SelectBuildingSound__initFields this_v
     return 0
     return 0
 func SelectBuildingSound__init_0 this_v
-    CompositeSound__init_1(this_v, jr_str(jr_lit("jls_86156f7df49d841c")))
-    if (jexc != 0)
-        return 0
-    ok
-    SelectBuildingSound__initFields(this_v)
+        CompositeSound__init_1(this_v, jr_str(jr_lit("jls_86156f7df49d841c")))
+        if (jexc != 0)
+            return 0
+        ok
+        SelectBuildingSound__initFields(this_v)
     return 0
     return 0
-func SelectBuildingSound__new_0
+func SelectBuildingSound__new_0 
     this_v = 0
     SelectBuildingSound__clinit()
     this_v = jnew(jcid_SelectBuildingSound, jsize_SelectBuildingSound)
@@ -57,7 +57,7 @@ func SelectBuildingSound__new_0
     return 0
 func SelectBuildingSound__s_getInstance_0
     SelectBuildingSound__clinit()
-    return SelectBuildingSound__sget_soundInterface()
+        return SelectBuildingSound__sget_soundInterface()
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

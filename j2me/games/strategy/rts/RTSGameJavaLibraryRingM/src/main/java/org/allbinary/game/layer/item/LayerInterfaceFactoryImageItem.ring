@@ -43,13 +43,13 @@ func LayerInterfaceFactoryImageItem__init_7 this_v, p_label, p_img, p_layout, p_
     l_basicColor = p_basicColor
     l_animationArray = p_animationArray
     l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface
-    ABCustomImageItem__init_6(this_v, l_label, l_img, l_layout, l_altText, l_basicColor, 0)
-    if (jexc != 0)
-        return 0
-    ok
-    LayerInterfaceFactoryImageItem__initFields(this_v)
-    LayerInterfaceFactoryImageItem__uset_animationArray(this_v, l_animationArray)
-    LayerInterfaceFactoryImageItem__uset_layerInterfaceFactoryInterface(this_v, l_layerInterfaceFactoryInterface)
+        ABCustomImageItem__init_6(this_v, l_label, l_img, l_layout, l_altText, l_basicColor, 0)
+        if (jexc != 0)
+            return 0
+        ok
+        LayerInterfaceFactoryImageItem__initFields(this_v)
+        LayerInterfaceFactoryImageItem__uset_animationArray(this_v, l_animationArray)
+        LayerInterfaceFactoryImageItem__uset_layerInterfaceFactoryInterface(this_v, l_layerInterfaceFactoryInterface)
     return 0
     return 0
 func LayerInterfaceFactoryImageItem__new_7 p_label, p_img, p_layout, p_altText, p_basicColor, p_animationArray, p_layerInterfaceFactoryInterface
@@ -63,38 +63,38 @@ func LayerInterfaceFactoryImageItem__new_7 p_label, p_img, p_layout, p_altText, 
     return this_v
     return 0
 func LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0 this_v
-    return LayerInterfaceFactoryImageItem__uget_layerInterfaceFactoryInterface(this_v)
+        return LayerInterfaceFactoryImageItem__uget_layerInterfaceFactoryInterface(this_v)
     return 0
     return 0
-func LayerInterfaceFactoryImageItem__m_paintXY_3__pOII this_v, p_graphics, p_x, p_y
+func LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int this_v, p_graphics, p_x, p_y
     l_graphics = 0
     l_x = 0
     l_y = 0
     l_index = 0
-    jfirst_N75991 = 0
+    jfirst_N76026 = 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    ABCustomImageItem__m_paintXY_3__hOII(this_v, l_graphics, l_x, l_y)
-    if (jexc != 0)
-        return 0
-    ok
-    l_index = jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this_v))
-    jfirst_N75991 = 1
-    while 1
-        jfirst_N75991 = 0
-        l_index = ji(l_index - 1)
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        jm_paintXY_3__hOII(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this_v), l_index), l_graphics, l_x, l_y)
+        ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(this_v, l_graphics, l_x, l_y)
         if (jexc != 0)
-            exit
+            return 0
         ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
+        l_index = jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this_v))
+        jfirst_N76026 = 1
+        while 1
+            jfirst_N76026 = 0
+            l_index = ji(l_index - 1)
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this_v), l_index), l_graphics, l_x, l_y)
+            if (jexc != 0)
+                exit
+            ok
+        end
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 

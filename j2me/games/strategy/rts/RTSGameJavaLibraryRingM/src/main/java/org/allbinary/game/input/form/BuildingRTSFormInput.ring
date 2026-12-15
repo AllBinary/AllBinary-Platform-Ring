@@ -39,56 +39,56 @@ func BuildingRTSFormInput__init_2 this_v, p_groupInterface, p_isUnitProducer
     l_basicColorFactory = 0
     l_groupInterface = p_groupInterface
     l_isUnitProducer = p_isUnitProducer
-    RTSFormInput__init_1(this_v, l_groupInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    BuildingRTSFormInput__initFields(this_v)
-    BuildingRTSFormInput__uset_isUnitProducer(this_v, l_isUnitProducer)
-    l_smallIntegerSingletonFactory = SmallIntegerSingletonFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    l_basicColorFactory = BasicColorFactory__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    BuildingRTSFormInput__uset_buildOnPathGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_BUILD_ON_PATH(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    BuildingRTSFormInput__uset_spotTakenGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_SPOT_TAKEN(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    BuildingRTSFormInput__uset_selectBuildSpotGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_SELECT_BUILD_SPOT(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    BuildingRTSFormInput__uset_roadCollisionGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_ROAD_COLLISION(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    BuildingRTSFormInput__uset_noMoneyGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_NO_MONEY(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    BuildingRTSFormInput__uset_buildingCollisionGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_BUILDING_COLLISION(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    BuildingRTSFormInput__uset_structureToCloseCollisionGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_STRUCTURE_TO_CLOSE(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    BuildingRTSFormInput__uset_buildingGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_BUILDING(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
-    BuildingRTSFormInput__uset_mapEdgeGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_MAP_EDGE(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
-    if (jexc != 0)
-        return 0
-    ok
+        RTSFormInput__init_1(this_v, l_groupInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        BuildingRTSFormInput__initFields(this_v)
+        BuildingRTSFormInput__uset_isUnitProducer(this_v, l_isUnitProducer)
+        l_smallIntegerSingletonFactory = SmallIntegerSingletonFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        l_basicColorFactory = BasicColorFactory__s_getInstance_0()
+        if (jexc != 0)
+            return 0
+        ok
+        BuildingRTSFormInput__uset_buildOnPathGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_BUILD_ON_PATH(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        BuildingRTSFormInput__uset_spotTakenGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_SPOT_TAKEN(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        BuildingRTSFormInput__uset_selectBuildSpotGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_SELECT_BUILD_SPOT(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        BuildingRTSFormInput__uset_roadCollisionGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_ROAD_COLLISION(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        BuildingRTSFormInput__uset_noMoneyGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_NO_MONEY(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        BuildingRTSFormInput__uset_buildingCollisionGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_BUILDING_COLLISION(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        BuildingRTSFormInput__uset_structureToCloseCollisionGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_STRUCTURE_TO_CLOSE(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        BuildingRTSFormInput__uset_buildingGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_BUILDING(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
+        BuildingRTSFormInput__uset_mapEdgeGameNotificationEvent(this_v, GameNotificationEvent__new_5(this_v, jgetf_MAP_EDGE(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jgetf_PINK(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BuildingRTSFormInput__new_2 p_groupInterface, p_isUnitProducer
@@ -101,59 +101,59 @@ func BuildingRTSFormInput__new_2 p_groupInterface, p_isUnitProducer
     ok
     return this_v
     return 0
-func BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO this_v, p_allBinaryGameLayerManager
+func BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager this_v, p_allBinaryGameLayerManager
     l_allBinaryGameLayerManager = 0
     l_geographicMapCompositeInterface = 0
     l_geographicMapInterface = 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this_v, l_allBinaryGameLayerManager)
-    if (jexc != 0)
-        return 0
-    ok
-    l_geographicMapCompositeInterface = l_allBinaryGameLayerManager
-    l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_buildOnPathGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_spotTakenGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_selectBuildSpotGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_roadCollisionGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_noMoneyGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_buildingCollisionGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_structureToCloseCollisionGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_buildingGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_mapEdgeGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
-    if (jexc != 0)
-        return 0
-    ok
+        RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this_v, l_allBinaryGameLayerManager)
+        if (jexc != 0)
+            return 0
+        ok
+        l_geographicMapCompositeInterface = l_allBinaryGameLayerManager
+        l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_buildOnPathGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_spotTakenGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_selectBuildSpotGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_roadCollisionGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_noMoneyGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_buildingCollisionGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_structureToCloseCollisionGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_buildingGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_mapEdgeGameNotificationEvent(this_v), jm_getForegroundBasicColor_0(l_geographicMapInterface))
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
-func BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI this_v, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex
+func BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int this_v, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex
     l_associatedRtsLayer = 0
     l_rtsPlayerLayerInterface = 0
     l_layerManager = 0
@@ -164,38 +164,38 @@ func BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI this_v, p_associatedR
     l_layerManager = p_layerManager
     l_item = p_item
     l_itemIndex = p_itemIndex
-    RTSFormInput__m_process_1__hO(this_v, l_layerManager)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_buildFromMotionInput_4__hOOOI(this_v, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_itemIndex)
-    if (jexc != 0)
-        return 0
-    ok
+        RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this_v, l_layerManager)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_buildFromMotionInput_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this_v, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_itemIndex)
+        if (jexc != 0)
+            return 0
+        ok
     return 0
     return 0
 func BuildingRTSFormInput__m_isPositionBlocked_0 this_v
-    return jm_isCellPositionWithDrop_1__hU(BuildingRTSFormInput__uget_dropCellPositionHistory(this_v), jm_getSelectedGeographicCellPosition_0(this_v))
+        return jm_isCellPositionWithDrop_1__hU(BuildingRTSFormInput__uget_dropCellPositionHistory(this_v), jm_getSelectedGeographicCellPosition_0(this_v))
     return 0
     return 0
-func BuildingRTSFormInput__m_isDemoLocked_1__pO this_v, p_item
+func BuildingRTSFormInput__m_isDemoLocked_1__pO__xABCustomItem this_v, p_item
     l_item = 0
     l_factoryItem = 0
     l_layerInterfaceFactoryInterface = 0
     l_item = p_item
-    l_factoryItem = l_item
-    l_layerInterfaceFactoryInterface = jm_getLayerInterfaceFactoryInterface_0(l_factoryItem)
-    if (jexc != 0)
-        return 0
-    ok
-    if (((jm_isLocked_0(LockedUtil__s_getInstance_0()) != 0) and (jm_isDemoLocked_0(l_layerInterfaceFactoryInterface) != 0)) != 0)
-        return 1
-    else
-        return 0
-    ok
+        l_factoryItem = l_item
+        l_layerInterfaceFactoryInterface = jm_getLayerInterfaceFactoryInterface_0(l_factoryItem)
+        if (jexc != 0)
+            return 0
+        ok
+        if (((jm_isLocked_0(LockedUtil__s_getInstance_0()) != 0) and (jm_isDemoLocked_0(l_layerInterfaceFactoryInterface) != 0)) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
-func BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI this_v, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex
+func BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int this_v, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex
     l_rtsPlayerLayerInterface = 0
     l_layerManager = 0
     l_item = 0
@@ -213,81 +213,93 @@ func BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI this_v, p_rtsPlayerLa
     l_layerManager = p_layerManager
     l_item = p_item
     l_itemIndex = p_itemIndex
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(this_v), jgetf_START(l_commonStrings), this_v, jr_str(jr_lit("jls_95c9be66752b71ec")))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_layerManager = 0) != 0)
-        jthrow(RuntimeException__new_0())
+        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0)
             return 0
         ok
-    ok
-    l_geographicMapCompositeInterface = l_layerManager
-    l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_isDemoLocked_1__hO(this_v, l_item) != 0)
-        jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+        jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(this_v), jgetf_START(l_commonStrings), this_v, jr_str(jr_lit("jls_95c9be66752b71ec")))
         if (jexc != 0)
             return 0
         ok
-        jm_fireWithColor_1__hU(LockedFeatureNotificationUtil__s_getInstance_0(), jm_getForegroundBasicColor_0(l_geographicMapInterface))
-        if (jexc != 0)
-            return 0
-        ok
-        return 0
-    ok
-    l_geographicMapCellPosition = jm_getSelectedGeographicCellPosition_0(this_v)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()) != 0)
-        if ((not (jm_isPositionBlocked_0(this_v) != 0)) != 0)
-            l_geographicMapCellType = jm_getCellTypeAt_1__hO(l_geographicMapInterface, l_geographicMapCellPosition)
+        if ((l_layerManager = 0) != 0)
+            jthrow(RuntimeException__new_0())
             if (jexc != 0)
                 return 0
             ok
-            l_raceTrackGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(l_geographicMapInterface)
+        ok
+        l_geographicMapCompositeInterface = l_layerManager
+        l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
+        if (jexc != 0)
+            return 0
+        ok
+        if (jm_isDemoLocked_1__hO__xABCustomItem(this_v, l_item) != 0)
+            jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
             if (jexc != 0)
                 return 0
             ok
-            if ((not (jm_isPath_1__hO(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType) != 0)) != 0)
-                if ((jr_aget(BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_v), l_itemIndex) = CollidableDestroyableDamageableLayer__s_getNullInstance_0()) != 0)
-                    jr_aset(BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_v), l_itemIndex, jm_getInstance_3__hOOO(this_v, l_layerManager, l_item, l_geographicMapCellPosition))
+            jm_fireWithColor_1__hU(LockedFeatureNotificationUtil__s_getInstance_0(), jm_getForegroundBasicColor_0(l_geographicMapInterface))
+            if (jexc != 0)
+                return 0
+            ok
+            return 0
+        ok
+        l_geographicMapCellPosition = jm_getSelectedGeographicCellPosition_0(this_v)
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()) != 0)
+            if ((not (jm_isPositionBlocked_0(this_v) != 0)) != 0)
+                l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, l_geographicMapCellPosition)
+                if (jexc != 0)
+                    return 0
+                ok
+                l_raceTrackGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(l_geographicMapInterface)
+                if (jexc != 0)
+                    return 0
+                ok
+                if ((not (jm_isPath_1__hO__xGeographicMapCellType(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType) != 0)) != 0)
+                    if ((jr_aget(BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_v), l_itemIndex) = CollidableDestroyableDamageableLayer__s_getNullInstance_0()) != 0)
+                        jr_aset(BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_v), l_itemIndex, jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition(this_v, l_layerManager, l_item, l_geographicMapCellPosition))
+                        if (jexc != 0)
+                            return 0
+                        ok
+                    else
+                        l_positionedLayer = jr_aget(BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_v), l_itemIndex)
+                        if (jexc != 0)
+                            return 0
+                        ok
+                        l_cellPoint = jm_getPoint_0(l_geographicMapCellPosition)
+                        if (jexc != 0)
+                            return 0
+                        ok
+                        jm_setPosition_3__hIII(l_positionedLayer, jm_getX_0(l_cellPoint), jm_getY_0(l_cellPoint), jm_getZ_0(l_cellPoint))
+                        if (jexc != 0)
+                            return 0
+                        ok
+                        jm_update_1__hO__xBasicGeographicMap(jgetf_geographicMapCellPositionAreaBase(l_positionedLayer), l_geographicMapInterface)
+                        if (jexc != 0)
+                            return 0
+                        ok
+                    ok
+                    l_rtsLayer = jr_aget(BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_v), l_itemIndex)
+                    if (jexc != 0)
+                        return 0
+                    ok
+                    jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(this_v, l_rtsPlayerLayerInterface, l_layerManager, l_rtsLayer, l_itemIndex)
                     if (jexc != 0)
                         return 0
                     ok
                 else
-                    l_positionedLayer = jr_aget(BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_v), l_itemIndex)
+                    jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
                     if (jexc != 0)
                         return 0
                     ok
-                    l_cellPoint = jm_getPoint_0(l_geographicMapCellPosition)
-                    if (jexc != 0)
-                        return 0
+                    if ((not (jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface) != 0)) != 0)
+                        jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_buildOnPathGameNotificationEvent(this_v))
+                        if (jexc != 0)
+                            return 0
+                        ok
                     ok
-                    jm_setPosition_3__hIII(l_positionedLayer, jm_getX_0(l_cellPoint), jm_getY_0(l_cellPoint), jm_getZ_0(l_cellPoint))
-                    if (jexc != 0)
-                        return 0
-                    ok
-                    jm_update_1__hO(jgetf_geographicMapCellPositionAreaBase(l_positionedLayer), l_geographicMapInterface)
-                    if (jexc != 0)
-                        return 0
-                    ok
-                ok
-                l_rtsLayer = jr_aget(BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_v), l_itemIndex)
-                if (jexc != 0)
-                    return 0
-                ok
-                jm_attemptBuild_4__hOOOI(this_v, l_rtsPlayerLayerInterface, l_layerManager, l_rtsLayer, l_itemIndex)
-                if (jexc != 0)
-                    return 0
                 ok
             else
                 jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
@@ -295,7 +307,7 @@ func BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI this_v, p_rtsPlayerLa
                     return 0
                 ok
                 if ((not (jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface) != 0)) != 0)
-                    jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_buildOnPathGameNotificationEvent(this_v))
+                    jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_spotTakenGameNotificationEvent(this_v))
                     if (jexc != 0)
                         return 0
                     ok
@@ -307,27 +319,15 @@ func BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI this_v, p_rtsPlayerLa
                 return 0
             ok
             if ((not (jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface) != 0)) != 0)
-                jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_spotTakenGameNotificationEvent(this_v))
+                jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_selectBuildSpotGameNotificationEvent(this_v))
                 if (jexc != 0)
                     return 0
                 ok
             ok
         ok
-    else
-        jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
-        if (jexc != 0)
-            return 0
-        ok
-        if ((not (jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface) != 0)) != 0)
-            jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_selectBuildSpotGameNotificationEvent(this_v))
-            if (jexc != 0)
-                return 0
-            ok
-        ok
-    ok
     return 0
     return 0
-func BuildingRTSFormInput__m_attemptBuild_4__pOOOI this_v, p_rtsPlayerLayerInterface, p_layerManager, p_layerInterface, p_itemIndex
+func BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int this_v, p_rtsPlayerLayerInterface, p_layerManager, p_layerInterface, p_itemIndex
     l_rtsPlayerLayerInterface = 0
     l_layerManager = 0
     l_layerInterface = 0
@@ -336,7 +336,7 @@ func BuildingRTSFormInput__m_attemptBuild_4__pOOOI this_v, p_rtsPlayerLayerInter
     l_occupyList = 0
     l_geographicMapCellType = 0
     l_index = 0
-    jfirst_N92558 = 0
+    jfirst_N93322 = 0
     l_geographicMapCompositeInterface = 0
     l_geographicMapInterface = 0
     l_raceTrackGeographicMapCellTypeFactory = 0
@@ -347,188 +347,188 @@ func BuildingRTSFormInput__m_attemptBuild_4__pOOOI this_v, p_rtsPlayerLayerInter
     l_layerManager = p_layerManager
     l_layerInterface = p_layerInterface
     l_itemIndex = p_itemIndex
-    jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_7a13b39e71b416a1"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_layerInterface))), this_v, jr_str(jr_lit("jls_57b3670aff2d22f1")))
-    if (jexc != 0)
-        return 0
-    ok
-    l_geographicMapCellPositionArea = jgetf_geographicMapCellPositionAreaBase(l_layerInterface)
-    l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)
-    if (jexc != 0)
-        return 0
-    ok
-    if ((not (jm_isBuildAttemptValid_2__hOO(this_v, l_rtsPlayerLayerInterface, l_layerInterface) != 0)) != 0)
-        return 0
-    ok
-    l_geographicMapCellType = 0
-    l_index = ji((jm_size_0(l_occupyList) - 1))
-    jfirst_N92558 = 1
-    while 1
-        if (not (jfirst_N92558 != 0))
-            l_index = ji((l_index - 1))
-        ok
-        jfirst_N92558 = 0
-        if (not ((l_index >= 0) != 0))
-            exit
-        ok
-        l_geographicMapCompositeInterface = l_layerManager
-        l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
+        jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_7a13b39e71b416a1"))), jm_toString_1__hO__xRTSLayer(StringUtil__s_getInstance_0(), l_layerInterface))), this_v, jr_str(jr_lit("jls_57b3670aff2d22f1")))
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_geographicMapCellType = jm_getCellTypeAt_1__hO(l_geographicMapInterface, jm_get_1__hI(l_occupyList, l_index))
+        l_geographicMapCellPositionArea = jgetf_geographicMapCellPositionAreaBase(l_layerInterface)
+        l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)
         if (jexc != 0)
-            exit
+            return 0
         ok
-        l_raceTrackGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(l_geographicMapInterface)
-        if (jexc != 0)
-            exit
+        if ((not (jm_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(this_v, l_rtsPlayerLayerInterface, l_layerInterface) != 0)) != 0)
+            return 0
         ok
-        if (jm_isPath_1__hO(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType) != 0)
-            jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+        l_geographicMapCellType = 0
+        l_index = ji((jm_size_0(l_occupyList) - 1))
+        jfirst_N93322 = 1
+        while 1
+            if (not (jfirst_N93322 != 0))
+                l_index = ji((l_index - 1))
+            ok
+            jfirst_N93322 = 0
+            if (not ((l_index >= 0) != 0))
+                exit
+            ok
+            l_geographicMapCompositeInterface = l_layerManager
+            l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
             if (jexc != 0)
                 exit
             ok
-            if ((not (jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface) != 0)) != 0)
-                jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_roadCollisionGameNotificationEvent(this_v))
+            l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, jm_get_1__hI(l_occupyList, l_index))
+            if (jexc != 0)
+                exit
+            ok
+            l_raceTrackGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(l_geographicMapInterface)
+            if (jexc != 0)
+                exit
+            ok
+            if (jm_isPath_1__hO__xGeographicMapCellType(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType) != 0)
+                jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
                 if (jexc != 0)
                     exit
                 ok
+                if ((not (jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface) != 0)) != 0)
+                    jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_roadCollisionGameNotificationEvent(this_v))
+                    if (jexc != 0)
+                        exit
+                    ok
+                ok
+                return 0
             ok
-            return 0
-        ok
-    end
-    if (jexc != 0)
-        return 0
-    ok
-    l_cost = jm_getCost_0(l_layerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    l_capital = jm_getCapital_0(l_rtsPlayerLayerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c59c1d5c2577241e")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_layerInterface))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5ca9c623eb577b39")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, l_cost)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_21989ec32a29c9d0")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, jm_getTotalMoney_0(l_capital))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jr_str(jr_lit("jls_57b3670aff2d22f1")))
-    if (jexc != 0)
-        return 0
-    ok
-    if ((l_cost <= jm_getTotalMoney_0(l_capital)) != 0)
-        jm_construct_1__hO(l_layerInterface, l_rtsPlayerLayerInterface)
+        end
         if (jexc != 0)
             return 0
         ok
-        jr_aset(BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_v), l_itemIndex, CollidableDestroyableDamageableLayer__s_getNullInstance_0())
+        l_cost = jm_getCost_0(l_layerInterface)
         if (jexc != 0)
             return 0
         ok
-        jm_removeMoney_1__hI(l_capital, l_cost)
+        l_capital = jm_getCapital_0(l_rtsPlayerLayerInterface)
         if (jexc != 0)
             return 0
         ok
-        jm_add_3__hOOO(this_v, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
+        l_stringBuffer = StringMaker__new_0()
         if (jexc != 0)
             return 0
         ok
-        return 1
-    else
-        jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c59c1d5c2577241e")))
         if (jexc != 0)
             return 0
         ok
-        if ((not (jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface) != 0)) != 0)
-            jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_noMoneyGameNotificationEvent(this_v))
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_layerInterface))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5ca9c623eb577b39")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, l_cost)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_21989ec32a29c9d0")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, jm_getTotalMoney_0(l_capital))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jr_str(jr_lit("jls_57b3670aff2d22f1")))
+        if (jexc != 0)
+            return 0
+        ok
+        if ((l_cost <= jm_getTotalMoney_0(l_capital)) != 0)
+            jm_construct_1__hO__xRTSPlayerLayerInterface(l_layerInterface, l_rtsPlayerLayerInterface)
             if (jexc != 0)
                 return 0
             ok
-        ok
-        return 0
-    ok
-    return 0
-    return 0
-func BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO this_v, p_rtsPlayerLayerInterface, p_layerInterface
-    l_rtsPlayerLayerInterface = 0
-    l_layerInterface = 0
-    l_geographicMapCellPositionArea = 0
-    l_occupyList = 0
-    l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
-    l_layerInterface = p_layerInterface
-    l_geographicMapCellPositionArea = jgetf_geographicMapCellPositionAreaBase(l_layerInterface)
-    l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)
-    if (jexc != 0)
-        return 0
-    ok
-    if (jm_anyCellPositionWithDrop_1__hO(BuildingRTSFormInput__uget_dropCellPositionHistory(this_v), l_occupyList) != 0)
-        jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
-        if (jexc != 0)
-            return 0
-        ok
-        if ((not (jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface) != 0)) != 0)
-            jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_buildingCollisionGameNotificationEvent(this_v))
+            jr_aset(BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_v), l_itemIndex, CollidableDestroyableDamageableLayer__s_getNullInstance_0())
             if (jexc != 0)
                 return 0
             ok
-        ok
-        return 0
-    ok
-    if (((BuildingRTSFormInput__uget_isUnitProducer(this_v) != 0) and (jm_anyCellPositionWithDrop_1__hU(BuildingRTSFormInput__uget_dropCellPositionHistory(this_v), jm_getSurroundingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)) != 0)) != 0)
-        jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
-        if (jexc != 0)
-            return 0
-        ok
-        if ((not (jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface) != 0)) != 0)
-            jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_structureToCloseCollisionGameNotificationEvent(this_v))
+            jm_removeMoney_1__hI(l_capital, l_cost)
             if (jexc != 0)
                 return 0
             ok
-        ok
-        return 0
-    else
-        if (jm_isSurroundingCellsOffMap_1__hO(this_v, l_layerInterface) != 0)
+            jm_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this_v, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
+            if (jexc != 0)
+                return 0
+            ok
+            return 1
+        else
             jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
             if (jexc != 0)
                 return 0
             ok
             if ((not (jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface) != 0)) != 0)
-                jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_mapEdgeGameNotificationEvent(this_v))
+                jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_noMoneyGameNotificationEvent(this_v))
                 if (jexc != 0)
                     return 0
                 ok
             ok
             return 0
         ok
-    ok
-    return 1
     return 0
     return 0
-func BuildingRTSFormInput__m_add_3__pOOO this_v, p_rtsPlayerLayerInterface, p_layerManager, p_layerInterface
+func BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer this_v, p_rtsPlayerLayerInterface, p_layerInterface
+    l_rtsPlayerLayerInterface = 0
+    l_layerInterface = 0
+    l_geographicMapCellPositionArea = 0
+    l_occupyList = 0
+    l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
+    l_layerInterface = p_layerInterface
+        l_geographicMapCellPositionArea = jgetf_geographicMapCellPositionAreaBase(l_layerInterface)
+        l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)
+        if (jexc != 0)
+            return 0
+        ok
+        if (jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(BuildingRTSFormInput__uget_dropCellPositionHistory(this_v), l_occupyList) != 0)
+            jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+            if (jexc != 0)
+                return 0
+            ok
+            if ((not (jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface) != 0)) != 0)
+                jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_buildingCollisionGameNotificationEvent(this_v))
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
+            return 0
+        ok
+        if (((BuildingRTSFormInput__uget_isUnitProducer(this_v) != 0) and (jm_anyCellPositionWithDrop_1__hU(BuildingRTSFormInput__uget_dropCellPositionHistory(this_v), jm_getSurroundingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)) != 0)) != 0)
+            jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+            if (jexc != 0)
+                return 0
+            ok
+            if ((not (jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface) != 0)) != 0)
+                jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_structureToCloseCollisionGameNotificationEvent(this_v))
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
+            return 0
+        else
+            if (jm_isSurroundingCellsOffMap_1__hO__xRTSLayer(this_v, l_layerInterface) != 0)
+                jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+                if (jexc != 0)
+                    return 0
+                ok
+                if ((not (jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface) != 0)) != 0)
+                    jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_mapEdgeGameNotificationEvent(this_v))
+                    if (jexc != 0)
+                        return 0
+                    ok
+                ok
+                return 0
+            ok
+        ok
+        return 1
+    return 0
+    return 0
+func BuildingRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer this_v, p_rtsPlayerLayerInterface, p_layerManager, p_layerInterface
     l_rtsPlayerLayerInterface = 0
     l_layerManager = 0
     l_layerInterface = 0
@@ -538,40 +538,40 @@ func BuildingRTSFormInput__m_add_3__pOOO this_v, p_rtsPlayerLayerInterface, p_la
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     l_layerManager = p_layerManager
     l_layerInterface = p_layerInterface
-    l_geographicMapCellPositionArea = jgetf_geographicMapCellPositionAreaBase(l_layerInterface)
-    l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_addAll_2__hOO(BuildingRTSFormInput__uget_dropCellPositionHistory(this_v), l_occupyList, l_layerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    l_rtsPlayerGameInput = jm_getPlayerGameInput_0(l_rtsPlayerLayerInterface)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_setSelectedRTSLayer_2__hOU(l_rtsPlayerGameInput, l_layerInterface, jm_getSelectedGeographicCellPosition_0(this_v))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1(l_layerManager, jr_strOf(l_layerInterface))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_add_1__hU(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0())
-    if (jexc != 0)
-        return 0
-    ok
-    if ((not (jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface) != 0)) != 0)
-        jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_buildingGameNotificationEvent(this_v))
+        l_geographicMapCellPositionArea = jgetf_geographicMapCellPositionAreaBase(l_layerInterface)
+        l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)
         if (jexc != 0)
             return 0
         ok
-    ok
+        jm_addAll_2__hOO__xBasicArrayList_RTSLayer(BuildingRTSFormInput__uget_dropCellPositionHistory(this_v), l_occupyList, l_layerInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        l_rtsPlayerGameInput = jm_getPlayerGameInput_0(l_rtsPlayerLayerInterface)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_setSelectedRTSLayer_2__hOU(l_rtsPlayerGameInput, l_layerInterface, jm_getSelectedGeographicCellPosition_0(this_v))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1(l_layerManager, jr_strOf(l_layerInterface))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_add_1__hU(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0())
+        if (jexc != 0)
+            return 0
+        ok
+        if ((not (jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface) != 0)) != 0)
+            jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_buildingGameNotificationEvent(this_v))
+            if (jexc != 0)
+                return 0
+            ok
+        ok
     return 0
     return 0
-func BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO this_v, p_layerInterface
+func BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO__xRTSLayer this_v, p_layerInterface
     l_layerInterface = 0
     l_geographicMapCellPositionArea = 0
     l_occupyList = 0
@@ -581,66 +581,66 @@ func BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO this_v, p_layerInter
     l_stringBuffer = 0
     l_isSurroundOffMap = 0
     l_layerInterface = p_layerInterface
-    l_geographicMapCellPositionArea = jgetf_geographicMapCellPositionAreaBase(l_layerInterface)
-    l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)
-    if (jexc != 0)
-        return 0
-    ok
-    l_surroundList = jm_getSurroundingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)
-    if (jexc != 0)
-        return 0
-    ok
-    l_occupySize = jm_size_0(l_occupyList)
-    if (jexc != 0)
-        return 0
-    ok
-    l_surroundSize = jm_size_0(l_surroundList)
-    if (jexc != 0)
-        return 0
-    ok
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_37f7c3e77cbf1a38")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, l_occupySize)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_a2e9330df6514bf7")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_appendint_1__hI(l_stringBuffer, l_surroundSize)
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_71086a1afe512fa8")))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_surroundList))
-    if (jexc != 0)
-        return 0
-    ok
-    jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jr_str(jr_lit("jls_7e1444f3c477e687")))
-    if (jexc != 0)
-        return 0
-    ok
-    l_isSurroundOffMap = 0
-    if ((((l_occupySize = 1) != 0) and ((l_surroundSize != 8) != 0)) != 0)
-        l_isSurroundOffMap = 1
-    but ((((l_occupySize = 4) != 0) and ((l_surroundSize != 12) != 0)) != 0)
-        l_isSurroundOffMap = 1
-    ok
-    if ((((l_occupySize = 0) != 0) or (l_isSurroundOffMap != 0)) != 0)
-        return 1
-    else
-        return 0
-    ok
+        l_geographicMapCellPositionArea = jgetf_geographicMapCellPositionAreaBase(l_layerInterface)
+        l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)
+        if (jexc != 0)
+            return 0
+        ok
+        l_surroundList = jm_getSurroundingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)
+        if (jexc != 0)
+            return 0
+        ok
+        l_occupySize = jm_size_0(l_occupyList)
+        if (jexc != 0)
+            return 0
+        ok
+        l_surroundSize = jm_size_0(l_surroundList)
+        if (jexc != 0)
+            return 0
+        ok
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_37f7c3e77cbf1a38")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, l_occupySize)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_a2e9330df6514bf7")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_appendint_1__hI(l_stringBuffer, l_surroundSize)
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_71086a1afe512fa8")))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(StringUtil__s_getInstance_0(), l_surroundList))
+        if (jexc != 0)
+            return 0
+        ok
+        jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(this_v), jm_toString_0(l_stringBuffer), this_v, jr_str(jr_lit("jls_7e1444f3c477e687")))
+        if (jexc != 0)
+            return 0
+        ok
+        l_isSurroundOffMap = 0
+        if ((((l_occupySize = 1) != 0) and ((l_surroundSize != 8) != 0)) != 0)
+            l_isSurroundOffMap = 1
+        but ((((l_occupySize = 4) != 0) and ((l_surroundSize != 12) != 0)) != 0)
+            l_isSurroundOffMap = 1
+        ok
+        if ((((l_occupySize = 0) != 0) or (l_isSurroundOffMap != 0)) != 0)
+            return 1
+        else
+            return 0
+        ok
     return 0
     return 0
 // The String literals (UTF-16 code units) of this file

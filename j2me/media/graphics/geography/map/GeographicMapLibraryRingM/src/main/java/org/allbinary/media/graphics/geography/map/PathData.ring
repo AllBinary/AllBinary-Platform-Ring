@@ -50,7 +50,7 @@ func PathData__init_0 this_v
     ok
     return PathData__initFields(this_v)
     return 0
-func PathData__new_0
+func PathData__new_0 
     this_v = 0
     PathData__clinit()
     this_v = jnew(jcid_PathData, jsize_PathData)
@@ -62,7 +62,7 @@ func PathData__new_0
     return 0
 func PathData__s_getInstance_0
     PathData__clinit()
-    return PathData__sget_instance()
+        return PathData__sget_instance()
     return 0
     return 0
 

@@ -45,7 +45,7 @@ func OpenGLVUtil__init_0 this_v
     ok
     return OpenGLVUtil__initFields(this_v)
     return 0
-func OpenGLVUtil__new_0
+func OpenGLVUtil__new_0 
     this_v = 0
     OpenGLVUtil__clinit()
     this_v = jnew(jcid_OpenGLVUtil, jsize_OpenGLVUtil)
@@ -57,7 +57,7 @@ func OpenGLVUtil__new_0
     return 0
 func OpenGLVUtil__s_getInstance_0
     OpenGLVUtil__clinit()
-    return OpenGLVUtil__sget_instance()
+        return OpenGLVUtil__sget_instance()
     return 0
     return 0
 

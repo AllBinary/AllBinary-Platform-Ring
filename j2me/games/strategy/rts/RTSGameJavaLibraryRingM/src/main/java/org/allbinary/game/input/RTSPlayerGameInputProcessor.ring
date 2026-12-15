@@ -36,7 +36,7 @@ func RTSPlayerGameInputProcessor__init_1 this_v, p_rtsPlayerGameInput
         return 0
     ok
     RTSPlayerGameInputProcessor__initFields(this_v)
-    RTSPlayerGameInputProcessor__uset_rtsPlayerGameInput(this_v, l_rtsPlayerGameInput)
+        RTSPlayerGameInputProcessor__uset_rtsPlayerGameInput(this_v, l_rtsPlayerGameInput)
     return 0
     return 0
 func RTSPlayerGameInputProcessor__new_1 p_rtsPlayerGameInput
