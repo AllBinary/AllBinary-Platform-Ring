@@ -261,6 +261,7 @@ func PlayerGameNotificationHud__m_setAndRemove_0 this_v
             return 0
         ok
         PlayerGameNotificationHud__uset_processor(this_v, PlayerGameNotificationHud__uget_setAndRemoveProcessor(this_v))
+        PlayerGameNotificationHud__uset_myFontProcessor(this_v, PlayerGameNotificationHud__uget_updateMyFontProcessor(this_v))
     return 0
     return 0
 func PlayerGameNotificationHud__m_setAndRemoveProcess_0 this_v
@@ -307,6 +308,7 @@ func PlayerGameNotificationHud__m_setNextUnremoveable_0 this_v
             return 0
         ok
         PlayerGameNotificationHud__uset_processor(this_v, PlayerGameNotificationHud__uget_nextUnremoveableProcessor(this_v))
+        PlayerGameNotificationHud__uset_myFontProcessor(this_v, PlayerGameNotificationHud__uget_updateMyFontProcessor(this_v))
     return 0
     return 0
 func PlayerGameNotificationHud__m_setNextUnremoveableProcess_0 this_v

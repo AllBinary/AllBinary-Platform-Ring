@@ -114,6 +114,12 @@ func AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable this_v, p_newDisplay
             if (jexc != 0)
                 return 0
             ok
+            if ((l_title = 0) != 0)
+                l_title = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+                if (jexc != 0)
+                    return 0
+                ok
+            ok
             jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this_v)), l_title), AllBinaryMidlet__uget__DISPLAY_(this_v)), jm_toString_1__hO__xDisplayable(StringUtil__s_getInstance_0(), l_newDisplay))), this_v, AllBinaryMidlet__uget_SET_DISPLAY(this_v))
             if (jexc != 0)
                 return 0

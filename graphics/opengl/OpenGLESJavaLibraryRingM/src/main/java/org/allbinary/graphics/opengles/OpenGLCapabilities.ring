@@ -173,6 +173,8 @@ func OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 this_v, p_gl
     l_openGLImageSpecificFactory = 0
     l_stringBuffer = 0
     l_GL_SHADING_LANGUAGE_VERSION = 0
+    l_fixedES = 0
+    jtmp_N72932 = 0
     l_startIndex = 0
     l_e = 0
     l_commonStrings = 0
@@ -202,7 +204,16 @@ func OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 this_v, p_gl
                 exit
             ok
             l_GL_SHADING_LANGUAGE_VERSION = 35724
-            OpenGLCapabilities__uset_glShaderVersionString(this_v, jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION))
+            l_fixedES = (((OpenGLCapabilities__uget_glVersionString(this_v) != 0) != 0) and ((((((jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this_v), jr_str(jr_lit("jls_6b06db1bd591a9c7"))) != 0) or (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this_v), jr_str(jr_lit("jls_06daa7297e0648d2"))) != 0)) != 0) or (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this_v), jr_str(jr_lit("jls_7195cc5e6ec559e7"))) != 0))) != 0))
+            if (jexc != 0)
+                exit
+            ok
+            if (l_fixedES != 0)
+                jtmp_N72932 = 0
+            else
+                jtmp_N72932 = jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION)
+            ok
+            OpenGLCapabilities__uset_glShaderVersionString(this_v, jtmp_N72932)
             if (jexc != 0)
                 exit
             ok
@@ -283,6 +294,14 @@ func OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 this_v, p_gl
                 OpenGLCapabilities__uset_glVersion(this_v, OpenGLCapabilities__uget_VERSION_1_0(this_v))
             but ((jm_indexOf_1__hS(OpenGLCapabilities__uget_glVersionString(this_v), jr_str(jr_lit("jls_6c339dfbce2c15dd"))) >= 0) != 0)
                 OpenGLCapabilities__uset_glVersion(this_v, OpenGLCapabilities__uget_VERSION_1_1(this_v))
+            but (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this_v), jr_str(jr_lit("jls_acd9bd20c1423e52"))) != 0)
+                OpenGLCapabilities__uset_glVersion(this_v, OpenGLCapabilities__uget_VERSION_2_0(this_v))
+            but (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this_v), jr_str(jr_lit("jls_5912f28bb4da3412"))) != 0)
+                OpenGLCapabilities__uset_glVersion(this_v, OpenGLCapabilities__uget_VERSION_3_0(this_v))
+            but (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this_v), jr_str(jr_lit("jls_685b102116c51d30"))) != 0)
+                OpenGLCapabilities__uset_glVersion(this_v, OpenGLCapabilities__uget_VERSION_3_1(this_v))
+            but (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this_v), jr_str(jr_lit("jls_4bef7ca6426f95d8"))) != 0)
+                OpenGLCapabilities__uset_glVersion(this_v, OpenGLCapabilities__uget_VERSION_3_2(this_v))
             else
                 OpenGLCapabilities__uset_glVersion(this_v, OpenGLCapabilities__uget_VERSION_UNK(this_v))
             ok
@@ -370,7 +389,7 @@ func OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 this_v, p_gl
             if (jexc != 0)
                 exit
             ok
-            jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0)
+            jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0)
             if (jexc != 0)
                 exit
             ok
@@ -501,7 +520,7 @@ func OpenGLCapabilities__m_toString_0 this_v
     l_list = 0
     l_size = 0
     l_index = 0
-    jfirst_N80327 = 0
+    jfirst_N77966 = 0
     l_e = 0
     l_commonStrings = 0
         l_commonSeps = CommonSeps__s_getInstance_0()
@@ -602,12 +621,12 @@ func OpenGLCapabilities__m_toString_0 this_v
                 exit
             ok
             l_index = 0
-            jfirst_N80327 = 1
+            jfirst_N77966 = 1
             while 1
-                if (not (jfirst_N80327 != 0))
+                if (not (jfirst_N77966 != 0))
                     l_index = ji((l_index + 1))
                 ok
-                jfirst_N80327 = 0
+                jfirst_N77966 = 0
                 if (not ((l_index < l_size) != 0))
                     exit
                 ok
@@ -655,11 +674,18 @@ jlsc["jls_d8512c5e3161a690"] = [85, 110, 107]
 jlsc["jls_e18f9e7875910cb5"] = [71, 76, 95, 65, 82, 66, 95, 115, 104, 97, 100, 105, 110, 103, 95, 108, 97, 110, 103, 117, 97, 103, 101, 95, 49, 48, 48]
 jlsc["jls_c927a73c9190b16b"] = [71, 76, 95, 69, 88, 84, 95, 103, 112, 117, 95, 115, 104, 97, 100, 101, 114, 52]
 jlsc["jls_bbe89c68f33dede6"] = [105, 110, 105, 116, 71, 76, 67, 97, 112, 97, 98, 105, 108, 105, 116, 105, 101, 115]
+jlsc["jls_6b06db1bd591a9c7"] = [79, 112, 101, 110, 71, 76, 32, 69, 83, 45, 67, 77, 32, 49, 46]
+jlsc["jls_06daa7297e0648d2"] = [79, 112, 101, 110, 71, 76, 32, 69, 83, 45, 67, 76, 32, 49, 46]
+jlsc["jls_7195cc5e6ec559e7"] = [79, 112, 101, 110, 71, 76, 32, 69, 83, 32, 49, 46]
 jlsc["jls_b4e38f62a7d6c1b1"] = [112, 105, 120, 101, 108, 102, 108, 105, 110, 103, 101, 114]
 jlsc["jls_14093f6a314f3fd6"] = [80, 114, 111, 98, 97, 98, 108, 121, 32, 78, 111, 116, 32, 102, 111, 114, 32]
 jlsc["jls_4b295e30ef867a43"] = [80, 114, 111, 98, 97, 98, 108, 121, 32, 102, 111, 114, 32]
 jlsc["jls_dabf99f263223979"] = [32, 49, 46, 48]
 jlsc["jls_6c339dfbce2c15dd"] = [32, 49, 46, 49]
+jlsc["jls_acd9bd20c1423e52"] = [79, 112, 101, 110, 71, 76, 32, 69, 83, 32, 50, 46, 48]
+jlsc["jls_5912f28bb4da3412"] = [79, 112, 101, 110, 71, 76, 32, 69, 83, 32, 51, 46, 48]
+jlsc["jls_685b102116c51d30"] = [79, 112, 101, 110, 71, 76, 32, 69, 83, 32, 51, 46, 49]
+jlsc["jls_4bef7ca6426f95d8"] = [79, 112, 101, 110, 71, 76, 32, 69, 83, 32, 51, 46, 50]
 jlsc["jls_7eb9a49f3e31ed87"] = [86, 66, 79, 58, 63]
 jlsc["jls_c1fcfbc1bafaf689"] = [124, 124]
 jlsc["jls_abf0d5bc728599a8"] = [86, 66, 79, 32, 105, 109, 112, 108, 101, 109, 101, 110, 116, 97, 116, 105, 111, 110, 32, 119, 97, 115, 32, 100, 101, 116, 101, 99, 116, 101, 100, 44, 32, 98, 117, 116, 32, 100, 105, 115, 97, 98, 108, 101, 100, 32, 98, 121, 32, 100, 101, 102, 97, 117, 108, 116, 32, 102, 111, 114, 32, 65, 110, 100, 114, 111, 105, 100]

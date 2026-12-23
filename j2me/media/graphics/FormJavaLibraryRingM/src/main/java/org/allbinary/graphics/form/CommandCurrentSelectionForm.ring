@@ -17,12 +17,23 @@
 // jclass CommandCurrentSelectionForm extends ScrollCurrentSelectionForm implements UpdateMyFontInterface
 // jfield CommandCurrentSelectionForm selectedAnimationArray unSelectedAnimationArray
 CommandCurrentSelectionForm__sinit = 0
+CommandCurrentSelectionForm__sv_BUTTON_GAP = 0
+func CommandCurrentSelectionForm__sget_BUTTON_GAP
+    CommandCurrentSelectionForm__clinit()
+    return CommandCurrentSelectionForm__sv_BUTTON_GAP
+    return 0
+func CommandCurrentSelectionForm__sset_BUTTON_GAP v
+    CommandCurrentSelectionForm__clinit()
+    CommandCurrentSelectionForm__sv_BUTTON_GAP = v
+    return v
+    return 0
 func CommandCurrentSelectionForm__clinit
     if (CommandCurrentSelectionForm__sinit != 0)
         return 0
     ok
     CommandCurrentSelectionForm__sinit = 1
     ScrollCurrentSelectionForm__clinit()
+    CommandCurrentSelectionForm__sv_BUTTON_GAP = 3
     return 0
     return 0
 func CommandCurrentSelectionForm__initFields this_v
@@ -34,6 +45,41 @@ func CommandCurrentSelectionForm__initFields this_v
     if (jexc != 0)
         return 0
     ok
+    return 0
+    return 0
+func CommandCurrentSelectionForm__m_centeredLeft_1__pI this_v, p_width
+    l_width = 0
+    l_width = p_width
+        return jidiv((ji((jm_getMaxX_0(CommandCurrentSelectionForm__uget_rectangle(this_v)) - l_width))), 2)
+    return 0
+    return 0
+func CommandCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int this_v, p_index, p_item, p_dx, p_dy
+    l_index = 0
+    l_item = 0
+    l_dx = 0
+    l_dy = 0
+    l_buttonWidth = 0
+    l_index = p_index
+    l_item = p_item
+    l_dx = p_dx
+    l_dy = p_dy
+        l_buttonWidth = ji((ji((jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this_v))) - CommandCurrentSelectionForm__sget_BUTTON_GAP()))
+        if (jexc != 0)
+            return 0
+        ok
+        return ji((ji((ji((jm_centeredLeft_1__hI(this_v, l_buttonWidth) - l_dx)) + CommandCurrentSelectionForm__uget_halfBorder(this_v))) + CommandCurrentSelectionForm__sget_BUTTON_GAP()))
+    return 0
+    return 0
+func CommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int this_v, p_index, p_item, p_dx, p_dy
+    l_index = 0
+    l_item = 0
+    l_dx = 0
+    l_dy = 0
+    l_index = p_index
+    l_item = p_item
+    l_dx = p_dx
+    l_dy = p_dy
+        return jm_centeredLeft_1__hU(this_v, ji((jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this_v))))
     return 0
     return 0
 func CommandCurrentSelectionForm__init_6 this_v, p_title, p_items, p_border, p_moveForSmallScreen, p_backgroundBasicColor, p_foregroundBasicColor
@@ -58,7 +104,7 @@ func CommandCurrentSelectionForm__init_6 this_v, p_title, p_items, p_border, p_m
         if (jexc != 0)
             return 0
         ok
-        jm_addAll_1__hA(this_v, l_items)
+        jm_addAll_1__hA__xABCustomItemA(this_v, l_items)
         if (jexc != 0)
             return 0
         ok
@@ -90,16 +136,16 @@ func CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics this_v, p
 func CommandCurrentSelectionForm__m_initAnimations_0 this_v
     l_nullAnimation = 0
     l_index = 0
-    jfirst_N75437 = 0
-    jfirst_N75551 = 0
+    jfirst_N78812 = 0
+    jfirst_N78926 = 0
         l_nullAnimation = jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
         if (jexc != 0)
             return 0
         ok
         l_index = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this_v))
-        jfirst_N75437 = 1
+        jfirst_N78812 = 1
         while 1
-            jfirst_N75437 = 0
+            jfirst_N78812 = 0
             l_index = ji(l_index - 1)
             if (not ((l_index >= 0) != 0))
                 exit
@@ -113,9 +159,9 @@ func CommandCurrentSelectionForm__m_initAnimations_0 this_v
             return 0
         ok
         l_index = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this_v))
-        jfirst_N75551 = 1
+        jfirst_N78926 = 1
         while 1
-            jfirst_N75551 = 0
+            jfirst_N78926 = 0
             l_index = ji(l_index - 1)
             if (not ((l_index >= 0) != 0))
                 exit
@@ -133,12 +179,12 @@ func CommandCurrentSelectionForm__m_initAnimations_0 this_v
 func CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA this_v, p_items
     l_items = 0
     l_index = 0
-    jfirst_N75690 = 0
+    jfirst_N79065 = 0
     l_items = p_items
         l_index = jr_alen(l_items)
-        jfirst_N75690 = 1
+        jfirst_N79065 = 1
         while 1
-            jfirst_N75690 = 0
+            jfirst_N79065 = 0
             l_index = ji(l_index - 1)
             if (not ((l_index >= 0) != 0))
                 exit
@@ -181,7 +227,7 @@ func CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem this_v, p_in
         if (jexc != 0)
             return 0
         ok
-        l_adjustedBorder = 3
+        l_adjustedBorder = CommandCurrentSelectionForm__sget_BUTTON_GAP()
         l_offset = ji((0 - (ji((CommandCurrentSelectionForm__uget_halfBorder(this_v) + l_adjustedBorder)))))
         l_rectWidth = ji((ji((l_width + CommandCurrentSelectionForm__uget_border(this_v))) - l_adjustedBorder))
         l_rectHeight = ji((ji((l_height + CommandCurrentSelectionForm__uget_border(this_v))) - l_adjustedBorder))
@@ -214,13 +260,13 @@ func CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA th
     l_graphics = 0
     l_items = 0
     l_index = 0
-    jfirst_N76875 = 0
+    jfirst_N80262 = 0
     l_graphics = p_graphics
     l_items = p_items
         l_index = jr_alen(l_items)
-        jfirst_N76875 = 1
+        jfirst_N80262 = 1
         while 1
-            jfirst_N76875 = 0
+            jfirst_N80262 = 0
             l_index = ji(l_index - 1)
             if (not ((l_index >= 0) != 0))
                 exit
@@ -268,7 +314,7 @@ func CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem this_v, p
         if (jexc != 0)
             return 0
         ok
-        l_adjustedBorder = 3
+        l_adjustedBorder = CommandCurrentSelectionForm__sget_BUTTON_GAP()
         l_offset = ji((0 - (ji((CommandCurrentSelectionForm__uget_halfBorder(this_v) + l_adjustedBorder)))))
         l_rectWidth = ji((ji((l_width + CommandCurrentSelectionForm__uget_border(this_v))) - l_adjustedBorder))
         l_rectHeight = ji((ji((l_height + CommandCurrentSelectionForm__uget_border(this_v))) - l_adjustedBorder))

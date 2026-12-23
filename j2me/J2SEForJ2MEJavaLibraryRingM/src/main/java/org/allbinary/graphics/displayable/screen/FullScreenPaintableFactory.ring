@@ -37,7 +37,7 @@ func FullScreenPaintableFactory__clinit
     return 0
     return 0
 func FullScreenPaintableFactory__initFields this_v
-    FullScreenPaintableFactory__uset_paintable(this_v, NullPaintable__s_getInstance_0())
+    FullScreenPaintableFactory__uset_paintable(this_v, FullScreenPaintable__s_getInstance_0())
     if (jexc != 0)
         return 0
     ok
